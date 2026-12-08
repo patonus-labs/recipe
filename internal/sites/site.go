@@ -8,5 +8,12 @@ type Site struct {
 	Hosts        []string
 	Fixtures     []string
 	Implemented  []string
+	SchemaMode   string
 	GoFile       string
+}
+
+// Lookup returns the metadata for a normalized host.
+func Lookup(host string) (Site, bool) {
+	site, ok := Registry[host]
+	return site, ok
 }

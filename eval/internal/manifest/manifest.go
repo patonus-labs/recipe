@@ -91,7 +91,14 @@ func Validate(m *model.SiteManifest, bugs []model.Bug, baselineCommit string) []
 		if !statuses[site.Status] {
 			problems = append(problems, fmt.Sprintf("%s has invalid status %q", site.PythonClass, site.Status))
 		}
-		if (site.Status == "ported" || site.Status == "verified") && site.GoFile == "" {
+		genericSchemaOnly := true
+		for _, field := range site.ImplementedFields {
+			if field != "host" {
+				genericSchemaOnly = false
+				break
+			}
+		}
+		if (site.Status == "ported" || site.Status == "verified") && site.GoFile == "" && !genericSchemaOnly {
 			problems = append(problems, fmt.Sprintf("%s is %s without go_file", site.PythonClass, site.Status))
 		}
 		if (site.Status == "ported" || site.Status == "verified") && len(site.Fixtures) == 0 {

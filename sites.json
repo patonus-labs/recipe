@@ -1739,7 +1739,8 @@
       ],
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "schema_mode": "chefkoch"
     },
     {
       "python_class": "Chefnini",
@@ -2880,7 +2881,8 @@
       ],
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "schema_mode": "einfachkochen"
     },
     {
       "python_class": "ElaVegan",
@@ -5705,7 +5707,8 @@
       ],
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "schema_mode": "madame"
     },
     {
       "python_class": "MadensVerden",

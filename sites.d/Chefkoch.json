@@ -10,5 +10,6 @@
   "implemented_fields": [
     "host"
   ],
+  "schema_mode": "chefkoch",
   "go_file": ""
 }

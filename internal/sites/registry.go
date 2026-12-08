@@ -10,6 +10,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"abeautifulmess.com"},
 		Fixtures:     []string{"tests/test_data/abeautifulmess.com/abeautifulmess_1.testhtml", "tests/test_data/abeautifulmess.com/abeautifulmess_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"acouplecooks.com": {
@@ -18,6 +19,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"acouplecooks.com"},
 		Fixtures:     []string{"tests/test_data/acouplecooks.com/acouplecooks_1.testhtml", "tests/test_data/acouplecooks.com/acouplecooks_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "ingredients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"acozykitchen.com": {
@@ -26,6 +28,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"acozykitchen.com"},
 		Fixtures:     []string{"tests/test_data/acozykitchen.com/acozykitchen_1.testhtml", "tests/test_data/acozykitchen.com/acozykitchen_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"adozensundays.com": {
@@ -34,6 +37,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"adozensundays.com"},
 		Fixtures:     []string{"tests/test_data/adozensundays.com/adozensundays_1.testhtml", "tests/test_data/adozensundays.com/adozensundays_2.testhtml"},
 		Implemented:  []string{"equipment", "host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"afarmgirlsdabbles.com": {
@@ -42,6 +46,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"afarmgirlsdabbles.com"},
 		Fixtures:     []string{"tests/test_data/afarmgirlsdabbles.com/afarmgirlsdabbles_1.testhtml", "tests/test_data/afarmgirlsdabbles.com/afarmgirlsdabbles_2.testhtml"},
 		Implemented:  []string{"host", "ingredients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"aflavorjournal.com": {
@@ -50,6 +55,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"aflavorjournal.com"},
 		Fixtures:     []string{"tests/test_data/aflavorjournal.com/aflavorjournal_1.testhtml", "tests/test_data/aflavorjournal.com/aflavorjournal_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"afullliving.com": {
@@ -58,6 +64,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"afullliving.com"},
 		Fixtures:     []string{"tests/test_data/afullliving.com/afullliving_1.testhtml", "tests/test_data/afullliving.com/afullliving_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"ahealthysliceoflife.com": {
@@ -66,6 +73,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"ahealthysliceoflife.com"},
 		Fixtures:     []string{"tests/test_data/ahealthysliceoflife.com/ahealthysliceoflife_1.testhtml", "tests/test_data/ahealthysliceoflife.com/ahealthysliceoflife_2.testhtml"},
 		Implemented:  []string{"host", "ingredients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"alittlebityummy.com": {
@@ -74,6 +82,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"alittlebityummy.com"},
 		Fixtures:     []string{"tests/test_data/alittlebityummy.com/alittlebityummy_1.testhtml", "tests/test_data/alittlebityummy.com/alittlebityummy_2.testhtml"},
 		Implemented:  []string{"author", "cook_time", "host", "ingredient_groups", "ingredients", "instructions", "nutrients", "prep_time", "total_time"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"asweetpeachef.com": {
@@ -82,6 +91,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"asweetpeachef.com"},
 		Fixtures:     []string{"tests/test_data/asweetpeachef.com/asweetpeachef_1.testhtml", "tests/test_data/asweetpeachef.com/asweetpeachef_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"aberlehome.com": {
@@ -90,6 +100,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"aberlehome.com"},
 		Fixtures:     []string{"tests/test_data/aberlehome.com/aberlehome.testhtml", "tests/test_data/aberlehome.com/aberlehome_2.testhtml"},
 		Implemented:  []string{"author", "category", "cook_time", "description", "host", "ingredients", "instructions", "nutrients", "prep_time", "ratings", "ratings_count", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"claudia.abril.com.br": {
@@ -98,6 +109,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"claudia.abril.com.br"},
 		Fixtures:     []string{"tests/test_data/claudia.abril.com.br/abril.testhtml"},
 		Implemented:  []string{"cook_time", "host", "instructions", "prep_time"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"abuelascounter.com": {
@@ -106,6 +118,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"abuelascounter.com"},
 		Fixtures:     []string{"tests/test_data/abuelascounter.com/abuelascounter_1.testhtml", "tests/test_data/abuelascounter.com/abuelascounter_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"addapinch.com": {
@@ -114,6 +127,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"addapinch.com"},
 		Fixtures:     []string{"tests/test_data/addapinch.com/addapinch_1.testhtml", "tests/test_data/addapinch.com/addapinch_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"adrianasbestrecipes.com": {
@@ -122,6 +136,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"adrianasbestrecipes.com"},
 		Fixtures:     []string{"tests/test_data/adrianasbestrecipes.com/adrianasbestrecipes_1.testhtml", "tests/test_data/adrianasbestrecipes.com/adrianasbestrecipes_2.testhtml"},
 		Implemented:  []string{"equipment", "host", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"afghankitchenrecipes.com": {
@@ -130,6 +145,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"afghankitchenrecipes.com"},
 		Fixtures:     []string{"tests/test_data/afghankitchenrecipes.com/afghankitchenrecipes.testhtml"},
 		Implemented:  []string{"author", "host", "ingredients", "instructions", "ratings", "site_name", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"africanbites.com": {
@@ -138,6 +154,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"africanbites.com"},
 		Fixtures:     []string{"tests/test_data/africanbites.com/africanbites.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"akispetretzikis.com": {
@@ -146,6 +163,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"akispetretzikis.com"},
 		Fixtures:     []string{"tests/test_data/akispetretzikis.com/akispetretzikis.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"albert.cz": {
@@ -154,6 +172,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"albert.cz"},
 		Fixtures:     []string{"tests/test_data/albert.cz/albertcz.testhtml"},
 		Implemented:  []string{"author", "category", "cuisine", "description", "host", "image", "ingredients", "instructions", "ratings", "site_name", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"ah.be": {
@@ -162,6 +181,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"ah.be", "ah.nl"},
 		Fixtures:     []string{"tests/test_data/ah.nl/albertheijn.testhtml"},
 		Implemented:  []string{"host", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"ah.nl": {
@@ -170,6 +190,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"ah.be", "ah.nl"},
 		Fixtures:     []string{"tests/test_data/ah.nl/albertheijn.testhtml"},
 		Implemented:  []string{"host", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"aldi.com.au": {
@@ -178,6 +199,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"aldi.com.au"},
 		Fixtures:     []string{"tests/test_data/aldi.com.au/aldi.testhtml"},
 		Implemented:  []string{"author", "category", "cook_time", "host", "image", "ingredients", "instructions", "prep_time", "site_name", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"aldi-nord.de": {
@@ -186,6 +208,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"aldi-nord.de", "aldi.es", "aldi.fr", "aldi.lu", "aldi.nl", "aldi.pl", "aldi.pt"},
 		Fixtures:     []string{"tests/test_data/aldi-nord.de/aldinord.testhtml"},
 		Implemented:  []string{"author", "host", "instructions", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"aldi.es": {
@@ -194,6 +217,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"aldi-nord.de", "aldi.es", "aldi.fr", "aldi.lu", "aldi.nl", "aldi.pl", "aldi.pt"},
 		Fixtures:     []string{"tests/test_data/aldi-nord.de/aldinord.testhtml"},
 		Implemented:  []string{"author", "host", "instructions", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"aldi.fr": {
@@ -202,6 +226,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"aldi-nord.de", "aldi.es", "aldi.fr", "aldi.lu", "aldi.nl", "aldi.pl", "aldi.pt"},
 		Fixtures:     []string{"tests/test_data/aldi-nord.de/aldinord.testhtml"},
 		Implemented:  []string{"author", "host", "instructions", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"aldi.lu": {
@@ -210,6 +235,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"aldi-nord.de", "aldi.es", "aldi.fr", "aldi.lu", "aldi.nl", "aldi.pl", "aldi.pt"},
 		Fixtures:     []string{"tests/test_data/aldi-nord.de/aldinord.testhtml"},
 		Implemented:  []string{"author", "host", "instructions", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"aldi.nl": {
@@ -218,6 +244,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"aldi-nord.de", "aldi.es", "aldi.fr", "aldi.lu", "aldi.nl", "aldi.pl", "aldi.pt"},
 		Fixtures:     []string{"tests/test_data/aldi-nord.de/aldinord.testhtml"},
 		Implemented:  []string{"author", "host", "instructions", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"aldi.pl": {
@@ -226,6 +253,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"aldi-nord.de", "aldi.es", "aldi.fr", "aldi.lu", "aldi.nl", "aldi.pl", "aldi.pt"},
 		Fixtures:     []string{"tests/test_data/aldi-nord.de/aldinord.testhtml"},
 		Implemented:  []string{"author", "host", "instructions", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"aldi.pt": {
@@ -234,6 +262,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"aldi-nord.de", "aldi.es", "aldi.fr", "aldi.lu", "aldi.nl", "aldi.pl", "aldi.pt"},
 		Fixtures:     []string{"tests/test_data/aldi-nord.de/aldinord.testhtml"},
 		Implemented:  []string{"author", "host", "instructions", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"aldi-sued.de": {
@@ -242,6 +271,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"aldi-sued.de", "aldi.hu", "aldi.it"},
 		Fixtures:     []string{"tests/test_data/aldi-sued.de/aldisued_legacy_aem.testhtml", "tests/test_data/aldi-sued.de/aldisued_vue_nuxt.testhtml"},
 		Implemented:  []string{"host", "ingredients", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"aldi.hu": {
@@ -250,6 +280,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"aldi-sued.de", "aldi.hu", "aldi.it"},
 		Fixtures:     []string{"tests/test_data/aldi-sued.de/aldisued_legacy_aem.testhtml", "tests/test_data/aldi-sued.de/aldisued_vue_nuxt.testhtml"},
 		Implemented:  []string{"host", "ingredients", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"aldi.it": {
@@ -258,6 +289,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"aldi-sued.de", "aldi.hu", "aldi.it"},
 		Fixtures:     []string{"tests/test_data/aldi-sued.de/aldisued_legacy_aem.testhtml", "tests/test_data/aldi-sued.de/aldisued_vue_nuxt.testhtml"},
 		Implemented:  []string{"host", "ingredients", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"aldi-suisse.ch": {
@@ -266,6 +298,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"aldi-suisse.ch"},
 		Fixtures:     []string{"tests/test_data/aldi-suisse.ch/aldi-suisse.testhtml"},
 		Implemented:  []string{"host", "ingredients", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"alexandracooks.com": {
@@ -274,6 +307,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"alexandracooks.com"},
 		Fixtures:     []string{"tests/test_data/alexandracooks.com/alexandracooks_1.testhtml", "tests/test_data/alexandracooks.com/alexandracooks_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"alisoneroman.com": {
@@ -282,6 +316,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"alisoneroman.com"},
 		Fixtures:     []string{"tests/test_data/alisoneroman.com/alisoneroman_1.testhtml", "tests/test_data/alisoneroman.com/alisoneroman_2.testhtml"},
 		Implemented:  []string{"description", "host", "ingredient_groups", "ingredients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"allnutritious.com": {
@@ -290,6 +325,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"allnutritious.com"},
 		Fixtures:     []string{"tests/test_data/allnutritious.com/allnutritious_1.testhtml", "tests/test_data/allnutritious.com/allnutritious_2.testhtml"},
 		Implemented:  []string{"author", "category", "cuisine", "description", "host", "image", "ingredients", "instructions", "ratings", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"allrecipes.com": {
@@ -298,6 +334,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"allrecipes.com"},
 		Fixtures:     []string{"tests/test_data/allrecipes.com/allrecipescurated.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"allsavoryrecipes.com": {
@@ -306,6 +343,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"allsavoryrecipes.com"},
 		Fixtures:     []string{"tests/test_data/allsavoryrecipes.com/allsavoryrecipes_1.testhtml", "tests/test_data/allsavoryrecipes.com/allsavoryrecipes_2.testhtml"},
 		Implemented:  []string{"equipment", "host", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"allthehealthythings.com": {
@@ -314,6 +352,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"allthehealthythings.com"},
 		Fixtures:     []string{"tests/test_data/allthehealthythings.com/allthehealthythings_1.testhtml", "tests/test_data/allthehealthythings.com/allthehealthythings_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"alltommat.se": {
@@ -322,6 +361,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"alltommat.se"},
 		Fixtures:     []string{"tests/test_data/alltommat.se/alltommat_1.testhtml", "tests/test_data/alltommat.se/alltommat_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"altonbrown.com": {
@@ -330,6 +370,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"altonbrown.com"},
 		Fixtures:     []string{"tests/test_data/altonbrown.com/altonbrown_1.testhtml", "tests/test_data/altonbrown.com/altonbrown_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"amazingoriental.com": {
@@ -338,6 +379,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"amazingoriental.com"},
 		Fixtures:     []string{"tests/test_data/amazingoriental.com/amazingoriental.testhtml"},
 		Implemented:  []string{"category", "cuisine", "host", "ingredients", "instructions", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"amazingribs.com": {
@@ -346,6 +388,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"amazingribs.com"},
 		Fixtures:     []string{"tests/test_data/amazingribs.com/amazingribs_1.testhtml", "tests/test_data/amazingribs.com/amazingribs_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"amberskitchencooks.com": {
@@ -354,6 +397,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"amberskitchencooks.com"},
 		Fixtures:     []string{"tests/test_data/amberskitchencooks.com/amberskitchencooks_1.testhtml", "tests/test_data/amberskitchencooks.com/amberskitchencooks_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"ambitiouskitchen.com": {
@@ -362,6 +406,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"ambitiouskitchen.com"},
 		Fixtures:     []string{"tests/test_data/ambitiouskitchen.com/ambitiouskitchen_1.testhtml", "tests/test_data/ambitiouskitchen.com/ambitiouskitchen_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "ingredients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"ameessavorydish.com": {
@@ -370,6 +415,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"ameessavorydish.com"},
 		Fixtures:     []string{"tests/test_data/ameessavorydish.com/ameessavorydish_1.testhtml", "tests/test_data/ameessavorydish.com/ameessavorydish_2.testhtml"},
 		Implemented:  []string{"equipment", "host", "ingredient_groups", "ingredients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"americastestkitchen.com": {
@@ -378,6 +424,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"americastestkitchen.com"},
 		Fixtures:     []string{"tests/test_data/americastestkitchen.com/americastestkitchen_1.testhtml", "tests/test_data/americastestkitchen.com/americastestkitchen_2.testhtml", "tests/test_data/americastestkitchen.com/americastestkitchen_3.testhtml"},
 		Implemented:  []string{"host", "ingredients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"amysnutritionkitchen.com": {
@@ -386,6 +433,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"amysnutritionkitchen.com"},
 		Fixtures:     []string{"tests/test_data/amysnutritionkitchen.com/amysnuritionkitchen.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"anitalianinmykitchen.com": {
@@ -394,6 +442,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"anitalianinmykitchen.com"},
 		Fixtures:     []string{"tests/test_data/anitalianinmykitchen.com/anitalianinmykitchen_1.testhtml", "tests/test_data/anitalianinmykitchen.com/anitalianinmykitchen_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"andy-cooks.com": {
@@ -402,6 +451,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"andy-cooks.com"},
 		Fixtures:     []string{"tests/test_data/andy-cooks.com/andycooks_1.testhtml", "tests/test_data/andy-cooks.com/andycooks_2.testhtml", "tests/test_data/andy-cooks.com/andycooks_3.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"archanaskitchen.com": {
@@ -410,6 +460,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"archanaskitchen.com"},
 		Fixtures:     []string{"tests/test_data/archanaskitchen.com/archanaskitchen_1.testhtml", "tests/test_data/archanaskitchen.com/archanaskitchen_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"argiro.gr": {
@@ -418,6 +469,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"argiro.gr"},
 		Fixtures:     []string{"tests/test_data/argiro.gr/argiro_1.testhtml", "tests/test_data/argiro.gr/argiro_2.testhtml"},
 		Implemented:  []string{"author", "category", "cook_time", "description", "equipment", "host", "ingredient_groups", "ingredients", "instructions", "prep_time", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"arla.se": {
@@ -426,6 +478,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"arla.se"},
 		Fixtures:     []string{"tests/test_data/arla.se/arla_1.testhtml", "tests/test_data/arla.se/arla_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "ingredients", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"atelierdeschefs.fr": {
@@ -434,6 +487,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"atelierdeschefs.fr"},
 		Fixtures:     []string{"tests/test_data/atelierdeschefs.fr/atelierdeschefs.testhtml"},
 		Implemented:  []string{"host", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"aubreyskitchen.com": {
@@ -442,6 +496,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"aubreyskitchen.com"},
 		Fixtures:     []string{"tests/test_data/aubreyskitchen.com/aubreyskitchen_1.testhtml", "tests/test_data/aubreyskitchen.com/aubreyskitchen_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"averiecooks.com": {
@@ -450,6 +505,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"averiecooks.com"},
 		Fixtures:     []string{"tests/test_data/averiecooks.com/averiecooks_1.testhtml", "tests/test_data/averiecooks.com/averiecooks_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"bbc.co.uk": {
@@ -458,6 +514,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"bbc.co.uk", "bbc.com"},
 		Fixtures:     []string{"tests/test_data/bbc.com/bbcfood_1.testhtml", "tests/test_data/bbc.com/bbcfood_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "title"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"bbc.com": {
@@ -466,6 +523,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"bbc.co.uk", "bbc.com"},
 		Fixtures:     []string{"tests/test_data/bbc.com/bbcfood_1.testhtml", "tests/test_data/bbc.com/bbcfood_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "title"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"bbcgoodfood.com": {
@@ -474,6 +532,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"bbcgoodfood.com"},
 		Fixtures:     []string{"tests/test_data/bbcgoodfood.com/bbcgoodfood_1.testhtml", "tests/test_data/bbcgoodfood.com/bbcgoodfood_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"bake-eat-repeat.com": {
@@ -482,6 +541,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"bake-eat-repeat.com"},
 		Fixtures:     []string{"tests/test_data/bake-eat-repeat.com/bakeeatrepeat_1.testhtml", "tests/test_data/bake-eat-repeat.com/bakeeatrepeat_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"bakeitwithlove.com": {
@@ -490,6 +550,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"bakeitwithlove.com"},
 		Fixtures:     []string{"tests/test_data/bakeitwithlove.com/bakeitwithlove_1.testhtml", "tests/test_data/bakeitwithlove.com/bakeitwithlove_2.testhtml"},
 		Implemented:  []string{"host", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"bakewithzoha.com": {
@@ -498,6 +559,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"bakewithzoha.com"},
 		Fixtures:     []string{"tests/test_data/bakewithzoha.com/bakewithzoha_1.testhtml", "tests/test_data/bakewithzoha.com/bakewithzoha_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"bakedbree.com": {
@@ -506,6 +568,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"bakedbree.com"},
 		Fixtures:     []string{"tests/test_data/bakedbree.com/bakedbree.testhtml"},
 		Implemented:  []string{"host", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"bakels.co.uk": {
@@ -514,6 +577,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"bakels.co.uk", "bakels.com.au"},
 		Fixtures:     []string{"tests/test_data/bakels.co.uk/bakels_1.testhtml", "tests/test_data/bakels.co.uk/bakels_2.testhtml", "tests/test_data/bakels.com.au/bakels.testhtml", "tests/test_data/bakels.com.au/bakels_2.testhtml"},
 		Implemented:  []string{"author", "category", "description", "host", "ingredient_groups", "ingredients", "instructions", "title"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"bakels.com.au": {
@@ -522,6 +586,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"bakels.co.uk", "bakels.com.au"},
 		Fixtures:     []string{"tests/test_data/bakels.co.uk/bakels_1.testhtml", "tests/test_data/bakels.co.uk/bakels_2.testhtml", "tests/test_data/bakels.com.au/bakels.testhtml", "tests/test_data/bakels.com.au/bakels_2.testhtml"},
 		Implemented:  []string{"author", "category", "description", "host", "ingredient_groups", "ingredients", "instructions", "title"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"bakerbynature.com": {
@@ -530,6 +595,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"bakerbynature.com"},
 		Fixtures:     []string{"tests/test_data/bakerbynature.com/bakerbynature_1.testhtml", "tests/test_data/bakerbynature.com/bakerbynature_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"bakingmischief.com": {
@@ -538,6 +604,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"bakingmischief.com"},
 		Fixtures:     []string{"tests/test_data/bakingmischief.com/bakingmischief_1.testhtml", "tests/test_data/bakingmischief.com/bakingmischief_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"baking-sense.com": {
@@ -546,6 +613,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"baking-sense.com"},
 		Fixtures:     []string{"tests/test_data/baking-sense.com/bakingsense_1.testhtml", "tests/test_data/baking-sense.com/bakingsense_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"barefootcontessa.com": {
@@ -554,6 +622,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"barefootcontessa.com"},
 		Fixtures:     []string{"tests/test_data/barefootcontessa.com/barefootcontessa_1.testhtml", "tests/test_data/barefootcontessa.com/barefootcontessa_2.testhtml"},
 		Implemented:  []string{"author", "host", "ingredient_groups", "ingredients", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"barefeetinthekitchen.com": {
@@ -562,6 +631,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"barefeetinthekitchen.com"},
 		Fixtures:     []string{"tests/test_data/barefeetinthekitchen.com/barefeetinthekitchen_1.testhtml", "tests/test_data/barefeetinthekitchen.com/barefeetinthekitchen_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"barefootinthepines.com": {
@@ -570,6 +640,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"barefootinthepines.com"},
 		Fixtures:     []string{"tests/test_data/barefootinthepines.com/barefootinthepines_1.testhtml", "tests/test_data/barefootinthepines.com/barefootinthepines_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "nutrients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"belleofthekitchen.com": {
@@ -578,6 +649,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"belleofthekitchen.com"},
 		Fixtures:     []string{"tests/test_data/belleofthekitchen.com/belleofthekitchen_1.testhtml", "tests/test_data/belleofthekitchen.com/belleofthekitchen_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"bellyfull.net": {
@@ -586,6 +658,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"bellyfull.net"},
 		Fixtures:     []string{"tests/test_data/bellyfull.net/bellyfull_1.testhtml", "tests/test_data/bellyfull.net/bellyfull_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"bestrecipes.com.au": {
@@ -594,6 +667,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"bestrecipes.com.au"},
 		Fixtures:     []string{"tests/test_data/bestrecipes.com.au/bestrecipes.testhtml"},
 		Implemented:  []string{"host", "language"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"betterfoodguru.com": {
@@ -602,6 +676,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"betterfoodguru.com"},
 		Fixtures:     []string{"tests/test_data/betterfoodguru.com/betterfoodguru_1.testhtml", "tests/test_data/betterfoodguru.com/betterfoodguru_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"bettybossi.ch": {
@@ -610,6 +685,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"bettybossi.ch"},
 		Fixtures:     []string{"tests/test_data/bettybossi.ch/bettybossi.testhtml"},
 		Implemented:  []string{"host", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"bettycrocker.com": {
@@ -618,6 +694,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"bettycrocker.com"},
 		Fixtures:     []string{"tests/test_data/bettycrocker.com/bettycrocker_1.testhtml", "tests/test_data/bettycrocker.com/bettycrocker_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"beyondfrosting.com": {
@@ -626,6 +703,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"beyondfrosting.com"},
 		Fixtures:     []string{"tests/test_data/beyondfrosting.com/beyondfrosting_1.testhtml", "tests/test_data/beyondfrosting.com/beyondfrosting_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"biancazapatka.com": {
@@ -634,6 +712,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"biancazapatka.com"},
 		Fixtures:     []string{"tests/test_data/biancazapatka.com/biancazapatka_1.testhtml", "tests/test_data/biancazapatka.com/biancazapatka_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"bigoven.com": {
@@ -642,6 +721,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"bigoven.com"},
 		Fixtures:     []string{"tests/test_data/bigoven.com/bigoven_1.testhtml", "tests/test_data/bigoven.com/bigoven_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "instructions", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"biggerbolderbaking.com": {
@@ -650,6 +730,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"biggerbolderbaking.com"},
 		Fixtures:     []string{"tests/test_data/biggerbolderbaking.com/biggerbolderbaking_1.testhtml", "tests/test_data/biggerbolderbaking.com/biggerbolderbaking_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"billa.at": {
@@ -658,6 +739,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"billa.at"},
 		Fixtures:     []string{"tests/test_data/billa.at/billa_1.testhtml", "tests/test_data/billa.at/billa_2.testhtml"},
 		Implemented:  []string{"author", "host", "image", "ingredients", "instructions", "site_name", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"billyparisi.com": {
@@ -666,6 +748,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"billyparisi.com"},
 		Fixtures:     []string{"tests/test_data/billyparisi.com/billyparisi_1.testhtml", "tests/test_data/billyparisi.com/billyparisi_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"bitsofcarey.com": {
@@ -674,6 +757,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"bitsofcarey.com"},
 		Fixtures:     []string{"tests/test_data/bitsofcarey.com/bitsofcarey_1.testhtml", "tests/test_data/bitsofcarey.com/bitsofcarey_2.testhtml", "tests/test_data/bitsofcarey.com/bitsofcarey_3.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"blessthismessplease.com": {
@@ -682,6 +766,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blessthismessplease.com"},
 		Fixtures:     []string{"tests/test_data/blessthismessplease.com/blessthismessplease_1.testhtml", "tests/test_data/blessthismessplease.com/blessthismessplease_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"blogghetti.com": {
@@ -690,6 +775,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogghetti.com"},
 		Fixtures:     []string{"tests/test_data/blogghetti.com/blogghetti_1.testhtml", "tests/test_data/blogghetti.com/blogghetti_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"blogosferathermomix.es": {
@@ -698,6 +784,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-albacete.es": {
@@ -706,6 +793,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-alcala.es": {
@@ -714,6 +802,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-algeciras.es": {
@@ -722,6 +811,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-alicante.es": {
@@ -730,6 +820,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-almeria.es": {
@@ -738,6 +829,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-alzira.es": {
@@ -746,6 +838,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-badajoz.es": {
@@ -754,6 +847,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-barcelona-centro.es": {
@@ -762,6 +856,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-barcelona.es": {
@@ -770,6 +865,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-bilbao.es": {
@@ -778,6 +874,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-burgos.es": {
@@ -786,6 +883,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-caceres.es": {
@@ -794,6 +892,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-cadiz.es": {
@@ -802,6 +901,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-cartagena.es": {
@@ -810,6 +910,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-castellon.es": {
@@ -818,6 +919,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-ceuta.es": {
@@ -826,6 +928,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-ciudadreal.es": {
@@ -834,6 +937,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-cordoba.es": {
@@ -842,6 +946,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-coruna.es": {
@@ -850,6 +955,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-doshermanas.es": {
@@ -858,6 +964,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-elche.es": {
@@ -866,6 +973,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-esplugues.es": {
@@ -874,6 +982,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-fuenlabrada.es": {
@@ -882,6 +991,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-fuerteventura.es": {
@@ -890,6 +1000,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-gijon.es": {
@@ -898,6 +1009,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-girona.es": {
@@ -906,6 +1018,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-granada.es": {
@@ -914,6 +1027,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-huelva.es": {
@@ -922,6 +1036,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-jaen.es": {
@@ -930,6 +1045,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-jerez.es": {
@@ -938,6 +1054,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-lanzarote.es": {
@@ -946,6 +1063,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-laspalmas.es": {
@@ -954,6 +1072,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-leon.es": {
@@ -962,6 +1081,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-lleida.es": {
@@ -970,6 +1090,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-madrid-centro.es": {
@@ -978,6 +1099,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-madrid-mendezalvaro.es": {
@@ -986,6 +1108,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-majadahonda.es": {
@@ -994,6 +1117,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-malaga-centro.es": {
@@ -1002,6 +1126,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-malaga.es": {
@@ -1010,6 +1135,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-mallorca.es": {
@@ -1018,6 +1144,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-manresa.es": {
@@ -1026,6 +1153,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-marbella.es": {
@@ -1034,6 +1162,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-mataro.es": {
@@ -1042,6 +1171,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-mostoles.es": {
@@ -1050,6 +1180,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-murcia.es": {
@@ -1058,6 +1189,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-orense.es": {
@@ -1066,6 +1198,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-pamplona.es": {
@@ -1074,6 +1207,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-plasencia.es": {
@@ -1082,6 +1216,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-pontevedra.es": {
@@ -1090,6 +1225,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-sabadell.es": {
@@ -1098,6 +1234,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-salamanca.es": {
@@ -1106,6 +1243,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-sansebastian.es": {
@@ -1114,6 +1252,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-santander.es": {
@@ -1122,6 +1261,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-sevilla-aljarafe.es": {
@@ -1130,6 +1270,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-sevilla.es": {
@@ -1138,6 +1279,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-ssreyes.es": {
@@ -1146,6 +1288,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-talavera.es": {
@@ -1154,6 +1297,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-tarragona.es": {
@@ -1162,6 +1306,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-tenerife.es": {
@@ -1170,6 +1315,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-tenerifesur.es": {
@@ -1178,6 +1324,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-toledo.es": {
@@ -1186,6 +1333,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-valencia.es": {
@@ -1194,6 +1342,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-valladolid.es": {
@@ -1202,6 +1351,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-vic.es": {
@@ -1210,6 +1360,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-vigo.es": {
@@ -1218,6 +1369,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-vitoria.es": {
@@ -1226,6 +1378,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-zamora.es": {
@@ -1234,6 +1387,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomix-zaragoza.es": {
@@ -1242,6 +1396,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thermomixasturias.es": {
@@ -1250,6 +1405,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blogosferathermomix.es", "thermomix-albacete.es", "thermomix-alcala.es", "thermomix-algeciras.es", "thermomix-alicante.es", "thermomix-almeria.es", "thermomix-alzira.es", "thermomix-badajoz.es", "thermomix-barcelona-centro.es", "thermomix-barcelona.es", "thermomix-bilbao.es", "thermomix-burgos.es", "thermomix-caceres.es", "thermomix-cadiz.es", "thermomix-cartagena.es", "thermomix-castellon.es", "thermomix-ceuta.es", "thermomix-ciudadreal.es", "thermomix-cordoba.es", "thermomix-coruna.es", "thermomix-doshermanas.es", "thermomix-elche.es", "thermomix-esplugues.es", "thermomix-fuenlabrada.es", "thermomix-fuerteventura.es", "thermomix-gijon.es", "thermomix-girona.es", "thermomix-granada.es", "thermomix-huelva.es", "thermomix-jaen.es", "thermomix-jerez.es", "thermomix-lanzarote.es", "thermomix-laspalmas.es", "thermomix-leon.es", "thermomix-lleida.es", "thermomix-madrid-centro.es", "thermomix-madrid-mendezalvaro.es", "thermomix-majadahonda.es", "thermomix-malaga-centro.es", "thermomix-malaga.es", "thermomix-mallorca.es", "thermomix-manresa.es", "thermomix-marbella.es", "thermomix-mataro.es", "thermomix-mostoles.es", "thermomix-murcia.es", "thermomix-orense.es", "thermomix-pamplona.es", "thermomix-plasencia.es", "thermomix-pontevedra.es", "thermomix-sabadell.es", "thermomix-salamanca.es", "thermomix-sansebastian.es", "thermomix-santander.es", "thermomix-sevilla-aljarafe.es", "thermomix-sevilla.es", "thermomix-ssreyes.es", "thermomix-talavera.es", "thermomix-tarragona.es", "thermomix-tenerife.es", "thermomix-tenerifesur.es", "thermomix-toledo.es", "thermomix-valencia.es", "thermomix-valladolid.es", "thermomix-vic.es", "thermomix-vigo.es", "thermomix-vitoria.es", "thermomix-zamora.es", "thermomix-zaragoza.es", "thermomixasturias.es"},
 		Fixtures:     []string{"tests/test_data/thermomix-pamplona.es/blogosferathermomix.testhtml", "tests/test_data/thermomix-santander.es/blogosferathermomix.testhtml", "tests/test_data/thermomixasturias.es/blogosferathermomix.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host", "image", "ingredients", "instructions", "language", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"blueapron.com": {
@@ -1258,6 +1414,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"blueapron.com"},
 		Fixtures:     []string{"tests/test_data/blueapron.com/blueapron.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"bluejeanchef.com": {
@@ -1266,6 +1423,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"bluejeanchef.com"},
 		Fixtures:     []string{"tests/test_data/bluejeanchef.com/bluejeanchef_1.testhtml", "tests/test_data/bluejeanchef.com/bluejeanchef_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"bodybuilding.com": {
@@ -1274,6 +1432,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"bodybuilding.com"},
 		Fixtures:     []string{"tests/test_data/bodybuilding.com/bodybuilding.testhtml"},
 		Implemented:  []string{"author", "category", "description", "host", "image", "ingredients", "instructions", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"bofrost.de": {
@@ -1282,6 +1441,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"bofrost.de"},
 		Fixtures:     []string{"tests/test_data/bofrost.de/bofrost.testhtml"},
 		Implemented:  []string{"host", "nutrients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"bonappetit.com": {
@@ -1290,6 +1450,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"bonappetit.com"},
 		Fixtures:     []string{"tests/test_data/bonappetit.com/bonappetit.testhtml"},
 		Implemented:  []string{"host", "total_time"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"bongeats.com": {
@@ -1298,6 +1459,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"bongeats.com"},
 		Fixtures:     []string{"tests/test_data/bongeats.com/bongeats_1.testhtml", "tests/test_data/bongeats.com/bongeats_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "ingredients", "instructions", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"bowlofdelicious.com": {
@@ -1306,6 +1468,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"bowlofdelicious.com"},
 		Fixtures:     []string{"tests/test_data/bowlofdelicious.com/bowlofdelicious_1.testhtml", "tests/test_data/bowlofdelicious.com/bowlofdelicious_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"breadtopia.com": {
@@ -1314,6 +1477,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"breadtopia.com"},
 		Fixtures:     []string{"tests/test_data/breadtopia.com/breadtopia.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"brewersfriend.com": {
@@ -1322,6 +1486,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"brewersfriend.com"},
 		Fixtures:     []string{"tests/test_data/brewersfriend.com/brewersfriend_1.testhtml", "tests/test_data/brewersfriend.com/brewersfriend_2.testhtml"},
 		Implemented:  []string{"description", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"briceletbaklava.ch": {
@@ -1330,6 +1495,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"briceletbaklava.ch"},
 		Fixtures:     []string{"tests/test_data/briceletbaklava.ch/briceletbaklava.testhtml"},
 		Implemented:  []string{"author", "category", "description", "host", "image", "ingredients", "instructions", "site_name", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"brokenovenbaking.com": {
@@ -1338,6 +1504,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"brokenovenbaking.com"},
 		Fixtures:     []string{"tests/test_data/brokenovenbaking.com/brokenovenbaking_1.testhtml", "tests/test_data/brokenovenbaking.com/brokenovenbaking_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"budapestcookingclass.com": {
@@ -1346,6 +1513,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"budapestcookingclass.com"},
 		Fixtures:     []string{"tests/test_data/budapestcookingclass.com/budapestcookingclass_1.testhtml", "tests/test_data/budapestcookingclass.com/budapestcookingclass_2.testhtml"},
 		Implemented:  []string{"equipment", "host", "image", "ingredient_groups", "ingredients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"budgetbytes.com": {
@@ -1354,6 +1522,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"budgetbytes.com"},
 		Fixtures:     []string{"tests/test_data/budgetbytes.com/budgetbytes.testhtml", "tests/test_data/budgetbytes.com/budgetbytes_groups.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"cafedelites.com": {
@@ -1362,6 +1531,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"cafedelites.com"},
 		Fixtures:     []string{"tests/test_data/cafedelites.com/cafedelites_1.testhtml", "tests/test_data/cafedelites.com/cafedelites_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"ciaoflorentina.com": {
@@ -1370,6 +1540,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"ciaoflorentina.com"},
 		Fixtures:     []string{"tests/test_data/ciaoflorentina.com/caioflorentina_1.testhtml", "tests/test_data/ciaoflorentina.com/caioflorentina_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"cakemehometonight.com": {
@@ -1378,6 +1549,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"cakemehometonight.com"},
 		Fixtures:     []string{"tests/test_data/cakemehometonight.com/cakemehometonight_1.testhtml", "tests/test_data/cakemehometonight.com/cakemehometonight_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"cakewhiz.com": {
@@ -1386,6 +1558,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"cakewhiz.com"},
 		Fixtures:     []string{"tests/test_data/cakewhiz.com/cakewhiz_1.testhtml", "tests/test_data/cakewhiz.com/cakewhiz_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"cambreabakes.com": {
@@ -1394,6 +1567,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"cambreabakes.com"},
 		Fixtures:     []string{"tests/test_data/cambreabakes.com/cambreabakes_1.testhtml", "tests/test_data/cambreabakes.com/cambreabakes_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"carlsbadcravings.com": {
@@ -1402,6 +1576,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"carlsbadcravings.com"},
 		Fixtures:     []string{"tests/test_data/carlsbadcravings.com/carlsbadcravings_1.testhtml", "tests/test_data/carlsbadcravings.com/carlsbadcravings_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"carriesexperimentalkitchen.com": {
@@ -1410,6 +1585,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"carriesexperimentalkitchen.com"},
 		Fixtures:     []string{"tests/test_data/carriesexperimentalkitchen.com/carriesexperimentalkitchen_1.testhtml", "tests/test_data/carriesexperimentalkitchen.com/carriesexperimentalkitchen_2.testhtml"},
 		Implemented:  []string{"equipment", "host", "ingredient_groups", "ingredients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"castironketo.net": {
@@ -1418,6 +1594,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"castironketo.net"},
 		Fixtures:     []string{"tests/test_data/castironketo.net/castironketo_1.testhtml", "tests/test_data/castironketo.net/castironketo_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"castironskilletcooking.com": {
@@ -1426,6 +1603,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"castironskilletcooking.com"},
 		Fixtures:     []string{"tests/test_data/castironskilletcooking.com/castironskilletcooking_1.testhtml", "tests/test_data/castironskilletcooking.com/castironskilletcooking_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"cdkitchen.com": {
@@ -1434,6 +1612,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"cdkitchen.com"},
 		Fixtures:     []string{"tests/test_data/cdkitchen.com/cdkitchen_1.testhtml", "tests/test_data/cdkitchen.com/cdkitchen_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "ingredients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"celebratingsweets.com": {
@@ -1442,6 +1621,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"celebratingsweets.com"},
 		Fixtures:     []string{"tests/test_data/celebratingsweets.com/celebratingsweets_1.testhtml", "tests/test_data/celebratingsweets.com/celebratingsweets_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"chefjackovens.com": {
@@ -1450,6 +1630,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"chefjackovens.com"},
 		Fixtures:     []string{"tests/test_data/chefjackovens.com/chefjackovens_1.testhtml", "tests/test_data/chefjackovens.com/chefjackovens_2.testhtml"},
 		Implemented:  []string{"host", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"chefjeanpierre.com": {
@@ -1458,6 +1639,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"chefjeanpierre.com"},
 		Fixtures:     []string{"tests/test_data/chefjeanpierre.com/chefjeanpierre_1.testhtml", "tests/test_data/chefjeanpierre.com/chefjeanpierre_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"chefsavvy.com": {
@@ -1466,6 +1648,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"chefsavvy.com"},
 		Fixtures:     []string{"tests/test_data/chefsavvy.com/chefsavvy_1.testhtml", "tests/test_data/chefsavvy.com/chefsavvy_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"chefkoch.de": {
@@ -1474,6 +1657,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"chefkoch.de"},
 		Fixtures:     []string{"tests/test_data/chefkoch.de/chefkoch.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "chefkoch",
 		GoFile:       "",
 	},
 	"chefnini.com": {
@@ -1482,6 +1666,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"chefnini.com"},
 		Fixtures:     []string{"tests/test_data/chefnini.com/chefnini_1.testhtml", "tests/test_data/chefnini.com/chefnini_2.testhtml"},
 		Implemented:  []string{"author", "cuisine", "description", "host", "ingredient_groups", "ingredients", "instructions", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"chewoutloud.com": {
@@ -1490,6 +1675,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"chewoutloud.com"},
 		Fixtures:     []string{"tests/test_data/chewoutloud.com/chewoutloud_1.testhtml", "tests/test_data/chewoutloud.com/chewoutloud_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"chocolatewithgrace.com": {
@@ -1498,6 +1684,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"chocolatewithgrace.com"},
 		Fixtures:     []string{"tests/test_data/chocolatewithgrace.com/chocolatewithgrace_1.testhtml", "tests/test_data/chocolatewithgrace.com/chocolatewithgrace_2.testhtml"},
 		Implemented:  []string{"host", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"choosehomemade.org": {
@@ -1506,6 +1693,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"choosehomemade.org"},
 		Fixtures:     []string{"tests/test_data/choosehomemade.org/choosehomemade_1.testhtml", "tests/test_data/choosehomemade.org/choosehomemade_2.testhtml"},
 		Implemented:  []string{"author", "category", "cooking_method", "host", "ingredients", "instructions", "keywords", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"cleaneatingkitchen.com": {
@@ -1514,6 +1702,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"cleaneatingkitchen.com"},
 		Fixtures:     []string{"tests/test_data/cleaneatingkitchen.com/cleaneatingkitchen_1.testhtml", "tests/test_data/cleaneatingkitchen.com/cleaneatingkitchen_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "ingredients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"closetcooking.com": {
@@ -1522,6 +1711,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"closetcooking.com"},
 		Fixtures:     []string{"tests/test_data/closetcooking.com/closetcooking.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"cloudykitchen.com": {
@@ -1530,6 +1720,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"cloudykitchen.com"},
 		Fixtures:     []string{"tests/test_data/cloudykitchen.com/cloudykitchen_1.testhtml", "tests/test_data/cloudykitchen.com/cloudykitchen_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"coffeecopycat.com": {
@@ -1538,6 +1729,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"coffeecopycat.com"},
 		Fixtures:     []string{"tests/test_data/coffeecopycat.com/coffeecopycat_1.testhtml", "tests/test_data/coffeecopycat.com/coffeecopycat_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"coleycooks.com": {
@@ -1546,6 +1738,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"coleycooks.com"},
 		Fixtures:     []string{"tests/test_data/coleycooks.com/coleycooks_1.testhtml", "tests/test_data/coleycooks.com/coleycooks_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"colleenchristensennutrition.com": {
@@ -1554,6 +1747,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"colleenchristensennutrition.com"},
 		Fixtures:     []string{"tests/test_data/colleenchristensennutrition.com/colleenchristensennutrition_1.testhtml", "tests/test_data/colleenchristensennutrition.com/colleenchristensennutrition_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"comidinhasdochef.com": {
@@ -1562,6 +1756,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"comidinhasdochef.com"},
 		Fixtures:     []string{"tests/test_data/comidinhasdochef.com/comidinhasdochef_1.testhtml", "tests/test_data/comidinhasdochef.com/comidinhasdochef_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"cookfastrecipes.com": {
@@ -1570,6 +1765,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"cookfastrecipes.com"},
 		Fixtures:     []string{"tests/test_data/cookfastrecipes.com/cookfastrecipes_1.testhtml", "tests/test_data/cookfastrecipes.com/cookfastrecipes_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"cookpad.com": {
@@ -1578,6 +1774,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"cookpad.com"},
 		Fixtures:     []string{"tests/test_data/cookpad.com/cookpad.testhtml"},
 		Implemented:  []string{"host", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"cook-talk.com": {
@@ -1586,6 +1783,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"cook-talk.com"},
 		Fixtures:     []string{"tests/test_data/cook-talk.com/cooktalk_1.testhtml", "tests/test_data/cook-talk.com/cooktalk_2.testhtml"},
 		Implemented:  []string{"author", "category", "host", "ingredient_groups", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"cookwell.com": {
@@ -1594,6 +1792,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"cookwell.com"},
 		Fixtures:     []string{"tests/test_data/cookwell.com/cookwell_1.testhtml", "tests/test_data/cookwell.com/cookwell_2.testhtml"},
 		Implemented:  []string{"host", "nutrients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"cookwithdana.com": {
@@ -1602,6 +1801,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"cookwithdana.com"},
 		Fixtures:     []string{"tests/test_data/cookwithdana.com/cookwithdana_1.testhtml", "tests/test_data/cookwithdana.com/cookwithdana_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"cookedandloved.com": {
@@ -1610,6 +1810,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"cookedandloved.com"},
 		Fixtures:     []string{"tests/test_data/cookedandloved.com/cookedandloved_1.testhtml", "tests/test_data/cookedandloved.com/cookedandloved_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"cookieandkate.com": {
@@ -1618,6 +1819,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"cookieandkate.com"},
 		Fixtures:     []string{"tests/test_data/cookieandkate.com/cookieandkate_1.testhtml", "tests/test_data/cookieandkate.com/cookieandkate_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"cookiesandcups.com": {
@@ -1626,6 +1828,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"cookiesandcups.com"},
 		Fixtures:     []string{"tests/test_data/cookiesandcups.com/cookiesandcups_1.testhtml", "tests/test_data/cookiesandcups.com/cookiesandcups_2.testhtml"},
 		Implemented:  []string{"author", "equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"cookingcircle.com": {
@@ -1634,6 +1837,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"cookingcircle.com"},
 		Fixtures:     []string{"tests/test_data/cookingcircle.com/cookingcircle.testhtml"},
 		Implemented:  []string{"author", "host", "ingredients", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"cookingclassy.com": {
@@ -1642,6 +1846,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"cookingclassy.com"},
 		Fixtures:     []string{"tests/test_data/cookingclassy.com/cookingclassy_1.testhtml", "tests/test_data/cookingclassy.com/cookingclassy_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"cookinglsl.com": {
@@ -1650,6 +1855,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"cookinglsl.com"},
 		Fixtures:     []string{"tests/test_data/cookinglsl.com/cookinglsl_1.testhtml", "tests/test_data/cookinglsl.com/cookinglsl_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"cookinglight.com": {
@@ -1658,6 +1864,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"cookinglight.com"},
 		Fixtures:     []string{"tests/test_data/cookinglight.com/cookinglight.testhtml"},
 		Implemented:  []string{"host", "ingredients", "instructions", "ratings"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"cookingwithjanica.com": {
@@ -1666,6 +1873,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"cookingwithjanica.com"},
 		Fixtures:     []string{"tests/test_data/cookingwithjanica.com/cookingwithjanica_1.testhtml", "tests/test_data/cookingwithjanica.com/cookingwithjanica_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"cookomix.com": {
@@ -1674,6 +1882,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"cookomix.com"},
 		Fixtures:     []string{"tests/test_data/cookomix.com/cookomix.testhtml", "tests/test_data/cookomix.com/cookomix_sections.testhtml"},
 		Implemented:  []string{"host", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"copykat.com": {
@@ -1682,6 +1891,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"copykat.com"},
 		Fixtures:     []string{"tests/test_data/copykat.com/copykat.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"corriecooks.com": {
@@ -1690,6 +1900,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"corriecooks.com"},
 		Fixtures:     []string{"tests/test_data/corriecooks.com/corriecooks_1.testhtml", "tests/test_data/corriecooks.com/corriecooks_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "ingredients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"costco.com": {
@@ -1698,6 +1909,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"costco.com"},
 		Fixtures:     []string{"tests/test_data/costco.com/costco.testhtml"},
 		Implemented:  []string{"author", "host", "image", "ingredients", "instructions", "site_name", "title"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"countryliving.com": {
@@ -1706,6 +1918,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"countryliving.com"},
 		Fixtures:     []string{"tests/test_data/countryliving.com/countryliving_1.testhtml", "tests/test_data/countryliving.com/countryliving_2.testhtml"},
 		Implemented:  []string{"author", "host", "ingredient_groups", "keywords"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"crazyforcrust.com": {
@@ -1714,6 +1927,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"crazyforcrust.com"},
 		Fixtures:     []string{"tests/test_data/crazyforcrust.com/crazyforcrust_1.testhtml", "tests/test_data/crazyforcrust.com/crazyforcrust_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"creativecanning.com": {
@@ -1722,6 +1936,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"creativecanning.com"},
 		Fixtures:     []string{"tests/test_data/creativecanning.com/creativecanning.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"cucchiaio.it": {
@@ -1730,6 +1945,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"cucchiaio.it"},
 		Fixtures:     []string{"tests/test_data/cucchiaio.it/cucchiaio.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"cuisineaz.com": {
@@ -1738,6 +1954,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"cuisineaz.com"},
 		Fixtures:     []string{"tests/test_data/cuisineaz.com/cuisineaz.testhtml"},
 		Implemented:  []string{"host", "ingredients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"cuisinez-pour-bebe.fr": {
@@ -1746,6 +1963,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"cuisinez-pour-bebe.fr"},
 		Fixtures:     []string{"tests/test_data/cuisinez-pour-bebe.fr/cuisinezpourbebe_1.testhtml", "tests/test_data/cuisinez-pour-bebe.fr/cuisinezpourbebe_2.testhtml"},
 		Implemented:  []string{"description", "host", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"culinaryhill.com": {
@@ -1754,6 +1972,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"culinaryhill.com"},
 		Fixtures:     []string{"tests/test_data/culinaryhill.com/culinaryhill_1.testhtml", "tests/test_data/culinaryhill.com/culinaryhill_2.testhtml"},
 		Implemented:  []string{"equipment", "host", "ingredients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"culy.nl": {
@@ -1762,6 +1981,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"culy.nl"},
 		Fixtures:     []string{"tests/test_data/culy.nl/culy_1.testhtml", "tests/test_data/culy.nl/culy_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"cybercook.com.br": {
@@ -1770,6 +1990,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"cybercook.com.br"},
 		Fixtures:     []string{"tests/test_data/cybercook.com.br/cybercook.testhtml"},
 		Implemented:  []string{"host", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"dagelijksekost.vrt.be": {
@@ -1778,6 +1999,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"dagelijksekost.vrt.be"},
 		Fixtures:     []string{"tests/test_data/dagelijksekost.vrt.be/dagelijksekost.testhtml"},
 		Implemented:  []string{"canonical_url", "host", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"damndelicious.net": {
@@ -1786,6 +2008,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"damndelicious.net"},
 		Fixtures:     []string{"tests/test_data/damndelicious.net/damndelicious_1.testhtml", "tests/test_data/damndelicious.net/damndelicious_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"daringgourmet.com": {
@@ -1794,6 +2017,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"daringgourmet.com"},
 		Fixtures:     []string{"tests/test_data/daringgourmet.com/daringgourmet.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"dashfordinner.com": {
@@ -1802,6 +2026,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"dashfordinner.com"},
 		Fixtures:     []string{"tests/test_data/dashfordinner.com/dashfordinner_1.testhtml", "tests/test_data/dashfordinner.com/dashfordinner_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"davidlebovitz.com": {
@@ -1810,6 +2035,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"davidlebovitz.com"},
 		Fixtures:     []string{"tests/test_data/davidlebovitz.com/davidlebovitz_1.testhtml", "tests/test_data/davidlebovitz.com/davidlebovitz_2.testhtml"},
 		Implemented:  []string{"host", "total_time"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"deliciouslyella.com": {
@@ -1818,6 +2044,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"deliciouslyella.com"},
 		Fixtures:     []string{"tests/test_data/deliciouslyella.com/deliciouslyella_1.testhtml", "tests/test_data/deliciouslyella.com/deliciouslyella_2.testhtml", "tests/test_data/deliciouslyella.com/deliciouslyella_3.testhtml", "tests/test_data/deliciouslyella.com/deliciouslyella_4.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"deliciouslysprinkled.com": {
@@ -1826,6 +2053,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"deliciouslysprinkled.com"},
 		Fixtures:     []string{"tests/test_data/deliciouslysprinkled.com/deliciouslysprinkled_1.testhtml", "tests/test_data/deliciouslysprinkled.com/deliciouslysprinkled_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"delish.com": {
@@ -1834,6 +2062,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"delish.com"},
 		Fixtures:     []string{"tests/test_data/delish.com/delish_1.testhtml", "tests/test_data/delish.com/delish_2.testhtml", "tests/test_data/delish.com/delish_rogue_ol.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"delishkitchen.tv": {
@@ -1842,6 +2071,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"delishkitchen.tv"},
 		Fixtures:     []string{"tests/test_data/delishkitchen.tv/delishkitchen_1.testhtml", "tests/test_data/delishkitchen.tv/delishkitchen_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"delscookingtwist.com": {
@@ -1850,6 +2080,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"delscookingtwist.com"},
 		Fixtures:     []string{"tests/test_data/delscookingtwist.com/delscookingtwist_1.testhtml", "tests/test_data/delscookingtwist.com/delscookingtwist_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"dinneratthezoo.com": {
@@ -1858,6 +2089,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"dinneratthezoo.com"},
 		Fixtures:     []string{"tests/test_data/dinneratthezoo.com/dinneratthezoo_1.testhtml", "tests/test_data/dinneratthezoo.com/dinneratthezoo_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"dinnerthendessert.com": {
@@ -1866,6 +2098,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"dinnerthendessert.com"},
 		Fixtures:     []string{"tests/test_data/dinnerthendessert.com/dinnerthendessert_1.testhtml", "tests/test_data/dinnerthendessert.com/dinnerthendessert_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"directoalpaladar.com": {
@@ -1874,6 +2107,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"directoalpaladar.com"},
 		Fixtures:     []string{"tests/test_data/directoalpaladar.com/directoalpaladar_1.testhtml", "tests/test_data/directoalpaladar.com/directoalpaladar_2.testhtml", "tests/test_data/directoalpaladar.com/directoalpaladar_3.testhtml", "tests/test_data/directoalpaladar.com/directoalpaladar_4.testhtml", "tests/test_data/directoalpaladar.com/directoalpaladar_5.testhtml"},
 		Implemented:  []string{"host", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"dish.co.nz": {
@@ -1882,6 +2116,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"dish.co.nz"},
 		Fixtures:     []string{"tests/test_data/dish.co.nz/dishnz.testhtml"},
 		Implemented:  []string{"author", "category", "cuisine", "description", "host", "image", "ingredient_groups", "ingredients", "instructions", "ratings", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"dobruchut.aktuality.sk": {
@@ -1890,6 +2125,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"dobruchut.aktuality.sk"},
 		Fixtures:     []string{"tests/test_data/dobruchut.aktuality.sk/dobruchutaktualitysk.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "instructions", "keywords"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"domesticate-me.com": {
@@ -1898,6 +2134,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"domesticate-me.com"},
 		Fixtures:     []string{"tests/test_data/domesticate-me.com/domesticateme_1.testhtml", "tests/test_data/domesticate-me.com/domesticateme_2.testhtml"},
 		Implemented:  []string{"author", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"donalskehan.com": {
@@ -1906,6 +2143,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"donalskehan.com"},
 		Fixtures:     []string{"tests/test_data/donalskehan.com/donalskehan_1.testhtml", "tests/test_data/donalskehan.com/donalskehan_2.testhtml"},
 		Implemented:  []string{"author", "category", "description", "equipment", "host", "image", "ingredient_groups", "ingredients", "instructions", "keywords", "site_name", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"donnahay.com.au": {
@@ -1914,6 +2152,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"donnahay.com.au"},
 		Fixtures:     []string{"tests/test_data/donnahay.com.au/donnahay_1.testhtml", "tests/test_data/donnahay.com.au/donnahay_2.testhtml"},
 		Implemented:  []string{"author", "host", "image", "ingredient_groups", "ingredients", "instructions", "keywords", "site_name", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"downshiftology.com": {
@@ -1922,6 +2161,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"downshiftology.com"},
 		Fixtures:     []string{"tests/test_data/downshiftology.com/downshiftology.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"dr.dk": {
@@ -1930,6 +2170,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"dr.dk"},
 		Fixtures:     []string{"tests/test_data/dr.dk/dr.testhtml"},
 		Implemented:  []string{"author", "host", "ingredients", "instructions", "title"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"drinkoteket.se": {
@@ -1938,6 +2179,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"drinkoteket.se"},
 		Fixtures:     []string{"tests/test_data/drinkoteket.se/drinkoteket_1.testhtml", "tests/test_data/drinkoteket.se/drinkoteket_2.testhtml"},
 		Implemented:  []string{"equipment", "host", "ingredients", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"drizzleanddip.com": {
@@ -1946,6 +2188,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"drizzleanddip.com"},
 		Fixtures:     []string{"tests/test_data/drizzleanddip.com/drizzleanddip_1.testhtml", "tests/test_data/drizzleanddip.com/drizzleanddip_2.testhtml"},
 		Implemented:  []string{"host", "ingredients", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"edeka.de": {
@@ -1954,6 +2197,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"edeka.de"},
 		Fixtures:     []string{"tests/test_data/edeka.de/edeka.testhtml"},
 		Implemented:  []string{"host", "ingredients", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"eatliverun.com": {
@@ -1962,6 +2206,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"eatliverun.com"},
 		Fixtures:     []string{"tests/test_data/eatliverun.com/eatliverun.testhtml"},
 		Implemented:  []string{"host", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"eatthismuch.com": {
@@ -1970,6 +2215,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"eatthismuch.com"},
 		Fixtures:     []string{"tests/test_data/eatthismuch.com/eatthismuch.testhtml"},
 		Implemented:  []string{"author", "host", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"eattolerant.de": {
@@ -1978,6 +2224,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"eattolerant.de"},
 		Fixtures:     []string{"tests/test_data/eattolerant.de/eattolerant.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"eatwell101.com": {
@@ -1986,6 +2233,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"eatwell101.com"},
 		Fixtures:     []string{"tests/test_data/eatwell101.com/eatwell101.testhtml"},
 		Implemented:  []string{"category", "description", "host", "ingredients", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"eatwhattonight.com": {
@@ -1994,6 +2242,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"eatwhattonight.com"},
 		Fixtures:     []string{"tests/test_data/eatwhattonight.com/eatwhattonight.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"eatingbirdfood.com": {
@@ -2002,6 +2251,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"eatingbirdfood.com"},
 		Fixtures:     []string{"tests/test_data/eatingbirdfood.com/eatingbirdfood_1.testhtml", "tests/test_data/eatingbirdfood.com/eatingbirdfood_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"eatingeuropean.com": {
@@ -2010,6 +2260,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"eatingeuropean.com"},
 		Fixtures:     []string{"tests/test_data/eatingeuropean.com/eatingeuropean_1.testhtml", "tests/test_data/eatingeuropean.com/eatingeuropean_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"eatingonadime.com": {
@@ -2018,6 +2269,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"eatingonadime.com"},
 		Fixtures:     []string{"tests/test_data/eatingonadime.com/eatingonadime_1.testhtml", "tests/test_data/eatingonadime.com/eatingonadime_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"eatingwell.com": {
@@ -2026,6 +2278,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"eatingwell.com"},
 		Fixtures:     []string{"tests/test_data/eatingwell.com/eatingwell.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"eatsmarter.com": {
@@ -2034,6 +2287,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"eatsmarter.com", "eatsmarter.de"},
 		Fixtures:     []string{"tests/test_data/eatsmarter.com/eatsmarter.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"eatsmarter.de": {
@@ -2042,6 +2296,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"eatsmarter.com", "eatsmarter.de"},
 		Fixtures:     []string{"tests/test_data/eatsmarter.com/eatsmarter.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"editions-larousse.fr": {
@@ -2050,6 +2305,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"editions-larousse.fr"},
 		Fixtures:     []string{"tests/test_data/editions-larousse.fr/editionslarousse_1.testhtml", "tests/test_data/editions-larousse.fr/editionslarousse_2.testhtml"},
 		Implemented:  []string{"author", "equipment", "host", "ingredient_groups", "ingredients", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"eggs.ca": {
@@ -2058,6 +2314,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"eggs.ca"},
 		Fixtures:     []string{"tests/test_data/eggs.ca/eggsca_1.testhtml", "tests/test_data/eggs.ca/eggsca_2.testhtml"},
 		Implemented:  []string{"author", "host", "ingredient_groups", "ingredients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"einfachkochen.de": {
@@ -2066,6 +2323,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"einfachkochen.de"},
 		Fixtures:     []string{"tests/test_data/einfachkochen.de/einfachkochen.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "einfachkochen",
 		GoFile:       "",
 	},
 	"elavegan.com": {
@@ -2074,6 +2332,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"elavegan.com"},
 		Fixtures:     []string{"tests/test_data/elavegan.com/elavegan_1.testhtml", "tests/test_data/elavegan.com/elavegan_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"emilybites.com": {
@@ -2082,6 +2341,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"emilybites.com"},
 		Fixtures:     []string{"tests/test_data/emilybites.com/emilybites_1.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"emmikochteinfach.de": {
@@ -2090,6 +2350,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"emmikochteinfach.de"},
 		Fixtures:     []string{"tests/test_data/emmikochteinfach.de/emmikochteinfach.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"empirecipes.com": {
@@ -2098,6 +2359,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"empirecipes.com"},
 		Fixtures:     []string{"tests/test_data/empirecipes.com/empirecipes_1.testhtml", "tests/test_data/empirecipes.com/empirecipes_2.testhtml"},
 		Implemented:  []string{"equipment", "host", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"epicurious.com": {
@@ -2106,6 +2368,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"epicurious.com"},
 		Fixtures:     []string{"tests/test_data/epicurious.com/epicurious.testhtml"},
 		Implemented:  []string{"author", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"erinliveswhole.com": {
@@ -2114,6 +2377,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"erinliveswhole.com"},
 		Fixtures:     []string{"tests/test_data/erinliveswhole.com/erinliveswhole_1.testhtml", "tests/test_data/erinliveswhole.com/erinliveswhole_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"erinscozykitchen.com": {
@@ -2122,6 +2386,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"erinscozykitchen.com"},
 		Fixtures:     []string{"tests/test_data/erinscozykitchen.com/erinscozykitchen_1.testhtml", "tests/test_data/erinscozykitchen.com/erinscozykitchen_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"errenskitchen.com": {
@@ -2130,6 +2395,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"errenskitchen.com"},
 		Fixtures:     []string{"tests/test_data/errenskitchen.com/errenskitchen_1.testhtml", "tests/test_data/errenskitchen.com/errenskitchen_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"essen-und-trinken.de": {
@@ -2138,6 +2404,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"essen-und-trinken.de"},
 		Fixtures:     []string{"tests/test_data/essen-und-trinken.de/essenundtrinken_1.testhtml", "tests/test_data/essen-und-trinken.de/essenundtrinken_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "ingredients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"ethanchlebowski.com": {
@@ -2146,6 +2413,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"ethanchlebowski.com"},
 		Fixtures:     []string{"tests/test_data/ethanchlebowski.com/ethanchlebowski.testhtml"},
 		Implemented:  []string{"cuisine", "description", "host", "ratings"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"everyday-delicious.com": {
@@ -2154,6 +2422,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"everyday-delicious.com"},
 		Fixtures:     []string{"tests/test_data/everyday-delicious.com/everydaydelicious_1.testhtml", "tests/test_data/everyday-delicious.com/everydaydelicious_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"everydaypie.com": {
@@ -2162,6 +2431,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"everydaypie.com"},
 		Fixtures:     []string{"tests/test_data/everydaypie.com/everydaypie_1.testhtml", "tests/test_data/everydaypie.com/everydaypie_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"evolvingtable.com": {
@@ -2170,6 +2440,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"evolvingtable.com"},
 		Fixtures:     []string{"tests/test_data/evolvingtable.com/evolvingtable_1.testhtml", "tests/test_data/evolvingtable.com/evolvingtable_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"experimenteausmeinerkueche.de": {
@@ -2178,6 +2449,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"experimenteausmeinerkueche.de"},
 		Fixtures:     []string{"tests/test_data/experimenteausmeinerkueche.de/experimenteausmeinerkueche.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"familyspice.com": {
@@ -2186,6 +2458,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"familyspice.com"},
 		Fixtures:     []string{"tests/test_data/familyspice.com/familyspice_1.testhtml", "tests/test_data/familyspice.com/familyspice_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"familyfoodonthetable.com": {
@@ -2194,6 +2467,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"familyfoodonthetable.com"},
 		Fixtures:     []string{"tests/test_data/familyfoodonthetable.com/familyfoodonthetable_1.testhtml", "tests/test_data/familyfoodonthetable.com/familyfoodonthetable_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"fantabulosity.com": {
@@ -2202,6 +2476,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"fantabulosity.com"},
 		Fixtures:     []string{"tests/test_data/fantabulosity.com/fantabulosity_1.testhtml", "tests/test_data/fantabulosity.com/fantabulosity_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"farmtojar.com": {
@@ -2210,6 +2485,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"farmtojar.com"},
 		Fixtures:     []string{"tests/test_data/farmtojar.com/farmtojar_1.testhtml", "tests/test_data/farmtojar.com/farmtojar_2.testhtml"},
 		Implemented:  []string{"author", "equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"recipes.farmhousedelivery.com": {
@@ -2218,6 +2494,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"recipes.farmhousedelivery.com"},
 		Fixtures:     []string{"tests/test_data/recipes.farmhousedelivery.com/farmhousedelivery_1.testhtml", "tests/test_data/recipes.farmhousedelivery.com/farmhousedelivery_2.testhtml"},
 		Implemented:  []string{"host", "image", "ingredients", "instructions", "title", "total_time"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"farmhouseonboone.com": {
@@ -2226,6 +2503,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"farmhouseonboone.com"},
 		Fixtures:     []string{"tests/test_data/farmhouseonboone.com/farmhouseonboone_1.testhtml", "tests/test_data/farmhouseonboone.com/farmhouseonboone_2.testhtml"},
 		Implemented:  []string{"equipment", "host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"fattoincasadabenedetta.it": {
@@ -2234,6 +2512,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"fattoincasadabenedetta.it"},
 		Fixtures:     []string{"tests/test_data/fattoincasadabenedetta.it/fattoincasadabenedetta.testhtml"},
 		Implemented:  []string{"equipment", "host", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"feastingathome.com": {
@@ -2242,6 +2521,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"feastingathome.com"},
 		Fixtures:     []string{"tests/test_data/feastingathome.com/feastingathome.testhtml", "tests/test_data/feastingathome.com/feastingathome_1.testhtml", "tests/test_data/feastingathome.com/feastingathome_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"feelgoodfoodie.net": {
@@ -2250,6 +2530,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"feelgoodfoodie.net"},
 		Fixtures:     []string{"tests/test_data/feelgoodfoodie.net/feelgoodfoodie_1.testhtml", "tests/test_data/feelgoodfoodie.net/feelgoodfoodie_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"felix.kitchen": {
@@ -2258,6 +2539,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"felix.kitchen"},
 		Fixtures:     []string{"tests/test_data/felix.kitchen/felixkitchen.testhtml"},
 		Implemented:  []string{"author", "description", "host", "ingredients", "instructions", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"festligare.se": {
@@ -2266,6 +2548,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"festligare.se"},
 		Fixtures:     []string{"tests/test_data/festligare.se/festligare_1.testhtml", "tests/test_data/festligare.se/festligare_2.testhtml"},
 		Implemented:  []string{"category", "host", "ingredient_groups", "ingredients", "instructions", "keywords", "ratings", "ratings_count", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"15gram.be": {
@@ -2274,6 +2557,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"15gram.be"},
 		Fixtures:     []string{"tests/test_data/15gram.be/fifteengram.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"fifteenspatulas.com": {
@@ -2282,6 +2566,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"fifteenspatulas.com"},
 		Fixtures:     []string{"tests/test_data/fifteenspatulas.com/fifteenspatulas_1.testhtml", "tests/test_data/fifteenspatulas.com/fifteenspatulas_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"figjar.com": {
@@ -2290,6 +2575,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"figjar.com"},
 		Fixtures:     []string{"tests/test_data/figjar.com/figjar_1.testhtml", "tests/test_data/figjar.com/figjar_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"finedininglovers.com": {
@@ -2298,6 +2584,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"finedininglovers.com"},
 		Fixtures:     []string{"tests/test_data/finedininglovers.com/finedininglovers.testhtml"},
 		Implemented:  []string{"host", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"fithealthymacros.com": {
@@ -2306,6 +2593,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"fithealthymacros.com"},
 		Fixtures:     []string{"tests/test_data/fithealthymacros.com/fithealthymacros_1.testhtml", "tests/test_data/fithealthymacros.com/fithealthymacros_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"fitmencook.com": {
@@ -2314,6 +2602,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"fitmencook.com"},
 		Fixtures:     []string{"tests/test_data/fitmencook.com/fitmencook_1.testhtml", "tests/test_data/fitmencook.com/fitmencook_2.testhtml", "tests/test_data/fitmencook.com/fitmencook_3.testhtml"},
 		Implemented:  []string{"category", "host", "ingredients", "instructions", "nutrients", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"fitslowcookerqueen.com": {
@@ -2322,6 +2611,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"fitslowcookerqueen.com"},
 		Fixtures:     []string{"tests/test_data/fitslowcookerqueen.com/fitslowcookerqueen_1.testhtml", "tests/test_data/fitslowcookerqueen.com/fitslowcookerqueen_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"flavorsbylinbie.com": {
@@ -2330,6 +2620,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"flavorsbylinbie.com"},
 		Fixtures:     []string{"tests/test_data/flavorsbylinbie.com/flavorsbylinbie.testhtml", "tests/test_data/flavorsbylinbie.com/flavorsbylinbie_1.testhtml", "tests/test_data/flavorsbylinbie.com/flavorsbylinbie_2.testhtml"},
 		Implemented:  []string{"author", "category", "cook_time", "description", "host", "image", "ingredients", "instructions", "prep_time", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"food.com": {
@@ -2338,6 +2629,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"food.com"},
 		Fixtures:     []string{"tests/test_data/food.com/food.testhtml"},
 		Implemented:  []string{"host", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"food52.com": {
@@ -2346,6 +2638,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"food52.com"},
 		Fixtures:     []string{"tests/test_data/food52.com/food52.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"foodandwine.com": {
@@ -2354,6 +2647,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"foodandwine.com"},
 		Fixtures:     []string{"tests/test_data/foodandwine.com/foodandwine_1.testhtml"},
 		Implemented:  []string{"host", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"foodbymaria.com": {
@@ -2362,6 +2656,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"foodbymaria.com"},
 		Fixtures:     []string{"tests/test_data/foodbymaria.com/foodbymaria_1.testhtml", "tests/test_data/foodbymaria.com/foodbymaria_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"foodfidelity.com": {
@@ -2370,6 +2665,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"foodfidelity.com"},
 		Fixtures:     []string{"tests/test_data/foodfidelity.com/foodfidelity.testhtml", "tests/test_data/foodfidelity.com/foodfidelity_groups.testhtml"},
 		Implemented:  []string{"description", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"foodnetwork.co.uk": {
@@ -2378,6 +2674,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"foodnetwork.co.uk", "foodnetwork.com"},
 		Fixtures:     []string{"tests/test_data/foodnetwork.co.uk/foodnetwork.testhtml"},
 		Implemented:  []string{"author", "host", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"foodnetwork.com": {
@@ -2386,6 +2683,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"foodnetwork.co.uk", "foodnetwork.com"},
 		Fixtures:     []string{"tests/test_data/foodnetwork.co.uk/foodnetwork.testhtml"},
 		Implemented:  []string{"author", "host", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"foodrepublic.com": {
@@ -2394,6 +2692,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"foodrepublic.com"},
 		Fixtures:     []string{"tests/test_data/foodrepublic.com/foodrepublic_1.testhtml", "tests/test_data/foodrepublic.com/foodrepublic_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"forktospoon.com": {
@@ -2402,6 +2701,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"forktospoon.com"},
 		Fixtures:     []string{"tests/test_data/forktospoon.com/forktospoon_1.testhtml", "tests/test_data/forktospoon.com/forktospoon_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"forksoverknives.com": {
@@ -2410,6 +2710,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"forksoverknives.com"},
 		Fixtures:     []string{"tests/test_data/forksoverknives.com/forksoverknives.testhtml"},
 		Implemented:  []string{"author", "host", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"40aprons.com": {
@@ -2418,6 +2719,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"40aprons.com"},
 		Fixtures:     []string{"tests/test_data/40aprons.com/fortyaprons_1.testhtml", "tests/test_data/40aprons.com/fortyaprons_2.testhtml"},
 		Implemented:  []string{"equipment", "host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"franzoesischkochen.de": {
@@ -2426,6 +2728,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"franzoesischkochen.de"},
 		Fixtures:     []string{"tests/test_data/franzoesischkochen.de/franzoesischkochen.testhtml"},
 		Implemented:  []string{"author", "host", "instructions", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"fresh.iprima.cz": {
@@ -2434,6 +2737,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"fresh.iprima.cz"},
 		Fixtures:     []string{"tests/test_data/fresh.iprima.cz/freshiprima_1.testhtml", "tests/test_data/fresh.iprima.cz/freshiprima_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"750g.com": {
@@ -2442,6 +2746,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"750g.com"},
 		Fixtures:     []string{"tests/test_data/750g.com/g750g.testhtml"},
 		Implemented:  []string{"host", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"garlicandzest.com": {
@@ -2450,6 +2755,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"garlicandzest.com"},
 		Fixtures:     []string{"tests/test_data/garlicandzest.com/garlicandzest_1.testhtml", "tests/test_data/garlicandzest.com/garlicandzest_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"garnishandglaze.com": {
@@ -2458,6 +2764,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"garnishandglaze.com"},
 		Fixtures:     []string{"tests/test_data/garnishandglaze.com/garnishandglaze_1.testhtml", "tests/test_data/garnishandglaze.com/garnishandglaze_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"gesund-aktiv.com": {
@@ -2466,6 +2773,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"gesund-aktiv.com"},
 		Fixtures:     []string{"tests/test_data/gesund-aktiv.com/gesundaktiv.testhtml"},
 		Implemented:  []string{"author", "host", "ingredients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"ricette.giallozafferano.it": {
@@ -2474,6 +2782,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"ricette.giallozafferano.it"},
 		Fixtures:     []string{"tests/test_data/ricette.giallozafferano.it/giallozafferano.testhtml"},
 		Implemented:  []string{"host", "ingredients", "nutrients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"gimmesomeoven.com": {
@@ -2482,6 +2791,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"gimmesomeoven.com"},
 		Fixtures:     []string{"tests/test_data/gimmesomeoven.com/gimmesomeoven_1.testhtml", "tests/test_data/gimmesomeoven.com/gimmesomeoven_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"girlgonegourmet.com": {
@@ -2490,6 +2800,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"girlgonegourmet.com"},
 		Fixtures:     []string{"tests/test_data/girlgonegourmet.com/girlgonegourmet_1.testhtml", "tests/test_data/girlgonegourmet.com/girlgonegourmet_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"girlversusdough.com": {
@@ -2498,6 +2809,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"girlversusdough.com"},
 		Fixtures:     []string{"tests/test_data/girlversusdough.com/girlversusdough_1.testhtml", "tests/test_data/girlversusdough.com/girlversusdough_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"receitas.globo.com": {
@@ -2506,6 +2818,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"receitas.globo.com"},
 		Fixtures:     []string{"tests/test_data/receitas.globo.com/globo.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"gloriousrecipes.com": {
@@ -2514,6 +2827,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"gloriousrecipes.com"},
 		Fixtures:     []string{"tests/test_data/gloriousrecipes.com/gloriousrecipes_1.testhtml", "tests/test_data/gloriousrecipes.com/gloriousrecipes_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"glutenfreeonashoestring.com": {
@@ -2522,6 +2836,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"glutenfreeonashoestring.com"},
 		Fixtures:     []string{"tests/test_data/glutenfreeonashoestring.com/glutenfreeonashoestring_1.testhtml", "tests/test_data/glutenfreeonashoestring.com/glutenfreeonashoestring_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"godt.no": {
@@ -2530,6 +2845,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"godt.no"},
 		Fixtures:     []string{"tests/test_data/godt.no/godt.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"goldnplump.com": {
@@ -2538,6 +2854,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"goldnplump.com"},
 		Fixtures:     []string{"tests/test_data/goldnplump.com/goldnplump_1.testhtml", "tests/test_data/goldnplump.com/goldnplump_2.testhtml", "tests/test_data/goldnplump.com/goldnplump_3.testhtml"},
 		Implemented:  []string{"author", "host", "ingredient_groups", "ingredients", "total_time"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"gonnawantseconds.com": {
@@ -2546,6 +2863,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"gonnawantseconds.com"},
 		Fixtures:     []string{"tests/test_data/gonnawantseconds.com/gonnawantseconds_1.testhtml", "tests/test_data/gonnawantseconds.com/gonnawantseconds_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"goodfooddiscoveries.com": {
@@ -2554,6 +2872,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"goodfooddiscoveries.com"},
 		Fixtures:     []string{"tests/test_data/goodfooddiscoveries.com/goodfooddiscoveries_1.testhtml", "tests/test_data/goodfooddiscoveries.com/goodfooddiscoveries_2.testhtml"},
 		Implemented:  []string{"description", "host", "ingredient_groups", "ingredients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"goodhousekeeping.com": {
@@ -2562,6 +2881,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"goodhousekeeping.com"},
 		Fixtures:     []string{"tests/test_data/goodhousekeeping.com/goodhousekeeping_1.testhtml", "tests/test_data/goodhousekeeping.com/goodhousekeeping_2.testhtml", "tests/test_data/goodhousekeeping.com/goodhousekeeping_3.testhtml", "tests/test_data/goodhousekeeping.com/goodhousekeeping_4.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "instructions", "keywords", "nutrients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"goodstuff.recipes": {
@@ -2570,6 +2890,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"goodstuff.recipes"},
 		Fixtures:     []string{"tests/test_data/goodstuff.recipes/goodstuffrecipes_1.testhtml", "tests/test_data/goodstuff.recipes/goodstuffrecipes_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"gourmandize.com": {
@@ -2578,6 +2899,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"gourmandize.com"},
 		Fixtures:     []string{"tests/test_data/gourmandize.com/gourmandize.testhtml"},
 		Implemented:  []string{"host", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"gourmettraveller.com.au": {
@@ -2586,6 +2908,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"gourmettraveller.com.au"},
 		Fixtures:     []string{"tests/test_data/gourmettraveller.com.au/gourmettraveller.testhtml"},
 		Implemented:  []string{"category", "host", "ingredient_groups", "ingredients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"grandfrais.com": {
@@ -2594,6 +2917,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"grandfrais.com"},
 		Fixtures:     []string{"tests/test_data/grandfrais.com/grandfrais.testhtml"},
 		Implemented:  []string{"author", "category", "cook_time", "cuisine", "description", "host", "image", "ingredients", "instructions", "nutrients", "prep_time", "ratings", "total_time"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"grandbaby-cakes.com": {
@@ -2602,6 +2926,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"grandbaby-cakes.com"},
 		Fixtures:     []string{"tests/test_data/grandbaby-cakes.com/grandbabycakes_1.testhtml", "tests/test_data/grandbaby-cakes.com/grandbabycakes_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"greatbritishchefs.com": {
@@ -2610,6 +2935,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"greatbritishchefs.com"},
 		Fixtures:     []string{"tests/test_data/greatbritishchefs.com/greatbritishchefs_1.testhtml", "tests/test_data/greatbritishchefs.com/greatbritishchefs_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"grimgrains.com": {
@@ -2618,6 +2944,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"grimgrains.com"},
 		Fixtures:     []string{"tests/test_data/grimgrains.com/grimgrains_1.testhtml", "tests/test_data/grimgrains.com/grimgrains_2.testhtml"},
 		Implemented:  []string{"author", "host", "image", "ingredient_groups", "ingredients", "instructions", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"grouprecipes.com": {
@@ -2626,6 +2953,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"grouprecipes.com"},
 		Fixtures:     []string{"tests/test_data/grouprecipes.com/grouprecipes.testhtml"},
 		Implemented:  []string{"author", "category", "description", "host", "image", "ingredients", "instructions", "site_name", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"heb.com": {
@@ -2634,6 +2962,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"heb.com"},
 		Fixtures:     []string{"tests/test_data/heb.com/heb.testhtml"},
 		Implemented:  []string{"host", "image", "ingredients", "instructions", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"halfbakedharvest.com": {
@@ -2642,6 +2971,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"halfbakedharvest.com"},
 		Fixtures:     []string{"tests/test_data/halfbakedharvest.com/halfbakedharvest.testhtml", "tests/test_data/halfbakedharvest.com/halfbakedharvest_concatenated.testhtml", "tests/test_data/halfbakedharvest.com/halfbakedharvest_groups.testhtml"},
 		Implemented:  []string{"host", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"handletheheat.com": {
@@ -2650,6 +2980,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"handletheheat.com"},
 		Fixtures:     []string{"tests/test_data/handletheheat.com/handletheheat_1.testhtml", "tests/test_data/handletheheat.com/handletheheat_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"hassanchef.com": {
@@ -2658,6 +2989,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"hassanchef.com"},
 		Fixtures:     []string{"tests/test_data/hassanchef.com/hassanchef.testhtml"},
 		Implemented:  []string{"author", "host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"headbangerskitchen.com": {
@@ -2666,6 +2998,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"headbangerskitchen.com"},
 		Fixtures:     []string{"tests/test_data/headbangerskitchen.com/headbangerskitchen_1.testhtml", "tests/test_data/headbangerskitchen.com/headbangerskitchen_2.testhtml"},
 		Implemented:  []string{"host", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"healthywithachanceofsprinkles.com": {
@@ -2674,6 +3007,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"healthywithachanceofsprinkles.com"},
 		Fixtures:     []string{"tests/test_data/healthywithachanceofsprinkles.com/healthywithachanceofsprinkles_1.testhtml", "tests/test_data/healthywithachanceofsprinkles.com/healthywithachanceofsprinkles_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"heatherchristo.com": {
@@ -2682,6 +3016,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"heatherchristo.com"},
 		Fixtures:     []string{"tests/test_data/heatherchristo.com/heatherchristo.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"hellofresh.at": {
@@ -2690,6 +3025,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"hellofresh.at", "hellofresh.be", "hellofresh.ca", "hellofresh.ch", "hellofresh.co.nz", "hellofresh.co.uk", "hellofresh.com", "hellofresh.com.au", "hellofresh.de", "hellofresh.dk", "hellofresh.es", "hellofresh.fr", "hellofresh.ie", "hellofresh.it", "hellofresh.lu", "hellofresh.nl", "hellofresh.no", "hellofresh.se"},
 		Fixtures:     []string{"tests/test_data/hellofresh.com/hellofresh.testhtml", "tests/test_data/hellofresh.com/hellofresh_adhoc.testhtml"},
 		Implemented:  []string{"cook_time", "host", "prep_time", "total_time"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"hellofresh.be": {
@@ -2698,6 +3034,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"hellofresh.at", "hellofresh.be", "hellofresh.ca", "hellofresh.ch", "hellofresh.co.nz", "hellofresh.co.uk", "hellofresh.com", "hellofresh.com.au", "hellofresh.de", "hellofresh.dk", "hellofresh.es", "hellofresh.fr", "hellofresh.ie", "hellofresh.it", "hellofresh.lu", "hellofresh.nl", "hellofresh.no", "hellofresh.se"},
 		Fixtures:     []string{"tests/test_data/hellofresh.com/hellofresh.testhtml", "tests/test_data/hellofresh.com/hellofresh_adhoc.testhtml"},
 		Implemented:  []string{"cook_time", "host", "prep_time", "total_time"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"hellofresh.ca": {
@@ -2706,6 +3043,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"hellofresh.at", "hellofresh.be", "hellofresh.ca", "hellofresh.ch", "hellofresh.co.nz", "hellofresh.co.uk", "hellofresh.com", "hellofresh.com.au", "hellofresh.de", "hellofresh.dk", "hellofresh.es", "hellofresh.fr", "hellofresh.ie", "hellofresh.it", "hellofresh.lu", "hellofresh.nl", "hellofresh.no", "hellofresh.se"},
 		Fixtures:     []string{"tests/test_data/hellofresh.com/hellofresh.testhtml", "tests/test_data/hellofresh.com/hellofresh_adhoc.testhtml"},
 		Implemented:  []string{"cook_time", "host", "prep_time", "total_time"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"hellofresh.ch": {
@@ -2714,6 +3052,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"hellofresh.at", "hellofresh.be", "hellofresh.ca", "hellofresh.ch", "hellofresh.co.nz", "hellofresh.co.uk", "hellofresh.com", "hellofresh.com.au", "hellofresh.de", "hellofresh.dk", "hellofresh.es", "hellofresh.fr", "hellofresh.ie", "hellofresh.it", "hellofresh.lu", "hellofresh.nl", "hellofresh.no", "hellofresh.se"},
 		Fixtures:     []string{"tests/test_data/hellofresh.com/hellofresh.testhtml", "tests/test_data/hellofresh.com/hellofresh_adhoc.testhtml"},
 		Implemented:  []string{"cook_time", "host", "prep_time", "total_time"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"hellofresh.co.nz": {
@@ -2722,6 +3061,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"hellofresh.at", "hellofresh.be", "hellofresh.ca", "hellofresh.ch", "hellofresh.co.nz", "hellofresh.co.uk", "hellofresh.com", "hellofresh.com.au", "hellofresh.de", "hellofresh.dk", "hellofresh.es", "hellofresh.fr", "hellofresh.ie", "hellofresh.it", "hellofresh.lu", "hellofresh.nl", "hellofresh.no", "hellofresh.se"},
 		Fixtures:     []string{"tests/test_data/hellofresh.com/hellofresh.testhtml", "tests/test_data/hellofresh.com/hellofresh_adhoc.testhtml"},
 		Implemented:  []string{"cook_time", "host", "prep_time", "total_time"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"hellofresh.co.uk": {
@@ -2730,6 +3070,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"hellofresh.at", "hellofresh.be", "hellofresh.ca", "hellofresh.ch", "hellofresh.co.nz", "hellofresh.co.uk", "hellofresh.com", "hellofresh.com.au", "hellofresh.de", "hellofresh.dk", "hellofresh.es", "hellofresh.fr", "hellofresh.ie", "hellofresh.it", "hellofresh.lu", "hellofresh.nl", "hellofresh.no", "hellofresh.se"},
 		Fixtures:     []string{"tests/test_data/hellofresh.com/hellofresh.testhtml", "tests/test_data/hellofresh.com/hellofresh_adhoc.testhtml"},
 		Implemented:  []string{"cook_time", "host", "prep_time", "total_time"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"hellofresh.com": {
@@ -2738,6 +3079,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"hellofresh.at", "hellofresh.be", "hellofresh.ca", "hellofresh.ch", "hellofresh.co.nz", "hellofresh.co.uk", "hellofresh.com", "hellofresh.com.au", "hellofresh.de", "hellofresh.dk", "hellofresh.es", "hellofresh.fr", "hellofresh.ie", "hellofresh.it", "hellofresh.lu", "hellofresh.nl", "hellofresh.no", "hellofresh.se"},
 		Fixtures:     []string{"tests/test_data/hellofresh.com/hellofresh.testhtml", "tests/test_data/hellofresh.com/hellofresh_adhoc.testhtml"},
 		Implemented:  []string{"cook_time", "host", "prep_time", "total_time"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"hellofresh.com.au": {
@@ -2746,6 +3088,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"hellofresh.at", "hellofresh.be", "hellofresh.ca", "hellofresh.ch", "hellofresh.co.nz", "hellofresh.co.uk", "hellofresh.com", "hellofresh.com.au", "hellofresh.de", "hellofresh.dk", "hellofresh.es", "hellofresh.fr", "hellofresh.ie", "hellofresh.it", "hellofresh.lu", "hellofresh.nl", "hellofresh.no", "hellofresh.se"},
 		Fixtures:     []string{"tests/test_data/hellofresh.com/hellofresh.testhtml", "tests/test_data/hellofresh.com/hellofresh_adhoc.testhtml"},
 		Implemented:  []string{"cook_time", "host", "prep_time", "total_time"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"hellofresh.de": {
@@ -2754,6 +3097,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"hellofresh.at", "hellofresh.be", "hellofresh.ca", "hellofresh.ch", "hellofresh.co.nz", "hellofresh.co.uk", "hellofresh.com", "hellofresh.com.au", "hellofresh.de", "hellofresh.dk", "hellofresh.es", "hellofresh.fr", "hellofresh.ie", "hellofresh.it", "hellofresh.lu", "hellofresh.nl", "hellofresh.no", "hellofresh.se"},
 		Fixtures:     []string{"tests/test_data/hellofresh.com/hellofresh.testhtml", "tests/test_data/hellofresh.com/hellofresh_adhoc.testhtml"},
 		Implemented:  []string{"cook_time", "host", "prep_time", "total_time"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"hellofresh.dk": {
@@ -2762,6 +3106,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"hellofresh.at", "hellofresh.be", "hellofresh.ca", "hellofresh.ch", "hellofresh.co.nz", "hellofresh.co.uk", "hellofresh.com", "hellofresh.com.au", "hellofresh.de", "hellofresh.dk", "hellofresh.es", "hellofresh.fr", "hellofresh.ie", "hellofresh.it", "hellofresh.lu", "hellofresh.nl", "hellofresh.no", "hellofresh.se"},
 		Fixtures:     []string{"tests/test_data/hellofresh.com/hellofresh.testhtml", "tests/test_data/hellofresh.com/hellofresh_adhoc.testhtml"},
 		Implemented:  []string{"cook_time", "host", "prep_time", "total_time"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"hellofresh.es": {
@@ -2770,6 +3115,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"hellofresh.at", "hellofresh.be", "hellofresh.ca", "hellofresh.ch", "hellofresh.co.nz", "hellofresh.co.uk", "hellofresh.com", "hellofresh.com.au", "hellofresh.de", "hellofresh.dk", "hellofresh.es", "hellofresh.fr", "hellofresh.ie", "hellofresh.it", "hellofresh.lu", "hellofresh.nl", "hellofresh.no", "hellofresh.se"},
 		Fixtures:     []string{"tests/test_data/hellofresh.com/hellofresh.testhtml", "tests/test_data/hellofresh.com/hellofresh_adhoc.testhtml"},
 		Implemented:  []string{"cook_time", "host", "prep_time", "total_time"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"hellofresh.fr": {
@@ -2778,6 +3124,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"hellofresh.at", "hellofresh.be", "hellofresh.ca", "hellofresh.ch", "hellofresh.co.nz", "hellofresh.co.uk", "hellofresh.com", "hellofresh.com.au", "hellofresh.de", "hellofresh.dk", "hellofresh.es", "hellofresh.fr", "hellofresh.ie", "hellofresh.it", "hellofresh.lu", "hellofresh.nl", "hellofresh.no", "hellofresh.se"},
 		Fixtures:     []string{"tests/test_data/hellofresh.com/hellofresh.testhtml", "tests/test_data/hellofresh.com/hellofresh_adhoc.testhtml"},
 		Implemented:  []string{"cook_time", "host", "prep_time", "total_time"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"hellofresh.ie": {
@@ -2786,6 +3133,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"hellofresh.at", "hellofresh.be", "hellofresh.ca", "hellofresh.ch", "hellofresh.co.nz", "hellofresh.co.uk", "hellofresh.com", "hellofresh.com.au", "hellofresh.de", "hellofresh.dk", "hellofresh.es", "hellofresh.fr", "hellofresh.ie", "hellofresh.it", "hellofresh.lu", "hellofresh.nl", "hellofresh.no", "hellofresh.se"},
 		Fixtures:     []string{"tests/test_data/hellofresh.com/hellofresh.testhtml", "tests/test_data/hellofresh.com/hellofresh_adhoc.testhtml"},
 		Implemented:  []string{"cook_time", "host", "prep_time", "total_time"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"hellofresh.it": {
@@ -2794,6 +3142,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"hellofresh.at", "hellofresh.be", "hellofresh.ca", "hellofresh.ch", "hellofresh.co.nz", "hellofresh.co.uk", "hellofresh.com", "hellofresh.com.au", "hellofresh.de", "hellofresh.dk", "hellofresh.es", "hellofresh.fr", "hellofresh.ie", "hellofresh.it", "hellofresh.lu", "hellofresh.nl", "hellofresh.no", "hellofresh.se"},
 		Fixtures:     []string{"tests/test_data/hellofresh.com/hellofresh.testhtml", "tests/test_data/hellofresh.com/hellofresh_adhoc.testhtml"},
 		Implemented:  []string{"cook_time", "host", "prep_time", "total_time"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"hellofresh.lu": {
@@ -2802,6 +3151,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"hellofresh.at", "hellofresh.be", "hellofresh.ca", "hellofresh.ch", "hellofresh.co.nz", "hellofresh.co.uk", "hellofresh.com", "hellofresh.com.au", "hellofresh.de", "hellofresh.dk", "hellofresh.es", "hellofresh.fr", "hellofresh.ie", "hellofresh.it", "hellofresh.lu", "hellofresh.nl", "hellofresh.no", "hellofresh.se"},
 		Fixtures:     []string{"tests/test_data/hellofresh.com/hellofresh.testhtml", "tests/test_data/hellofresh.com/hellofresh_adhoc.testhtml"},
 		Implemented:  []string{"cook_time", "host", "prep_time", "total_time"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"hellofresh.nl": {
@@ -2810,6 +3160,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"hellofresh.at", "hellofresh.be", "hellofresh.ca", "hellofresh.ch", "hellofresh.co.nz", "hellofresh.co.uk", "hellofresh.com", "hellofresh.com.au", "hellofresh.de", "hellofresh.dk", "hellofresh.es", "hellofresh.fr", "hellofresh.ie", "hellofresh.it", "hellofresh.lu", "hellofresh.nl", "hellofresh.no", "hellofresh.se"},
 		Fixtures:     []string{"tests/test_data/hellofresh.com/hellofresh.testhtml", "tests/test_data/hellofresh.com/hellofresh_adhoc.testhtml"},
 		Implemented:  []string{"cook_time", "host", "prep_time", "total_time"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"hellofresh.no": {
@@ -2818,6 +3169,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"hellofresh.at", "hellofresh.be", "hellofresh.ca", "hellofresh.ch", "hellofresh.co.nz", "hellofresh.co.uk", "hellofresh.com", "hellofresh.com.au", "hellofresh.de", "hellofresh.dk", "hellofresh.es", "hellofresh.fr", "hellofresh.ie", "hellofresh.it", "hellofresh.lu", "hellofresh.nl", "hellofresh.no", "hellofresh.se"},
 		Fixtures:     []string{"tests/test_data/hellofresh.com/hellofresh.testhtml", "tests/test_data/hellofresh.com/hellofresh_adhoc.testhtml"},
 		Implemented:  []string{"cook_time", "host", "prep_time", "total_time"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"hellofresh.se": {
@@ -2826,6 +3178,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"hellofresh.at", "hellofresh.be", "hellofresh.ca", "hellofresh.ch", "hellofresh.co.nz", "hellofresh.co.uk", "hellofresh.com", "hellofresh.com.au", "hellofresh.de", "hellofresh.dk", "hellofresh.es", "hellofresh.fr", "hellofresh.ie", "hellofresh.it", "hellofresh.lu", "hellofresh.nl", "hellofresh.no", "hellofresh.se"},
 		Fixtures:     []string{"tests/test_data/hellofresh.com/hellofresh.testhtml", "tests/test_data/hellofresh.com/hellofresh_adhoc.testhtml"},
 		Implemented:  []string{"cook_time", "host", "prep_time", "total_time"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"hersheyland.com": {
@@ -2834,6 +3187,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"hersheyland.com"},
 		Fixtures:     []string{"tests/test_data/hersheyland.com/herseyland.testhtml"},
 		Implemented:  []string{"author", "equipment", "host", "instructions", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"hilahcooking.com": {
@@ -2842,6 +3196,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"hilahcooking.com"},
 		Fixtures:     []string{"tests/test_data/hilahcooking.com/hilahcooking_1.testhtml", "tests/test_data/hilahcooking.com/hilahcooking_2.testhtml"},
 		Implemented:  []string{"description", "host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"hofer.at": {
@@ -2850,6 +3205,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"hofer.at", "hofer.si"},
 		Fixtures:     []string{"tests/test_data/hofer.at/hofer.testhtml"},
 		Implemented:  []string{"host", "ingredients", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"hofer.si": {
@@ -2858,6 +3214,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"hofer.at", "hofer.si"},
 		Fixtures:     []string{"tests/test_data/hofer.at/hofer.testhtml"},
 		Implemented:  []string{"host", "ingredients", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"hogarmania.com": {
@@ -2866,6 +3223,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"hogarmania.com"},
 		Fixtures:     []string{"tests/test_data/hogarmania.com/hogarmania_1.testhtml", "tests/test_data/hogarmania.com/hogarmania_2.testhtml", "tests/test_data/hogarmania.com/hogarmania_3.testhtml", "tests/test_data/hogarmania.com/hogarmania_4.testhtml", "tests/test_data/hogarmania.com/hogarmania_5.testhtml"},
 		Implemented:  []string{"cook_time", "host", "instructions", "prep_time", "site_name", "total_time"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"homeandplate.com": {
@@ -2874,6 +3232,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"homeandplate.com"},
 		Fixtures:     []string{"tests/test_data/homeandplate.com/homeandplate_1.testhtml", "tests/test_data/homeandplate.com/homeandplate_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"homechef.com": {
@@ -2882,6 +3241,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"homechef.com"},
 		Fixtures:     []string{"tests/test_data/homechef.com/homechef.testhtml"},
 		Implemented:  []string{"host", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"hostthetoast.com": {
@@ -2890,6 +3250,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"hostthetoast.com"},
 		Fixtures:     []string{"tests/test_data/hostthetoast.com/hostthetoast_1.testhtml", "tests/test_data/hostthetoast.com/hostthetoast_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"houseofnasheats.com": {
@@ -2898,6 +3259,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"houseofnasheats.com"},
 		Fixtures:     []string{"tests/test_data/houseofnasheats.com/houseofnasheats_1.testhtml", "tests/test_data/houseofnasheats.com/houseofnasheats_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"houseofyumm.com": {
@@ -2906,6 +3268,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"houseofyumm.com"},
 		Fixtures:     []string{"tests/test_data/houseofyumm.com/houseofyumm_1.testhtml", "tests/test_data/houseofyumm.com/houseofyumm_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"howtocook.recipes": {
@@ -2914,6 +3277,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"howtocook.recipes"},
 		Fixtures:     []string{"tests/test_data/howtocook.recipes/howtocook_1.testhtml", "tests/test_data/howtocook.recipes/howtocook_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"howtofeedaloon.com": {
@@ -2922,6 +3286,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"howtofeedaloon.com"},
 		Fixtures:     []string{"tests/test_data/howtofeedaloon.com/howtofeedaloon_1.testhtml", "tests/test_data/howtofeedaloon.com/howtofeedaloon_2.testhtml"},
 		Implemented:  []string{"equipment", "host", "ingredients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"hungryhappens.net": {
@@ -2930,6 +3295,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"hungryhappens.net"},
 		Fixtures:     []string{"tests/test_data/hungryhappens.net/hungryhappens_1.testhtml", "tests/test_data/hungryhappens.net/hungryhappens_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"iamafoodblog.com": {
@@ -2938,6 +3304,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"iamafoodblog.com"},
 		Fixtures:     []string{"tests/test_data/iamafoodblog.com/iamafoodblog_1.testhtml", "tests/test_data/iamafoodblog.com/iamafoodblog_2.testhtml", "tests/test_data/iamafoodblog.com/iamafoodblog_3.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"iambaker.net": {
@@ -2946,6 +3313,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"iambaker.net"},
 		Fixtures:     []string{"tests/test_data/iambaker.net/iambaker_1.testhtml", "tests/test_data/iambaker.net/iambaker_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"receitas.ig.com.br": {
@@ -2954,6 +3322,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"receitas.ig.com.br"},
 		Fixtures:     []string{"tests/test_data/receitas.ig.com.br/ig.testhtml"},
 		Implemented:  []string{"author", "host", "instructions", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"ica.se": {
@@ -2962,6 +3331,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"ica.se"},
 		Fixtures:     []string{"tests/test_data/ica.se/ica.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"im-worthy.com": {
@@ -2970,6 +3340,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"im-worthy.com"},
 		Fixtures:     []string{"tests/test_data/im-worthy.com/imworthy_1.testhtml", "tests/test_data/im-worthy.com/imworthy_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"inbloombakery.com": {
@@ -2978,6 +3349,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"inbloombakery.com"},
 		Fixtures:     []string{"tests/test_data/inbloombakery.com/inbloombakery.testhtml"},
 		Implemented:  []string{"host", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"ingoodflavor.com": {
@@ -2986,6 +3358,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"ingoodflavor.com"},
 		Fixtures:     []string{"tests/test_data/ingoodflavor.com/ingoodflavor_1.testhtml", "tests/test_data/ingoodflavor.com/ingoodflavor_2.testhtml"},
 		Implemented:  []string{"author", "host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"indianhealthyrecipes.com": {
@@ -2994,6 +3367,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"indianhealthyrecipes.com"},
 		Fixtures:     []string{"tests/test_data/indianhealthyrecipes.com/indianhealthyrecipes.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"innit.com": {
@@ -3002,6 +3376,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"innit.com"},
 		Fixtures:     []string{"tests/test_data/innit.com/innit.testhtml"},
 		Implemented:  []string{"host", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"insanelygoodrecipes.com": {
@@ -3010,6 +3385,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"insanelygoodrecipes.com"},
 		Fixtures:     []string{"tests/test_data/insanelygoodrecipes.com/insanelygoodrecipes_1.testhtml", "tests/test_data/insanelygoodrecipes.com/insanelygoodrecipes_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"inspiralized.com": {
@@ -3018,6 +3394,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"inspiralized.com"},
 		Fixtures:     []string{"tests/test_data/inspiralized.com/inspiralized.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"inspiredtaste.net": {
@@ -3026,6 +3403,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"inspiredtaste.net"},
 		Fixtures:     []string{"tests/test_data/inspiredtaste.net/inspiredtaste_1.testhtml", "tests/test_data/inspiredtaste.net/inspiredtaste_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"iowagirleats.com": {
@@ -3034,6 +3412,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"iowagirleats.com"},
 		Fixtures:     []string{"tests/test_data/iowagirleats.com/iowagirleats.testhtml", "tests/test_data/iowagirleats.com/iowagirleats_groups.testhtml"},
 		Implemented:  []string{"author", "host", "ingredient_groups", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"irishcentral.com": {
@@ -3042,6 +3421,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"irishcentral.com"},
 		Fixtures:     []string{"tests/test_data/irishcentral.com/irishcentral.testhtml"},
 		Implemented:  []string{"author", "description", "host", "ingredients", "instructions", "keywords", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"itdoesnttastelikechicken.com": {
@@ -3050,6 +3430,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"itdoesnttastelikechicken.com"},
 		Fixtures:     []string{"tests/test_data/itdoesnttastelikechicken.com/itdoesnttastelikechicken_1.testhtml", "tests/test_data/itdoesnttastelikechicken.com/itdoesnttastelikechicken_2.testhtml", "tests/test_data/itdoesnttastelikechicken.com/itdoesnttastelikechicken_3.testhtml"},
 		Implemented:  []string{"host", "ingredients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"itsnotaboutnutrition.com": {
@@ -3058,6 +3439,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"itsnotaboutnutrition.com"},
 		Fixtures:     []string{"tests/test_data/itsnotaboutnutrition.com/itsnotaboutnutrition_1.testhtml", "tests/test_data/itsnotaboutnutrition.com/itsnotaboutnutrition_2.testhtml"},
 		Implemented:  []string{"host", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"izzycooking.com": {
@@ -3066,6 +3448,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"izzycooking.com"},
 		Fixtures:     []string{"tests/test_data/izzycooking.com/izzycooking.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"jamieoliver.com": {
@@ -3074,6 +3457,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"jamieoliver.com"},
 		Fixtures:     []string{"tests/test_data/jamieoliver.com/jamieoliver_1.testhtml", "tests/test_data/jamieoliver.com/jamieoliver_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "ingredients", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"jennycancook.com": {
@@ -3082,6 +3466,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"jennycancook.com"},
 		Fixtures:     []string{"tests/test_data/jennycancook.com/jennycancook_1.testhtml", "tests/test_data/jennycancook.com/jennycancook_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"jimcooksfoodgood.com": {
@@ -3090,6 +3475,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"jimcooksfoodgood.com"},
 		Fixtures:     []string{"tests/test_data/jimcooksfoodgood.com/jimcooksfoodgood.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"jocooks.com": {
@@ -3098,6 +3484,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"jocooks.com"},
 		Fixtures:     []string{"tests/test_data/jocooks.com/jocooks.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"joshuaweissman.com": {
@@ -3106,6 +3493,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"joshuaweissman.com"},
 		Fixtures:     []string{"tests/test_data/joshuaweissman.com/joshuaweissman.testhtml"},
 		Implemented:  []string{"cook_time", "description", "host", "ingredient_groups", "ingredients", "instructions", "prep_time", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"cuisine.journaldesfemmes.fr": {
@@ -3114,6 +3502,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"cuisine.journaldesfemmes.fr"},
 		Fixtures:     []string{"tests/test_data/cuisine.journaldesfemmes.fr/journaldesfemmes_1.testhtml", "tests/test_data/cuisine.journaldesfemmes.fr/journaldesfemmes_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"jow.fr": {
@@ -3122,6 +3511,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"jow.fr"},
 		Fixtures:     []string{"tests/test_data/jow.fr/jow.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"joythebaker.com": {
@@ -3130,6 +3520,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"joythebaker.com"},
 		Fixtures:     []string{"tests/test_data/joythebaker.com/joythebaker.testhtml"},
 		Implemented:  []string{"cook_time", "host", "ingredient_groups", "prep_time", "total_time"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"joyfoodsunshine.com": {
@@ -3138,6 +3529,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"joyfoodsunshine.com"},
 		Fixtures:     []string{"tests/test_data/joyfoodsunshine.com/joyfoodsunshine.testhtml"},
 		Implemented:  []string{"equipment", "host", "ingredients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"joyfullymad.com": {
@@ -3146,6 +3538,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"joyfullymad.com"},
 		Fixtures:     []string{"tests/test_data/joyfullymad.com/joyfullymad_1.testhtml", "tests/test_data/joyfullymad.com/joyfullymad_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"juliasalbum.com": {
@@ -3154,6 +3547,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"juliasalbum.com"},
 		Fixtures:     []string{"tests/test_data/juliasalbum.com/juliasalbum_1.testhtml", "tests/test_data/juliasalbum.com/juliasalbum_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"juliegoodwin.com.au": {
@@ -3162,6 +3556,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"juliegoodwin.com.au"},
 		Fixtures:     []string{"tests/test_data/juliegoodwin.com.au/juliegoodwin_1.testhtml", "tests/test_data/juliegoodwin.com.au/juliegoodwin_2.testhtml"},
 		Implemented:  []string{"author", "cook_time", "host", "image", "ingredients", "instructions", "prep_time", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"jumbo.com": {
@@ -3170,6 +3565,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"jumbo.com"},
 		Fixtures:     []string{"tests/test_data/jumbo.com/jumbo.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"justalittlebitofbacon.com": {
@@ -3178,6 +3574,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"justalittlebitofbacon.com"},
 		Fixtures:     []string{"tests/test_data/justalittlebitofbacon.com/justalittlebitofbacon_1.testhtml", "tests/test_data/justalittlebitofbacon.com/justalittlebitofbacon_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"justapinch.com": {
@@ -3186,6 +3583,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"justapinch.com"},
 		Fixtures:     []string{"tests/test_data/justapinch.com/justapinch_1.testhtml", "tests/test_data/justapinch.com/justapinch_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "ingredients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"justataste.com": {
@@ -3194,6 +3592,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"justataste.com"},
 		Fixtures:     []string{"tests/test_data/justataste.com/justataste.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"justbento.com": {
@@ -3202,6 +3601,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"justbento.com"},
 		Fixtures:     []string{"tests/test_data/justbento.com/justbento.testhtml"},
 		Implemented:  []string{"host", "image", "ingredients", "instructions", "site_name", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"justonecookbook.com": {
@@ -3210,6 +3610,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"justonecookbook.com"},
 		Fixtures:     []string{"tests/test_data/justonecookbook.com/justonecookbook.testhtml"},
 		Implemented:  []string{"host", "ingredients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"justinesnacks.com": {
@@ -3218,6 +3619,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"justinesnacks.com"},
 		Fixtures:     []string{"tests/test_data/justinesnacks.com/justinesnacks.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"kfoods.com": {
@@ -3226,6 +3628,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"kfoods.com"},
 		Fixtures:     []string{"tests/test_data/kfoods.com/kfoods.testhtml"},
 		Implemented:  []string{"host", "ingredients", "instructions", "language"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"kalcirecept.hu": {
@@ -3234,6 +3637,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"kalcirecept.hu"},
 		Fixtures:     []string{"tests/test_data/kalcirecept.hu/kalcirecept.testhtml"},
 		Implemented:  []string{"host", "image", "ingredients", "instructions", "site_name", "title"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"kalejunkie.com": {
@@ -3242,6 +3646,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"kalejunkie.com"},
 		Fixtures:     []string{"tests/test_data/kalejunkie.com/kalejunkie_1.testhtml", "tests/test_data/kalejunkie.com/kalejunkie_2.testhtml"},
 		Implemented:  []string{"host", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"kellyscleankitchen.com": {
@@ -3250,6 +3655,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"kellyscleankitchen.com"},
 		Fixtures:     []string{"tests/test_data/kellyscleankitchen.com/kellyscleankitchen_1.testhtml", "tests/test_data/kellyscleankitchen.com/kellyscleankitchen_2.testhtml"},
 		Implemented:  []string{"cook_time", "description", "host", "ingredients", "instructions", "prep_time", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"kennethtemple.com": {
@@ -3258,6 +3664,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"kennethtemple.com"},
 		Fixtures:     []string{"tests/test_data/kennethtemple.com/kennethtemple_1.testhtml", "tests/test_data/kennethtemple.com/kennethtemple_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"kennymcgovern.com": {
@@ -3266,6 +3673,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"kennymcgovern.com"},
 		Fixtures:     []string{"tests/test_data/kennymcgovern.com/kennymcgovern.testhtml"},
 		Implemented:  []string{"host", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"keukenliefde.nl": {
@@ -3274,6 +3682,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"keukenliefde.nl"},
 		Fixtures:     []string{"tests/test_data/keukenliefde.nl/keukenliefdenl_1.testhtml", "tests/test_data/keukenliefde.nl/keukenliefdenl_2.testhtml", "tests/test_data/keukenliefde.nl/keukenliefdenl_3.testhtml"},
 		Implemented:  []string{"author", "category", "description", "host", "ingredients", "instructions", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"keytomylime.com": {
@@ -3282,6 +3691,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"keytomylime.com"},
 		Fixtures:     []string{"tests/test_data/keytomylime.com/keytomylime_1.testhtml", "tests/test_data/keytomylime.com/keytomylime_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"kiddokitchen.se": {
@@ -3290,6 +3700,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"kiddokitchen.se"},
 		Fixtures:     []string{"tests/test_data/kiddokitchen.se/kiddokitchen_1.testhtml", "tests/test_data/kiddokitchen.se/kiddokitchen_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"kikkoman.eu": {
@@ -3298,6 +3709,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"kikkoman.eu"},
 		Fixtures:     []string{"tests/test_data/kikkoman.eu/kikkoman_1.testhtml", "tests/test_data/kikkoman.eu/kikkoman_2.testhtml"},
 		Implemented:  []string{"author", "category", "cook_time", "host", "ingredient_groups", "ingredients", "nutrients", "prep_time"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"kingarthurbaking.com": {
@@ -3306,6 +3718,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"kingarthurbaking.com"},
 		Fixtures:     []string{"tests/test_data/kingarthurbaking.com/kingarthur.testhtml"},
 		Implemented:  []string{"host", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"kitchenaid.com.au": {
@@ -3314,6 +3727,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"kitchenaid.com.au"},
 		Fixtures:     []string{"tests/test_data/kitchenaid.com.au/kitchenaidaustralia_1.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "ingredients", "instructions", "instructions_list", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"kitchendivas.com": {
@@ -3322,6 +3736,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"kitchendivas.com"},
 		Fixtures:     []string{"tests/test_data/kitchendivas.com/kitchendivas_1.testhtml", "tests/test_data/kitchendivas.com/kitchendivas_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"kitchendreaming.com": {
@@ -3330,6 +3745,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"kitchendreaming.com"},
 		Fixtures:     []string{"tests/test_data/kitchendreaming.com/kitchendreaming_1.testhtml", "tests/test_data/kitchendreaming.com/kitchendreaming_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"kitchensanctuary.com": {
@@ -3338,6 +3754,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"kitchensanctuary.com"},
 		Fixtures:     []string{"tests/test_data/kitchensanctuary.com/kitchensanctuary.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"kitchenstories.com": {
@@ -3346,6 +3763,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"kitchenstories.com"},
 		Fixtures:     []string{"tests/test_data/kitchenstories.com/kitchenstories.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"kochbar.de": {
@@ -3354,6 +3772,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"kochbar.de"},
 		Fixtures:     []string{"tests/test_data/kochbar.de/kochbar.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"kochbucher.com": {
@@ -3362,6 +3781,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"kochbucher.com"},
 		Fixtures:     []string{"tests/test_data/kochbucher.com/kochbucher.testhtml"},
 		Implemented:  []string{"author", "category", "host", "ingredients", "instructions", "site_name", "title"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"koket.se": {
@@ -3370,6 +3790,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"koket.se"},
 		Fixtures:     []string{"tests/test_data/koket.se/koket.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"kookjij.nl": {
@@ -3378,6 +3799,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"kookjij.nl"},
 		Fixtures:     []string{"tests/test_data/kookjij.nl/kookjij_1.testhtml", "tests/test_data/kookjij.nl/kookjij_2.testhtml"},
 		Implemented:  []string{"category", "cuisine", "equipment", "host", "ingredients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"kristineskitchenblog.com": {
@@ -3386,6 +3808,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"kristineskitchenblog.com"},
 		Fixtures:     []string{"tests/test_data/kristineskitchenblog.com/kristineskitchenblog_1.testhtml", "tests/test_data/kristineskitchenblog.com/kristineskitchenblog_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"krollskorner.com": {
@@ -3394,6 +3817,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"krollskorner.com"},
 		Fixtures:     []string{"tests/test_data/krollskorner.com/krollskorner_1.testhtml", "tests/test_data/krollskorner.com/krollskorner_2.testhtml"},
 		Implemented:  []string{"author", "equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"kuchnia-domowa.pl": {
@@ -3402,6 +3826,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"kuchnia-domowa.pl"},
 		Fixtures:     []string{"tests/test_data/kuchnia-domowa.pl/kuchniadomowa.testhtml"},
 		Implemented:  []string{"host", "image", "instructions", "title"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"kuchynalidla.sk": {
@@ -3410,6 +3835,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"kuchynalidla.sk"},
 		Fixtures:     []string{"tests/test_data/kuchynalidla.sk/kuchynalidla.testhtml"},
 		Implemented:  []string{"category", "host", "ingredient_groups", "ingredients", "instructions_list", "language", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"kwestiasmaku.com": {
@@ -3418,6 +3844,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"kwestiasmaku.com"},
 		Fixtures:     []string{"tests/test_data/kwestiasmaku.com/kwestiasmaku_1.testhtml", "tests/test_data/kwestiasmaku.com/kwestiasmaku_2.testhtml"},
 		Implemented:  []string{"host", "image", "ingredients", "instructions", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"latelierderoxane.com": {
@@ -3426,6 +3853,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"latelierderoxane.com"},
 		Fixtures:     []string{"tests/test_data/latelierderoxane.com/latelierderoxane_1.testhtml", "tests/test_data/latelierderoxane.com/latelierderoxane_2.testhtml"},
 		Implemented:  []string{"cook_time", "description", "host", "ingredient_groups", "ingredients", "instructions", "prep_time", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"lacucinaitaliana.com": {
@@ -3434,6 +3862,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"lacucinaitaliana.com", "lacucinaitaliana.it"},
 		Fixtures:     []string{"tests/test_data/lacucinaitaliana.com/lacucinaitaliana.testhtml", "tests/test_data/lacucinaitaliana.it/lacucinaitaliana.testhtml"},
 		Implemented:  []string{"author", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"lacucinaitaliana.it": {
@@ -3442,6 +3871,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"lacucinaitaliana.com", "lacucinaitaliana.it"},
 		Fixtures:     []string{"tests/test_data/lacucinaitaliana.com/lacucinaitaliana.testhtml", "tests/test_data/lacucinaitaliana.it/lacucinaitaliana.testhtml"},
 		Implemented:  []string{"author", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"lanascooking.com": {
@@ -3450,6 +3880,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"lanascooking.com"},
 		Fixtures:     []string{"tests/test_data/lanascooking.com/lanascooking_1.testhtml", "tests/test_data/lanascooking.com/lanascooking_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"laurenslatest.com": {
@@ -3458,6 +3889,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"laurenslatest.com"},
 		Fixtures:     []string{"tests/test_data/laurenslatest.com/laurenslatest_1.testhtml", "tests/test_data/laurenslatest.com/laurenslatest_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"lazycatkitchen.com": {
@@ -3466,6 +3898,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"lazycatkitchen.com"},
 		Fixtures:     []string{"tests/test_data/lazycatkitchen.com/lazycatkitchen_1.testhtml", "tests/test_data/lazycatkitchen.com/lazycatkitchen_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"lecremedelacrumb.com": {
@@ -3474,6 +3907,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"lecremedelacrumb.com"},
 		Fixtures:     []string{"tests/test_data/lecremedelacrumb.com/lecremedelacrumb_1.testhtml", "tests/test_data/lecremedelacrumb.com/lecremedelacrumb_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"lecker.de": {
@@ -3482,6 +3916,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"lecker.de"},
 		Fixtures:     []string{"tests/test_data/lecker.de/lecker_1.testhtml", "tests/test_data/lecker.de/lecker_2.testhtml"},
 		Implemented:  []string{"host", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"leckerschmecker.me": {
@@ -3490,6 +3925,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"leckerschmecker.me"},
 		Fixtures:     []string{"tests/test_data/leckerschmecker.me/leckerschmecker_1.testhtml", "tests/test_data/leckerschmecker.me/leckerschmecker_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"leitesculinaria.com": {
@@ -3498,6 +3934,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"leitesculinaria.com"},
 		Fixtures:     []string{"tests/test_data/leitesculinaria.com/leitesculinaria_1.testhtml", "tests/test_data/leitesculinaria.com/leitesculinaria_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"lekkerensimpel.com": {
@@ -3506,6 +3943,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"lekkerensimpel.com"},
 		Fixtures:     []string{"tests/test_data/lekkerensimpel.com/lekkerensimpel_1.testhtml", "tests/test_data/lekkerensimpel.com/lekkerensimpel_2.testhtml", "tests/test_data/lekkerensimpel.com/lekkerensimpel_3.testhtml", "tests/test_data/lekkerensimpel.com/lekkerensimpel_4.testhtml"},
 		Implemented:  []string{"author", "description", "host", "ingredients", "instructions", "title"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"letscampsmore.com": {
@@ -3514,6 +3952,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"letscampsmore.com"},
 		Fixtures:     []string{"tests/test_data/letscampsmore.com/letscampsmore.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"leukerecepten.nl": {
@@ -3522,6 +3961,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"leukerecepten.nl"},
 		Fixtures:     []string{"tests/test_data/leukerecepten.nl/leukerecepten.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"lidiasitaly.com": {
@@ -3530,6 +3970,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"lidiasitaly.com"},
 		Fixtures:     []string{"tests/test_data/lidiasitaly.com/lidiasitaly_1.testhtml", "tests/test_data/lidiasitaly.com/lidiasitaly_2.testhtml"},
 		Implemented:  []string{"author", "host", "image", "ingredients", "instructions", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"lifestyleofafoodie.com": {
@@ -3538,6 +3979,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"lifestyleofafoodie.com"},
 		Fixtures:     []string{"tests/test_data/lifestyleofafoodie.com/lifestyleofafoodie_1.testhtml", "tests/test_data/lifestyleofafoodie.com/lifestyleofafoodie_2.testhtml"},
 		Implemented:  []string{"equipment", "host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"linasmatkasse.se": {
@@ -3546,6 +3988,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"linasmatkasse.se"},
 		Fixtures:     []string{"tests/test_data/linasmatkasse.se/linasmatkasse_1.testhtml", "tests/test_data/linasmatkasse.se/linasmatkasse_2.testhtml", "tests/test_data/linasmatkasse.se/linasmatkasse_3.testhtml"},
 		Implemented:  []string{"author", "host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"littleferrarokitchen.com": {
@@ -3554,6 +3997,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"littleferrarokitchen.com"},
 		Fixtures:     []string{"tests/test_data/littleferrarokitchen.com/littleferrarokitchen_1.testhtml", "tests/test_data/littleferrarokitchen.com/littleferrarokitchen_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"littlespicejar.com": {
@@ -3562,6 +4006,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"littlespicejar.com"},
 		Fixtures:     []string{"tests/test_data/littlespicejar.com/littlespicejar.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"littlespoonfarm.com": {
@@ -3570,6 +4015,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"littlespoonfarm.com"},
 		Fixtures:     []string{"tests/test_data/littlespoonfarm.com/littlespoonfarm_1.testhtml", "tests/test_data/littlespoonfarm.com/littlespoonfarm_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"littlesunnykitchen.com": {
@@ -3578,6 +4024,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"littlesunnykitchen.com"},
 		Fixtures:     []string{"tests/test_data/littlesunnykitchen.com/littlesunnykitchen.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"livelytable.com": {
@@ -3586,6 +4033,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"livelytable.com"},
 		Fixtures:     []string{"tests/test_data/livelytable.com/livelytable_1.testhtml", "tests/test_data/livelytable.com/livelytable_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"lmld.org": {
@@ -3594,6 +4042,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"lmld.org"},
 		Fixtures:     []string{"tests/test_data/lmld.org/lmld_1.testhtml", "tests/test_data/lmld.org/lmld_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"lolascocina.com": {
@@ -3602,6 +4051,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"lolascocina.com"},
 		Fixtures:     []string{"tests/test_data/lolascocina.com/lolascocina_1.testhtml", "tests/test_data/lolascocina.com/lolascocina_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"loveandlemons.com": {
@@ -3610,6 +4060,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"loveandlemons.com"},
 		Fixtures:     []string{"tests/test_data/loveandlemons.com/loveandlemons_1.testhtml", "tests/test_data/loveandlemons.com/loveandlemons_2.testhtml"},
 		Implemented:  []string{"host", "ingredients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"lovefood.com": {
@@ -3618,6 +4069,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"lovefood.com"},
 		Fixtures:     []string{"tests/test_data/lovefood.com/lovefood_1.testhtml", "tests/test_data/lovefood.com/lovefood_2.testhtml"},
 		Implemented:  []string{"author", "category", "cook_time", "cuisine", "description", "host", "image", "ingredient_groups", "ingredients", "instructions", "prep_time", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"lovingitvegan.com": {
@@ -3626,6 +4078,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"lovingitvegan.com"},
 		Fixtures:     []string{"tests/test_data/lovingitvegan.com/lovingitvegan.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"maangchi.com": {
@@ -3634,6 +4087,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"maangchi.com"},
 		Fixtures:     []string{"tests/test_data/maangchi.com/maangchi.testhtml"},
 		Implemented:  []string{"host", "ingredients", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"madamecuisine.de": {
@@ -3642,6 +4096,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"madamecuisine.de"},
 		Fixtures:     []string{"tests/test_data/madamecuisine.de/madamecuisine_1.testhtml", "tests/test_data/madamecuisine.de/madamecuisine_2.testhtml"},
 		Implemented:  []string{"author", "category", "cuisine", "description", "equipment", "host", "image", "ingredients", "instructions", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"madame.lefigaro.fr": {
@@ -3650,6 +4105,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"madame.lefigaro.fr"},
 		Fixtures:     []string{"tests/test_data/madame.lefigaro.fr/madamelefigaro.testhtml", "tests/test_data/madame.lefigaro.fr/madamelefigaro_aubergines.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "madame",
 		GoFile:       "",
 	},
 	"madensverden.dk": {
@@ -3658,6 +4114,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"madensverden.dk"},
 		Fixtures:     []string{"tests/test_data/madensverden.dk/madensverden.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"madsvin.com": {
@@ -3666,6 +4123,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"madsvin.com"},
 		Fixtures:     []string{"tests/test_data/madsvin.com/madsvin.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"magimix.com": {
@@ -3674,6 +4132,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"magimix.com"},
 		Fixtures:     []string{"tests/test_data/magimix.com/magimix_1.testhtml", "tests/test_data/magimix.com/magimix_2.testhtml"},
 		Implemented:  []string{"equipment", "host", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"makeitdairyfree.com": {
@@ -3682,6 +4141,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"makeitdairyfree.com"},
 		Fixtures:     []string{"tests/test_data/makeitdairyfree.com/makeitdairyfree_1.testhtml", "tests/test_data/makeitdairyfree.com/makeitdairyfree_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"marieclaire.fr": {
@@ -3690,6 +4150,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"marieclaire.fr"},
 		Fixtures:     []string{"tests/test_data/marieclaire.fr/marieclaire_1.testhtml", "tests/test_data/marieclaire.fr/marieclaire_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "ingredients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"marmiton.org": {
@@ -3698,6 +4159,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"marmiton.org"},
 		Fixtures:     []string{"tests/test_data/marmiton.org/marmiton.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"marthastewart.com": {
@@ -3706,6 +4168,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"marthastewart.com"},
 		Fixtures:     []string{"tests/test_data/marthastewart.com/marthastewart.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"matprat.no": {
@@ -3714,6 +4177,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"matprat.no"},
 		Fixtures:     []string{"tests/test_data/matprat.no/matprat_1.testhtml", "tests/test_data/matprat.no/matprat_2.testhtml", "tests/test_data/matprat.no/matprat_3.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "ingredients", "nutrients", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"mccormick.com": {
@@ -3722,6 +4186,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"mccormick.com"},
 		Fixtures:     []string{"tests/test_data/mccormick.com/mccormick_1.testhtml", "tests/test_data/mccormick.com/mccormick_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"mealprepmanual.com": {
@@ -3730,6 +4195,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"mealprepmanual.com"},
 		Fixtures:     []string{"tests/test_data/mealprepmanual.com/mealprepmanual_1.testhtml", "tests/test_data/mealprepmanual.com/mealprepmanual_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"meatchurch.com": {
@@ -3738,6 +4204,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"meatchurch.com"},
 		Fixtures:     []string{"tests/test_data/meatchurch.com/meatchurch.testhtml"},
 		Implemented:  []string{"author", "host", "ingredients", "instructions", "site_name", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"meganvskitchen.com": {
@@ -3746,6 +4213,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"meganvskitchen.com"},
 		Fixtures:     []string{"tests/test_data/meganvskitchen.com/meganvskitchen_1.testhtml", "tests/test_data/meganvskitchen.com/meganvskitchen_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"meljoulwan.com": {
@@ -3754,6 +4222,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"meljoulwan.com"},
 		Fixtures:     []string{"tests/test_data/meljoulwan.com/meljoulwan_1.testhtml", "tests/test_data/meljoulwan.com/meljoulwan_2.testhtml"},
 		Implemented:  []string{"author", "category", "cook_time", "host", "ingredient_groups", "ingredients", "instructions", "language", "prep_time", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"melissaknorris.com": {
@@ -3762,6 +4231,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"melissaknorris.com"},
 		Fixtures:     []string{"tests/test_data/melissaknorris.com/mellisaknorris_1.testhtml", "tests/test_data/melissaknorris.com/mellisaknorris_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"melloschourico.com": {
@@ -3770,6 +4240,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"melloschourico.com"},
 		Fixtures:     []string{"tests/test_data/melloschourico.com/melloschourico_1.testhtml", "tests/test_data/melloschourico.com/melloschourico_2.testhtml"},
 		Implemented:  []string{"author", "host", "ingredients", "instructions", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"melskitchencafe.com": {
@@ -3778,6 +4249,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"melskitchencafe.com"},
 		Fixtures:     []string{"tests/test_data/melskitchencafe.com/melskitchencafe.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"mexicanplease.com": {
@@ -3786,6 +4258,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"mexicanplease.com"},
 		Fixtures:     []string{"tests/test_data/mexicanplease.com/mexicanplease.testhtml", "tests/test_data/mexicanplease.com/mexicanplease_1.testhtml", "tests/test_data/mexicanplease.com/mexicanplease_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"migusto.migros.ch": {
@@ -3794,6 +4267,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"migusto.migros.ch"},
 		Fixtures:     []string{"tests/test_data/migusto.migros.ch/migusto.testhtml"},
 		Implemented:  []string{"host", "image"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"miljuschka.nl": {
@@ -3802,6 +4276,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"miljuschka.nl"},
 		Fixtures:     []string{"tests/test_data/miljuschka.nl/miljuschka.testhtml", "tests/test_data/miljuschka.nl/miljuschka_groups.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"mindmegette.hu": {
@@ -3810,6 +4285,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"mindmegette.hu"},
 		Fixtures:     []string{"tests/test_data/mindmegette.hu/mindmegette_1.testhtml", "tests/test_data/mindmegette.hu/mindmegette_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "instructions", "title"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"minimalistbaker.com": {
@@ -3818,6 +4294,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"minimalistbaker.com"},
 		Fixtures:     []string{"tests/test_data/minimalistbaker.com/minimalistbaker.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"ministryofcurry.com": {
@@ -3826,6 +4303,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"ministryofcurry.com"},
 		Fixtures:     []string{"tests/test_data/ministryofcurry.com/ministryofcurry.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"misya.info": {
@@ -3834,6 +4312,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"misya.info"},
 		Fixtures:     []string{"tests/test_data/misya.info/misya.testhtml"},
 		Implemented:  []string{"host", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"mob.co.uk": {
@@ -3842,6 +4321,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"mob.co.uk"},
 		Fixtures:     []string{"tests/test_data/mob.co.uk/mob_1.testhtml", "tests/test_data/mob.co.uk/mob_2.testhtml"},
 		Implemented:  []string{"author", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"mobkitchen.co.uk": {
@@ -3850,6 +4330,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"mobkitchen.co.uk"},
 		Fixtures:     nil,
 		Implemented:  []string{"author", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"modernhoney.com": {
@@ -3858,6 +4339,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"modernhoney.com"},
 		Fixtures:     []string{"tests/test_data/modernhoney.com/modernhoney_1.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"mollybaz.com": {
@@ -3866,6 +4348,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"mollybaz.com"},
 		Fixtures:     []string{"tests/test_data/mollybaz.com/mollybaz.testhtml", "tests/test_data/mollybaz.com/mollybaz_1.testhtml", "tests/test_data/mollybaz.com/mollybaz_2.testhtml"},
 		Implemented:  []string{"author", "category", "description", "host", "ingredient_groups", "ingredients", "instructions", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"momontimeout.com": {
@@ -3874,6 +4357,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"momontimeout.com"},
 		Fixtures:     []string{"tests/test_data/momontimeout.com/momontimeout_1.testhtml", "tests/test_data/momontimeout.com/momontimeout_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"momswithcrockpots.com": {
@@ -3882,6 +4366,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"momswithcrockpots.com"},
 		Fixtures:     []string{"tests/test_data/momswithcrockpots.com/momswithcrockpots.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"moscatomom.com": {
@@ -3890,6 +4375,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"moscatomom.com"},
 		Fixtures:     []string{"tests/test_data/moscatomom.com/moscatomom_1.testhtml", "tests/test_data/moscatomom.com/moscatomom_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"motherthyme.com": {
@@ -3898,6 +4384,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"motherthyme.com"},
 		Fixtures:     []string{"tests/test_data/motherthyme.com/motherthyme.testhtml"},
 		Implemented:  []string{"host", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"moulinex.fr": {
@@ -3906,6 +4393,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"moulinex.fr"},
 		Fixtures:     []string{"tests/test_data/moulinex.fr/moulinex_1.testhtml", "tests/test_data/moulinex.fr/moulinex_2.testhtml"},
 		Implemented:  []string{"host", "ingredients", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"mundodereceitasbimby.com.pt": {
@@ -3914,6 +4402,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"mundodereceitasbimby.com.pt"},
 		Fixtures:     []string{"tests/test_data/mundodereceitasbimby.com.pt/mundodereceitasbimby_1.testhtml", "tests/test_data/mundodereceitasbimby.com.pt/mundodereceitasbimby_2.testhtml"},
 		Implemented:  []string{"author", "host", "ingredient_groups", "language", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"mybakingaddiction.com": {
@@ -3922,6 +4411,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"mybakingaddiction.com"},
 		Fixtures:     []string{"tests/test_data/mybakingaddiction.com/mybakingaddiction.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"myjewishlearning.com": {
@@ -3930,6 +4420,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"myjewishlearning.com"},
 		Fixtures:     []string{"tests/test_data/myjewishlearning.com/myjewishlearning.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"mykidslickthebowl.com": {
@@ -3938,6 +4429,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"mykidslickthebowl.com"},
 		Fixtures:     []string{"tests/test_data/mykidslickthebowl.com/mykidslickthebowl_1.testhtml", "tests/test_data/mykidslickthebowl.com/mykidslickthebowl_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"mykitchen101.com": {
@@ -3946,6 +4438,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"mykitchen101.com"},
 		Fixtures:     []string{"tests/test_data/mykitchen101.com/mykitchen101.testhtml"},
 		Implemented:  []string{"author", "equipment", "host", "ingredients", "instructions", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"mykitchen101en.com": {
@@ -3954,6 +4447,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"mykitchen101en.com"},
 		Fixtures:     []string{"tests/test_data/mykitchen101en.com/mykitchen101en.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"mykoreankitchen.com": {
@@ -3962,6 +4456,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"mykoreankitchen.com"},
 		Fixtures:     []string{"tests/test_data/mykoreankitchen.com/mykoreankitchen.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"mymessykitchenn.com": {
@@ -3970,6 +4465,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"mymessykitchenn.com"},
 		Fixtures:     []string{"tests/test_data/mymessykitchenn.com/mymessykitchenn_1.testhtml", "tests/test_data/mymessykitchenn.com/mymessykitchenn_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"myrecipes.com": {
@@ -3978,6 +4474,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"myrecipes.com"},
 		Fixtures:     []string{"tests/test_data/myrecipes.com/myrecipes.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"myvegetarianroots.com": {
@@ -3986,6 +4483,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"myvegetarianroots.com"},
 		Fixtures:     []string{"tests/test_data/myvegetarianroots.com/myvegetarianroots_1.testhtml", "tests/test_data/myvegetarianroots.com/myvegetarianroots_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"myriadrecipes.com": {
@@ -3994,6 +4492,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"myriadrecipes.com"},
 		Fixtures:     []string{"tests/test_data/myriadrecipes.com/myriadrecipes_1.testhtml", "tests/test_data/myriadrecipes.com/myriadrecipes_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"nhs.uk": {
@@ -4002,6 +4501,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"nhs.uk"},
 		Fixtures:     []string{"tests/test_data/nhs.uk/nhshealthierfamilies_1.testhtml", "tests/test_data/nhs.uk/nhshealthierfamilies_2.testhtml"},
 		Implemented:  []string{"author", "cook_time", "host", "ingredient_groups", "instructions", "prep_time", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"healthyeating.nhlbi.nih.gov": {
@@ -4010,6 +4510,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"healthyeating.nhlbi.nih.gov"},
 		Fixtures:     []string{"tests/test_data/healthyeating.nhlbi.nih.gov/nihhealthyeating_3.testhtml"},
 		Implemented:  []string{"cook_time", "description", "host", "image", "ingredient_groups", "ingredients", "instructions", "nutrients", "prep_time", "site_name", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"nrk.no": {
@@ -4018,6 +4519,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"nrk.no"},
 		Fixtures:     []string{"tests/test_data/nrk.no/nrkmat_1.testhtml", "tests/test_data/nrk.no/nrkmat_2.testhtml"},
 		Implemented:  []string{"author", "host", "ingredient_groups", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"cooking.nytimes.com": {
@@ -4026,6 +4528,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"cooking.nytimes.com"},
 		Fixtures:     []string{"tests/test_data/cooking.nytimes.com/nytimes.testhtml", "tests/test_data/cooking.nytimes.com/nytimes_groups.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"natashaskitchen.com": {
@@ -4034,6 +4537,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"natashaskitchen.com"},
 		Fixtures:     []string{"tests/test_data/natashaskitchen.com/natashaskitchen_1.testhtml", "tests/test_data/natashaskitchen.com/natashaskitchen_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"naturallyella.com": {
@@ -4042,6 +4546,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"naturallyella.com"},
 		Fixtures:     []string{"tests/test_data/naturallyella.com/naturallyella_1.testhtml", "tests/test_data/naturallyella.com/naturallyella_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"ndr.de": {
@@ -4050,6 +4555,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"ndr.de"},
 		Fixtures:     []string{"tests/test_data/ndr.de/ndr_1.testhtml", "tests/test_data/ndr.de/ndr_2.testhtml"},
 		Implemented:  []string{"author", "host", "ingredient_groups", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"netacooks.com": {
@@ -4058,6 +4564,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"netacooks.com"},
 		Fixtures:     []string{"tests/test_data/netacooks.com/netacooks_1.testhtml", "tests/test_data/netacooks.com/netacooks_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "ingredients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"newdadskitchen.com": {
@@ -4066,6 +4573,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"newdadskitchen.com"},
 		Fixtures:     []string{"tests/test_data/newdadskitchen.com/newdadskitchen_1.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"nibbledish.com": {
@@ -4074,6 +4582,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"nibbledish.com"},
 		Fixtures:     []string{"tests/test_data/nibbledish.com/nibbledish.testhtml"},
 		Implemented:  []string{"host", "ingredients", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"ninjatestkitchen.eu": {
@@ -4082,6 +4591,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"ninjatestkitchen.eu"},
 		Fixtures:     []string{"tests/test_data/ninjatestkitchen.eu/ninjatestkitchen_1.testhtml", "tests/test_data/ninjatestkitchen.eu/ninjatestkitchen_2.testhtml"},
 		Implemented:  []string{"author", "equipment", "host", "ingredient_groups", "ingredients", "instructions", "keywords"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"norecipes.com": {
@@ -4090,6 +4600,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"norecipes.com"},
 		Fixtures:     []string{"tests/test_data/norecipes.com/norecipes_1.testhtml", "tests/test_data/norecipes.com/norecipes_2.testhtml"},
 		Implemented:  []string{"host", "ingredients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"nosalty.hu": {
@@ -4098,6 +4609,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"nosalty.hu"},
 		Fixtures:     []string{"tests/test_data/nosalty.hu/nosalty_1.testhtml", "tests/test_data/nosalty.hu/nosalty_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"noracooks.com": {
@@ -4106,6 +4618,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"noracooks.com"},
 		Fixtures:     []string{"tests/test_data/noracooks.com/noracooks.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"notenoughcinnamon.com": {
@@ -4114,6 +4627,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"notenoughcinnamon.com"},
 		Fixtures:     []string{"tests/test_data/notenoughcinnamon.com/notenoughcinnamon_1.testhtml", "tests/test_data/notenoughcinnamon.com/notenoughcinnamon_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"nourishedbynutrition.com": {
@@ -4122,6 +4636,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"nourishedbynutrition.com"},
 		Fixtures:     []string{"tests/test_data/nourishedbynutrition.com/nourishedbynutrition.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"number-2-pencil.com": {
@@ -4130,6 +4645,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"number-2-pencil.com"},
 		Fixtures:     []string{"tests/test_data/number-2-pencil.com/number2pencil_1.testhtml", "tests/test_data/number-2-pencil.com/number2pencil_2.testhtml"},
 		Implemented:  []string{"author", "category", "description", "host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"nutritionbynathalie.com": {
@@ -4138,6 +4654,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"nutritionbynathalie.com"},
 		Fixtures:     []string{"tests/test_data/nutritionbynathalie.com/nutritionbynathalie.testhtml"},
 		Implemented:  []string{"host", "image", "ingredients", "instructions", "ratings", "title"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"nutritionfacts.org": {
@@ -4146,6 +4663,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"nutritionfacts.org"},
 		Fixtures:     []string{"tests/test_data/nutritionfacts.org/nutritionfacts_1.testhtml", "tests/test_data/nutritionfacts.org/nutritionfacts_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"ohsheglows.com": {
@@ -4154,6 +4672,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"ohsheglows.com"},
 		Fixtures:     []string{"tests/test_data/ohsheglows.com/ohsheglows.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"ohsweetbasil.com": {
@@ -4162,6 +4681,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"ohsweetbasil.com"},
 		Fixtures:     []string{"tests/test_data/ohsweetbasil.com/ohsweetbasil_1.testhtml", "tests/test_data/ohsweetbasil.com/ohsweetbasil_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "ingredients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"okokorecepten.nl": {
@@ -4170,6 +4690,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"okokorecepten.nl"},
 		Fixtures:     []string{"tests/test_data/okokorecepten.nl/okokorecepten_1.testhtml", "tests/test_data/okokorecepten.nl/okokorecepten_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"omnivorescookbook.com": {
@@ -4178,6 +4699,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"omnivorescookbook.com"},
 		Fixtures:     []string{"tests/test_data/omnivorescookbook.com/omnivorescookbook_1.testhtml", "tests/test_data/omnivorescookbook.com/omnivorescookbook_2.testhtml"},
 		Implemented:  []string{"description", "host", "ingredients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"onceuponachef.com": {
@@ -4186,6 +4708,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"onceuponachef.com"},
 		Fixtures:     []string{"tests/test_data/onceuponachef.com/onceuponachef_1.testhtml", "tests/test_data/onceuponachef.com/onceuponachef_2.testhtml"},
 		Implemented:  []string{"author", "host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"101cookbooks.com": {
@@ -4194,6 +4717,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"101cookbooks.com"},
 		Fixtures:     []string{"tests/test_data/101cookbooks.com/onehundredonecookbooks_1.testhtml", "tests/test_data/101cookbooks.com/onehundredonecookbooks_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"177milkstreet.com": {
@@ -4202,6 +4726,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"177milkstreet.com"},
 		Fixtures:     []string{"tests/test_data/177milkstreet.com/onesevensevenmilkstreet_1.testhtml", "tests/test_data/177milkstreet.com/onesevensevenmilkstreet_2.testhtml"},
 		Implemented:  []string{"author", "host", "ingredient_groups", "ingredients", "instructions", "prep_time", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"onesweetappetite.com": {
@@ -4210,6 +4735,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"onesweetappetite.com"},
 		Fixtures:     []string{"tests/test_data/onesweetappetite.com/onesweetappetite.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"organicallyaddison.com": {
@@ -4218,6 +4744,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"organicallyaddison.com"},
 		Fixtures:     []string{"tests/test_data/organicallyaddison.com/organicallyaddison_1.testhtml", "tests/test_data/organicallyaddison.com/organicallyaddison_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"books.ottolenghi.co.uk": {
@@ -4226,6 +4753,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"books.ottolenghi.co.uk"},
 		Fixtures:     []string{"tests/test_data/books.ottolenghi.co.uk/ottolenghibooks_1.testhtml", "tests/test_data/books.ottolenghi.co.uk/ottolenghibooks_2.testhtml"},
 		Implemented:  []string{"author", "category", "description", "dietary_restrictions", "host", "ingredient_groups", "ingredients", "instructions", "keywords", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"ourbestbites.com": {
@@ -4234,6 +4762,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"ourbestbites.com"},
 		Fixtures:     []string{"tests/test_data/ourbestbites.com/ourbestbites_1.testhtml", "tests/test_data/ourbestbites.com/ourbestbites_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"owen-han.com": {
@@ -4242,6 +4771,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"owen-han.com"},
 		Fixtures:     []string{"tests/test_data/owen-han.com/owenhan.testhtml"},
 		Implemented:  []string{"author", "host", "ingredients", "instructions", "instructions_list", "title", "total_time"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"paleorunningmomma.com": {
@@ -4250,6 +4780,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"paleorunningmomma.com"},
 		Fixtures:     []string{"tests/test_data/paleorunningmomma.com/paleorunningmomma.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"panelinha.com.br": {
@@ -4258,6 +4789,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"panelinha.com.br"},
 		Fixtures:     []string{"tests/test_data/panelinha.com.br/panelinha_1.testhtml", "tests/test_data/panelinha.com.br/panelinha_2.testhtml"},
 		Implemented:  []string{"host", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"paninihappy.com": {
@@ -4266,6 +4798,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"paninihappy.com"},
 		Fixtures:     []string{"tests/test_data/paninihappy.com/paninihappy.testhtml"},
 		Implemented:  []string{"host", "image", "ingredients", "instructions", "site_name", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"panlasangpinoy.com": {
@@ -4274,6 +4807,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"panlasangpinoy.com"},
 		Fixtures:     []string{"tests/test_data/panlasangpinoy.com/panlasangpinoy_1.testhtml", "tests/test_data/panlasangpinoy.com/panlasangpinoy_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"pastificiosorrentino.com": {
@@ -4282,6 +4816,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"pastificiosorrentino.com"},
 		Fixtures:     []string{"tests/test_data/pastificiosorrentino.com/pastificiosorrentino.testhtml"},
 		Implemented:  []string{"host", "instructions", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"pauladeen.com": {
@@ -4290,6 +4825,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"pauladeen.com"},
 		Fixtures:     []string{"tests/test_data/pauladeen.com/pauladeen_1.testhtml", "tests/test_data/pauladeen.com/pauladeen_2.testhtml"},
 		Implemented:  []string{"cuisine", "description", "host", "instructions", "ratings"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"peelwithzeal.com": {
@@ -4298,6 +4834,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"peelwithzeal.com"},
 		Fixtures:     []string{"tests/test_data/peelwithzeal.com/peelwithzeal_1.testhtml", "tests/test_data/peelwithzeal.com/peelwithzeal_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"persnicketyplates.com": {
@@ -4306,6 +4843,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"persnicketyplates.com"},
 		Fixtures:     []string{"tests/test_data/persnicketyplates.com/persnicketyplates.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"en.petitchef.com": {
@@ -4314,6 +4852,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"en.petitchef.com"},
 		Fixtures:     []string{"tests/test_data/en.petitchef.com/petitchef_1.testhtml", "tests/test_data/en.petitchef.com/petitchef_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"pickuplimes.com": {
@@ -4322,6 +4861,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"pickuplimes.com"},
 		Fixtures:     []string{"tests/test_data/pickuplimes.com/pickuplimes_1.testhtml", "tests/test_data/pickuplimes.com/pickuplimes_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "ingredients", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"picnic.app": {
@@ -4330,6 +4870,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"picnic.app"},
 		Fixtures:     []string{"tests/test_data/picnic.app/picnic_1.testhtml", "tests/test_data/picnic.app/picnic_2.testhtml", "tests/test_data/picnic.app/picnic_3.testhtml"},
 		Implemented:  []string{"author", "description", "host", "ingredients", "instructions", "language", "prep_time", "site_name", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"piesandplots.net": {
@@ -4338,6 +4879,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"piesandplots.net"},
 		Fixtures:     []string{"tests/test_data/piesandplots.net/piesandplots_1.testhtml", "tests/test_data/piesandplots.net/piesandplots_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"pilipinasrecipes.com": {
@@ -4346,6 +4888,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"pilipinasrecipes.com"},
 		Fixtures:     []string{"tests/test_data/pilipinasrecipes.com/pilipinasrecipes_1.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"pinchofyum.com": {
@@ -4354,6 +4897,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"pinchofyum.com"},
 		Fixtures:     []string{"tests/test_data/pinchofyum.com/pinchofyum.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"pingodoce.pt": {
@@ -4362,6 +4906,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"pingodoce.pt"},
 		Fixtures:     []string{"tests/test_data/pingodoce.pt/pingodoce.testhtml"},
 		Implemented:  []string{"category", "cuisine", "host", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"pinkowlkitchen.com": {
@@ -4370,6 +4915,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"pinkowlkitchen.com"},
 		Fixtures:     []string{"tests/test_data/pinkowlkitchen.com/pinkowlkitchen_1.testhtml", "tests/test_data/pinkowlkitchen.com/pinkowlkitchen_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"plantyou.com": {
@@ -4378,6 +4924,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"plantyou.com"},
 		Fixtures:     []string{"tests/test_data/plantyou.com/plantyou_banana-oatmeal-muffins.testhtml", "tests/test_data/plantyou.com/plantyou_chili-oil-peanut-noodles.testhtml", "tests/test_data/plantyou.com/plantyou_raw-carrot-salad.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"platingpixels.com": {
@@ -4386,6 +4933,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"platingpixels.com"},
 		Fixtures:     []string{"tests/test_data/platingpixels.com/platingpixels_1.testhtml", "tests/test_data/platingpixels.com/platingpixels_2.testhtml"},
 		Implemented:  []string{"author", "host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"platingsandpairings.com": {
@@ -4394,6 +4942,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"platingsandpairings.com"},
 		Fixtures:     []string{"tests/test_data/platingsandpairings.com/platingsandpairings_1.testhtml", "tests/test_data/platingsandpairings.com/platingsandpairings_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"plowingthroughlife.com": {
@@ -4402,6 +4951,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"plowingthroughlife.com"},
 		Fixtures:     []string{"tests/test_data/plowingthroughlife.com/plowingthroughlife_1.testhtml", "tests/test_data/plowingthroughlife.com/plowingthroughlife_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"polishfoodies.com": {
@@ -4410,6 +4960,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"polishfoodies.com"},
 		Fixtures:     []string{"tests/test_data/polishfoodies.com/polishfoodies_1.testhtml", "tests/test_data/polishfoodies.com/polishfoodies_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"popsugar.com": {
@@ -4418,6 +4969,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"popsugar.com"},
 		Fixtures:     []string{"tests/test_data/popsugar.com/popsugar.testhtml"},
 		Implemented:  []string{"host", "image", "ingredients", "instructions", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"poppycooks.com": {
@@ -4426,6 +4978,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"poppycooks.com"},
 		Fixtures:     []string{"tests/test_data/poppycooks.com/poppycooks_1.testhtml", "tests/test_data/poppycooks.com/poppycooks_2.testhtml"},
 		Implemented:  []string{"author", "host", "image", "ingredient_groups", "ingredients", "instructions", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"theppk.com": {
@@ -4434,6 +4987,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"theppk.com"},
 		Fixtures:     []string{"tests/test_data/theppk.com/postpunkkitchen_1.testhtml", "tests/test_data/theppk.com/postpunkkitchen_2.testhtml", "tests/test_data/theppk.com/postpunkkitchen_3.testhtml"},
 		Implemented:  []string{"host", "total_time"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"potatorolls.com": {
@@ -4442,6 +4996,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"potatorolls.com"},
 		Fixtures:     []string{"tests/test_data/potatorolls.com/potatorolls_1.testhtml", "tests/test_data/potatorolls.com/potatorolls_2.testhtml"},
 		Implemented:  []string{"author", "host", "ingredient_groups", "ingredients", "instructions", "language", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"practicalselfreliance.com": {
@@ -4450,6 +5005,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"practicalselfreliance.com"},
 		Fixtures:     []string{"tests/test_data/practicalselfreliance.com/practicalselfreliance.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"preppykitchen.com": {
@@ -4458,6 +5014,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"preppykitchen.com"},
 		Fixtures:     []string{"tests/test_data/preppykitchen.com/preppykitchen_1.testhtml", "tests/test_data/preppykitchen.com/preppykitchen_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"pressureluckcooking.com": {
@@ -4466,6 +5023,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"pressureluckcooking.com"},
 		Fixtures:     []string{"tests/test_data/pressureluckcooking.com/pressureluckcooking.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"primaledgehealth.com": {
@@ -4474,6 +5032,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"primaledgehealth.com"},
 		Fixtures:     []string{"tests/test_data/primaledgehealth.com/primaledgehealth.testhtml"},
 		Implemented:  []string{"host", "ingredients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"projectgezond.nl": {
@@ -4482,6 +5041,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"projectgezond.nl"},
 		Fixtures:     []string{"tests/test_data/projectgezond.nl/projectgezond.testhtml"},
 		Implemented:  []string{"author", "category", "cuisine", "host", "nutrients", "ratings"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"przepisy.pl": {
@@ -4490,6 +5050,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"przepisy.pl"},
 		Fixtures:     []string{"tests/test_data/przepisy.pl/przepisy.testhtml"},
 		Implemented:  []string{"host", "ingredients", "site_name", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"purelypope.com": {
@@ -4498,6 +5059,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"purelypope.com"},
 		Fixtures:     []string{"tests/test_data/purelypope.com/purelypope.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"purplecarrot.com": {
@@ -4506,6 +5068,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"purplecarrot.com"},
 		Fixtures:     []string{"tests/test_data/purplecarrot.com/purplecarrot.testhtml"},
 		Implemented:  []string{"host", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"quakeroats.com": {
@@ -4514,6 +5077,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"quakeroats.com"},
 		Fixtures:     []string{"tests/test_data/quakeroats.com/quakeroats_1.testhtml", "tests/test_data/quakeroats.com/quakeroats_2.testhtml"},
 		Implemented:  []string{"author", "cook_time", "description", "host", "ingredient_groups", "ingredients", "instructions", "language", "prep_time", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"quitoque.fr": {
@@ -4522,6 +5086,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"quitoque.fr"},
 		Fixtures:     []string{"tests/test_data/quitoque.fr/quitoque.testhtml"},
 		Implemented:  []string{"author", "canonical_url", "category", "description", "equipment", "host", "image", "ingredients", "instructions", "keywords", "nutrients", "prep_time", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"rachlmansfield.com": {
@@ -4530,6 +5095,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"rachlmansfield.com"},
 		Fixtures:     []string{"tests/test_data/rachlmansfield.com/rachlmansfield.testhtml"},
 		Implemented:  []string{"host", "total_time"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"rainbowplantlife.com": {
@@ -4538,6 +5104,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"rainbowplantlife.com"},
 		Fixtures:     []string{"tests/test_data/rainbowplantlife.com/rainbowplantlife.testhtml", "tests/test_data/rainbowplantlife.com/rainbowplantlife_groups.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"realfood.tesco.com": {
@@ -4546,6 +5113,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"realfood.tesco.com"},
 		Fixtures:     []string{"tests/test_data/realfood.tesco.com/realfoodtesco_1.testhtml", "tests/test_data/realfood.tesco.com/realfoodtesco_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"realfoodwell.com": {
@@ -4554,6 +5122,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"realfoodwell.com"},
 		Fixtures:     []string{"tests/test_data/realfoodwell.com/realfoodwell.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"realmomnutrition.com": {
@@ -4562,6 +5131,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"realmomnutrition.com"},
 		Fixtures:     []string{"tests/test_data/realmomnutrition.com/realmomnutrition_1.testhtml", "tests/test_data/realmomnutrition.com/realmomnutrition_2.testhtml"},
 		Implemented:  []string{"equipment", "host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"realsimple.com": {
@@ -4570,6 +5140,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"realsimple.com"},
 		Fixtures:     []string{"tests/test_data/realsimple.com/realsimple.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"receitasnestle.com.br": {
@@ -4578,6 +5149,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"receitasnestle.com.br"},
 		Fixtures:     []string{"tests/test_data/receitasnestle.com.br/receitasnestlebr_1.testhtml"},
 		Implemented:  []string{"host", "instructions", "ratings", "total_time"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"recept.se": {
@@ -4586,6 +5158,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"recept.se"},
 		Fixtures:     []string{"tests/test_data/recept.se/recept.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"recepti.index.hr": {
@@ -4594,6 +5167,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"recepti.index.hr"},
 		Fixtures:     []string{"tests/test_data/recepti.index.hr/receptiindex_1.testhtml", "tests/test_data/recepti.index.hr/receptiindex_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"receptyprevas.sk": {
@@ -4602,6 +5176,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"receptyprevas.sk"},
 		Fixtures:     []string{"tests/test_data/receptyprevas.sk/receptyprevas.testhtml"},
 		Implemented:  []string{"description", "host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"recette.plus": {
@@ -4610,6 +5185,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"recette.plus"},
 		Fixtures:     []string{"tests/test_data/recette.plus/recetteplus.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"recipeforperfection.com": {
@@ -4618,6 +5194,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"recipeforperfection.com"},
 		Fixtures:     []string{"tests/test_data/recipeforperfection.com/recipeforperfection_1.testhtml", "tests/test_data/recipeforperfection.com/recipeforperfection_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"recipegirl.com": {
@@ -4626,6 +5203,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"recipegirl.com"},
 		Fixtures:     []string{"tests/test_data/recipegirl.com/recipegirl_1.testhtml", "tests/test_data/recipegirl.com/recipegirl_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"recipeland.com": {
@@ -4634,6 +5212,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"recipeland.com"},
 		Fixtures:     []string{"tests/test_data/recipeland.com/recipeland_1.testhtml", "tests/test_data/recipeland.com/recipeland_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "ingredients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"reciperunner.com": {
@@ -4642,6 +5221,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"reciperunner.com"},
 		Fixtures:     []string{"tests/test_data/reciperunner.com/reciperunner_1.testhtml", "tests/test_data/reciperunner.com/reciperunner_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"recipetineats.com": {
@@ -4650,6 +5230,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"recipetineats.com"},
 		Fixtures:     []string{"tests/test_data/recipetineats.com/recipetineats_1.testhtml", "tests/test_data/recipetineats.com/recipetineats_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"redhousespice.com": {
@@ -4658,6 +5239,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"redhousespice.com"},
 		Fixtures:     []string{"tests/test_data/redhousespice.com/redhousespice_1.testhtml", "tests/test_data/redhousespice.com/redhousespice_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"reishunger.de": {
@@ -4666,6 +5248,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"reishunger.de"},
 		Fixtures:     []string{"tests/test_data/reishunger.de/reishunger_1.testhtml", "tests/test_data/reishunger.de/reishunger_2.testhtml", "tests/test_data/reishunger.de/reishunger_3.testhtml"},
 		Implemented:  []string{"equipment", "host", "ingredients", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"relish.com": {
@@ -4674,6 +5257,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"relish.com"},
 		Fixtures:     []string{"tests/test_data/relish.com/relish.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"rewe.de": {
@@ -4682,6 +5266,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"rewe.de"},
 		Fixtures:     []string{"tests/test_data/rewe.de/rewe.testhtml"},
 		Implemented:  []string{"equipment", "host", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"rezeptwelt.de": {
@@ -4690,6 +5275,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"rezeptwelt.de"},
 		Fixtures:     []string{"tests/test_data/rezeptwelt.de/rezeptwelt_1.testhtml", "tests/test_data/rezeptwelt.de/rezeptwelt_2.testhtml"},
 		Implemented:  []string{"author", "cuisine", "description", "host", "instructions", "language", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"ricardocuisine.com": {
@@ -4698,6 +5284,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"ricardocuisine.com"},
 		Fixtures:     []string{"tests/test_data/ricardocuisine.com/ricardocuisine_1.testhtml", "tests/test_data/ricardocuisine.com/ricardocuisine_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"ricetta.it": {
@@ -4706,6 +5293,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"ricetta.it"},
 		Fixtures:     []string{"tests/test_data/ricetta.it/ricetta.testhtml"},
 		Implemented:  []string{"host", "instructions", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"ricetteperbimby.it": {
@@ -4714,6 +5302,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"ricetteperbimby.it"},
 		Fixtures:     []string{"tests/test_data/ricetteperbimby.it/ricetteperbimby_1.testhtml", "tests/test_data/ricetteperbimby.it/ricetteperbimby_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"rickbayless.com": {
@@ -4722,6 +5311,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"rickbayless.com"},
 		Fixtures:     []string{"tests/test_data/rickbayless.com/rickbayless.testhtml"},
 		Implemented:  []string{"author", "description", "host", "ingredients", "instructions", "site_name", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"rosannapansino.com": {
@@ -4730,6 +5320,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"rosannapansino.com"},
 		Fixtures:     []string{"tests/test_data/rosannapansino.com/rosannapansino.testhtml"},
 		Implemented:  []string{"description", "host", "ingredients", "instructions", "title", "total_time"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"russianfood.com": {
@@ -4738,6 +5329,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"russianfood.com"},
 		Fixtures:     []string{"tests/test_data/russianfood.com/russianfood.testhtml"},
 		Implemented:  []string{"author", "host", "image", "ingredient_groups", "ingredients", "instructions", "title"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"rutgerbakt.nl": {
@@ -4746,6 +5338,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"rutgerbakt.nl"},
 		Fixtures:     []string{"tests/test_data/rutgerbakt.nl/rutgerbakt_1.testhtml", "tests/test_data/rutgerbakt.nl/rutgerbakt_2.testhtml", "tests/test_data/rutgerbakt.nl/rutgerbakt_3.testhtml"},
 		Implemented:  []string{"author", "category", "description", "host", "ingredient_groups", "instructions", "title", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"saboresajinomoto.com.br": {
@@ -4754,6 +5347,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"saboresajinomoto.com.br"},
 		Fixtures:     []string{"tests/test_data/saboresajinomoto.com.br/saboresanjinomoto_1.testhtml", "tests/test_data/saboresajinomoto.com.br/saboresanjinomoto_2.testhtml"},
 		Implemented:  []string{"category", "host", "ingredient_groups", "ingredients", "instructions", "site_name", "title"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"sallysbakingaddiction.com": {
@@ -4762,6 +5356,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"sallysbakingaddiction.com"},
 		Fixtures:     []string{"tests/test_data/sallysbakingaddiction.com/sallysbakingaddiction_1.testhtml", "tests/test_data/sallysbakingaddiction.com/sallysbakingaddiction_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"sallys-blog.de": {
@@ -4770,6 +5365,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"sallys-blog.de"},
 		Fixtures:     []string{"tests/test_data/sallys-blog.de/sallysblog_1.testhtml", "tests/test_data/sallys-blog.de/sallysblog_2.testhtml"},
 		Implemented:  []string{"author", "host", "ingredient_groups", "ingredients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"saltpepperskillet.com": {
@@ -4778,6 +5374,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"saltpepperskillet.com"},
 		Fixtures:     []string{"tests/test_data/saltpepperskillet.com/saltpepperskillet_1.testhtml", "tests/test_data/saltpepperskillet.com/saltpepperskillet_2.testhtml"},
 		Implemented:  []string{"author", "equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"app.samsungfood.com": {
@@ -4786,6 +5383,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"app.samsungfood.com"},
 		Fixtures:     []string{"tests/test_data/app.samsungfood.com/samsungfood_1.testhtml", "tests/test_data/app.samsungfood.com/samsungfood_2.testhtml"},
 		Implemented:  []string{"host", "ingredients", "instructions", "nutrients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"sandwichtribunal.com": {
@@ -4794,6 +5392,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"sandwichtribunal.com"},
 		Fixtures:     []string{"tests/test_data/sandwichtribunal.com/sandwhichtribunal.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"saveur.com": {
@@ -4802,6 +5401,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"saveur.com"},
 		Fixtures:     []string{"tests/test_data/saveur.com/saveur.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"savoringthegood.com": {
@@ -4810,6 +5410,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"savoringthegood.com"},
 		Fixtures:     []string{"tests/test_data/savoringthegood.com/savoringthegood_1.testhtml", "tests/test_data/savoringthegood.com/savoringthegood_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"savorynothings.com": {
@@ -4818,6 +5419,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"savorynothings.com"},
 		Fixtures:     []string{"tests/test_data/savorynothings.com/savorynothings_1.testhtml", "tests/test_data/savorynothings.com/savorynothings_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"savorythoughts.com": {
@@ -4826,6 +5428,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"savorythoughts.com"},
 		Fixtures:     []string{"tests/test_data/savorythoughts.com/savorythoughts_1.testhtml", "tests/test_data/savorythoughts.com/savorythoughts_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"savvysavingcouple.net": {
@@ -4834,6 +5437,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"savvysavingcouple.net"},
 		Fixtures:     []string{"tests/test_data/savvysavingcouple.net/savvysavingcouple_1.testhtml", "tests/test_data/savvysavingcouple.net/savvysavingcouple_2.testhtml"},
 		Implemented:  []string{"equipment", "host", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"schoolofwok.co.uk": {
@@ -4842,6 +5446,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"schoolofwok.co.uk"},
 		Fixtures:     []string{"tests/test_data/schoolofwok.co.uk/schoolofwok.testhtml"},
 		Implemented:  []string{"author", "cuisine", "description", "host", "image", "ingredient_groups", "ingredients", "instructions", "site_name", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"scrambledandscrumptious.com": {
@@ -4850,6 +5455,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"scrambledandscrumptious.com"},
 		Fixtures:     []string{"tests/test_data/scrambledandscrumptious.com/scrambledandscrumptious_1.testhtml", "tests/test_data/scrambledandscrumptious.com/scrambledandscrumptious_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "ingredients", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"scrummylane.com": {
@@ -4858,6 +5464,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"scrummylane.com"},
 		Fixtures:     []string{"tests/test_data/scrummylane.com/scrummylane_1.testhtml", "tests/test_data/scrummylane.com/scrummylane_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"seriouseats.com": {
@@ -4866,6 +5473,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"seriouseats.com"},
 		Fixtures:     []string{"tests/test_data/seriouseats.com/seriouseats.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"sharkninja.com": {
@@ -4874,6 +5482,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"sharkninja.com"},
 		Fixtures:     []string{"tests/test_data/sharkninja.com/sharkninja_1.testhtml", "tests/test_data/sharkninja.com/sharkninja_2.testhtml"},
 		Implemented:  []string{"author", "description", "equipment", "host", "ingredients", "instructions", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"shelikesfood.com": {
@@ -4882,6 +5491,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"shelikesfood.com"},
 		Fixtures:     []string{"tests/test_data/shelikesfood.com/shelikesfood_1.testhtml", "tests/test_data/shelikesfood.com/shelikesfood_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"simplegreensmoothies.com": {
@@ -4890,6 +5500,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"simplegreensmoothies.com"},
 		Fixtures:     []string{"tests/test_data/simplegreensmoothies.com/simplegreensmoothies_1.testhtml", "tests/test_data/simplegreensmoothies.com/simplegreensmoothies_2.testhtml"},
 		Implemented:  []string{"equipment", "host", "ingredients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"simplehomeedit.com": {
@@ -4898,6 +5509,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"simplehomeedit.com"},
 		Fixtures:     []string{"tests/test_data/simplehomeedit.com/simplehomeedit_1.testhtml", "tests/test_data/simplehomeedit.com/simplehomeedit_2.testhtml"},
 		Implemented:  []string{"host", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"simple-veganista.com": {
@@ -4906,6 +5518,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"simple-veganista.com"},
 		Fixtures:     []string{"tests/test_data/simple-veganista.com/simpleveganista.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"simply-cookit.com": {
@@ -4914,6 +5527,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"simply-cookit.com"},
 		Fixtures:     []string{"tests/test_data/simply-cookit.com/simplycookit_1.testhtml", "tests/test_data/simply-cookit.com/simplycookit_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "ingredients", "instructions", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"simplyquinoa.com": {
@@ -4922,6 +5536,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"simplyquinoa.com"},
 		Fixtures:     []string{"tests/test_data/simplyquinoa.com/simplyquinoa_1.testhtml", "tests/test_data/simplyquinoa.com/simplyquinoa_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"simplyrecipes.com": {
@@ -4930,6 +5545,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"simplyrecipes.com"},
 		Fixtures:     []string{"tests/test_data/simplyrecipes.com/simplyrecipes_1.testhtml", "tests/test_data/simplyrecipes.com/simplyrecipes_2.testhtml"},
 		Implemented:  []string{"host", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"simplyscratch.com": {
@@ -4938,6 +5554,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"simplyscratch.com"},
 		Fixtures:     []string{"tests/test_data/simplyscratch.com/simplyscratch_1.testhtml", "tests/test_data/simplyscratch.com/simplyscratch_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"simplywhisked.com": {
@@ -4946,6 +5563,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"simplywhisked.com"},
 		Fixtures:     []string{"tests/test_data/simplywhisked.com/simplywhisked.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"sipandfeast.com": {
@@ -4954,6 +5572,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"sipandfeast.com"},
 		Fixtures:     []string{"tests/test_data/sipandfeast.com/sipandfeast_1.testhtml", "tests/test_data/sipandfeast.com/sipandfeast_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"sizzlefish.com": {
@@ -4962,6 +5581,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"sizzlefish.com"},
 		Fixtures:     []string{"tests/test_data/sizzlefish.com/sizzlefish_1.testhtml", "tests/test_data/sizzlefish.com/sizzlefish_2.testhtml"},
 		Implemented:  []string{"category", "description", "host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"sizzlingeats.com": {
@@ -4970,6 +5590,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"sizzlingeats.com"},
 		Fixtures:     []string{"tests/test_data/sizzlingeats.com/sizzlingeats_1.testhtml", "tests/test_data/sizzlingeats.com/sizzlingeats_2.testhtml"},
 		Implemented:  []string{"equipment", "host", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"skinnytaste.com": {
@@ -4978,6 +5599,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"skinnytaste.com"},
 		Fixtures:     []string{"tests/test_data/skinnytaste.com/skinnytaste_1.testhtml", "tests/test_data/skinnytaste.com/skinnytaste_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"smalltownwoman.com": {
@@ -4986,6 +5608,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"smalltownwoman.com"},
 		Fixtures:     []string{"tests/test_data/smalltownwoman.com/smalltownwoman_1.testhtml", "tests/test_data/smalltownwoman.com/smalltownwoman_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"smulweb.nl": {
@@ -4994,6 +5617,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"smulweb.nl"},
 		Fixtures:     []string{"tests/test_data/smulweb.nl/smulweb.testhtml"},
 		Implemented:  []string{"host", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"sobors.hu": {
@@ -5002,6 +5626,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"sobors.hu"},
 		Fixtures:     []string{"tests/test_data/sobors.hu/sobors.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"somuchfoodblog.com": {
@@ -5010,6 +5635,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"somuchfoodblog.com"},
 		Fixtures:     []string{"tests/test_data/somuchfoodblog.com/somuchfoodblog_1.testhtml", "tests/test_data/somuchfoodblog.com/somuchfoodblog_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"southernbite.com": {
@@ -5018,6 +5644,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"southernbite.com"},
 		Fixtures:     []string{"tests/test_data/southernbite.com/southernbite_1.testhtml", "tests/test_data/southernbite.com/southernbite_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"southerncastiron.com": {
@@ -5026,6 +5653,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"southerncastiron.com"},
 		Fixtures:     []string{"tests/test_data/southerncastiron.com/southerncastiron.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"southernliving.com": {
@@ -5034,6 +5662,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"southernliving.com"},
 		Fixtures:     []string{"tests/test_data/southernliving.com/southernliving.testhtml"},
 		Implemented:  []string{"host", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"spainonafork.com": {
@@ -5042,6 +5671,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"spainonafork.com"},
 		Fixtures:     []string{"tests/test_data/spainonafork.com/spainonafork_1.testhtml", "tests/test_data/spainonafork.com/spainonafork_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"spendwithpennies.com": {
@@ -5050,6 +5680,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"spendwithpennies.com"},
 		Fixtures:     []string{"tests/test_data/spendwithpennies.com/spendwithpennies_1.testhtml", "tests/test_data/spendwithpennies.com/spendwithpennies_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"spicysouthernkitchen.com": {
@@ -5058,6 +5689,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"spicysouthernkitchen.com"},
 		Fixtures:     []string{"tests/test_data/spicysouthernkitchen.com/spicysouthernkitchen_1.testhtml", "tests/test_data/spicysouthernkitchen.com/spicysouthernkitchen_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"spisbedre.dk": {
@@ -5066,6 +5698,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"spisbedre.dk"},
 		Fixtures:     []string{"tests/test_data/spisbedre.dk/spisbedre_1.testhtml", "tests/test_data/spisbedre.dk/spisbedre_2.testhtml", "tests/test_data/spisbedre.dk/spisbedre_3.testhtml"},
 		Implemented:  []string{"category", "equipment", "host", "ingredient_groups", "ingredients", "instructions", "nutrients", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"springlane.de": {
@@ -5074,6 +5707,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"springlane.de"},
 		Fixtures:     []string{"tests/test_data/springlane.de/springlane.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"stacyling.com": {
@@ -5082,6 +5716,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"stacyling.com"},
 		Fixtures:     []string{"tests/test_data/stacyling.com/stacyling_1.testhtml", "tests/test_data/stacyling.com/stacyling_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"staysnatched.com": {
@@ -5090,6 +5725,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"staysnatched.com"},
 		Fixtures:     []string{"tests/test_data/staysnatched.com/staysnatched_1.testhtml", "tests/test_data/staysnatched.com/staysnatched_2.testhtml"},
 		Implemented:  []string{"author", "equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"steamykitchen.com": {
@@ -5098,6 +5734,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"steamykitchen.com"},
 		Fixtures:     []string{"tests/test_data/steamykitchen.com/steamykitchen_1.testhtml", "tests/test_data/steamykitchen.com/steamykitchen_2.testhtml"},
 		Implemented:  []string{"host", "ratings"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"streetkitchen.hu": {
@@ -5106,6 +5743,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"streetkitchen.hu"},
 		Fixtures:     []string{"tests/test_data/streetkitchen.hu/streetkitchen_1.testhtml", "tests/test_data/streetkitchen.hu/streetkitchen_2.testhtml", "tests/test_data/streetkitchen.hu/streetkitchen_3.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "ingredients", "instructions", "total_time"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"strongrfastr.com": {
@@ -5114,6 +5752,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"strongrfastr.com"},
 		Fixtures:     []string{"tests/test_data/strongrfastr.com/strongrfastr.testhtml"},
 		Implemented:  []string{"host", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"sudachirecipes.com": {
@@ -5122,6 +5761,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"sudachirecipes.com"},
 		Fixtures:     []string{"tests/test_data/sudachirecipes.com/sudachirecipes_1.testhtml", "tests/test_data/sudachirecipes.com/sudachirecipes_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"sugarhero.com": {
@@ -5130,6 +5770,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"sugarhero.com"},
 		Fixtures:     []string{"tests/test_data/sugarhero.com/sugarhero_1.testhtml", "tests/test_data/sugarhero.com/sugarhero_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"sugarmaplefarmhouse.com": {
@@ -5138,6 +5779,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"sugarmaplefarmhouse.com"},
 		Fixtures:     []string{"tests/test_data/sugarmaplefarmhouse.com/sugarmaplefarmhouse_1.testhtml", "tests/test_data/sugarmaplefarmhouse.com/sugarmaplefarmhouse_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"sugarspunrun.com": {
@@ -5146,6 +5788,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"sugarspunrun.com"},
 		Fixtures:     []string{"tests/test_data/sugarspunrun.com/sugarspunrun_1.testhtml", "tests/test_data/sugarspunrun.com/sugarspunrun_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"sunbasket.com": {
@@ -5154,6 +5797,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"sunbasket.com"},
 		Fixtures:     []string{"tests/test_data/sunbasket.com/sunbasket.testhtml"},
 		Implemented:  []string{"host", "instructions", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"sundpaabudget.dk": {
@@ -5162,6 +5806,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"sundpaabudget.dk"},
 		Fixtures:     []string{"tests/test_data/sundpaabudget.dk/sundpaabudget_1.testhtml", "tests/test_data/sundpaabudget.dk/sundpaabudget_2.testhtml"},
 		Implemented:  []string{"description", "host", "nutrients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"sundaysuppermovement.com": {
@@ -5170,6 +5815,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"sundaysuppermovement.com"},
 		Fixtures:     []string{"tests/test_data/sundaysuppermovement.com/sundaysuppermovement_1.testhtml", "tests/test_data/sundaysuppermovement.com/sundaysuppermovement_2.testhtml"},
 		Implemented:  []string{"host", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"sunset.com": {
@@ -5178,6 +5824,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"sunset.com"},
 		Fixtures:     []string{"tests/test_data/sunset.com/sunset_1.testhtml", "tests/test_data/sunset.com/sunset_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"sweetcsdesigns.com": {
@@ -5186,6 +5833,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"sweetcsdesigns.com"},
 		Fixtures:     []string{"tests/test_data/sweetcsdesigns.com/sweetcsdesigns.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"sweetpeasandsaffron.com": {
@@ -5194,6 +5842,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"sweetpeasandsaffron.com"},
 		Fixtures:     []string{"tests/test_data/sweetpeasandsaffron.com/sweetpeasandsaffron_1.testhtml", "tests/test_data/sweetpeasandsaffron.com/sweetpeasandsaffron_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"swissmilk.ch": {
@@ -5202,6 +5851,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"swissmilk.ch"},
 		Fixtures:     []string{"tests/test_data/swissmilk.ch/swissmilk.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"tableanddish.com": {
@@ -5210,6 +5860,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"tableanddish.com"},
 		Fixtures:     []string{"tests/test_data/tableanddish.com/tableanddish.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"taste.com.au": {
@@ -5218,6 +5869,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"taste.com.au"},
 		Fixtures:     []string{"tests/test_data/taste.com.au/tasteau_1.testhtml", "tests/test_data/taste.com.au/tasteau_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "ingredients", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"tasteandtellblog.com": {
@@ -5226,6 +5878,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"tasteandtellblog.com"},
 		Fixtures:     []string{"tests/test_data/tasteandtellblog.com/tasteandtellblog_1.testhtml", "tests/test_data/tasteandtellblog.com/tasteandtellblog_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"tasteatlas.com": {
@@ -5234,6 +5887,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"tasteatlas.com"},
 		Fixtures:     []string{"tests/test_data/tasteatlas.com/tasteatlas.testhtml"},
 		Implemented:  []string{"description", "host", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"tasteofhome.com": {
@@ -5242,6 +5896,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"tasteofhome.com"},
 		Fixtures:     []string{"tests/test_data/tasteofhome.com/tasteofhome_1.testhtml", "tests/test_data/tasteofhome.com/tasteofhome_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "ingredients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"tastefullygrace.com": {
@@ -5250,6 +5905,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"tastefullygrace.com"},
 		Fixtures:     []string{"tests/test_data/tastefullygrace.com/tastefullygrace_1.testhtml", "tests/test_data/tastefullygrace.com/tastefullygrace_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"tasteline.com": {
@@ -5258,6 +5914,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"tasteline.com"},
 		Fixtures:     []string{"tests/test_data/tasteline.com/tasteline_1.testhtml", "tests/test_data/tasteline.com/tasteline_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "ingredients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"tastesbetterfromscratch.com": {
@@ -5266,6 +5923,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"tastesbetterfromscratch.com"},
 		Fixtures:     []string{"tests/test_data/tastesbetterfromscratch.com/tastesbetterfromscratch.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"tastesoflizzyt.com": {
@@ -5274,6 +5932,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"tastesoflizzyt.com"},
 		Fixtures:     []string{"tests/test_data/tastesoflizzyt.com/tastesoflizzyt_1.testhtml", "tests/test_data/tastesoflizzyt.com/tastesoflizzyt_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"tastinghistory.com": {
@@ -5282,6 +5941,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"tastinghistory.com"},
 		Fixtures:     []string{"tests/test_data/tastinghistory.com/tastinghistory_1.testhtml", "tests/test_data/tastinghistory.com/tastinghistory_2.testhtml"},
 		Implemented:  []string{"author", "category", "description", "host", "image", "ingredient_groups", "ingredients", "instructions", "site_name", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"tasty.co": {
@@ -5290,6 +5950,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"tasty.co"},
 		Fixtures:     []string{"tests/test_data/tasty.co/tasty_1.testhtml", "tests/test_data/tasty.co/tasty_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"tastykitchen.com": {
@@ -5298,6 +5959,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"tastykitchen.com"},
 		Fixtures:     []string{"tests/test_data/tastykitchen.com/tastykitchen.testhtml"},
 		Implemented:  []string{"host", "ingredients", "instructions", "site_name", "title"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"tastyoven.com": {
@@ -5306,6 +5968,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"tastyoven.com"},
 		Fixtures:     []string{"tests/test_data/tastyoven.com/tastyoven_1.testhtml", "tests/test_data/tastyoven.com/tastyoven_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"tatyanaseverydayfood.com": {
@@ -5314,6 +5977,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"tatyanaseverydayfood.com"},
 		Fixtures:     []string{"tests/test_data/tatyanaseverydayfood.com/tatyanaseverydayfood_1.testhtml", "tests/test_data/tatyanaseverydayfood.com/tatyanaseverydayfood_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"teakandthyme.com": {
@@ -5322,6 +5986,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"teakandthyme.com"},
 		Fixtures:     []string{"tests/test_data/teakandthyme.com/teakandthyme_1.testhtml", "tests/test_data/teakandthyme.com/teakandthyme_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thealmondeater.com": {
@@ -5330,6 +5995,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"thealmondeater.com"},
 		Fixtures:     []string{"tests/test_data/thealmondeater.com/thealmondeater_1.testhtml", "tests/test_data/thealmondeater.com/thealmondeater_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thebigmansworld.com": {
@@ -5338,6 +6004,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"thebigmansworld.com"},
 		Fixtures:     []string{"tests/test_data/thebigmansworld.com/thebigmansworld_1.testhtml", "tests/test_data/thebigmansworld.com/thebigmansworld_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"theclevercarrot.com": {
@@ -5346,6 +6013,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"theclevercarrot.com"},
 		Fixtures:     []string{"tests/test_data/theclevercarrot.com/theclevercarrot_1.testhtml", "tests/test_data/theclevercarrot.com/theclevercarrot_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thecookierookie.com": {
@@ -5354,6 +6022,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"thecookierookie.com"},
 		Fixtures:     []string{"tests/test_data/thecookierookie.com/thecookierookie_1.testhtml", "tests/test_data/thecookierookie.com/thecookierookie_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thecookingguy.com": {
@@ -5362,6 +6031,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"thecookingguy.com"},
 		Fixtures:     []string{"tests/test_data/thecookingguy.com/thecookingguy_1.testhtml", "tests/test_data/thecookingguy.com/thecookingguy_2.testhtml"},
 		Implemented:  []string{"description", "host", "ingredient_groups", "ingredients", "instructions", "site_name", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thecountrycook.net": {
@@ -5370,6 +6040,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"thecountrycook.net"},
 		Fixtures:     []string{"tests/test_data/thecountrycook.net/thecountrycook_1.testhtml", "tests/test_data/thecountrycook.net/thecountrycook_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thefirstmess.com": {
@@ -5378,6 +6049,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"thefirstmess.com"},
 		Fixtures:     []string{"tests/test_data/thefirstmess.com/thefirstmess_1.testhtml", "tests/test_data/thefirstmess.com/thefirstmess_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"theflavorbender.com": {
@@ -5386,6 +6058,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"theflavorbender.com"},
 		Fixtures:     []string{"tests/test_data/theflavorbender.com/theflavorbender_1.testhtml", "tests/test_data/theflavorbender.com/theflavorbender_2.testhtml", "tests/test_data/theflavorbender.com/theflavorbender_3.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thefoodcharlatan.com": {
@@ -5394,6 +6067,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"thefoodcharlatan.com"},
 		Fixtures:     []string{"tests/test_data/thefoodcharlatan.com/thefoodcharlatan_1.testhtml", "tests/test_data/thefoodcharlatan.com/thefoodcharlatan_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thefoodietakesflight.com": {
@@ -5402,6 +6076,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"thefoodietakesflight.com"},
 		Fixtures:     []string{"tests/test_data/thefoodietakesflight.com/thefoodietakesflight_1.testhtml", "tests/test_data/thefoodietakesflight.com/thefoodietakesflight_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"theglutenfreeaustrian.com": {
@@ -5410,6 +6085,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"theglutenfreeaustrian.com"},
 		Fixtures:     []string{"tests/test_data/theglutenfreeaustrian.com/theglutenfreeaustrian_1.testhtml", "tests/test_data/theglutenfreeaustrian.com/theglutenfreeaustrian_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"theguardian.com": {
@@ -5418,6 +6094,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"theguardian.com"},
 		Fixtures:     []string{"tests/test_data/theguardian.com/theguardian_1.testhtml", "tests/test_data/theguardian.com/theguardian_2.testhtml", "tests/test_data/theguardian.com/theguardian_3.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thehappyfoodie.co.uk": {
@@ -5426,6 +6103,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"thehappyfoodie.co.uk"},
 		Fixtures:     []string{"tests/test_data/thehappyfoodie.co.uk/thehappyfoodie_1.testhtml", "tests/test_data/thehappyfoodie.co.uk/thehappyfoodie_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "ingredients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"theicecreamconfectionals.com": {
@@ -5434,6 +6112,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"theicecreamconfectionals.com"},
 		Fixtures:     []string{"tests/test_data/theicecreamconfectionals.com/theicecreamconfectionals_1.testhtml", "tests/test_data/theicecreamconfectionals.com/theicecreamconfectionals_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thekitchencommunity.org": {
@@ -5442,6 +6121,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"thekitchencommunity.org"},
 		Fixtures:     []string{"tests/test_data/thekitchencommunity.org/thekitchencommunity.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thekitchenmagpie.com": {
@@ -5450,6 +6130,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"thekitchenmagpie.com"},
 		Fixtures:     []string{"tests/test_data/thekitchenmagpie.com/thekitchenmagpie_1.testhtml", "tests/test_data/thekitchenmagpie.com/thekitchenmagpie_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thekitchn.com": {
@@ -5458,6 +6139,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"thekitchn.com"},
 		Fixtures:     []string{"tests/test_data/thekitchn.com/thekitchn_1.testhtml", "tests/test_data/thekitchn.com/thekitchn_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"theloopywhisk.com": {
@@ -5466,6 +6148,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"theloopywhisk.com"},
 		Fixtures:     []string{"tests/test_data/theloopywhisk.com/theloopywhisk_1.testhtml", "tests/test_data/theloopywhisk.com/theloopywhisk_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"themagicalslowcooker.com": {
@@ -5474,6 +6157,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"themagicalslowcooker.com"},
 		Fixtures:     []string{"tests/test_data/themagicalslowcooker.com/themagicalslowcooker_1.testhtml", "tests/test_data/themagicalslowcooker.com/themagicalslowcooker_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"themediterraneandish.com": {
@@ -5482,6 +6166,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"themediterraneandish.com"},
 		Fixtures:     []string{"tests/test_data/themediterraneandish.com/themediterranedish_1.testhtml", "tests/test_data/themediterraneandish.com/themediterranedish_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"themodernproper.com": {
@@ -5490,6 +6175,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"themodernproper.com"},
 		Fixtures:     []string{"tests/test_data/themodernproper.com/themodernproper_1.testhtml", "tests/test_data/themodernproper.com/themodernproper_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "nutrients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"theoldwomanandthesea.com": {
@@ -5498,6 +6184,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"theoldwomanandthesea.com"},
 		Fixtures:     []string{"tests/test_data/theoldwomanandthesea.com/theoldwomanandthesea_1.testhtml", "tests/test_data/theoldwomanandthesea.com/theoldwomanandthesea_2.testhtml"},
 		Implemented:  []string{"description", "host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thepalatablelife.com": {
@@ -5506,6 +6193,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"thepalatablelife.com"},
 		Fixtures:     []string{"tests/test_data/thepalatablelife.com/thepalatablelife_1.testhtml", "tests/test_data/thepalatablelife.com/thepalatablelife_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thepioneerwoman.com": {
@@ -5514,6 +6202,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"thepioneerwoman.com"},
 		Fixtures:     []string{"tests/test_data/thepioneerwoman.com/thepioneerwoman_1.testhtml", "tests/test_data/thepioneerwoman.com/thepioneerwoman_2.testhtml", "tests/test_data/thepioneerwoman.com/thepioneerwoman_3.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"theplantbasedschool.com": {
@@ -5522,6 +6211,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"theplantbasedschool.com"},
 		Fixtures:     []string{"tests/test_data/theplantbasedschool.com/theplantbasedschool_1.testhtml", "tests/test_data/theplantbasedschool.com/theplantbasedschool_2.testhtml"},
 		Implemented:  []string{"equipment", "host", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"therecipecritic.com": {
@@ -5530,6 +6220,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"therecipecritic.com"},
 		Fixtures:     []string{"tests/test_data/therecipecritic.com/therecipecritic_1.testhtml", "tests/test_data/therecipecritic.com/therecipecritic_2.testhtml"},
 		Implemented:  []string{"author", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thesaltymarshmallow.com": {
@@ -5538,6 +6229,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"thesaltymarshmallow.com"},
 		Fixtures:     []string{"tests/test_data/thesaltymarshmallow.com/thesaltymarshmallow_1.testhtml", "tests/test_data/thesaltymarshmallow.com/thesaltymarshmallow_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thespicetrain.com": {
@@ -5546,6 +6238,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"thespicetrain.com"},
 		Fixtures:     []string{"tests/test_data/thespicetrain.com/thespicetrain_1.testhtml", "tests/test_data/thespicetrain.com/thespicetrain_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thespruceeats.com": {
@@ -5554,6 +6247,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"thespruceeats.com"},
 		Fixtures:     []string{"tests/test_data/thespruceeats.com/thespruceeats_1.testhtml", "tests/test_data/thespruceeats.com/thespruceeats_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "ingredients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thesuburbansoapbox.com": {
@@ -5562,6 +6256,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"thesuburbansoapbox.com"},
 		Fixtures:     []string{"tests/test_data/thesuburbansoapbox.com/thesuburbansoapbox_1.testhtml", "tests/test_data/thesuburbansoapbox.com/thesuburbansoapbox_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thevintagemixer.com": {
@@ -5570,6 +6265,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"thevintagemixer.com"},
 		Fixtures:     []string{"tests/test_data/thevintagemixer.com/thevintagemixer_1.testhtml", "tests/test_data/thevintagemixer.com/thevintagemixer_2.testhtml"},
 		Implemented:  []string{"host", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thewoodenskillet.com": {
@@ -5578,6 +6274,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"thewoodenskillet.com"},
 		Fixtures:     []string{"tests/test_data/thewoodenskillet.com/thewoodenskillet_1.testhtml", "tests/test_data/thewoodenskillet.com/thewoodenskillet_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thewoksoflife.com": {
@@ -5586,6 +6283,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"thewoksoflife.com"},
 		Fixtures:     []string{"tests/test_data/thewoksoflife.com/thewoksoflife_1.testhtml", "tests/test_data/thewoksoflife.com/thewoksoflife_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thinlicious.com": {
@@ -5594,6 +6292,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"thinlicious.com"},
 		Fixtures:     []string{"tests/test_data/thinlicious.com/thinlicious_1.testhtml", "tests/test_data/thinlicious.com/thinlicious_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"30seconds.com": {
@@ -5602,6 +6301,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"30seconds.com"},
 		Fixtures:     []string{"tests/test_data/30seconds.com/30seconds.testhtml"},
 		Implemented:  []string{"author", "host", "image", "ingredients", "instructions", "site_name", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"thishealthytable.com": {
@@ -5610,6 +6310,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"thishealthytable.com"},
 		Fixtures:     []string{"tests/test_data/thishealthytable.com/thishealthytable.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"365daysofbakingandmore.com": {
@@ -5618,6 +6319,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"365daysofbakingandmore.com"},
 		Fixtures:     []string{"tests/test_data/365daysofbakingandmore.com/threesixfivedaysofbakingandmore_1.testhtml", "tests/test_data/365daysofbakingandmore.com/threesixfivedaysofbakingandmore_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"tidymom.net": {
@@ -5626,6 +6328,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"tidymom.net"},
 		Fixtures:     []string{"tests/test_data/tidymom.net/tidymom_1.testhtml", "tests/test_data/tidymom.net/tidymom_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"recipes.timesofindia.com": {
@@ -5634,6 +6337,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"recipes.timesofindia.com"},
 		Fixtures:     []string{"tests/test_data/recipes.timesofindia.com/timesofindia_1.testhtml", "tests/test_data/recipes.timesofindia.com/timesofindia_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "ingredients", "language", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"tine.no": {
@@ -5642,6 +6346,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"tine.no"},
 		Fixtures:     []string{"tests/test_data/tine.no/tineno_1.testhtml", "tests/test_data/tine.no/tineno_2.testhtml"},
 		Implemented:  []string{"host", "image", "ingredient_groups", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"tofoo.co.uk": {
@@ -5650,6 +6355,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"tofoo.co.uk"},
 		Fixtures:     []string{"tests/test_data/tofoo.co.uk/tofoo_1.testhtml", "tests/test_data/tofoo.co.uk/tofoo_2.testhtml"},
 		Implemented:  []string{"author", "cook_time", "host", "ingredient_groups", "ingredients", "instructions", "keywords", "prep_time", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"toriavey.com": {
@@ -5658,6 +6364,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"toriavey.com"},
 		Fixtures:     []string{"tests/test_data/toriavey.com/toriavey_1.testhtml", "tests/test_data/toriavey.com/toriavey_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"tudogostoso.com.br": {
@@ -5666,6 +6373,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"tudogostoso.com.br"},
 		Fixtures:     []string{"tests/test_data/tudogostoso.com.br/tudogostoso_1.testhtml", "tests/test_data/tudogostoso.com.br/tudogostoso_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"tudoreceitas.com": {
@@ -5674,6 +6382,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"tudoreceitas.com"},
 		Fixtures:     []string{"tests/test_data/tudoreceitas.com/tudoreceitas_1.testhtml", "tests/test_data/tudoreceitas.com/tudoreceitas_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"24kitchen.nl": {
@@ -5682,6 +6391,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"24kitchen.nl"},
 		Fixtures:     []string{"tests/test_data/24kitchen.nl/twentyfourkitchen_1.testhtml", "tests/test_data/24kitchen.nl/twentyfourkitchen_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"twopeasandtheirpod.com": {
@@ -5690,6 +6400,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"twopeasandtheirpod.com"},
 		Fixtures:     []string{"tests/test_data/twopeasandtheirpod.com/twopeasandtheirpod_1.testhtml", "tests/test_data/twopeasandtheirpod.com/twopeasandtheirpod_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"usapears.org": {
@@ -5698,6 +6409,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"usapears.org"},
 		Fixtures:     []string{"tests/test_data/usapears.org/usapears_1.testhtml", "tests/test_data/usapears.org/usapears_2.testhtml", "tests/test_data/usapears.org/usapears_3.testhtml"},
 		Implemented:  []string{"author", "host", "ingredient_groups", "ingredients", "nutrients", "ratings", "total_time"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"myplate.gov": {
@@ -5706,6 +6418,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"myplate.gov"},
 		Fixtures:     []string{"tests/test_data/myplate.gov/usdamyplate_1.testhtml", "tests/test_data/myplate.gov/usdamyplate_2.testhtml"},
 		Implemented:  []string{"cook_time", "host", "ingredient_groups", "ingredients", "instructions", "nutrients", "prep_time", "site_name", "total_time"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"uitpaulineskeuken.nl": {
@@ -5714,6 +6427,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"uitpaulineskeuken.nl"},
 		Fixtures:     []string{"tests/test_data/uitpaulineskeuken.nl/uitpaulineskeukennl_1.testhtml", "tests/test_data/uitpaulineskeuken.nl/uitpaulineskeukennl_2.testhtml"},
 		Implemented:  []string{"description", "host", "ingredient_groups", "ingredients", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"unsophisticook.com": {
@@ -5722,6 +6436,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"unsophisticook.com"},
 		Fixtures:     []string{"tests/test_data/unsophisticook.com/unsophisticook_1.testhtml", "tests/test_data/unsophisticook.com/unsophisticook_2.testhtml"},
 		Implemented:  []string{"equipment", "host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"valdemarsro.dk": {
@@ -5730,6 +6445,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"valdemarsro.dk"},
 		Fixtures:     []string{"tests/test_data/valdemarsro.dk/valdemarsro.testhtml"},
 		Implemented:  []string{"category", "cook_time", "description", "host", "instructions", "total_time"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"valentinascorner.com": {
@@ -5738,6 +6454,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"valentinascorner.com"},
 		Fixtures:     []string{"tests/test_data/valentinascorner.com/valentinascorner_1.testhtml", "tests/test_data/valentinascorner.com/valentinascorner_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"vanillaandbean.com": {
@@ -5746,6 +6463,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"vanillaandbean.com"},
 		Fixtures:     []string{"tests/test_data/vanillaandbean.com/vanillaandbean_1.testhtml", "tests/test_data/vanillaandbean.com/vanillaandbean_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"varecha.pravda.sk": {
@@ -5754,6 +6472,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"varecha.pravda.sk"},
 		Fixtures:     []string{"tests/test_data/varecha.pravda.sk/varechapravdask_1.testhtml", "tests/test_data/varecha.pravda.sk/varechapravdask_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "ingredients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"vegrecipesofindia.com": {
@@ -5762,6 +6481,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"vegrecipesofindia.com"},
 		Fixtures:     []string{"tests/test_data/vegrecipesofindia.com/vegrecipesofindia_1.testhtml", "tests/test_data/vegrecipesofindia.com/vegrecipesofindia_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"veganricha.com": {
@@ -5770,6 +6490,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"veganricha.com"},
 		Fixtures:     []string{"tests/test_data/veganricha.com/veganricha_1.testhtml", "tests/test_data/veganricha.com/veganricha_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"vegansociety.com": {
@@ -5778,6 +6499,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"vegansociety.com"},
 		Fixtures:     []string{"tests/test_data/vegansociety.com/vegansociety_1.testhtml", "tests/test_data/vegansociety.com/vegansociety_2.testhtml"},
 		Implemented:  []string{"author", "category", "description", "host", "image", "ingredients", "instructions", "title"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"vegetarbloggen.no": {
@@ -5786,6 +6508,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"vegetarbloggen.no"},
 		Fixtures:     []string{"tests/test_data/vegetarbloggen.no/vegetarbloggen.testhtml"},
 		Implemented:  []string{"host", "instructions", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"vegolosi.it": {
@@ -5794,6 +6517,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"vegolosi.it"},
 		Fixtures:     []string{"tests/test_data/vegolosi.it/vegolosi.testhtml"},
 		Implemented:  []string{"host", "title"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"velocidadcuchara.com": {
@@ -5802,6 +6526,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"velocidadcuchara.com"},
 		Fixtures:     []string{"tests/test_data/velocidadcuchara.com/velocidadcuchara_1.testhtml", "tests/test_data/velocidadcuchara.com/velocidadcuchara_2.testhtml", "tests/test_data/velocidadcuchara.com/velocidadcuchara_3.testhtml", "tests/test_data/velocidadcuchara.com/velocidadcuchara_4.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "ingredients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"veroniquecloutier.com": {
@@ -5810,6 +6535,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"veroniquecloutier.com"},
 		Fixtures:     []string{"tests/test_data/veroniquecloutier.com/veroniquecloutier.testhtml"},
 		Implemented:  []string{"author", "description", "host", "ingredient_groups", "ingredients", "instructions", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"www1.wdr.de": {
@@ -5818,6 +6544,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"www1.wdr.de"},
 		Fixtures:     []string{"tests/test_data/www1.wdr.de/wdr_1.testhtml", "tests/test_data/www1.wdr.de/wdr_2.testhtml", "tests/test_data/www1.wdr.de/wdr_3.testhtml"},
 		Implemented:  []string{"description", "host", "image", "ingredients", "instructions", "site_name", "title"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"waitrose.com": {
@@ -5826,6 +6553,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"waitrose.com"},
 		Fixtures:     []string{"tests/test_data/waitrose.com/waitrose.testhtml"},
 		Implemented:  []string{"author", "host", "ingredients", "instructions", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"watchwhatueat.com": {
@@ -5834,6 +6562,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"watchwhatueat.com"},
 		Fixtures:     []string{"tests/test_data/watchwhatueat.com/watchwhatueat.testhtml"},
 		Implemented:  []string{"equipment", "host", "ingredients"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"wearenotmartha.com": {
@@ -5842,6 +6571,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"wearenotmartha.com"},
 		Fixtures:     []string{"tests/test_data/wearenotmartha.com/wearenotmartha_1.testhtml", "tests/test_data/wearenotmartha.com/wearenotmartha_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"wedishitup.com": {
@@ -5850,6 +6580,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"wedishitup.com"},
 		Fixtures:     []string{"tests/test_data/wedishitup.com/wedishitup_1.testhtml", "tests/test_data/wedishitup.com/wedishitup_2.testhtml"},
 		Implemented:  []string{"equipment", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"weightwatchers.com": {
@@ -5858,6 +6589,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"weightwatchers.com"},
 		Fixtures:     []string{"tests/test_data/weightwatchers.com/weightwatcherspublic_1.testhtml", "tests/test_data/weightwatchers.com/weightwatcherspublic_2.testhtml", "tests/test_data/weightwatchers.com/weightwatcherspublic_3.testhtml"},
 		Implemented:  []string{"author", "host", "ingredients", "language", "nutrients", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"wellplated.com": {
@@ -5866,6 +6598,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"wellplated.com"},
 		Fixtures:     []string{"tests/test_data/wellplated.com/wellplated_1.testhtml", "tests/test_data/wellplated.com/wellplated_2.testhtml"},
 		Implemented:  []string{"cuisine", "host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"whatsgabycooking.com": {
@@ -5874,6 +6607,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"whatsgabycooking.com"},
 		Fixtures:     []string{"tests/test_data/whatsgabycooking.com/whatsgabycooking_1.testhtml", "tests/test_data/whatsgabycooking.com/whatsgabycooking_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"whole30.com": {
@@ -5882,6 +6616,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"whole30.com"},
 		Fixtures:     []string{"tests/test_data/whole30.com/whole30.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"wholefoodsmarket.co.uk": {
@@ -5890,6 +6625,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"wholefoodsmarket.co.uk", "wholefoodsmarket.com"},
 		Fixtures:     []string{"tests/test_data/wholefoodsmarket.com/wholefoods.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"wholefoodsmarket.com": {
@@ -5898,6 +6634,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"wholefoodsmarket.co.uk", "wholefoodsmarket.com"},
 		Fixtures:     []string{"tests/test_data/wholefoodsmarket.com/wholefoods.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"en.wikibooks.org": {
@@ -5906,6 +6643,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"en.wikibooks.org"},
 		Fixtures:     []string{"tests/test_data/en.wikibooks.org/wikicookbook.testhtml"},
 		Implemented:  []string{"description", "host", "image", "ingredients", "instructions", "site_name", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"williams-sonoma.com": {
@@ -5914,6 +6652,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"williams-sonoma.com"},
 		Fixtures:     []string{"tests/test_data/williams-sonoma.com/williamssonoma_1.testhtml", "tests/test_data/williams-sonoma.com/williamssonoma_2.testhtml"},
 		Implemented:  []string{"author", "host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"womensweeklyfood.com.au": {
@@ -5922,6 +6661,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"womensweeklyfood.com.au"},
 		Fixtures:     []string{"tests/test_data/womensweeklyfood.com.au/womensweeklyfood_1.testhtml", "tests/test_data/womensweeklyfood.com.au/womensweeklyfood_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups", "ingredients", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"woop.co.nz": {
@@ -5930,6 +6670,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"woop.co.nz"},
 		Fixtures:     []string{"tests/test_data/woop.co.nz/woop.testhtml"},
 		Implemented:  []string{"host", "ingredients", "instructions", "nutrients", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"wyseguide.com": {
@@ -5938,6 +6679,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"wyseguide.com"},
 		Fixtures:     []string{"tests/test_data/wyseguide.com/wyseguide_1.testhtml", "tests/test_data/wyseguide.com/wyseguide_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"xiachufang.com": {
@@ -5946,6 +6688,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"xiachufang.com"},
 		Fixtures:     []string{"tests/test_data/xiachufang.com/xiachufang_1.testhtml", "tests/test_data/xiachufang.com/xiachufang_2.testhtml"},
 		Implemented:  []string{"author", "category", "description", "host", "ingredient_groups", "ingredients", "instructions", "keywords", "language", "site_name", "title", "total_time", "yields"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"recipe.yamasa.com": {
@@ -5954,6 +6697,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"recipe.yamasa.com"},
 		Fixtures:     []string{"tests/test_data/recipe.yamasa.com/yamasa_1.testhtml", "tests/test_data/recipe.yamasa.com/yamasa_2.testhtml"},
 		Implemented:  []string{"author", "cuisine", "host", "ingredient_groups", "ingredients", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"yemek.com": {
@@ -5962,6 +6706,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"yemek.com"},
 		Fixtures:     []string{"tests/test_data/yemek.com/yemek.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"yummly.com": {
@@ -5970,6 +6715,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"yummly.com"},
 		Fixtures:     []string{"tests/test_data/yummly.com/yummly.testhtml"},
 		Implemented:  []string{"author", "host", "ingredients", "instructions", "site_name"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"zaubertopf.de": {
@@ -5978,6 +6724,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"zaubertopf.de"},
 		Fixtures:     []string{"tests/test_data/zaubertopf.de/zaubertopf.testhtml"},
 		Implemented:  []string{"host", "ingredients", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"zeit.de": {
@@ -5986,6 +6733,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"zeit.de"},
 		Fixtures:     []string{"tests/test_data/zeit.de/zeitwochenmarkt.testhtml"},
 		Implemented:  []string{"author", "host", "ingredients", "instructions"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"zenbelly.com": {
@@ -5994,6 +6742,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"zenbelly.com"},
 		Fixtures:     []string{"tests/test_data/zenbelly.com/zenbelly_1.testhtml", "tests/test_data/zenbelly.com/zenbelly_2.testhtml"},
 		Implemented:  []string{"host", "ingredient_groups"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 	"zestfulkitchen.com": {
@@ -6002,6 +6751,7 @@ var Registry = map[string]Site{
 		Hosts:        []string{"zestfulkitchen.com"},
 		Fixtures:     []string{"tests/test_data/zestfulkitchen.com/zestfulkitchen_1.testhtml", "tests/test_data/zestfulkitchen.com/zestfulkitchen_2.testhtml"},
 		Implemented:  []string{"host"},
+		SchemaMode:   "",
 		GoFile:       "",
 	},
 }

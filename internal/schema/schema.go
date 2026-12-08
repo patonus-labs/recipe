@@ -16,6 +16,16 @@ import (
 // ErrNotAvailable means the schema layer does not provide the requested field.
 var ErrNotAvailable = errors.New("schema: field not available")
 
+// Mode selects a site-specific SchemaOrg subclass behavior.
+type Mode string
+
+const (
+	DefaultMode       Mode = ""
+	ChefkochMode      Mode = "chefkoch"
+	MadameMode        Mode = "madame"
+	EinfachKochenMode Mode = "einfachkochen"
+)
+
 // Data is the extracted schema.org recipe data and the reference maps needed
 // by the upstream schema plugin.
 type Data struct {
@@ -24,11 +34,17 @@ type Data struct {
 	people      map[string]map[string]any
 	ratings     map[string]map[string]any
 	format      string
+	mode        Mode
 }
 
 // Parse extracts JSON-LD schema.org data. Microdata extraction is a follow-up
 // in the same package.
 func Parse(htmlBytes []byte) (*Data, error) {
+	return ParseMode(htmlBytes, DefaultMode)
+}
+
+// ParseMode extracts schema.org data using a site-specific SchemaOrg mode.
+func ParseMode(htmlBytes []byte, mode Mode) (*Data, error) {
 	doc, err := dom.Parse(htmlBytes)
 	if err != nil {
 		return nil, err
@@ -48,7 +64,7 @@ func Parse(htmlBytes []byte) (*Data, error) {
 			items = append(items, item)
 		})
 	}
-	out := &Data{people: map[string]map[string]any{}, ratings: map[string]map[string]any{}}
+	out := &Data{people: map[string]map[string]any{}, ratings: map[string]map[string]any{}, mode: mode}
 	for _, item := range items {
 		out.collectReferences(item)
 	}
@@ -232,6 +248,11 @@ func (d *Data) Category() (string, error) {
 	if !ok || value == nil {
 		return "", ErrNotAvailable
 	}
+	switch value.(type) {
+	case string, []any:
+	default:
+		return "", ErrNotAvailable
+	}
 	text := normalizeString(joinValue(value, ","))
 	if text == "" {
 		return "", ErrNotAvailable
@@ -398,6 +419,9 @@ func (d *Data) Instructions() string {
 	if object, ok := value.(map[string]any); ok {
 		value = object["itemListElement"]
 	}
+	if text, ok := value.(string); ok {
+		return text
+	}
 	if list, ok := value.([]any); ok && len(list) > 0 {
 		allLists := true
 		for _, item := range list {
@@ -413,10 +437,10 @@ func (d *Data) Instructions() string {
 	var parts []string
 	if list, ok := value.([]any); ok {
 		for _, item := range list {
-			parts = append(parts, instructionText(item)...)
+			parts = append(parts, instructionText(item, d.mode)...)
 		}
 	} else {
-		parts = instructionText(value)
+		parts = instructionText(value, d.mode)
 	}
 	for i, part := range parts {
 		parts[i] = normalizeString(part)
@@ -650,41 +674,62 @@ func ingredientString(item any) string {
 	return fmt.Sprint(item)
 }
 
-func instructionText(item any) []string {
+func instructionText(item any, mode Mode) []string {
 	switch value := item.(type) {
 	case string:
 		return []string{value}
 	case []any:
 		var out []string
 		for _, entry := range value {
-			out = append(out, instructionText(entry)...)
+			out = append(out, instructionText(entry, mode)...)
 		}
 		return out
 	case map[string]any:
-		var out []string
 		typ := fmt.Sprint(value["@type"])
+		if strings.Contains(typ, "HowToStep") && mode == MadameMode {
+			name, nameOK := value["name"].(string)
+			text, textOK := value["text"].(string)
+			if nameOK && textOK && strings.TrimSpace(name) != "" && strings.TrimSpace(text) != "" && !strings.HasPrefix(text, strings.TrimRight(name, ".")) {
+				return []string{strings.TrimSpace(name) + ": " + strings.TrimSpace(text)}
+			}
+		}
+		var out []string
 		if strings.Contains(typ, "HowToSection") {
-			if name, ok := value["name"]; ok && name != nil {
-				out = append(out, fmt.Sprint(name))
+			if mode != ChefkochMode {
+				if name, ok := value["name"]; ok && name != nil {
+					out = append(out, fmt.Sprint(name))
+				}
 			}
 			elements := value["itemListElement"]
 			if elements != nil {
-				out = append(out, instructionText(elements)...)
+				out = append(out, instructionText(elements, mode)...)
 			}
 			return out
 		}
 		if strings.Contains(typ, "HowToStep") {
-			name, nameOK := value["name"].(string)
-			text := fmt.Sprint(value["text"])
+			textValue := value["text"]
+			if mode == EinfachKochenMode {
+				if list, ok := textValue.([]any); ok {
+					parts := make([]string, 0, len(list))
+					for _, part := range list {
+						if text := strings.TrimSpace(fmt.Sprint(part)); text != "" {
+							parts = append(parts, text)
+						}
+					}
+					textValue = strings.Join(parts, ", ")
+				}
+			}
+			text := fmt.Sprint(textValue)
 			if text == "<nil>" {
 				text = ""
 			}
-			if nameOK && text != "" && !strings.HasPrefix(text, strings.TrimRight(name, ".")) {
+			if name, ok := value["name"].(string); ok && text != "" && !strings.HasPrefix(text, strings.TrimRight(name, ".")) {
 				out = append(out, name)
 			}
 			if elements, ok := value["itemListElement"].(map[string]any); ok {
 				value = elements
-				text = fmt.Sprint(value["text"])
+				textValue = value["text"]
+				text = fmt.Sprint(textValue)
 				if text == "<nil>" {
 					text = ""
 				}
@@ -797,6 +842,14 @@ func dimension(value any) int {
 		var out int
 		if _, err := fmt.Sscanf(v, "%d", &out); err == nil {
 			return out
+		}
+	case map[string]any:
+		for _, key := range []string{"value", "maxValue", "minValue"} {
+			if candidate, ok := v[key]; ok {
+				if parsed := dimension(candidate); parsed != 0 {
+					return parsed
+				}
+			}
 		}
 	}
 	return 0

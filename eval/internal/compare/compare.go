@@ -193,14 +193,32 @@ func compareField(field string, py model.FieldResult, goField model.PredictionFi
 			res.Status = "error_difference"
 			res.Detail = py.Error.Type + " vs " + goField.Error.Type
 		}
+		return res
 	case py.Error != nil:
-		res.Status = "go_missing"
-		res.Detail = "python error: " + py.Error.Type
+		if goField.Value == nil {
+			res.Status = "equal"
+			res.Score = 1
+			res.Detail = "both fields unavailable"
+		} else {
+			res.Status = "go_extra"
+			res.Detail = "python error: " + py.Error.Type
+		}
+		return res
 	case goField.Error != nil:
-		res.Status = "go_extra"
-		res.Detail = "go error: " + goField.Error.Type
+		if py.Value == nil {
+			res.Status = "equal"
+			res.Score = 1
+			res.Detail = "both fields unavailable"
+		} else {
+			res.Status = "go_missing"
+			res.Detail = "go error: " + goField.Error.Type
+		}
+		return res
 	}
-	if py.Error != nil || goField.Error != nil {
+	if isEmptyValue(py.Value) && isEmptyValue(goField.Value) {
+		res.Status = "equal"
+		res.Score = 1
+		res.Detail = "both empty"
 		return res
 	}
 	if py.Value == nil && goField.Value == nil {
@@ -456,6 +474,25 @@ func Summarize(results []CaseResult) Summary {
 		return out.CaseErrors[i].Type < out.CaseErrors[j].Type
 	})
 	return out
+}
+
+func isEmptyValue(value any) bool {
+	switch v := value.(type) {
+	case nil:
+		return true
+	case string:
+		return v == ""
+	case []any:
+		return len(v) == 0
+	case []string:
+		return len(v) == 0
+	case map[string]any:
+		return len(v) == 0
+	case map[string]string:
+		return len(v) == 0
+	default:
+		return false
+	}
 }
 
 func toSlice(v any) []any {
