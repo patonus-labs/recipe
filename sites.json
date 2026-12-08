@@ -192,7 +192,8 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/aberle_home.go"
     },
     {
       "python_class": "Abril",
@@ -330,7 +331,8 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/albert_cz.go"
     },
     {
       "python_class": "AlbertHeijn",
@@ -370,7 +372,8 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/aldi.go"
     },
     {
       "python_class": "AldiNord",
@@ -485,7 +488,8 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/all_nutritious.go"
     },
     {
       "python_class": "AllRecipes",
@@ -753,7 +757,8 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/argiro.go"
     },
     {
       "python_class": "Arla",
@@ -2636,7 +2641,8 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/dishnz.go"
     },
     {
       "python_class": "DobruChutAktualitySK",
@@ -2696,7 +2702,8 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/donal_skehan.go"
     },
     {
       "python_class": "DonnaHay",
@@ -2720,7 +2727,8 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/donna_hay.go"
     },
     {
       "python_class": "Downshiftology",
@@ -3541,7 +3549,8 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/flavors_by_linbie.go"
     },
     {
       "python_class": "Food",
@@ -4057,7 +4066,8 @@
         "prep_time",
         "ratings",
         "total_time"
-      ]
+      ],
+      "go_file": "internal/sites/grand_frais.go"
     },
     {
       "python_class": "GrandbabyCakes",
@@ -4136,7 +4146,8 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/group_recipes.go"
     },
     {
       "python_class": "HEB",
@@ -5882,7 +5893,8 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/love_food.go"
     },
     {
       "python_class": "Lovingitvegan",
@@ -5936,7 +5948,8 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/madame_cuisine.go"
     },
     {
       "python_class": "MadameLeFigaro",
@@ -6166,7 +6179,8 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/meljoulwan.go"
     },
     {
       "python_class": "MellisaKNorris",
@@ -6683,7 +6697,8 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/nihhealthy_eating.go"
     },
     {
       "python_class": "NRKMat",
@@ -7129,7 +7144,8 @@
         "keywords",
         "title",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/ottolenghi_books.go"
     },
     {
       "python_class": "OurBestBites",
@@ -7356,7 +7372,8 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/picnic.go"
     },
     {
       "python_class": "PiesAndPlots",
@@ -7739,7 +7756,8 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/quaker_oats.go"
     },
     {
       "python_class": "QuiToque",
@@ -7766,7 +7784,8 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/qui_toque.go"
     },
     {
       "python_class": "RachlMansfield",
@@ -8423,7 +8442,8 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/school_of_wok.go"
     },
     {
       "python_class": "ScrambledAndScrumptious",
@@ -9290,7 +9310,8 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/tasting_history.go"
     },
     {
       "python_class": "Tasty",
@@ -10026,7 +10047,8 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/tofoo.go"
     },
     {
       "python_class": "ToriAvey",
@@ -10654,8 +10676,11 @@
         "site_name",
         "title",
         "total_time",
-        "yields"
-      ]
+        "yields",
+        "ratings",
+        "ratings_count"
+      ],
+      "go_file": "internal/sites/xiachufang.go"
     },
     {
       "python_class": "Yamasa",

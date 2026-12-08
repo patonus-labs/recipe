@@ -22,5 +22,5 @@
     "ratings",
     "total_time"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/grand_frais.go"
 }

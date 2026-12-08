@@ -202,7 +202,7 @@
         "tests/test_data/aberlehome.com/aberlehome.testhtml",
         "tests/test_data/aberlehome.com/aberlehome_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "category",
@@ -225,7 +225,9 @@
         "PYBUG-0004",
         "PYBUG-0005",
         "PYBUG-0006"
-      ]
+      ],
+      "go_file": "internal/sites/aberle_home.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -363,7 +365,7 @@
       "fixtures": [
         "tests/test_data/albert.cz/albertcz.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "category",
@@ -381,7 +383,9 @@
       ],
       "known_bugs": [
         "PYBUG-0011"
-      ]
+      ],
+      "go_file": "internal/sites/albert_cz.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -410,7 +414,7 @@
       "fixtures": [
         "tests/test_data/aldi.com.au/aldi.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "category",
@@ -424,7 +428,9 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/aldi.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -539,7 +545,7 @@
         "tests/test_data/allnutritious.com/allnutritious_1.testhtml",
         "tests/test_data/allnutritious.com/allnutritious_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "category",
@@ -553,7 +559,9 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/all_nutritious.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -837,7 +845,7 @@
         "tests/test_data/argiro.gr/argiro_1.testhtml",
         "tests/test_data/argiro.gr/argiro_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "category",
@@ -855,7 +863,9 @@
       ],
       "known_bugs": [
         "PYBUG-0007"
-      ]
+      ],
+      "go_file": "internal/sites/argiro.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -2960,7 +2970,7 @@
       "fixtures": [
         "tests/test_data/dish.co.nz/dishnz.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "category",
@@ -2975,7 +2985,9 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/dishnz.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -3027,7 +3039,7 @@
         "tests/test_data/donalskehan.com/donalskehan_1.testhtml",
         "tests/test_data/donalskehan.com/donalskehan_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "category",
@@ -3043,7 +3055,9 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/donal_skehan.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -3055,7 +3069,7 @@
         "tests/test_data/donnahay.com.au/donnahay_1.testhtml",
         "tests/test_data/donnahay.com.au/donnahay_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "host",
@@ -3068,7 +3082,9 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/donna_hay.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -3988,7 +4004,7 @@
         "tests/test_data/flavorsbylinbie.com/flavorsbylinbie_1.testhtml",
         "tests/test_data/flavorsbylinbie.com/flavorsbylinbie_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "category",
@@ -4002,7 +4018,9 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/flavors_by_linbie.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -4579,7 +4597,7 @@
       "fixtures": [
         "tests/test_data/grandfrais.com/grandfrais.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "category",
@@ -4594,7 +4612,9 @@
         "prep_time",
         "ratings",
         "total_time"
-      ]
+      ],
+      "go_file": "internal/sites/grand_frais.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -4667,7 +4687,7 @@
       "fixtures": [
         "tests/test_data/grouprecipes.com/grouprecipes.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "category",
@@ -4680,7 +4700,9 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/group_recipes.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -6635,7 +6657,7 @@
         "tests/test_data/lovefood.com/lovefood_1.testhtml",
         "tests/test_data/lovefood.com/lovefood_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "category",
@@ -6651,7 +6673,9 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/love_food.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -6696,7 +6720,7 @@
         "tests/test_data/madamecuisine.de/madamecuisine_1.testhtml",
         "tests/test_data/madamecuisine.de/madamecuisine_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "category",
@@ -6710,7 +6734,9 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/madame_cuisine.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -6955,7 +6981,7 @@
         "tests/test_data/meljoulwan.com/meljoulwan_1.testhtml",
         "tests/test_data/meljoulwan.com/meljoulwan_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "category",
@@ -6972,7 +6998,9 @@
       ],
       "known_bugs": [
         "PYBUG-0026"
-      ]
+      ],
+      "go_file": "internal/sites/meljoulwan.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -7544,7 +7572,7 @@
       "fixtures": [
         "tests/test_data/healthyeating.nhlbi.nih.gov/nihhealthyeating_3.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "cook_time",
         "description",
@@ -7559,7 +7587,9 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/nihhealthy_eating.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -8060,7 +8090,7 @@
         "tests/test_data/books.ottolenghi.co.uk/ottolenghibooks_1.testhtml",
         "tests/test_data/books.ottolenghi.co.uk/ottolenghibooks_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "category",
@@ -8073,7 +8103,9 @@
         "keywords",
         "title",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/ottolenghi_books.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -8311,7 +8343,7 @@
         "tests/test_data/picnic.app/picnic_2.testhtml",
         "tests/test_data/picnic.app/picnic_3.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "description",
@@ -8324,7 +8356,9 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/picnic.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -8742,7 +8776,7 @@
         "tests/test_data/quakeroats.com/quakeroats_1.testhtml",
         "tests/test_data/quakeroats.com/quakeroats_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "cook_time",
@@ -8756,7 +8790,9 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/quaker_oats.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -8767,7 +8803,7 @@
       "fixtures": [
         "tests/test_data/quitoque.fr/quitoque.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "canonical_url",
@@ -8784,7 +8820,9 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/qui_toque.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -9515,7 +9553,7 @@
       "fixtures": [
         "tests/test_data/schoolofwok.co.uk/schoolofwok.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "cuisine",
@@ -9529,7 +9567,9 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/school_of_wok.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -10501,7 +10541,7 @@
         "tests/test_data/tastinghistory.com/tastinghistory_1.testhtml",
         "tests/test_data/tastinghistory.com/tastinghistory_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "category",
@@ -10515,7 +10555,9 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/tasting_history.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -11332,7 +11374,7 @@
         "tests/test_data/tofoo.co.uk/tofoo_1.testhtml",
         "tests/test_data/tofoo.co.uk/tofoo_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "cook_time",
@@ -11348,7 +11390,9 @@
       ],
       "known_bugs": [
         "PYBUG-0009"
-      ]
+      ],
+      "go_file": "internal/sites/tofoo.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -12046,7 +12090,7 @@
         "tests/test_data/xiachufang.com/xiachufang_1.testhtml",
         "tests/test_data/xiachufang.com/xiachufang_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "category",
@@ -12061,7 +12105,9 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/xiachufang.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [

@@ -708,6 +708,17 @@ func minutes(v any) (float64, bool) {
 		if f, err := strconv.ParseFloat(x, 64); err == nil {
 			return f, true
 		}
+		fields := strings.Fields(strings.ToLower(x))
+		if len(fields) >= 2 {
+			if f, err := strconv.ParseFloat(fields[0], 64); err == nil {
+				switch strings.TrimSuffix(fields[1], "s") {
+				case "h", "hr", "hour":
+					return f * 60, true
+				case "m", "min", "minute":
+					return f, true
+				}
+			}
+		}
 	}
 	return 0, false
 }

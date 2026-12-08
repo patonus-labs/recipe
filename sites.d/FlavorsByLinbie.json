@@ -23,5 +23,5 @@
     "total_time",
     "yields"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/flavors_by_linbie.go"
 }

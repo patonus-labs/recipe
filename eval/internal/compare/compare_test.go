@@ -126,3 +126,17 @@ func TestUnavailableMatchesAbsent(t *testing.T) {
 		t.Fatalf("fields = %+v", got.Fields)
 	}
 }
+
+func TestMinutesParsesUnitStrings(t *testing.T) {
+	for value, want := range map[string]float64{
+		"10 minutes": 10,
+		"1 hour":     60,
+		"1.5 hours":  90,
+		"15 min":     15,
+	} {
+		got, ok := minutes(value)
+		if !ok || got != want {
+			t.Fatalf("minutes(%q) = %v, %v; want %v", value, got, ok, want)
+		}
+	}
+}
