@@ -11,5 +11,5 @@
     "host",
     "image"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/migusto.go"
 }

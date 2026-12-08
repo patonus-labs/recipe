@@ -13,5 +13,6 @@
     "author",
     "host"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/la_cucina_italiana.go",
+  "canonical_host": "lacucinaitaliana.it"
 }

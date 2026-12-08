@@ -12,5 +12,5 @@
     "author",
     "host"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/the_recipe_critic.go"
 }

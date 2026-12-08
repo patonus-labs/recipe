@@ -12,5 +12,5 @@
     "host",
     "total_time"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/david_lebovitz.go"
 }

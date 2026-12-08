@@ -11,5 +11,5 @@
     "equipment",
     "host"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/emmi_kocht_einfach.go"
 }

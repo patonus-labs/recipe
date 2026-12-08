@@ -12,5 +12,5 @@
     "equipment",
     "host"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/make_it_dairy_free.go"
 }

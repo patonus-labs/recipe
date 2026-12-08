@@ -12,5 +12,5 @@
     "host",
     "ingredients"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/ahealthy_slice_of_life.go"
 }

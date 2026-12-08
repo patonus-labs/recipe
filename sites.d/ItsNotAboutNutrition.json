@@ -12,5 +12,5 @@
     "host",
     "instructions"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/its_not_about_nutrition.go"
 }

@@ -9,5 +9,5 @@
     "author",
     "host"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/mob_kitchen.go"
 }

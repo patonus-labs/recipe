@@ -11,5 +11,5 @@
     "host",
     "total_time"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/bon_appetit.go"
 }

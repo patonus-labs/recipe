@@ -11,5 +11,5 @@
     "equipment",
     "host"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/my_kitchen101en.go"
 }

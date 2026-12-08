@@ -12,5 +12,5 @@
     "host",
     "ratings"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/steamy_kitchen.go"
 }

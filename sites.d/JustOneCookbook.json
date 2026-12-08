@@ -11,5 +11,5 @@
     "host",
     "ingredients"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/just_one_cookbook.go"
 }

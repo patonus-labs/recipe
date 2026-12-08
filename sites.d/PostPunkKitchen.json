@@ -13,5 +13,5 @@
     "host",
     "total_time"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/post_punk_kitchen.go"
 }

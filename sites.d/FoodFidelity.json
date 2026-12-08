@@ -12,5 +12,5 @@
     "description",
     "host"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/food_fidelity.go"
 }

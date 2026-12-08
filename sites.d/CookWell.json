@@ -12,5 +12,5 @@
     "host",
     "nutrients"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/cook_well.go"
 }
