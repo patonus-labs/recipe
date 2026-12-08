@@ -1,0 +1,19 @@
+{
+  "phase": "1",
+  "created_at": "2026-12-08T16:03:53.962434747Z",
+  "baseline_commit": "1146a5788f5ee0419569f129ca64f116edce49af",
+  "baseline_sha256": "4fb859f2e2e884759d6b288bac3f130648dc50cc60ab542ff4953d6e86483646",
+  "ported_sites": [],
+  "passing_fixtures": [],
+  "no_critical_fixtures": [],
+  "critical": 748,
+  "major": 1418,
+  "minor": 6399,
+  "case_errors": {
+    "ErrNotFound": 98
+  },
+  "coverage": {
+    "eval": 38,
+    "root": 78
+  }
+}

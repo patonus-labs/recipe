@@ -136,7 +136,7 @@ const (
     FieldImage          Field = "image"
     FieldIngredients    Field = "ingredients"
     FieldInstructions   Field = "instructions"
-    FieldCategories     Field = "categories"
+    FieldCategories     Field = "category"
     FieldCuisine        Field = "cuisine"
     FieldYields         Field = "yields"
     FieldPrepTime       Field = "prep_time"

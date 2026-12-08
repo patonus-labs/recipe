@@ -6,3 +6,5 @@ eval/**/__pycache__/
 coverage.out
 dist/
 *.test
+eval/candidate
+eval/eval

@@ -16,17 +16,18 @@ import (
 
 // Snapshot is the committed regression baseline for one phase.
 type Snapshot struct {
-	Phase           string             `json:"phase"`
-	CreatedAt       time.Time          `json:"created_at"`
-	BaselineCommit  string             `json:"baseline_commit"`
-	BaselineSHA256  string             `json:"baseline_sha256"`
-	PortedSites     []string           `json:"ported_sites"`
-	PassingFixtures []string           `json:"passing_fixtures"`
-	Critical        int                `json:"critical"`
-	Major           int                `json:"major"`
-	Minor           int                `json:"minor"`
-	CaseErrors      map[string]int     `json:"case_errors"`
-	Coverage        map[string]float64 `json:"coverage,omitempty"`
+	Phase              string             `json:"phase"`
+	CreatedAt          time.Time          `json:"created_at"`
+	BaselineCommit     string             `json:"baseline_commit"`
+	BaselineSHA256     string             `json:"baseline_sha256"`
+	PortedSites        []string           `json:"ported_sites"`
+	PassingFixtures    []string           `json:"passing_fixtures"`
+	NoCriticalFixtures []string           `json:"no_critical_fixtures"`
+	Critical           int                `json:"critical"`
+	Major              int                `json:"major"`
+	Minor              int                `json:"minor"`
+	CaseErrors         map[string]int     `json:"case_errors"`
+	Coverage           map[string]float64 `json:"coverage,omitempty"`
 }
 
 // Build records the currently ported sites and passing fixtures.
@@ -44,19 +45,18 @@ func Build(phase string, manifest *model.SiteManifest, baseline *model.CaptureMa
 	}
 	sort.Strings(hosts)
 	passing := PassingFixtures(results, thresholds)
-	// Only fixtures on ported sites are gated.
-	passing = filterHosts(passing, cases, ported)
 	if passing == nil {
 		passing = []string{}
 	}
 	out := Snapshot{
-		Phase:           phase,
-		CreatedAt:       time.Now().UTC(),
-		BaselineCommit:  baseline.Upstream.Commit,
-		BaselineSHA256:  baseline.BaselineSHA256,
-		PortedSites:     hosts,
-		PassingFixtures: passing,
-		CaseErrors:      map[string]int{},
+		Phase:              phase,
+		CreatedAt:          time.Now().UTC(),
+		BaselineCommit:     baseline.Upstream.Commit,
+		BaselineSHA256:     baseline.BaselineSHA256,
+		PortedSites:        hosts,
+		PassingFixtures:    passing,
+		NoCriticalFixtures: filterByHosts(noCriticalFixtures(results), cases, ported),
+		CaseErrors:         map[string]int{},
 	}
 	for _, result := range results {
 		out.Critical += result.Critical
@@ -118,6 +118,15 @@ func Check(previous Snapshot, current Snapshot) []string {
 			problems = append(problems, "previously passing fixture regressed: "+id)
 		}
 	}
+	noCriticalNow := make(map[string]bool, len(current.NoCriticalFixtures))
+	for _, id := range current.NoCriticalFixtures {
+		noCriticalNow[id] = true
+	}
+	for _, id := range previous.NoCriticalFixtures {
+		if !noCriticalNow[id] {
+			problems = append(problems, "previously critical-clean fixture regressed: "+id)
+		}
+	}
 	portedNow := make(map[string]bool, len(current.PortedSites))
 	for _, host := range current.PortedSites {
 		portedNow[host] = true
@@ -169,17 +178,33 @@ func Write(path string, value Snapshot) error {
 	return os.WriteFile(path, data, 0o600)
 }
 
-func filterHosts(ids []string, cases []model.BaselineCase, hosts map[string]bool) []string {
+func noCriticalFixtures(results []compare.CaseResult) []string {
+	var out []string
+	for _, result := range results {
+		if result.Critical == 0 && result.Error == "" {
+			out = append(out, result.CaseID)
+		}
+	}
+	sort.Strings(out)
+	if out == nil {
+		return []string{}
+	}
+	return out
+}
+
+func filterByHosts(ids []string, cases []model.BaselineCase, hosts map[string]bool) []string {
 	byID := make(map[string]model.BaselineCase, len(cases))
 	for _, c := range cases {
 		byID[c.CaseID] = c
 	}
-	var out []string
+	out := make([]string, 0, len(ids))
 	for _, id := range ids {
-		c, ok := byID[id]
-		if ok && hosts[c.Host] {
+		if c, ok := byID[id]; ok && hosts[c.Host] {
 			out = append(out, id)
 		}
+	}
+	if out == nil {
+		return []string{}
 	}
 	return out
 }

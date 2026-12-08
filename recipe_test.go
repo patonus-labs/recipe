@@ -13,8 +13,8 @@ func TestScrapeContract(t *testing.T) {
 	if got != nil {
 		t.Fatalf("Scrape returned %#v, want nil recipe", got)
 	}
-	if !errors.Is(err, ErrNotFound) {
-		t.Fatalf("Scrape error = %v, want ErrNotFound", err)
+	if !errors.Is(err, ErrUnsupportedSite) {
+		t.Fatalf("Scrape error = %v, want ErrUnsupportedSite", err)
 	}
 }
 

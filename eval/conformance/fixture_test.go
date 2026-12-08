@@ -28,27 +28,51 @@ func TestFixtures(t *testing.T) {
 	}
 	for _, c := range cases {
 		c := c
+		t.Run(c.ID, func(t *testing.T) { runCase(t, c) })
+	}
+}
+
+func TestSchemaOnly(t *testing.T) {
+	if os.Getenv("RECIPE_CONFORMANCE_SCHEMA_ONLY") != "1" {
+		t.Skip("set RECIPE_CONFORMANCE_SCHEMA_ONLY=1 to run schema-only sites")
+	}
+	cases, err := Load(Root())
+	if err != nil {
+		t.Fatal(err)
+	}
+	hosts, err := SchemaOnlyHosts("../manifest/sites.json")
+	if err != nil {
+		t.Fatal(err)
+	}
+	cases = FilterHosts(cases, hosts)
+	for _, c := range cases {
+		c := c
 		t.Run(c.ID, func(t *testing.T) {
-			html, err := os.ReadFile(c.HTMLPath)
-			if err != nil {
-				t.Fatal(err)
-			}
-			got, err := recipe.Scrape(html, c.Host, recipe.WithSupportedOnly(false))
-			if err != nil {
-				t.Fatalf("Scrape: %v", err)
-			}
-			if got == nil {
-				t.Fatal("Scrape returned nil recipe")
-			}
-			result := Check(c, got, compare.Options{FuzzyThreshold: 0.90, TimeTolerance: 1})
-			if result.Error != "" {
-				t.Fatalf("candidate error: %s", result.Error)
-			}
-			for _, field := range result.Fields {
-				if !PassingStatus(field.Status) {
-					t.Errorf("%s: %s (score %.3f): python=%v go=%v", field.Field, field.Status, field.Score, field.Python, field.Go)
-				}
-			}
+			runCase(t, c)
 		})
+	}
+}
+
+func runCase(t *testing.T, c Case) {
+	t.Helper()
+	html, err := os.ReadFile(c.HTMLPath)
+	if err != nil {
+		t.Fatal(err)
+	}
+	got, err := recipe.Scrape(html, c.Host, recipe.WithSupportedOnly(false))
+	if err != nil {
+		t.Fatalf("Scrape: %v", err)
+	}
+	if got == nil {
+		t.Fatal("Scrape returned nil recipe")
+	}
+	result := Check(c, got, compare.Options{FuzzyThreshold: 0.90, TimeTolerance: 1})
+	if result.Error != "" {
+		t.Fatalf("candidate error: %s", result.Error)
+	}
+	for _, field := range result.Fields {
+		if !PassingStatus(field.Status) {
+			t.Errorf("%s: %s (score %.3f): python=%v go=%v", field.Field, field.Status, field.Score, field.Python, field.Go)
+		}
 	}
 }
