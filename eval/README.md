@@ -51,11 +51,11 @@ go run ./cmd/eval validate
 # Inspect one case
 go run ./cmd/eval diff --case kwestiasmaku.com/kwestiasmaku_1
 
-# Compare a Go candidate (JSONL stdin/stdout protocol)
-go run ./cmd/eval run --candidate-command '/path/to/candidate'
+# Compare the Go skeleton (JSONL stdin/stdout protocol)
+go run ./cmd/eval run --candidate-command 'go run ./cmd/candidate'
 
 # Gate ported sites only
-go run ./cmd/eval gate --status ported --candidate-command '/path/to/candidate'
+go run ./cmd/eval gate --status ported --candidate-command 'go run ./cmd/candidate'
 ```
 
 The CLI binary is `recipe-eval`; `go run ./cmd/eval` also works. The examples use
@@ -82,6 +82,8 @@ null value.
 
 ## Current status
 
-The Python baseline is captured for recipe-scrapers 15.14.0. The Go library
-core and site ports are the next phase; until they exist, `run` with no
-candidate writes the Python baseline report.
+The Python baseline is captured for recipe-scrapers 15.14.0. The root library
+contains the public contract only; extraction and site ports are the next
+phase. `cmd/candidate` wires the skeleton into the eval protocol and currently
+returns `ErrNotFound` for every case, so the skeleton run is a useful
+"all-missing" harness check rather than a parity result.
