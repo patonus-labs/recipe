@@ -26,6 +26,7 @@ const (
 	MadameMode          Mode = "madame"
 	EinfachKochenMode   Mode = "einfachkochen"
 	ZeitWochenmarktMode Mode = "zeitwochenmarkt"
+	PaulaDeenMode       Mode = "pauladeen"
 )
 
 // Data is the extracted schema.org recipe data and the reference maps needed
@@ -47,6 +48,9 @@ func Parse(htmlBytes []byte) (*Data, error) {
 
 // ParseMode extracts schema.org data using a site-specific SchemaOrg mode.
 func ParseMode(htmlBytes []byte, mode Mode) (*Data, error) {
+	if mode == PaulaDeenMode {
+		htmlBytes = paulaDeenTrailingSemicolon.ReplaceAll(htmlBytes, []byte("}</script>"))
+	}
 	doc, err := dom.Parse(htmlBytes)
 	if err != nil {
 		return nil, err
@@ -832,7 +836,19 @@ func instructionText(item any, mode Mode) []string {
 	return nil
 }
 
+func stripCDATA(input string) string {
+	input = strings.TrimSpace(input)
+	input = strings.TrimPrefix(input, "//")
+	input = strings.TrimSpace(input)
+	input = strings.TrimPrefix(input, "<![CDATA[")
+	input = strings.TrimSuffix(input, "]]>")
+	input = strings.TrimSpace(input)
+	input = strings.TrimSuffix(input, "//")
+	return strings.TrimSpace(input)
+}
+
 func sanitizeJSON(input string) string {
+	input = stripCDATA(input)
 	var builder strings.Builder
 	builder.Grow(len(input))
 	inString := false
@@ -883,6 +899,8 @@ func sanitizeJSON(input string) string {
 }
 
 var trailingCommaPattern = regexp.MustCompile(`,\s*([}\]])`)
+
+var paulaDeenTrailingSemicolon = regexp.MustCompile(`};\s*</script>`)
 
 // Image is one schema image candidate.
 type Image struct {

@@ -17,5 +17,5 @@
     "instructions",
     "keywords"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/ninja_test_kitchen.go"
 }

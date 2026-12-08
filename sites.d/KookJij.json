@@ -15,5 +15,9 @@
     "host",
     "ingredients"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/kook_jij.go",
+  "overrides": [
+    "ratings",
+    "ratings_count"
+  ]
 }

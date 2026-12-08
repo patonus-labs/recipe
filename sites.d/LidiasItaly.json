@@ -17,5 +17,5 @@
     "title",
     "yields"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/lidias_italy.go"
 }

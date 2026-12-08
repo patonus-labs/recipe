@@ -15,5 +15,5 @@
     "host",
     "ingredient_groups"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/number2_pencil.go"
 }

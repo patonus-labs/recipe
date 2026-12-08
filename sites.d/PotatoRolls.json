@@ -17,5 +17,5 @@
     "language",
     "yields"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/potato_rolls.go"
 }

@@ -65,6 +65,7 @@ const (
 	FieldCookTime         Field = "cook_time"
 	FieldTotalTime        Field = "total_time"
 	FieldRatings          Field = "ratings"
+	FieldRatingsCount     Field = "ratings_count"
 	FieldNutrients        Field = "nutrients"
 	FieldEquipment        Field = "equipment"
 	FieldKeywords         Field = "keywords"

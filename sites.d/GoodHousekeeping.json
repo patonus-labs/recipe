@@ -17,5 +17,5 @@
     "keywords",
     "nutrients"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/good_housekeeping.go"
 }

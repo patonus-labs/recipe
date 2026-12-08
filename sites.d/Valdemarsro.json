@@ -15,5 +15,5 @@
     "instructions",
     "total_time"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/valdemarsro.go"
 }

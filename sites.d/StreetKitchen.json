@@ -16,5 +16,5 @@
     "instructions",
     "total_time"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/street_kitchen.go"
 }

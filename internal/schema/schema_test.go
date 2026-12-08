@@ -181,3 +181,32 @@ func TestRatingsZeroSemantics(t *testing.T) {
 		t.Fatalf("string zero rating = %v, %v", got, err)
 	}
 }
+
+func TestCDATAWrappedJSONLD(t *testing.T) {
+	body := "// <![CDATA[\n" + `{"@context":"https://schema.org","@type":"Recipe","name":"CDATA Recipe","recipeIngredient":["1 thing"],"recipeInstructions":["do it"]}` + "\n// ]]>"
+	data := parseJSONLD(t, body)
+	if !data.Available() {
+		t.Fatal("schema not available")
+	}
+	if got, _ := data.Title(); got != "CDATA Recipe" {
+		t.Fatalf("Title = %q", got)
+	}
+}
+
+func TestPaulaDeenModeRepairsTrailingSemicolon(t *testing.T) {
+	html := strings.Replace(pageTemplate, "%s",
+		`{"@context":"https://schema.org","@type":"Recipe","name":"Repaired","recipeCuisine":"Southern"};`, 1)
+	data, err := ParseMode([]byte(html), PaulaDeenMode)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if !data.Available() {
+		t.Fatal("schema not available")
+	}
+	if got, _ := data.Title(); got != "Repaired" {
+		t.Fatalf("Title = %q", got)
+	}
+	if got, _ := data.Cuisine(); got != "Southern" {
+		t.Fatalf("Cuisine = %q", got)
+	}
+}

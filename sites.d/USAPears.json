@@ -18,5 +18,9 @@
     "ratings",
     "total_time"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/usapears.go",
+  "overrides": [
+    "prep_time",
+    "cook_time"
+  ]
 }

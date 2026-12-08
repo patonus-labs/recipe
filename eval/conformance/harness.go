@@ -176,6 +176,12 @@ func OneFieldHosts(manifestPath string) (map[string]bool, error) {
 // MultiFieldHosts returns hosts whose upstream class implements two or three
 // fields beyond host.
 func MultiFieldHosts(manifestPath string) (map[string]bool, error) {
+	return FieldRangeHosts(manifestPath, 2, 3)
+}
+
+// FieldRangeHosts returns hosts whose upstream class implements between min
+// and max fields beyond host.
+func FieldRangeHosts(manifestPath string, minFields, maxFields int) (map[string]bool, error) {
 	data, err := os.ReadFile(manifestPath)
 	if err != nil {
 		return nil, err
@@ -198,7 +204,7 @@ func MultiFieldHosts(manifestPath string) (map[string]bool, error) {
 				count++
 			}
 		}
-		if count < 2 || count > 3 {
+		if count < minFields || count > maxFields {
 			continue
 		}
 		for _, host := range site.Hosts {

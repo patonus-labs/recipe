@@ -15,5 +15,5 @@
     "nutrients",
     "ratings"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/project_gezond.go"
 }

@@ -18,5 +18,5 @@
     "site_name",
     "title"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/wdr.go"
 }

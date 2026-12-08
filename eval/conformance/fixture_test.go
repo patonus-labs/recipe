@@ -3,6 +3,7 @@
 package conformance
 
 import (
+	"fmt"
 	"os"
 	"testing"
 
@@ -105,6 +106,30 @@ func TestMultiField(t *testing.T) {
 		t.Fatal(err)
 	}
 	hosts, err := MultiFieldHosts("../manifest/sites.json")
+	if err != nil {
+		t.Fatal(err)
+	}
+	cases = FilterHosts(cases, hosts)
+	for _, c := range cases {
+		c := c
+		t.Run(c.ID, func(t *testing.T) { runCase(t, c) })
+	}
+}
+
+func TestFieldRange(t *testing.T) {
+	value := os.Getenv("RECIPE_CONFORMANCE_FIELD_RANGE")
+	if value == "" {
+		t.Skip("set RECIPE_CONFORMANCE_FIELD_RANGE=min-max to run a field-count cohort")
+	}
+	var minFields, maxFields int
+	if _, err := fmt.Sscanf(value, "%d-%d", &minFields, &maxFields); err != nil {
+		t.Fatalf("parse RECIPE_CONFORMANCE_FIELD_RANGE %q: %v", value, err)
+	}
+	cases, err := Load(Root())
+	if err != nil {
+		t.Fatal(err)
+	}
+	hosts, err := FieldRangeHosts("../manifest/sites.json", minFields, maxFields)
 	if err != nil {
 		t.Fatal(err)
 	}

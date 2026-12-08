@@ -14,5 +14,5 @@
     "prep_time",
     "total_time"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/joy_the_baker.go"
 }

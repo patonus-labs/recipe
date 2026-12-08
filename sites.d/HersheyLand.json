@@ -14,5 +14,5 @@
     "instructions",
     "site_name"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/hershey_land.go"
 }

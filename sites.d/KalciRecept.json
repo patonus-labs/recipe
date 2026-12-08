@@ -15,5 +15,5 @@
     "site_name",
     "title"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/kalci_recept.go"
 }

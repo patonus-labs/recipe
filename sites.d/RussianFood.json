@@ -16,5 +16,5 @@
     "instructions",
     "title"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/russian_food.go"
 }
