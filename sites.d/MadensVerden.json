@@ -1,0 +1,14 @@
+{
+  "python_class": "MadensVerden",
+  "python_module": "recipe_scrapers.madensverden",
+  "hosts": [
+    "madensverden.dk"
+  ],
+  "fixtures": [
+    "tests/test_data/madensverden.dk/madensverden.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

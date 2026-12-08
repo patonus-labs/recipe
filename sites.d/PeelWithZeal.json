@@ -1,0 +1,16 @@
+{
+  "python_class": "PeelWithZeal",
+  "python_module": "recipe_scrapers.peelwithzeal",
+  "hosts": [
+    "peelwithzeal.com"
+  ],
+  "fixtures": [
+    "tests/test_data/peelwithzeal.com/peelwithzeal_1.testhtml",
+    "tests/test_data/peelwithzeal.com/peelwithzeal_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

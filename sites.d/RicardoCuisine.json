@@ -1,0 +1,16 @@
+{
+  "python_class": "RicardoCuisine",
+  "python_module": "recipe_scrapers.ricardocuisine",
+  "hosts": [
+    "ricardocuisine.com"
+  ],
+  "fixtures": [
+    "tests/test_data/ricardocuisine.com/ricardocuisine_1.testhtml",
+    "tests/test_data/ricardocuisine.com/ricardocuisine_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

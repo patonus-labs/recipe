@@ -1,0 +1,25 @@
+{
+  "python_class": "OttolenghiBooks",
+  "python_module": "recipe_scrapers.ottolenghibooks",
+  "hosts": [
+    "books.ottolenghi.co.uk"
+  ],
+  "fixtures": [
+    "tests/test_data/books.ottolenghi.co.uk/ottolenghibooks_1.testhtml",
+    "tests/test_data/books.ottolenghi.co.uk/ottolenghibooks_2.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "category",
+    "description",
+    "dietary_restrictions",
+    "host",
+    "ingredient_groups",
+    "ingredients",
+    "instructions",
+    "keywords",
+    "title",
+    "yields"
+  ],
+  "go_file": ""
+}

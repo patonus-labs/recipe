@@ -1,0 +1,15 @@
+{
+  "python_class": "AtelierDesChefs",
+  "python_module": "recipe_scrapers.atelierdeschefs",
+  "hosts": [
+    "atelierdeschefs.fr"
+  ],
+  "fixtures": [
+    "tests/test_data/atelierdeschefs.fr/atelierdeschefs.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "yields"
+  ],
+  "go_file": ""
+}

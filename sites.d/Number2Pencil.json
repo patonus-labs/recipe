@@ -1,0 +1,19 @@
+{
+  "python_class": "Number2Pencil",
+  "python_module": "recipe_scrapers.number2pencil",
+  "hosts": [
+    "number-2-pencil.com"
+  ],
+  "fixtures": [
+    "tests/test_data/number-2-pencil.com/number2pencil_1.testhtml",
+    "tests/test_data/number-2-pencil.com/number2pencil_2.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "category",
+    "description",
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

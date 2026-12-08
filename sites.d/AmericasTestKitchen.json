@@ -1,0 +1,17 @@
+{
+  "python_class": "AmericasTestKitchen",
+  "python_module": "recipe_scrapers.americastestkitchen",
+  "hosts": [
+    "americastestkitchen.com"
+  ],
+  "fixtures": [
+    "tests/test_data/americastestkitchen.com/americastestkitchen_1.testhtml",
+    "tests/test_data/americastestkitchen.com/americastestkitchen_2.testhtml",
+    "tests/test_data/americastestkitchen.com/americastestkitchen_3.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredients"
+  ],
+  "go_file": ""
+}

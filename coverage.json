@@ -1,0 +1,10 @@
+{
+  "root": {
+    "total": 95.0,
+    "note": "Statement coverage floor. Ratchets upward; see docs/specs/2026-12-08-eval-design.md."
+  },
+  "eval": {
+    "total": 30.0,
+    "note": "Initial harness floor. Rising toward the 80% phase target."
+  }
+}

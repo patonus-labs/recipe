@@ -1,0 +1,17 @@
+{
+  "python_class": "Unsophisticook",
+  "python_module": "recipe_scrapers.unsophisticook",
+  "hosts": [
+    "unsophisticook.com"
+  ],
+  "fixtures": [
+    "tests/test_data/unsophisticook.com/unsophisticook_1.testhtml",
+    "tests/test_data/unsophisticook.com/unsophisticook_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

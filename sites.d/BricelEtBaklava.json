@@ -1,0 +1,23 @@
+{
+  "python_class": "BricelEtBaklava",
+  "python_module": "recipe_scrapers.briceletbaklava",
+  "hosts": [
+    "briceletbaklava.ch"
+  ],
+  "fixtures": [
+    "tests/test_data/briceletbaklava.ch/briceletbaklava.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "category",
+    "description",
+    "host",
+    "image",
+    "ingredients",
+    "instructions",
+    "site_name",
+    "title",
+    "yields"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,16 @@
+{
+  "python_class": "LoveAndLemons",
+  "python_module": "recipe_scrapers.loveandlemons",
+  "hosts": [
+    "loveandlemons.com"
+  ],
+  "fixtures": [
+    "tests/test_data/loveandlemons.com/loveandlemons_1.testhtml",
+    "tests/test_data/loveandlemons.com/loveandlemons_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredients"
+  ],
+  "go_file": ""
+}

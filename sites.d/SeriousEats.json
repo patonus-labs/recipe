@@ -1,0 +1,14 @@
+{
+  "python_class": "SeriousEats",
+  "python_module": "recipe_scrapers.seriouseats",
+  "hosts": [
+    "seriouseats.com"
+  ],
+  "fixtures": [
+    "tests/test_data/seriouseats.com/seriouseats.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

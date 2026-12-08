@@ -1,0 +1,16 @@
+{
+  "python_class": "FifteenGram",
+  "python_module": "recipe_scrapers.fifteengram",
+  "hosts": [
+    "15gram.be"
+  ],
+  "fixtures": [
+    "tests/test_data/15gram.be/fifteengram.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "canonical_url",
+    "host"
+  ],
+  "go_file": ""
+}

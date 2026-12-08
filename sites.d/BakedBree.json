@@ -1,0 +1,15 @@
+{
+  "python_class": "BakedBree",
+  "python_module": "recipe_scrapers.bakedbree",
+  "hosts": [
+    "bakedbree.com"
+  ],
+  "fixtures": [
+    "tests/test_data/bakedbree.com/bakedbree.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "instructions"
+  ],
+  "go_file": ""
+}

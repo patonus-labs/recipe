@@ -1,0 +1,17 @@
+{
+  "python_class": "WilliamsSonoma",
+  "python_module": "recipe_scrapers.williamssonoma",
+  "hosts": [
+    "williams-sonoma.com"
+  ],
+  "fixtures": [
+    "tests/test_data/williams-sonoma.com/williamssonoma_1.testhtml",
+    "tests/test_data/williams-sonoma.com/williamssonoma_2.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

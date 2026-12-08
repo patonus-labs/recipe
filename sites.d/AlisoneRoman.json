@@ -1,0 +1,18 @@
+{
+  "python_class": "AlisoneRoman",
+  "python_module": "recipe_scrapers.alisoneroman",
+  "hosts": [
+    "alisoneroman.com"
+  ],
+  "fixtures": [
+    "tests/test_data/alisoneroman.com/alisoneroman_1.testhtml",
+    "tests/test_data/alisoneroman.com/alisoneroman_2.testhtml"
+  ],
+  "implemented_fields": [
+    "description",
+    "host",
+    "ingredient_groups",
+    "ingredients"
+  ],
+  "go_file": ""
+}

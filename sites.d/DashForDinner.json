@@ -1,0 +1,16 @@
+{
+  "python_class": "DashForDinner",
+  "python_module": "recipe_scrapers.dashfordinner",
+  "hosts": [
+    "dashfordinner.com"
+  ],
+  "fixtures": [
+    "tests/test_data/dashfordinner.com/dashfordinner_1.testhtml",
+    "tests/test_data/dashfordinner.com/dashfordinner_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

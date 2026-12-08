@@ -1,0 +1,14 @@
+{
+  "python_class": "JimCooksFoodGood",
+  "python_module": "recipe_scrapers.jimcooksfoodgood",
+  "hosts": [
+    "jimcooksfoodgood.com"
+  ],
+  "fixtures": [
+    "tests/test_data/jimcooksfoodgood.com/jimcooksfoodgood.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

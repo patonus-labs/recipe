@@ -1,0 +1,17 @@
+{
+  "python_class": "ArchanasKitchen",
+  "python_module": "recipe_scrapers.archanaskitchen",
+  "hosts": [
+    "archanaskitchen.com"
+  ],
+  "fixtures": [
+    "tests/test_data/archanaskitchen.com/archanaskitchen_1.testhtml",
+    "tests/test_data/archanaskitchen.com/archanaskitchen_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "site_name"
+  ],
+  "go_file": ""
+}

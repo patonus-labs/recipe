@@ -1,0 +1,16 @@
+{
+  "python_class": "TudoGostoso",
+  "python_module": "recipe_scrapers.tudogostoso",
+  "hosts": [
+    "tudogostoso.com.br"
+  ],
+  "fixtures": [
+    "tests/test_data/tudogostoso.com.br/tudogostoso_1.testhtml",
+    "tests/test_data/tudogostoso.com.br/tudogostoso_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

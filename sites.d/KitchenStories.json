@@ -1,0 +1,14 @@
+{
+  "python_class": "KitchenStories",
+  "python_module": "recipe_scrapers.kitchenstories",
+  "hosts": [
+    "kitchenstories.com"
+  ],
+  "fixtures": [
+    "tests/test_data/kitchenstories.com/kitchenstories.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

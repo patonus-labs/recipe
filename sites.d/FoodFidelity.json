@@ -1,0 +1,16 @@
+{
+  "python_class": "FoodFidelity",
+  "python_module": "recipe_scrapers.foodfidelity",
+  "hosts": [
+    "foodfidelity.com"
+  ],
+  "fixtures": [
+    "tests/test_data/foodfidelity.com/foodfidelity.testhtml",
+    "tests/test_data/foodfidelity.com/foodfidelity_groups.testhtml"
+  ],
+  "implemented_fields": [
+    "description",
+    "host"
+  ],
+  "go_file": ""
+}

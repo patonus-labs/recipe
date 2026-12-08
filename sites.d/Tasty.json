@@ -1,0 +1,16 @@
+{
+  "python_class": "Tasty",
+  "python_module": "recipe_scrapers.tasty",
+  "hosts": [
+    "tasty.co"
+  ],
+  "fixtures": [
+    "tests/test_data/tasty.co/tasty_1.testhtml",
+    "tests/test_data/tasty.co/tasty_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

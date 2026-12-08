@@ -1,0 +1,15 @@
+{
+  "python_class": "LittleSunnyKitchen",
+  "python_module": "recipe_scrapers.littlesunnykitchen",
+  "hosts": [
+    "littlesunnykitchen.com"
+  ],
+  "fixtures": [
+    "tests/test_data/littlesunnykitchen.com/littlesunnykitchen.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

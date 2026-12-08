@@ -1,0 +1,15 @@
+{
+  "python_class": "Bofrost",
+  "python_module": "recipe_scrapers.bofrost",
+  "hosts": [
+    "bofrost.de"
+  ],
+  "fixtures": [
+    "tests/test_data/bofrost.de/bofrost.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "nutrients"
+  ],
+  "go_file": ""
+}

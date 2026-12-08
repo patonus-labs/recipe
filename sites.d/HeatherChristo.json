@@ -1,0 +1,14 @@
+{
+  "python_class": "HeatherChristo",
+  "python_module": "recipe_scrapers.heatherchristo",
+  "hosts": [
+    "heatherchristo.com"
+  ],
+  "fixtures": [
+    "tests/test_data/heatherchristo.com/heatherchristo.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

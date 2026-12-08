@@ -1,0 +1,14 @@
+{
+  "python_class": "NoraCooks",
+  "python_module": "recipe_scrapers.noracooks",
+  "hosts": [
+    "noracooks.com"
+  ],
+  "fixtures": [
+    "tests/test_data/noracooks.com/noracooks.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

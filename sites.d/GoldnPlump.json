@@ -1,0 +1,20 @@
+{
+  "python_class": "GoldnPlump",
+  "python_module": "recipe_scrapers.goldnplump",
+  "hosts": [
+    "goldnplump.com"
+  ],
+  "fixtures": [
+    "tests/test_data/goldnplump.com/goldnplump_1.testhtml",
+    "tests/test_data/goldnplump.com/goldnplump_2.testhtml",
+    "tests/test_data/goldnplump.com/goldnplump_3.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "host",
+    "ingredient_groups",
+    "ingredients",
+    "total_time"
+  ],
+  "go_file": ""
+}

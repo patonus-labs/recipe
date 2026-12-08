@@ -1,0 +1,15 @@
+{
+  "python_class": "RainbowPlantLife",
+  "python_module": "recipe_scrapers.rainbowplantlife",
+  "hosts": [
+    "rainbowplantlife.com"
+  ],
+  "fixtures": [
+    "tests/test_data/rainbowplantlife.com/rainbowplantlife.testhtml",
+    "tests/test_data/rainbowplantlife.com/rainbowplantlife_groups.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

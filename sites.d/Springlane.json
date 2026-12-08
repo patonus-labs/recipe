@@ -1,0 +1,14 @@
+{
+  "python_class": "Springlane",
+  "python_module": "recipe_scrapers.springlane",
+  "hosts": [
+    "springlane.de"
+  ],
+  "fixtures": [
+    "tests/test_data/springlane.de/springlane.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

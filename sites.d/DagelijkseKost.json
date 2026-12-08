@@ -1,0 +1,16 @@
+{
+  "python_class": "DagelijkseKost",
+  "python_module": "recipe_scrapers.dagelijksekost",
+  "hosts": [
+    "dagelijksekost.vrt.be"
+  ],
+  "fixtures": [
+    "tests/test_data/dagelijksekost.vrt.be/dagelijksekost.testhtml"
+  ],
+  "implemented_fields": [
+    "canonical_url",
+    "host",
+    "instructions"
+  ],
+  "go_file": ""
+}

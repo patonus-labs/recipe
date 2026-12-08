@@ -1,0 +1,16 @@
+{
+  "python_class": "RicettePerBimby",
+  "python_module": "recipe_scrapers.ricetteperbimby",
+  "hosts": [
+    "ricetteperbimby.it"
+  ],
+  "fixtures": [
+    "tests/test_data/ricetteperbimby.it/ricetteperbimby_1.testhtml",
+    "tests/test_data/ricetteperbimby.it/ricetteperbimby_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

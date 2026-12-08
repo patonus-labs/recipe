@@ -1,0 +1,14 @@
+{
+  "python_class": "TableAndDish",
+  "python_module": "recipe_scrapers.tableanddish",
+  "hosts": [
+    "tableanddish.com"
+  ],
+  "fixtures": [
+    "tests/test_data/tableanddish.com/tableanddish.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

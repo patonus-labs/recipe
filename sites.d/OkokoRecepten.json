@@ -1,0 +1,17 @@
+{
+  "python_class": "OkokoRecepten",
+  "python_module": "recipe_scrapers.okokorecepten",
+  "hosts": [
+    "okokorecepten.nl"
+  ],
+  "fixtures": [
+    "tests/test_data/okokorecepten.nl/okokorecepten_1.testhtml",
+    "tests/test_data/okokorecepten.nl/okokorecepten_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "instructions"
+  ],
+  "go_file": ""
+}

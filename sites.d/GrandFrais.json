@@ -1,0 +1,26 @@
+{
+  "python_class": "GrandFrais",
+  "python_module": "recipe_scrapers.grandfrais",
+  "hosts": [
+    "grandfrais.com"
+  ],
+  "fixtures": [
+    "tests/test_data/grandfrais.com/grandfrais.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "category",
+    "cook_time",
+    "cuisine",
+    "description",
+    "host",
+    "image",
+    "ingredients",
+    "instructions",
+    "nutrients",
+    "prep_time",
+    "ratings",
+    "total_time"
+  ],
+  "go_file": ""
+}

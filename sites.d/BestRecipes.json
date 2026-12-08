@@ -1,0 +1,15 @@
+{
+  "python_class": "BestRecipes",
+  "python_module": "recipe_scrapers.bestrecipes",
+  "hosts": [
+    "bestrecipes.com.au"
+  ],
+  "fixtures": [
+    "tests/test_data/bestrecipes.com.au/bestrecipes.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "language"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,16 @@
+{
+  "python_class": "JournalDesFemmes",
+  "python_module": "recipe_scrapers.journaldesfemmes",
+  "hosts": [
+    "cuisine.journaldesfemmes.fr"
+  ],
+  "fixtures": [
+    "tests/test_data/cuisine.journaldesfemmes.fr/journaldesfemmes_1.testhtml",
+    "tests/test_data/cuisine.journaldesfemmes.fr/journaldesfemmes_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

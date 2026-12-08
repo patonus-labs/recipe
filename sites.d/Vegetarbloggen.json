@@ -1,0 +1,16 @@
+{
+  "python_class": "Vegetarbloggen",
+  "python_module": "recipe_scrapers.vegetarbloggen",
+  "hosts": [
+    "vegetarbloggen.no"
+  ],
+  "fixtures": [
+    "tests/test_data/vegetarbloggen.no/vegetarbloggen.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "instructions",
+    "site_name"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,15 @@
+{
+  "python_class": "FigJar",
+  "python_module": "recipe_scrapers.figjar",
+  "hosts": [
+    "figjar.com"
+  ],
+  "fixtures": [
+    "tests/test_data/figjar.com/figjar_1.testhtml",
+    "tests/test_data/figjar.com/figjar_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

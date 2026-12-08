@@ -1,0 +1,20 @@
+{
+  "python_class": "EditionsLarousse",
+  "python_module": "recipe_scrapers.editionslarousse",
+  "hosts": [
+    "editions-larousse.fr"
+  ],
+  "fixtures": [
+    "tests/test_data/editions-larousse.fr/editionslarousse_1.testhtml",
+    "tests/test_data/editions-larousse.fr/editionslarousse_2.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "equipment",
+    "host",
+    "ingredient_groups",
+    "ingredients",
+    "instructions"
+  ],
+  "go_file": ""
+}

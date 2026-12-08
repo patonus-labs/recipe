@@ -1,0 +1,16 @@
+{
+  "python_class": "BettyCrocker",
+  "python_module": "recipe_scrapers.bettycrocker",
+  "hosts": [
+    "bettycrocker.com"
+  ],
+  "fixtures": [
+    "tests/test_data/bettycrocker.com/bettycrocker_1.testhtml",
+    "tests/test_data/bettycrocker.com/bettycrocker_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

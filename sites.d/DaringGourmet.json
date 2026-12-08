@@ -1,0 +1,15 @@
+{
+  "python_class": "DaringGourmet",
+  "python_module": "recipe_scrapers.daringgourmet",
+  "hosts": [
+    "daringgourmet.com"
+  ],
+  "fixtures": [
+    "tests/test_data/daringgourmet.com/daringgourmet.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

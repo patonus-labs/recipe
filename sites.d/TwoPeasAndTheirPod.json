@@ -1,0 +1,15 @@
+{
+  "python_class": "TwoPeasAndTheirPod",
+  "python_module": "recipe_scrapers.twopeasandtheirpod",
+  "hosts": [
+    "twopeasandtheirpod.com"
+  ],
+  "fixtures": [
+    "tests/test_data/twopeasandtheirpod.com/twopeasandtheirpod_1.testhtml",
+    "tests/test_data/twopeasandtheirpod.com/twopeasandtheirpod_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

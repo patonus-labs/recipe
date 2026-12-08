@@ -1,0 +1,16 @@
+{
+  "python_class": "BakeItWithLove",
+  "python_module": "recipe_scrapers.bakeitwithlove",
+  "hosts": [
+    "bakeitwithlove.com"
+  ],
+  "fixtures": [
+    "tests/test_data/bakeitwithlove.com/bakeitwithlove_1.testhtml",
+    "tests/test_data/bakeitwithlove.com/bakeitwithlove_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "instructions"
+  ],
+  "go_file": ""
+}

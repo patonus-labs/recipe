@@ -1,0 +1,20 @@
+{
+  "python_class": "Kochbucher",
+  "python_module": "recipe_scrapers.kochbucher",
+  "hosts": [
+    "kochbucher.com"
+  ],
+  "fixtures": [
+    "tests/test_data/kochbucher.com/kochbucher.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "category",
+    "host",
+    "ingredients",
+    "instructions",
+    "site_name",
+    "title"
+  ],
+  "go_file": ""
+}

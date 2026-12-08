@@ -1,0 +1,18 @@
+{
+  "python_class": "Arla",
+  "python_module": "recipe_scrapers.arla",
+  "hosts": [
+    "arla.se"
+  ],
+  "fixtures": [
+    "tests/test_data/arla.se/arla_1.testhtml",
+    "tests/test_data/arla.se/arla_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "ingredients",
+    "instructions"
+  ],
+  "go_file": ""
+}

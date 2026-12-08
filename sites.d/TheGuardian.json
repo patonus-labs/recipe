@@ -1,0 +1,16 @@
+{
+  "python_class": "TheGuardian",
+  "python_module": "recipe_scrapers.theguardian",
+  "hosts": [
+    "theguardian.com"
+  ],
+  "fixtures": [
+    "tests/test_data/theguardian.com/theguardian_1.testhtml",
+    "tests/test_data/theguardian.com/theguardian_2.testhtml",
+    "tests/test_data/theguardian.com/theguardian_3.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

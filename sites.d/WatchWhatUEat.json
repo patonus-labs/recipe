@@ -1,0 +1,16 @@
+{
+  "python_class": "WatchWhatUEat",
+  "python_module": "recipe_scrapers.watchwhatueat",
+  "hosts": [
+    "watchwhatueat.com"
+  ],
+  "fixtures": [
+    "tests/test_data/watchwhatueat.com/watchwhatueat.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host",
+    "ingredients"
+  ],
+  "go_file": ""
+}

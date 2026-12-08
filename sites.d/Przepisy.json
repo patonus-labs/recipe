@@ -1,0 +1,17 @@
+{
+  "python_class": "Przepisy",
+  "python_module": "recipe_scrapers.przepisy",
+  "hosts": [
+    "przepisy.pl"
+  ],
+  "fixtures": [
+    "tests/test_data/przepisy.pl/przepisy.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredients",
+    "site_name",
+    "yields"
+  ],
+  "go_file": ""
+}

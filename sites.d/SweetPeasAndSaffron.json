@@ -1,0 +1,15 @@
+{
+  "python_class": "SweetPeasAndSaffron",
+  "python_module": "recipe_scrapers.sweetpeasandsaffron",
+  "hosts": [
+    "sweetpeasandsaffron.com"
+  ],
+  "fixtures": [
+    "tests/test_data/sweetpeasandsaffron.com/sweetpeasandsaffron_1.testhtml",
+    "tests/test_data/sweetpeasandsaffron.com/sweetpeasandsaffron_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

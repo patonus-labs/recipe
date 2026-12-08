@@ -1,0 +1,16 @@
+{
+  "python_class": "TheSpiceTrain",
+  "python_module": "recipe_scrapers.thespicetrain",
+  "hosts": [
+    "thespicetrain.com"
+  ],
+  "fixtures": [
+    "tests/test_data/thespicetrain.com/thespicetrain_1.testhtml",
+    "tests/test_data/thespicetrain.com/thespicetrain_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

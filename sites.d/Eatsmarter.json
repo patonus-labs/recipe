@@ -1,0 +1,15 @@
+{
+  "python_class": "Eatsmarter",
+  "python_module": "recipe_scrapers.eatsmarter",
+  "hosts": [
+    "eatsmarter.com",
+    "eatsmarter.de"
+  ],
+  "fixtures": [
+    "tests/test_data/eatsmarter.com/eatsmarter.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,14 @@
+{
+  "python_class": "IzzyCooking",
+  "python_module": "recipe_scrapers.izzycooking",
+  "hosts": [
+    "izzycooking.com"
+  ],
+  "fixtures": [
+    "tests/test_data/izzycooking.com/izzycooking.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

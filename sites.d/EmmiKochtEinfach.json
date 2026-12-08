@@ -1,0 +1,15 @@
+{
+  "python_class": "EmmiKochtEinfach",
+  "python_module": "recipe_scrapers.emmikochteinfach",
+  "hosts": [
+    "emmikochteinfach.de"
+  ],
+  "fixtures": [
+    "tests/test_data/emmikochteinfach.de/emmikochteinfach.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

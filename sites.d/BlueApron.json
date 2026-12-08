@@ -1,0 +1,14 @@
+{
+  "python_class": "BlueApron",
+  "python_module": "recipe_scrapers.blueapron",
+  "hosts": [
+    "blueapron.com"
+  ],
+  "fixtures": [
+    "tests/test_data/blueapron.com/blueapron.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

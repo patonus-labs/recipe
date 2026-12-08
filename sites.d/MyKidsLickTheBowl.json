@@ -1,0 +1,16 @@
+{
+  "python_class": "MyKidsLickTheBowl",
+  "python_module": "recipe_scrapers.mykidslickthebowl",
+  "hosts": [
+    "mykidslickthebowl.com"
+  ],
+  "fixtures": [
+    "tests/test_data/mykidslickthebowl.com/mykidslickthebowl_1.testhtml",
+    "tests/test_data/mykidslickthebowl.com/mykidslickthebowl_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

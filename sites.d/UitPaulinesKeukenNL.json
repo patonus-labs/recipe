@@ -1,0 +1,19 @@
+{
+  "python_class": "UitPaulinesKeukenNL",
+  "python_module": "recipe_scrapers.uitpaulineskeukennl",
+  "hosts": [
+    "uitpaulineskeuken.nl"
+  ],
+  "fixtures": [
+    "tests/test_data/uitpaulineskeuken.nl/uitpaulineskeukennl_1.testhtml",
+    "tests/test_data/uitpaulineskeuken.nl/uitpaulineskeukennl_2.testhtml"
+  ],
+  "implemented_fields": [
+    "description",
+    "host",
+    "ingredient_groups",
+    "ingredients",
+    "instructions"
+  ],
+  "go_file": ""
+}

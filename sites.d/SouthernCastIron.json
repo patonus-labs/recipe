@@ -1,0 +1,14 @@
+{
+  "python_class": "SouthernCastIron",
+  "python_module": "recipe_scrapers.southerncastiron",
+  "hosts": [
+    "southerncastiron.com"
+  ],
+  "fixtures": [
+    "tests/test_data/southerncastiron.com/southerncastiron.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,16 @@
+{
+  "python_class": "Thinlicious",
+  "python_module": "recipe_scrapers.thinlicious",
+  "hosts": [
+    "thinlicious.com"
+  ],
+  "fixtures": [
+    "tests/test_data/thinlicious.com/thinlicious_1.testhtml",
+    "tests/test_data/thinlicious.com/thinlicious_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

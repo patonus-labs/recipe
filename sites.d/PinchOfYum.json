@@ -1,0 +1,14 @@
+{
+  "python_class": "PinchOfYum",
+  "python_module": "recipe_scrapers.pinchofyum",
+  "hosts": [
+    "pinchofyum.com"
+  ],
+  "fixtures": [
+    "tests/test_data/pinchofyum.com/pinchofyum.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,18 @@
+{
+  "python_class": "HersheyLand",
+  "python_module": "recipe_scrapers.hersheyland",
+  "hosts": [
+    "hersheyland.com"
+  ],
+  "fixtures": [
+    "tests/test_data/hersheyland.com/herseyland.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "equipment",
+    "host",
+    "instructions",
+    "site_name"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,16 @@
+{
+  "python_class": "BrewersFriend",
+  "python_module": "recipe_scrapers.brewersfriend",
+  "hosts": [
+    "brewersfriend.com"
+  ],
+  "fixtures": [
+    "tests/test_data/brewersfriend.com/brewersfriend_1.testhtml",
+    "tests/test_data/brewersfriend.com/brewersfriend_2.testhtml"
+  ],
+  "implemented_fields": [
+    "description",
+    "host"
+  ],
+  "go_file": ""
+}

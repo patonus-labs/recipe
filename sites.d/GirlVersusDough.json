@@ -1,0 +1,15 @@
+{
+  "python_class": "GirlVersusDough",
+  "python_module": "recipe_scrapers.girlversusdough",
+  "hosts": [
+    "girlversusdough.com"
+  ],
+  "fixtures": [
+    "tests/test_data/girlversusdough.com/girlversusdough_1.testhtml",
+    "tests/test_data/girlversusdough.com/girlversusdough_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

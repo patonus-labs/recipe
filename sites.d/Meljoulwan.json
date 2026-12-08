@@ -1,0 +1,26 @@
+{
+  "python_class": "Meljoulwan",
+  "python_module": "recipe_scrapers.meljoulwan",
+  "hosts": [
+    "meljoulwan.com"
+  ],
+  "fixtures": [
+    "tests/test_data/meljoulwan.com/meljoulwan_1.testhtml",
+    "tests/test_data/meljoulwan.com/meljoulwan_2.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "category",
+    "cook_time",
+    "host",
+    "ingredient_groups",
+    "ingredients",
+    "instructions",
+    "language",
+    "prep_time",
+    "title",
+    "total_time",
+    "yields"
+  ],
+  "go_file": ""
+}

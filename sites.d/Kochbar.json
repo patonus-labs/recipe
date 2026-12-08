@@ -1,0 +1,14 @@
+{
+  "python_class": "Kochbar",
+  "python_module": "recipe_scrapers.kochbar",
+  "hosts": [
+    "kochbar.de"
+  ],
+  "fixtures": [
+    "tests/test_data/kochbar.de/kochbar.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

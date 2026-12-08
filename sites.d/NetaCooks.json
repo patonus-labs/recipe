@@ -1,0 +1,17 @@
+{
+  "python_class": "NetaCooks",
+  "python_module": "recipe_scrapers.netacooks",
+  "hosts": [
+    "netacooks.com"
+  ],
+  "fixtures": [
+    "tests/test_data/netacooks.com/netacooks_1.testhtml",
+    "tests/test_data/netacooks.com/netacooks_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "ingredients"
+  ],
+  "go_file": ""
+}

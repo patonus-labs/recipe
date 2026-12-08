@@ -1,0 +1,16 @@
+{
+  "python_class": "BillyParisi",
+  "python_module": "recipe_scrapers.billyparisi",
+  "hosts": [
+    "billyparisi.com"
+  ],
+  "fixtures": [
+    "tests/test_data/billyparisi.com/billyparisi_1.testhtml",
+    "tests/test_data/billyparisi.com/billyparisi_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

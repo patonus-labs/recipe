@@ -1,0 +1,15 @@
+{
+  "python_class": "EatingBirdFood",
+  "python_module": "recipe_scrapers.eatingbirdfood",
+  "hosts": [
+    "eatingbirdfood.com"
+  ],
+  "fixtures": [
+    "tests/test_data/eatingbirdfood.com/eatingbirdfood_1.testhtml",
+    "tests/test_data/eatingbirdfood.com/eatingbirdfood_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

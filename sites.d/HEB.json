@@ -1,0 +1,20 @@
+{
+  "python_class": "HEB",
+  "python_module": "recipe_scrapers.heb",
+  "hosts": [
+    "heb.com"
+  ],
+  "fixtures": [
+    "tests/test_data/heb.com/heb.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "image",
+    "ingredients",
+    "instructions",
+    "title",
+    "total_time",
+    "yields"
+  ],
+  "go_file": ""
+}

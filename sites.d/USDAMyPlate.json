@@ -1,0 +1,23 @@
+{
+  "python_class": "USDAMyPlate",
+  "python_module": "recipe_scrapers.usdamyplate",
+  "hosts": [
+    "myplate.gov"
+  ],
+  "fixtures": [
+    "tests/test_data/myplate.gov/usdamyplate_1.testhtml",
+    "tests/test_data/myplate.gov/usdamyplate_2.testhtml"
+  ],
+  "implemented_fields": [
+    "cook_time",
+    "host",
+    "ingredient_groups",
+    "ingredients",
+    "instructions",
+    "nutrients",
+    "prep_time",
+    "site_name",
+    "total_time"
+  ],
+  "go_file": ""
+}

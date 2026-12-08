@@ -1,0 +1,15 @@
+{
+  "python_class": "CloudyKitchen",
+  "python_module": "recipe_scrapers.cloudykitchen",
+  "hosts": [
+    "cloudykitchen.com"
+  ],
+  "fixtures": [
+    "tests/test_data/cloudykitchen.com/cloudykitchen_1.testhtml",
+    "tests/test_data/cloudykitchen.com/cloudykitchen_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

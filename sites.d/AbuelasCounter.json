@@ -1,0 +1,16 @@
+{
+  "python_class": "AbuelasCounter",
+  "python_module": "recipe_scrapers.abuelascounter",
+  "hosts": [
+    "abuelascounter.com"
+  ],
+  "fixtures": [
+    "tests/test_data/abuelascounter.com/abuelascounter_1.testhtml",
+    "tests/test_data/abuelascounter.com/abuelascounter_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

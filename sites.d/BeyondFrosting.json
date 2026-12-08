@@ -1,0 +1,16 @@
+{
+  "python_class": "BeyondFrosting",
+  "python_module": "recipe_scrapers.beyondfrosting",
+  "hosts": [
+    "beyondfrosting.com"
+  ],
+  "fixtures": [
+    "tests/test_data/beyondfrosting.com/beyondfrosting_1.testhtml",
+    "tests/test_data/beyondfrosting.com/beyondfrosting_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

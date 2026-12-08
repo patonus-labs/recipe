@@ -1,0 +1,16 @@
+{
+  "python_class": "EatThisMuch",
+  "python_module": "recipe_scrapers.eatthismuch",
+  "hosts": [
+    "eatthismuch.com"
+  ],
+  "fixtures": [
+    "tests/test_data/eatthismuch.com/eatthismuch.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "host",
+    "site_name"
+  ],
+  "go_file": ""
+}

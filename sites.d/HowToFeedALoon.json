@@ -1,0 +1,17 @@
+{
+  "python_class": "HowToFeedALoon",
+  "python_module": "recipe_scrapers.howtofeedaloon",
+  "hosts": [
+    "howtofeedaloon.com"
+  ],
+  "fixtures": [
+    "tests/test_data/howtofeedaloon.com/howtofeedaloon_1.testhtml",
+    "tests/test_data/howtofeedaloon.com/howtofeedaloon_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host",
+    "ingredients"
+  ],
+  "go_file": ""
+}

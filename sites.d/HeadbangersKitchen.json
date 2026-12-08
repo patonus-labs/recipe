@@ -1,0 +1,16 @@
+{
+  "python_class": "HeadbangersKitchen",
+  "python_module": "recipe_scrapers.headbangerskitchen",
+  "hosts": [
+    "headbangerskitchen.com"
+  ],
+  "fixtures": [
+    "tests/test_data/headbangerskitchen.com/headbangerskitchen_1.testhtml",
+    "tests/test_data/headbangerskitchen.com/headbangerskitchen_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "site_name"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,15 @@
+{
+  "python_class": "PersnicketyPlates",
+  "python_module": "recipe_scrapers.persnicketyplates",
+  "hosts": [
+    "persnicketyplates.com"
+  ],
+  "fixtures": [
+    "tests/test_data/persnicketyplates.com/persnicketyplates.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

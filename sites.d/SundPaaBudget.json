@@ -1,0 +1,17 @@
+{
+  "python_class": "SundPaaBudget",
+  "python_module": "recipe_scrapers.sundpaabudget",
+  "hosts": [
+    "sundpaabudget.dk"
+  ],
+  "fixtures": [
+    "tests/test_data/sundpaabudget.dk/sundpaabudget_1.testhtml",
+    "tests/test_data/sundpaabudget.dk/sundpaabudget_2.testhtml"
+  ],
+  "implemented_fields": [
+    "description",
+    "host",
+    "nutrients"
+  ],
+  "go_file": ""
+}

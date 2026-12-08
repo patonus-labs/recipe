@@ -1,0 +1,16 @@
+{
+  "python_class": "AlbertHeijn",
+  "python_module": "recipe_scrapers.albertheijn",
+  "hosts": [
+    "ah.be",
+    "ah.nl"
+  ],
+  "fixtures": [
+    "tests/test_data/ah.nl/albertheijn.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "instructions"
+  ],
+  "go_file": ""
+}

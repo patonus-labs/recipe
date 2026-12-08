@@ -1,0 +1,23 @@
+{
+  "python_class": "Billa",
+  "python_module": "recipe_scrapers.billa",
+  "hosts": [
+    "billa.at"
+  ],
+  "fixtures": [
+    "tests/test_data/billa.at/billa_1.testhtml",
+    "tests/test_data/billa.at/billa_2.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "host",
+    "image",
+    "ingredients",
+    "instructions",
+    "site_name",
+    "title",
+    "total_time",
+    "yields"
+  ],
+  "go_file": ""
+}

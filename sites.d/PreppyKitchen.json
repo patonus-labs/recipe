@@ -1,0 +1,16 @@
+{
+  "python_class": "PreppyKitchen",
+  "python_module": "recipe_scrapers.preppykitchen",
+  "hosts": [
+    "preppykitchen.com"
+  ],
+  "fixtures": [
+    "tests/test_data/preppykitchen.com/preppykitchen_1.testhtml",
+    "tests/test_data/preppykitchen.com/preppykitchen_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

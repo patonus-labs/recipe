@@ -1,0 +1,15 @@
+{
+  "python_class": "MyKoreanKitchen",
+  "python_module": "recipe_scrapers.mykoreankitchen",
+  "hosts": [
+    "mykoreankitchen.com"
+  ],
+  "fixtures": [
+    "tests/test_data/mykoreankitchen.com/mykoreankitchen.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,17 @@
+{
+  "python_class": "TheSpruceEats",
+  "python_module": "recipe_scrapers.thespruceeats",
+  "hosts": [
+    "thespruceeats.com"
+  ],
+  "fixtures": [
+    "tests/test_data/thespruceeats.com/thespruceeats_1.testhtml",
+    "tests/test_data/thespruceeats.com/thespruceeats_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "ingredients"
+  ],
+  "go_file": ""
+}

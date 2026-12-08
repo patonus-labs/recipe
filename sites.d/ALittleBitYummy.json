@@ -1,0 +1,23 @@
+{
+  "python_class": "ALittleBitYummy",
+  "python_module": "recipe_scrapers.alittlebityummy",
+  "hosts": [
+    "alittlebityummy.com"
+  ],
+  "fixtures": [
+    "tests/test_data/alittlebityummy.com/alittlebityummy_1.testhtml",
+    "tests/test_data/alittlebityummy.com/alittlebityummy_2.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "cook_time",
+    "host",
+    "ingredient_groups",
+    "ingredients",
+    "instructions",
+    "nutrients",
+    "prep_time",
+    "total_time"
+  ],
+  "go_file": ""
+}

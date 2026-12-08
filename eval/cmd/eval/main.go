@@ -17,7 +17,9 @@ import (
 	"github.com/patonus-labs/recipe/eval/internal/corpus"
 	"github.com/patonus-labs/recipe/eval/internal/manifest"
 	"github.com/patonus-labs/recipe/eval/internal/model"
+	"github.com/patonus-labs/recipe/eval/internal/portcard"
 	"github.com/patonus-labs/recipe/eval/internal/report"
+	"github.com/patonus-labs/recipe/eval/internal/snapshot"
 )
 
 func main() {
@@ -34,12 +36,16 @@ func main() {
 		err = cmdLockFixtures(os.Args[2:])
 	case "report":
 		err = cmdReport(os.Args[2:])
+	case "snapshot":
+		err = cmdSnapshot(ctx, os.Args[2:])
 	case "run":
 		err = cmdRun(ctx, os.Args[2:], false)
 	case "gate":
 		err = cmdRun(ctx, os.Args[2:], true)
 	case "diff":
 		err = cmdDiff(os.Args[2:])
+	case "portcard":
+		err = cmdPortcard(os.Args[2:])
 	case "validate":
 		err = cmdValidate(os.Args[2:])
 	case "manifest":
@@ -62,9 +68,11 @@ commands:
   capture-baseline   capture the pinned Python baseline
   validate           validate locks, manifest, bugs, and baseline
   report             write reports from a captured baseline
+  snapshot           record the current phase results for regression checks
   run                compare a candidate or report the baseline
   gate               fail unless ported sites match the baseline
   diff               print one baseline case
+  portcard           print an implementation brief for a site class
   manifest init      generate a site manifest from a baseline
 
 The command is named recipe-eval because "eval" is a shell builtin.`)
@@ -176,6 +184,62 @@ func printBaselineSummary(s baseline.Summary) {
 	}
 }
 
+func cmdSnapshot(ctx context.Context, args []string) error {
+	fs := flag.NewFlagSet("snapshot", flag.ContinueOnError)
+	dir := fs.String("baseline", "datasets/baseline-15.14.0", "baseline directory")
+	out := fs.String("out", "snapshots/phase.json", "snapshot output")
+	phase := fs.String("phase", "", "phase name")
+	candidate := fs.String("candidate-command", "", "candidate JSONL command")
+	mode := fs.String("mode", "parity", "parity or correctness")
+	manifestPath := fs.String("manifest", "manifest/sites.json", "site manifest")
+	thresholdPath := fs.String("thresholds", "configs/thresholds.yaml", "thresholds")
+	coveragePath := fs.String("coverage", "", "coverage JSON map")
+	if err := fs.Parse(args); err != nil {
+		return err
+	}
+	if *candidate == "" {
+		return fmt.Errorf("snapshot requires --candidate-command")
+	}
+	var baselineManifest model.CaptureManifest
+	if err := corpus.ReadJSON(filepath.Join(*dir, "manifest.json"), &baselineManifest); err != nil {
+		return fmt.Errorf("read baseline manifest: %w", err)
+	}
+	cases, err := baseline.Load(filepath.Join(*dir, "baseline.jsonl"))
+	if err != nil {
+		return err
+	}
+	thresholds, err := config.LoadThresholds(*thresholdPath)
+	if err != nil {
+		return err
+	}
+	modeThreshold, ok := thresholds.Modes[*mode]
+	if !ok {
+		return fmt.Errorf("unknown mode %q", *mode)
+	}
+	results, err := executeComparison(ctx, cases, *candidate, modeThreshold)
+	if err != nil {
+		return err
+	}
+	siteManifest, err := manifest.Load(*manifestPath)
+	if err != nil {
+		return err
+	}
+	snap := snapshot.Build(*phase, siteManifest, &baselineManifest, cases, results, thresholds)
+	if *coveragePath != "" {
+		var coverage map[string]float64
+		if err := corpus.ReadJSON(*coveragePath, &coverage); err != nil {
+			return fmt.Errorf("read coverage: %w", err)
+		}
+		snap.Coverage = coverage
+	}
+	if err := snapshot.Write(*out, snap); err != nil {
+		return err
+	}
+	fmt.Printf("snapshot %s: ported_sites=%d passing_fixtures=%d critical=%d major=%d minor=%d\n",
+		snap.Phase, len(snap.PortedSites), len(snap.PassingFixtures), snap.Critical, snap.Major, snap.Minor)
+	return nil
+}
+
 func cmdRun(ctx context.Context, args []string, gate bool) error {
 	fs := flag.NewFlagSet("run", flag.ContinueOnError)
 	dir := fs.String("baseline", "datasets/baseline-15.14.0", "baseline directory")
@@ -187,6 +251,8 @@ func cmdRun(ctx context.Context, args []string, gate bool) error {
 	limit := fs.Int("limit", 0, "limit cases")
 	manifestPath := fs.String("manifest", "manifest/sites.json", "site manifest")
 	thresholdPath := fs.String("thresholds", "configs/thresholds.yaml", "thresholds")
+	since := fs.String("since", "", "previous phase snapshot")
+	coveragePath := fs.String("coverage", "", "coverage JSON map for regression checks")
 	if err := fs.Parse(args); err != nil {
 		return err
 	}
@@ -203,6 +269,31 @@ func cmdRun(ctx context.Context, args []string, gate bool) error {
 		cases = cases[:*limit]
 	}
 	if len(cases) == 0 {
+		if gate {
+			if *since != "" {
+				previous, loadErr := snapshot.Load(*since)
+				if loadErr != nil {
+					return fmt.Errorf("read previous snapshot: %w", loadErr)
+				}
+				siteManifest, loadErr := manifest.Load(*manifestPath)
+				if loadErr != nil {
+					return fmt.Errorf("read site manifest: %w", loadErr)
+				}
+				thresholds, loadErr := config.LoadThresholds(*thresholdPath)
+				if loadErr != nil {
+					return loadErr
+				}
+				current := snapshot.Build("current", siteManifest, &m, nil, nil, thresholds)
+				if problems := snapshot.Check(previous, current); len(problems) > 0 {
+					for _, problem := range problems {
+						fmt.Fprintln(os.Stderr, "REGRESSION:", problem)
+					}
+					return fmt.Errorf("%d regression(s) against %s", len(problems), *since)
+				}
+			}
+			fmt.Println("no cases matched the gate filters; gate passes")
+			return nil
+		}
 		return fmt.Errorf("no cases matched filters")
 	}
 	if *candidate == "" {
@@ -220,39 +311,10 @@ func cmdRun(ctx context.Context, args []string, gate bool) error {
 	if !ok {
 		return fmt.Errorf("unknown mode %q", *mode)
 	}
-	modelCases := make([]model.Case, 0, len(cases))
-	for _, c := range cases {
-		modelCases = append(modelCases, model.Case{
-			ID: c.CaseID, Host: c.Host, URL: c.URL,
-			HTMLPath: c.HTMLPath, ExpectedPath: c.ExpectedPath,
-		})
-	}
 	started := time.Now()
-	preds, err := compare.RunCandidate(ctx, splitCommand(*candidate), modelCases)
+	results, err := executeComparison(ctx, cases, *candidate, modeThreshold)
 	if err != nil {
-		return fmt.Errorf("candidate failed: %w", err)
-	}
-	byID := make(map[string]model.Prediction, len(preds))
-	for i, p := range preds {
-		id := p.CaseID
-		if id == "" && i < len(modelCases) {
-			id = modelCases[i].ID
-		}
-		byID[id] = p
-	}
-	if len(byID) != len(cases) {
-		fmt.Fprintf(os.Stderr, "warning: candidate returned %d predictions for %d cases\n", len(byID), len(cases))
-	}
-	var results []compare.CaseResult
-	for _, c := range cases {
-		p, ok := byID[c.CaseID]
-		if !ok {
-			p = model.Prediction{CaseID: c.CaseID, Error: &model.Error{Type: "MissingPrediction", Message: "candidate omitted case"}}
-		}
-		results = append(results, compare.Case(c, p, compare.Options{
-			FuzzyThreshold: modeThreshold.FuzzyThreshold,
-			TimeTolerance:  modeThreshold.TimeToleranceMinute,
-		}))
+		return err
 	}
 	summary := compare.Summarize(results)
 	if err := writeCompareReport(results, summary, *out, *mode, m, time.Since(started)); err != nil {
@@ -266,29 +328,80 @@ func cmdRun(ctx context.Context, args []string, gate bool) error {
 			return fmt.Errorf("%d cases failed the gate", failed)
 		}
 	}
+	if *since != "" {
+		previous, err := snapshot.Load(*since)
+		if err != nil {
+			return fmt.Errorf("read previous snapshot: %w", err)
+		}
+		siteManifest, err := manifest.Load(*manifestPath)
+		if err != nil {
+			return fmt.Errorf("read site manifest: %w", err)
+		}
+		current := snapshot.Build("current", siteManifest, &m, cases, results, thresholds)
+		if *coveragePath != "" {
+			var coverage map[string]float64
+			if err := corpus.ReadJSON(*coveragePath, &coverage); err != nil {
+				return fmt.Errorf("read coverage: %w", err)
+			}
+			current.Coverage = coverage
+		}
+		problems := snapshot.Check(previous, current)
+		if len(problems) > 0 {
+			for _, problem := range problems {
+				fmt.Fprintln(os.Stderr, "REGRESSION:", problem)
+			}
+			return fmt.Errorf("%d regression(s) against %s", len(problems), *since)
+		}
+		fmt.Printf("no regressions against %s\n", *since)
+	}
 	return nil
 }
 
 func gateFailures(results []compare.CaseResult, thresholds *config.Thresholds) int {
 	failed := 0
-	for _, c := range results {
-		if c.Error != "" {
+	for _, result := range results {
+		if !snapshot.GatePass(result, thresholds) {
 			failed++
-			continue
-		}
-		for _, f := range c.Fields {
-			gate, ok := thresholds.Fields[f.Field]
-			match := 0.95
-			if ok && gate.Match > 0 {
-				match = gate.Match
-			}
-			if f.Score < match || f.Status == "go_wrong" || f.Status == "go_missing" || f.Status == "go_extra" || f.Status == "python_missing" || f.Status == "python_extra" || f.Status == "error_difference" || f.Status == "timeout" || f.Status == "panic" || f.Status == "both_wrong" {
-				failed++
-				break
-			}
 		}
 	}
 	return failed
+}
+
+func executeComparison(ctx context.Context, cases []model.BaselineCase, candidate string, modeThreshold config.ModeThreshold) ([]compare.CaseResult, error) {
+	modelCases := make([]model.Case, 0, len(cases))
+	for _, c := range cases {
+		modelCases = append(modelCases, model.Case{
+			ID: c.CaseID, Host: c.Host, URL: c.URL,
+			HTMLPath: c.HTMLPath, ExpectedPath: c.ExpectedPath,
+		})
+	}
+	preds, err := compare.RunCandidate(ctx, splitCommand(candidate), modelCases)
+	if err != nil {
+		return nil, fmt.Errorf("candidate failed: %w", err)
+	}
+	byID := make(map[string]model.Prediction, len(preds))
+	for i, p := range preds {
+		id := p.CaseID
+		if id == "" && i < len(modelCases) {
+			id = modelCases[i].ID
+		}
+		byID[id] = p
+	}
+	if len(byID) != len(cases) {
+		fmt.Fprintf(os.Stderr, "warning: candidate returned %d predictions for %d cases\n", len(byID), len(cases))
+	}
+	results := make([]compare.CaseResult, 0, len(cases))
+	for _, c := range cases {
+		p, ok := byID[c.CaseID]
+		if !ok {
+			p = model.Prediction{CaseID: c.CaseID, Error: &model.Error{Type: "MissingPrediction", Message: "candidate omitted case"}}
+		}
+		results = append(results, compare.Case(c, p, compare.Options{
+			FuzzyThreshold: modeThreshold.FuzzyThreshold,
+			TimeTolerance:  modeThreshold.TimeToleranceMinute,
+		}))
+	}
+	return results, nil
 }
 
 func writeCompareReport(results []compare.CaseResult, summary compare.Summary, out, mode string, m model.CaptureManifest, elapsed time.Duration) error {
@@ -365,6 +478,45 @@ func cmdDiff(args []string) error {
 		return nil
 	}
 	return fmt.Errorf("case %q not found", *id)
+}
+
+func cmdPortcard(args []string) error {
+	fs := flag.NewFlagSet("portcard", flag.ContinueOnError)
+	dir := fs.String("baseline", "datasets/baseline-15.14.0", "baseline directory")
+	manifestPath := fs.String("manifest", "manifest/sites.json", "site manifest")
+	class := fs.String("class", "", "Python class name")
+	out := fs.String("out", "", "optional output file")
+	if err := fs.Parse(args); err != nil {
+		return err
+	}
+	if *class == "" {
+		return fmt.Errorf("--class is required")
+	}
+	siteManifest, err := manifest.Load(*manifestPath)
+	if err != nil {
+		return err
+	}
+	cases, err := baseline.Load(filepath.Join(*dir, "baseline.jsonl"))
+	if err != nil {
+		return err
+	}
+	card, err := portcard.Build(*class, siteManifest, cases)
+	if err != nil {
+		return err
+	}
+	data, err := json.MarshalIndent(card, "", "  ")
+	if err != nil {
+		return err
+	}
+	data = append(data, '\n')
+	if *out != "" {
+		if mkdirErr := os.MkdirAll(filepath.Dir(*out), 0o755); mkdirErr != nil {
+			return mkdirErr
+		}
+		return os.WriteFile(*out, data, 0o600)
+	}
+	_, err = os.Stdout.Write(data)
+	return err
 }
 
 func cmdValidate(args []string) error {

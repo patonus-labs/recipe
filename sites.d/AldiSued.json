@@ -1,0 +1,19 @@
+{
+  "python_class": "AldiSued",
+  "python_module": "recipe_scrapers.aldisued",
+  "hosts": [
+    "aldi-sued.de",
+    "aldi.hu",
+    "aldi.it"
+  ],
+  "fixtures": [
+    "tests/test_data/aldi-sued.de/aldisued_legacy_aem.testhtml",
+    "tests/test_data/aldi-sued.de/aldisued_vue_nuxt.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredients",
+    "instructions"
+  ],
+  "go_file": ""
+}

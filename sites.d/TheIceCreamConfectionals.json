@@ -1,0 +1,16 @@
+{
+  "python_class": "TheIceCreamConfectionals",
+  "python_module": "recipe_scrapers.theicecreamconfectionals",
+  "hosts": [
+    "theicecreamconfectionals.com"
+  ],
+  "fixtures": [
+    "tests/test_data/theicecreamconfectionals.com/theicecreamconfectionals_1.testhtml",
+    "tests/test_data/theicecreamconfectionals.com/theicecreamconfectionals_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

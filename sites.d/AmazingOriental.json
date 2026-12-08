@@ -1,0 +1,21 @@
+{
+  "python_class": "AmazingOriental",
+  "python_module": "recipe_scrapers.amazingoriental",
+  "hosts": [
+    "amazingoriental.com"
+  ],
+  "fixtures": [
+    "tests/test_data/amazingoriental.com/amazingoriental.testhtml"
+  ],
+  "implemented_fields": [
+    "category",
+    "cuisine",
+    "host",
+    "ingredients",
+    "instructions",
+    "title",
+    "total_time",
+    "yields"
+  ],
+  "go_file": ""
+}

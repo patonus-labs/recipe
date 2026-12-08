@@ -1,0 +1,16 @@
+{
+  "python_class": "ZauberTopf",
+  "python_module": "recipe_scrapers.zaubertopf",
+  "hosts": [
+    "zaubertopf.de"
+  ],
+  "fixtures": [
+    "tests/test_data/zaubertopf.de/zaubertopf.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredients",
+    "instructions"
+  ],
+  "go_file": ""
+}

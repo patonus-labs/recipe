@@ -1,0 +1,14 @@
+{
+  "python_class": "Leukerecepten",
+  "python_module": "recipe_scrapers.leukerecepten",
+  "hosts": [
+    "leukerecepten.nl"
+  ],
+  "fixtures": [
+    "tests/test_data/leukerecepten.nl/leukerecepten.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

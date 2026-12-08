@@ -1,0 +1,16 @@
+{
+  "python_class": "MealPrepManual",
+  "python_module": "recipe_scrapers.mealprepmanual",
+  "hosts": [
+    "mealprepmanual.com"
+  ],
+  "fixtures": [
+    "tests/test_data/mealprepmanual.com/mealprepmanual_1.testhtml",
+    "tests/test_data/mealprepmanual.com/mealprepmanual_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

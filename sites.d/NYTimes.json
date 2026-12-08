@@ -1,0 +1,16 @@
+{
+  "python_class": "NYTimes",
+  "python_module": "recipe_scrapers.nytimes",
+  "hosts": [
+    "cooking.nytimes.com"
+  ],
+  "fixtures": [
+    "tests/test_data/cooking.nytimes.com/nytimes.testhtml",
+    "tests/test_data/cooking.nytimes.com/nytimes_groups.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

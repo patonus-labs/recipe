@@ -1,0 +1,17 @@
+{
+  "python_class": "KuchniaDomowa",
+  "python_module": "recipe_scrapers.kuchniadomowa",
+  "hosts": [
+    "kuchnia-domowa.pl"
+  ],
+  "fixtures": [
+    "tests/test_data/kuchnia-domowa.pl/kuchniadomowa.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "image",
+    "instructions",
+    "title"
+  ],
+  "go_file": ""
+}

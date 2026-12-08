@@ -1,0 +1,21 @@
+{
+  "python_class": "FelixKitchen",
+  "python_module": "recipe_scrapers.felixkitchen",
+  "hosts": [
+    "felix.kitchen"
+  ],
+  "fixtures": [
+    "tests/test_data/felix.kitchen/felixkitchen.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "description",
+    "host",
+    "ingredients",
+    "instructions",
+    "title",
+    "total_time",
+    "yields"
+  ],
+  "go_file": ""
+}

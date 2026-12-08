@@ -1,0 +1,16 @@
+{
+  "python_class": "TastyOven",
+  "python_module": "recipe_scrapers.tastyoven",
+  "hosts": [
+    "tastyoven.com"
+  ],
+  "fixtures": [
+    "tests/test_data/tastyoven.com/tastyoven_1.testhtml",
+    "tests/test_data/tastyoven.com/tastyoven_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

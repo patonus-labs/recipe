@@ -1,0 +1,26 @@
+{
+  "python_class": "TastingHistory",
+  "python_module": "recipe_scrapers.tastinghistory",
+  "hosts": [
+    "tastinghistory.com"
+  ],
+  "fixtures": [
+    "tests/test_data/tastinghistory.com/tastinghistory_1.testhtml",
+    "tests/test_data/tastinghistory.com/tastinghistory_2.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "category",
+    "description",
+    "host",
+    "image",
+    "ingredient_groups",
+    "ingredients",
+    "instructions",
+    "site_name",
+    "title",
+    "total_time",
+    "yields"
+  ],
+  "go_file": ""
+}

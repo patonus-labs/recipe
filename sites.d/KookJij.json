@@ -1,0 +1,19 @@
+{
+  "python_class": "KookJij",
+  "python_module": "recipe_scrapers.kookjij",
+  "hosts": [
+    "kookjij.nl"
+  ],
+  "fixtures": [
+    "tests/test_data/kookjij.nl/kookjij_1.testhtml",
+    "tests/test_data/kookjij.nl/kookjij_2.testhtml"
+  ],
+  "implemented_fields": [
+    "category",
+    "cuisine",
+    "equipment",
+    "host",
+    "ingredients"
+  ],
+  "go_file": ""
+}

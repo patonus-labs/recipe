@@ -1,0 +1,17 @@
+{
+  "python_class": "GreatBritishChefs",
+  "python_module": "recipe_scrapers.greatbritishchefs",
+  "hosts": [
+    "greatbritishchefs.com"
+  ],
+  "fixtures": [
+    "tests/test_data/greatbritishchefs.com/greatbritishchefs_1.testhtml",
+    "tests/test_data/greatbritishchefs.com/greatbritishchefs_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "yields"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,17 @@
+{
+  "python_class": "TasteOfHome",
+  "python_module": "recipe_scrapers.tasteofhome",
+  "hosts": [
+    "tasteofhome.com"
+  ],
+  "fixtures": [
+    "tests/test_data/tasteofhome.com/tasteofhome_1.testhtml",
+    "tests/test_data/tasteofhome.com/tasteofhome_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "ingredients"
+  ],
+  "go_file": ""
+}

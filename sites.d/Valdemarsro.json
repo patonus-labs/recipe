@@ -1,0 +1,19 @@
+{
+  "python_class": "Valdemarsro",
+  "python_module": "recipe_scrapers.valdemarsro",
+  "hosts": [
+    "valdemarsro.dk"
+  ],
+  "fixtures": [
+    "tests/test_data/valdemarsro.dk/valdemarsro.testhtml"
+  ],
+  "implemented_fields": [
+    "category",
+    "cook_time",
+    "description",
+    "host",
+    "instructions",
+    "total_time"
+  ],
+  "go_file": ""
+}

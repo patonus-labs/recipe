@@ -1,0 +1,16 @@
+{
+  "python_class": "Rewe",
+  "python_module": "recipe_scrapers.rewe",
+  "hosts": [
+    "rewe.de"
+  ],
+  "fixtures": [
+    "tests/test_data/rewe.de/rewe.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host",
+    "instructions"
+  ],
+  "go_file": ""
+}

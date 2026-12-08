@@ -1,0 +1,16 @@
+{
+  "python_class": "TheSuburbanSoapBox",
+  "python_module": "recipe_scrapers.thesuburbansoapbox",
+  "hosts": [
+    "thesuburbansoapbox.com"
+  ],
+  "fixtures": [
+    "tests/test_data/thesuburbansoapbox.com/thesuburbansoapbox_1.testhtml",
+    "tests/test_data/thesuburbansoapbox.com/thesuburbansoapbox_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

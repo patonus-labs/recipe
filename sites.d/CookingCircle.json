@@ -1,0 +1,17 @@
+{
+  "python_class": "CookingCircle",
+  "python_module": "recipe_scrapers.cookingcircle",
+  "hosts": [
+    "cookingcircle.com"
+  ],
+  "fixtures": [
+    "tests/test_data/cookingcircle.com/cookingcircle.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "host",
+    "ingredients",
+    "instructions"
+  ],
+  "go_file": ""
+}

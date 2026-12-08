@@ -1,0 +1,22 @@
+{
+  "python_class": "TheCookingGuy",
+  "python_module": "recipe_scrapers.thecookingguy",
+  "hosts": [
+    "thecookingguy.com"
+  ],
+  "fixtures": [
+    "tests/test_data/thecookingguy.com/thecookingguy_1.testhtml",
+    "tests/test_data/thecookingguy.com/thecookingguy_2.testhtml"
+  ],
+  "implemented_fields": [
+    "description",
+    "host",
+    "ingredient_groups",
+    "ingredients",
+    "instructions",
+    "site_name",
+    "total_time",
+    "yields"
+  ],
+  "go_file": ""
+}

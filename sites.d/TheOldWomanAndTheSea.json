@@ -1,0 +1,17 @@
+{
+  "python_class": "TheOldWomanAndTheSea",
+  "python_module": "recipe_scrapers.theoldwomanandthesea",
+  "hosts": [
+    "theoldwomanandthesea.com"
+  ],
+  "fixtures": [
+    "tests/test_data/theoldwomanandthesea.com/theoldwomanandthesea_1.testhtml",
+    "tests/test_data/theoldwomanandthesea.com/theoldwomanandthesea_2.testhtml"
+  ],
+  "implemented_fields": [
+    "description",
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,25 @@
+{
+  "python_class": "Bakels",
+  "python_module": "recipe_scrapers.bakels",
+  "hosts": [
+    "bakels.co.uk",
+    "bakels.com.au"
+  ],
+  "fixtures": [
+    "tests/test_data/bakels.co.uk/bakels_1.testhtml",
+    "tests/test_data/bakels.co.uk/bakels_2.testhtml",
+    "tests/test_data/bakels.com.au/bakels.testhtml",
+    "tests/test_data/bakels.com.au/bakels_2.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "category",
+    "description",
+    "host",
+    "ingredient_groups",
+    "ingredients",
+    "instructions",
+    "title"
+  ],
+  "go_file": ""
+}

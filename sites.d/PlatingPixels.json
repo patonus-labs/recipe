@@ -1,0 +1,17 @@
+{
+  "python_class": "PlatingPixels",
+  "python_module": "recipe_scrapers.platingpixels",
+  "hosts": [
+    "platingpixels.com"
+  ],
+  "fixtures": [
+    "tests/test_data/platingpixels.com/platingpixels_1.testhtml",
+    "tests/test_data/platingpixels.com/platingpixels_2.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

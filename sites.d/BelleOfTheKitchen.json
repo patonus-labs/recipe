@@ -1,0 +1,15 @@
+{
+  "python_class": "BelleOfTheKitchen",
+  "python_module": "recipe_scrapers.belleofthekitchen",
+  "hosts": [
+    "belleofthekitchen.com"
+  ],
+  "fixtures": [
+    "tests/test_data/belleofthekitchen.com/belleofthekitchen_1.testhtml",
+    "tests/test_data/belleofthekitchen.com/belleofthekitchen_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

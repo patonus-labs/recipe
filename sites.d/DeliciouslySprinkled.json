@@ -1,0 +1,16 @@
+{
+  "python_class": "DeliciouslySprinkled",
+  "python_module": "recipe_scrapers.deliciouslysprinkled",
+  "hosts": [
+    "deliciouslysprinkled.com"
+  ],
+  "fixtures": [
+    "tests/test_data/deliciouslysprinkled.com/deliciouslysprinkled_1.testhtml",
+    "tests/test_data/deliciouslysprinkled.com/deliciouslysprinkled_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

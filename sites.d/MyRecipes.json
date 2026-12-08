@@ -1,0 +1,14 @@
+{
+  "python_class": "MyRecipes",
+  "python_module": "recipe_scrapers.myrecipes",
+  "hosts": [
+    "myrecipes.com"
+  ],
+  "fixtures": [
+    "tests/test_data/myrecipes.com/myrecipes.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

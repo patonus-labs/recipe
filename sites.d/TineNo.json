@@ -1,0 +1,18 @@
+{
+  "python_class": "TineNo",
+  "python_module": "recipe_scrapers.tineno",
+  "hosts": [
+    "tine.no"
+  ],
+  "fixtures": [
+    "tests/test_data/tine.no/tineno_1.testhtml",
+    "tests/test_data/tine.no/tineno_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "image",
+    "ingredient_groups",
+    "instructions"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,17 @@
+{
+  "python_class": "PingoDoce",
+  "python_module": "recipe_scrapers.pingodoce",
+  "hosts": [
+    "pingodoce.pt"
+  ],
+  "fixtures": [
+    "tests/test_data/pingodoce.pt/pingodoce.testhtml"
+  ],
+  "implemented_fields": [
+    "category",
+    "cuisine",
+    "host",
+    "instructions"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,15 @@
+{
+  "python_class": "NutritionFacts",
+  "python_module": "recipe_scrapers.nutritionfacts",
+  "hosts": [
+    "nutritionfacts.org"
+  ],
+  "fixtures": [
+    "tests/test_data/nutritionfacts.org/nutritionfacts_1.testhtml",
+    "tests/test_data/nutritionfacts.org/nutritionfacts_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

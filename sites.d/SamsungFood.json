@@ -1,0 +1,18 @@
+{
+  "python_class": "SamsungFood",
+  "python_module": "recipe_scrapers.samsungfood",
+  "hosts": [
+    "app.samsungfood.com"
+  ],
+  "fixtures": [
+    "tests/test_data/app.samsungfood.com/samsungfood_1.testhtml",
+    "tests/test_data/app.samsungfood.com/samsungfood_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredients",
+    "instructions",
+    "nutrients"
+  ],
+  "go_file": ""
+}

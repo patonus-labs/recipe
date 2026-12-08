@@ -1,0 +1,14 @@
+{
+  "python_class": "MyBakingAddiction",
+  "python_module": "recipe_scrapers.mybakingaddiction",
+  "hosts": [
+    "mybakingaddiction.com"
+  ],
+  "fixtures": [
+    "tests/test_data/mybakingaddiction.com/mybakingaddiction.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

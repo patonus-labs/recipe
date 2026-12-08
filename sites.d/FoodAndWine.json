@@ -1,0 +1,15 @@
+{
+  "python_class": "FoodAndWine",
+  "python_module": "recipe_scrapers.foodandwine",
+  "hosts": [
+    "foodandwine.com"
+  ],
+  "fixtures": [
+    "tests/test_data/foodandwine.com/foodandwine_1.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "yields"
+  ],
+  "go_file": ""
+}

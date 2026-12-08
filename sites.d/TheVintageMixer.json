@@ -1,0 +1,16 @@
+{
+  "python_class": "TheVintageMixer",
+  "python_module": "recipe_scrapers.thevintagemixer",
+  "hosts": [
+    "thevintagemixer.com"
+  ],
+  "fixtures": [
+    "tests/test_data/thevintagemixer.com/thevintagemixer_1.testhtml",
+    "tests/test_data/thevintagemixer.com/thevintagemixer_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "site_name"
+  ],
+  "go_file": ""
+}

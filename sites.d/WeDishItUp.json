@@ -1,0 +1,16 @@
+{
+  "python_class": "WeDishItUp",
+  "python_module": "recipe_scrapers.wedishitup",
+  "hosts": [
+    "wedishitup.com"
+  ],
+  "fixtures": [
+    "tests/test_data/wedishitup.com/wedishitup_1.testhtml",
+    "tests/test_data/wedishitup.com/wedishitup_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

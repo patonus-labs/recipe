@@ -1,0 +1,26 @@
+{
+  "python_class": "MadameCuisine",
+  "python_module": "recipe_scrapers.madamecuisine",
+  "hosts": [
+    "madamecuisine.de"
+  ],
+  "fixtures": [
+    "tests/test_data/madamecuisine.de/madamecuisine_1.testhtml",
+    "tests/test_data/madamecuisine.de/madamecuisine_2.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "category",
+    "cuisine",
+    "description",
+    "equipment",
+    "host",
+    "image",
+    "ingredients",
+    "instructions",
+    "title",
+    "total_time",
+    "yields"
+  ],
+  "go_file": ""
+}

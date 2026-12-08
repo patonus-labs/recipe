@@ -1,0 +1,14 @@
+{
+  "python_class": "EatWhatTonight",
+  "python_module": "recipe_scrapers.eatwhattonight",
+  "hosts": [
+    "eatwhattonight.com"
+  ],
+  "fixtures": [
+    "tests/test_data/eatwhattonight.com/eatwhattonight.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

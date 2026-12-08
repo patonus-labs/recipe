@@ -1,0 +1,16 @@
+{
+  "python_class": "TidyMom",
+  "python_module": "recipe_scrapers.tidymom",
+  "hosts": [
+    "tidymom.net"
+  ],
+  "fixtures": [
+    "tests/test_data/tidymom.net/tidymom_1.testhtml",
+    "tests/test_data/tidymom.net/tidymom_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

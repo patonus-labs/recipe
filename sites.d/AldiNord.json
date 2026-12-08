@@ -1,0 +1,23 @@
+{
+  "python_class": "AldiNord",
+  "python_module": "recipe_scrapers.aldinord",
+  "hosts": [
+    "aldi-nord.de",
+    "aldi.es",
+    "aldi.fr",
+    "aldi.lu",
+    "aldi.nl",
+    "aldi.pl",
+    "aldi.pt"
+  ],
+  "fixtures": [
+    "tests/test_data/aldi-nord.de/aldinord.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "host",
+    "instructions",
+    "site_name"
+  ],
+  "go_file": ""
+}

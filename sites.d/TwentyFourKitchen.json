@@ -1,0 +1,17 @@
+{
+  "python_class": "TwentyFourKitchen",
+  "python_module": "recipe_scrapers.twentyfourkitchen",
+  "hosts": [
+    "24kitchen.nl"
+  ],
+  "fixtures": [
+    "tests/test_data/24kitchen.nl/twentyfourkitchen_1.testhtml",
+    "tests/test_data/24kitchen.nl/twentyfourkitchen_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "instructions"
+  ],
+  "go_file": ""
+}

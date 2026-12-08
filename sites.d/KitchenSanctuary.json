@@ -1,0 +1,15 @@
+{
+  "python_class": "KitchenSanctuary",
+  "python_module": "recipe_scrapers.kitchensanctuary",
+  "hosts": [
+    "kitchensanctuary.com"
+  ],
+  "fixtures": [
+    "tests/test_data/kitchensanctuary.com/kitchensanctuary.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

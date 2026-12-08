@@ -1,0 +1,18 @@
+{
+  "python_class": "CountryLiving",
+  "python_module": "recipe_scrapers.countryliving",
+  "hosts": [
+    "countryliving.com"
+  ],
+  "fixtures": [
+    "tests/test_data/countryliving.com/countryliving_1.testhtml",
+    "tests/test_data/countryliving.com/countryliving_2.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "host",
+    "ingredient_groups",
+    "keywords"
+  ],
+  "go_file": ""
+}

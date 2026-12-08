@@ -1,0 +1,16 @@
+{
+  "python_class": "AFarmGirlsDabbles",
+  "python_module": "recipe_scrapers.afarmgirlsdabbles",
+  "hosts": [
+    "afarmgirlsdabbles.com"
+  ],
+  "fixtures": [
+    "tests/test_data/afarmgirlsdabbles.com/afarmgirlsdabbles_1.testhtml",
+    "tests/test_data/afarmgirlsdabbles.com/afarmgirlsdabbles_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredients"
+  ],
+  "go_file": ""
+}

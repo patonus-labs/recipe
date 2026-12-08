@@ -1,0 +1,18 @@
+{
+  "python_class": "TastyKitchen",
+  "python_module": "recipe_scrapers.tastykitchen",
+  "hosts": [
+    "tastykitchen.com"
+  ],
+  "fixtures": [
+    "tests/test_data/tastykitchen.com/tastykitchen.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredients",
+    "instructions",
+    "site_name",
+    "title"
+  ],
+  "go_file": ""
+}

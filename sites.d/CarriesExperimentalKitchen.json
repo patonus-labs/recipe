@@ -1,0 +1,18 @@
+{
+  "python_class": "CarriesExperimentalKitchen",
+  "python_module": "recipe_scrapers.carriesexperimentalkitchen",
+  "hosts": [
+    "carriesexperimentalkitchen.com"
+  ],
+  "fixtures": [
+    "tests/test_data/carriesexperimentalkitchen.com/carriesexperimentalkitchen_1.testhtml",
+    "tests/test_data/carriesexperimentalkitchen.com/carriesexperimentalkitchen_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host",
+    "ingredient_groups",
+    "ingredients"
+  ],
+  "go_file": ""
+}

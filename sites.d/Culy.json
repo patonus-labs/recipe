@@ -1,0 +1,17 @@
+{
+  "python_class": "Culy",
+  "python_module": "recipe_scrapers.culy",
+  "hosts": [
+    "culy.nl"
+  ],
+  "fixtures": [
+    "tests/test_data/culy.nl/culy_1.testhtml",
+    "tests/test_data/culy.nl/culy_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "instructions"
+  ],
+  "go_file": ""
+}

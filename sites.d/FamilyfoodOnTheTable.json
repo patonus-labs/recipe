@@ -1,0 +1,16 @@
+{
+  "python_class": "FamilyfoodOnTheTable",
+  "python_module": "recipe_scrapers.familyfoodonthetable",
+  "hosts": [
+    "familyfoodonthetable.com"
+  ],
+  "fixtures": [
+    "tests/test_data/familyfoodonthetable.com/familyfoodonthetable_1.testhtml",
+    "tests/test_data/familyfoodonthetable.com/familyfoodonthetable_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

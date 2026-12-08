@@ -1,0 +1,16 @@
+{
+  "python_class": "SallysBakingAddiction",
+  "python_module": "recipe_scrapers.sallysbakingaddiction",
+  "hosts": [
+    "sallysbakingaddiction.com"
+  ],
+  "fixtures": [
+    "tests/test_data/sallysbakingaddiction.com/sallysbakingaddiction_1.testhtml",
+    "tests/test_data/sallysbakingaddiction.com/sallysbakingaddiction_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

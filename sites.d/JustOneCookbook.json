@@ -1,0 +1,15 @@
+{
+  "python_class": "JustOneCookbook",
+  "python_module": "recipe_scrapers.justonecookbook",
+  "hosts": [
+    "justonecookbook.com"
+  ],
+  "fixtures": [
+    "tests/test_data/justonecookbook.com/justonecookbook.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredients"
+  ],
+  "go_file": ""
+}

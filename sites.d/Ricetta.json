@@ -1,0 +1,16 @@
+{
+  "python_class": "Ricetta",
+  "python_module": "recipe_scrapers.ricetta",
+  "hosts": [
+    "ricetta.it"
+  ],
+  "fixtures": [
+    "tests/test_data/ricetta.it/ricetta.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "instructions",
+    "site_name"
+  ],
+  "go_file": ""
+}

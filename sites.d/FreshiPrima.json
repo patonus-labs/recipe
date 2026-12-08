@@ -1,0 +1,17 @@
+{
+  "python_class": "FreshiPrima",
+  "python_module": "recipe_scrapers.freshiprima",
+  "hosts": [
+    "fresh.iprima.cz"
+  ],
+  "fixtures": [
+    "tests/test_data/fresh.iprima.cz/freshiprima_1.testhtml",
+    "tests/test_data/fresh.iprima.cz/freshiprima_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "yields"
+  ],
+  "go_file": ""
+}

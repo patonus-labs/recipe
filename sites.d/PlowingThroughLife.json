@@ -1,0 +1,16 @@
+{
+  "python_class": "PlowingThroughLife",
+  "python_module": "recipe_scrapers.plowingthroughlife",
+  "hosts": [
+    "plowingthroughlife.com"
+  ],
+  "fixtures": [
+    "tests/test_data/plowingthroughlife.com/plowingthroughlife_1.testhtml",
+    "tests/test_data/plowingthroughlife.com/plowingthroughlife_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

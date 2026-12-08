@@ -1,0 +1,15 @@
+{
+  "python_class": "EatLiveRun",
+  "python_module": "recipe_scrapers.eatliverun",
+  "hosts": [
+    "eatliverun.com"
+  ],
+  "fixtures": [
+    "tests/test_data/eatliverun.com/eatliverun.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "site_name"
+  ],
+  "go_file": ""
+}

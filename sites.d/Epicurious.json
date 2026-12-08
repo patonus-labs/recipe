@@ -1,0 +1,15 @@
+{
+  "python_class": "Epicurious",
+  "python_module": "recipe_scrapers.epicurious",
+  "hosts": [
+    "epicurious.com"
+  ],
+  "fixtures": [
+    "tests/test_data/epicurious.com/epicurious.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "host"
+  ],
+  "go_file": ""
+}

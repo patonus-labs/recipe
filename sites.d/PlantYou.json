@@ -1,0 +1,17 @@
+{
+  "python_class": "PlantYou",
+  "python_module": "recipe_scrapers.plantyou",
+  "hosts": [
+    "plantyou.com"
+  ],
+  "fixtures": [
+    "tests/test_data/plantyou.com/plantyou_banana-oatmeal-muffins.testhtml",
+    "tests/test_data/plantyou.com/plantyou_chili-oil-peanut-noodles.testhtml",
+    "tests/test_data/plantyou.com/plantyou_raw-carrot-salad.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

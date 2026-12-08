@@ -1,0 +1,21 @@
+{
+  "python_class": "MeatChurch",
+  "python_module": "recipe_scrapers.meatchurch",
+  "hosts": [
+    "meatchurch.com"
+  ],
+  "fixtures": [
+    "tests/test_data/meatchurch.com/meatchurch.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "host",
+    "ingredients",
+    "instructions",
+    "site_name",
+    "title",
+    "total_time",
+    "yields"
+  ],
+  "go_file": ""
+}

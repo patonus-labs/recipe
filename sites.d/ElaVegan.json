@@ -1,0 +1,16 @@
+{
+  "python_class": "ElaVegan",
+  "python_module": "recipe_scrapers.elavegan",
+  "hosts": [
+    "elavegan.com"
+  ],
+  "fixtures": [
+    "tests/test_data/elavegan.com/elavegan_1.testhtml",
+    "tests/test_data/elavegan.com/elavegan_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

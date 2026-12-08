@@ -1,0 +1,16 @@
+{
+  "python_class": "ForksOverKnives",
+  "python_module": "recipe_scrapers.forksoverknives",
+  "hosts": [
+    "forksoverknives.com"
+  ],
+  "fixtures": [
+    "tests/test_data/forksoverknives.com/forksoverknives.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "host",
+    "yields"
+  ],
+  "go_file": ""
+}

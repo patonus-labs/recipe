@@ -1,0 +1,20 @@
+{
+  "python_class": "RussianFood",
+  "python_module": "recipe_scrapers.russianfood",
+  "hosts": [
+    "russianfood.com"
+  ],
+  "fixtures": [
+    "tests/test_data/russianfood.com/russianfood.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "host",
+    "image",
+    "ingredient_groups",
+    "ingredients",
+    "instructions",
+    "title"
+  ],
+  "go_file": ""
+}

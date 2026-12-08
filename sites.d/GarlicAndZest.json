@@ -1,0 +1,16 @@
+{
+  "python_class": "GarlicAndZest",
+  "python_module": "recipe_scrapers.garlicandzest",
+  "hosts": [
+    "garlicandzest.com"
+  ],
+  "fixtures": [
+    "tests/test_data/garlicandzest.com/garlicandzest_1.testhtml",
+    "tests/test_data/garlicandzest.com/garlicandzest_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

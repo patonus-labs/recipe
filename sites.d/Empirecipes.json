@@ -1,0 +1,17 @@
+{
+  "python_class": "Empirecipes",
+  "python_module": "recipe_scrapers.empirecipes",
+  "hosts": [
+    "empirecipes.com"
+  ],
+  "fixtures": [
+    "tests/test_data/empirecipes.com/empirecipes_1.testhtml",
+    "tests/test_data/empirecipes.com/empirecipes_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host",
+    "instructions"
+  ],
+  "go_file": ""
+}

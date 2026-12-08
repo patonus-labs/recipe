@@ -1,0 +1,16 @@
+{
+  "python_class": "GloriousRecipes",
+  "python_module": "recipe_scrapers.gloriousrecipes",
+  "hosts": [
+    "gloriousrecipes.com"
+  ],
+  "fixtures": [
+    "tests/test_data/gloriousrecipes.com/gloriousrecipes_1.testhtml",
+    "tests/test_data/gloriousrecipes.com/gloriousrecipes_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

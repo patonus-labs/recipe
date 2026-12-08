@@ -1,0 +1,24 @@
+{
+  "python_class": "ChooseHomemade",
+  "python_module": "recipe_scrapers.choosehomemade",
+  "hosts": [
+    "choosehomemade.org"
+  ],
+  "fixtures": [
+    "tests/test_data/choosehomemade.org/choosehomemade_1.testhtml",
+    "tests/test_data/choosehomemade.org/choosehomemade_2.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "category",
+    "cooking_method",
+    "host",
+    "ingredients",
+    "instructions",
+    "keywords",
+    "title",
+    "total_time",
+    "yields"
+  ],
+  "go_file": ""
+}

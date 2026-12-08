@@ -19,6 +19,8 @@ The design is in [`docs/specs/2026-12-08-eval-design.md`](../docs/specs/2026-12-
 - `configs/` — field adapters and gate thresholds
 - `datasets/` — cached corpus and captured baselines (gitignored)
 - `reports/` — generated reports (gitignored)
+- `snapshots/` — committed phase regression baselines
+- `conformance/` — ported fixture tests (enabled with the conformance tag)
 
 ## Setup
 
@@ -48,14 +50,23 @@ go run ./cmd/eval report
 # Validate locks, manifest, bugs, and the capture manifest
 go run ./cmd/eval validate
 
+# Record a phase snapshot for regression checks
+go run ./cmd/eval snapshot --phase 0 --candidate-command 'go run ./cmd/candidate'   --out snapshots/phase-0.json
+
+# Print the implementation brief for one site class
+go run ./cmd/eval portcard --class KwestiaSmaku
+
 # Inspect one case
 go run ./cmd/eval diff --case kwestiasmaku.com/kwestiasmaku_1
 
 # Compare the Go skeleton (JSONL stdin/stdout protocol)
 go run ./cmd/eval run --candidate-command 'go run ./cmd/candidate'
 
-# Gate ported sites only
-go run ./cmd/eval gate --status ported --candidate-command 'go run ./cmd/candidate'
+# Gate ported sites only and reject regressions against the previous phase
+go run ./cmd/eval gate --status ported --since snapshots/phase-0.json   --candidate-command 'go run ./cmd/candidate'
+
+# Run the ported fixture conformance suite after tests are activated
+RECIPE_CONFORMANCE=1 go test -tags=conformance ./conformance -run TestFixtures
 ```
 
 The CLI binary is `recipe-eval`; `go run ./cmd/eval` also works. The examples use

@@ -1,0 +1,17 @@
+{
+  "python_class": "GourmetTraveller",
+  "python_module": "recipe_scrapers.gourmettraveller",
+  "hosts": [
+    "gourmettraveller.com.au"
+  ],
+  "fixtures": [
+    "tests/test_data/gourmettraveller.com.au/gourmettraveller.testhtml"
+  ],
+  "implemented_fields": [
+    "category",
+    "host",
+    "ingredient_groups",
+    "ingredients"
+  ],
+  "go_file": ""
+}

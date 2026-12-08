@@ -1,0 +1,16 @@
+{
+  "python_class": "AmazingRibs",
+  "python_module": "recipe_scrapers.amazingribs",
+  "hosts": [
+    "amazingribs.com"
+  ],
+  "fixtures": [
+    "tests/test_data/amazingribs.com/amazingribs_1.testhtml",
+    "tests/test_data/amazingribs.com/amazingribs_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

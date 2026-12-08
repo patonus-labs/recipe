@@ -1,0 +1,17 @@
+{
+  "python_class": "OmnivoresCookbook",
+  "python_module": "recipe_scrapers.omnivorescookbook",
+  "hosts": [
+    "omnivorescookbook.com"
+  ],
+  "fixtures": [
+    "tests/test_data/omnivorescookbook.com/omnivorescookbook_1.testhtml",
+    "tests/test_data/omnivorescookbook.com/omnivorescookbook_2.testhtml"
+  ],
+  "implemented_fields": [
+    "description",
+    "host",
+    "ingredients"
+  ],
+  "go_file": ""
+}

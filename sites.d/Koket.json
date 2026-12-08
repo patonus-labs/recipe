@@ -1,0 +1,14 @@
+{
+  "python_class": "Koket",
+  "python_module": "recipe_scrapers.koket",
+  "hosts": [
+    "koket.se"
+  ],
+  "fixtures": [
+    "tests/test_data/koket.se/koket.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

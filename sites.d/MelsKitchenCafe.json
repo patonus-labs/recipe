@@ -1,0 +1,15 @@
+{
+  "python_class": "MelsKitchenCafe",
+  "python_module": "recipe_scrapers.melskitchencafe",
+  "hosts": [
+    "melskitchencafe.com"
+  ],
+  "fixtures": [
+    "tests/test_data/melskitchencafe.com/melskitchencafe.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

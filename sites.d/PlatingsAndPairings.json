@@ -1,0 +1,16 @@
+{
+  "python_class": "PlatingsAndPairings",
+  "python_module": "recipe_scrapers.platingsandpairings",
+  "hosts": [
+    "platingsandpairings.com"
+  ],
+  "fixtures": [
+    "tests/test_data/platingsandpairings.com/platingsandpairings_1.testhtml",
+    "tests/test_data/platingsandpairings.com/platingsandpairings_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,17 @@
+{
+  "python_class": "TheKitchn",
+  "python_module": "recipe_scrapers.thekitchn",
+  "hosts": [
+    "thekitchn.com"
+  ],
+  "fixtures": [
+    "tests/test_data/thekitchn.com/thekitchn_1.testhtml",
+    "tests/test_data/thekitchn.com/thekitchn_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "site_name"
+  ],
+  "go_file": ""
+}

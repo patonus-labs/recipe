@@ -1,0 +1,15 @@
+{
+  "python_class": "MomsWithCrockPots",
+  "python_module": "recipe_scrapers.momswithcrockpots",
+  "hosts": [
+    "momswithcrockpots.com"
+  ],
+  "fixtures": [
+    "tests/test_data/momswithcrockpots.com/momswithcrockpots.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

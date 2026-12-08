@@ -1,0 +1,17 @@
+{
+  "python_class": "FranzoesischKochen",
+  "python_module": "recipe_scrapers.franzoesischkochen",
+  "hosts": [
+    "franzoesischkochen.de"
+  ],
+  "fixtures": [
+    "tests/test_data/franzoesischkochen.de/franzoesischkochen.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "host",
+    "instructions",
+    "yields"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,15 @@
+{
+  "python_class": "FifteenSpatulas",
+  "python_module": "recipe_scrapers.fifteenspatulas",
+  "hosts": [
+    "fifteenspatulas.com"
+  ],
+  "fixtures": [
+    "tests/test_data/fifteenspatulas.com/fifteenspatulas_1.testhtml",
+    "tests/test_data/fifteenspatulas.com/fifteenspatulas_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

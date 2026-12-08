@@ -1,0 +1,15 @@
+{
+  "python_class": "CookedAndLoved",
+  "python_module": "recipe_scrapers.cookedandloved",
+  "hosts": [
+    "cookedandloved.com"
+  ],
+  "fixtures": [
+    "tests/test_data/cookedandloved.com/cookedandloved_1.testhtml",
+    "tests/test_data/cookedandloved.com/cookedandloved_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

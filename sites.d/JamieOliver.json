@@ -1,0 +1,18 @@
+{
+  "python_class": "JamieOliver",
+  "python_module": "recipe_scrapers.jamieoliver",
+  "hosts": [
+    "jamieoliver.com"
+  ],
+  "fixtures": [
+    "tests/test_data/jamieoliver.com/jamieoliver_1.testhtml",
+    "tests/test_data/jamieoliver.com/jamieoliver_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "ingredients",
+    "instructions"
+  ],
+  "go_file": ""
+}

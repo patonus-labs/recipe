@@ -1,0 +1,17 @@
+{
+  "python_class": "CuisinezPourBebe",
+  "python_module": "recipe_scrapers.cuisinezpourbebe",
+  "hosts": [
+    "cuisinez-pour-bebe.fr"
+  ],
+  "fixtures": [
+    "tests/test_data/cuisinez-pour-bebe.fr/cuisinezpourbebe_1.testhtml",
+    "tests/test_data/cuisinez-pour-bebe.fr/cuisinezpourbebe_2.testhtml"
+  ],
+  "implemented_fields": [
+    "description",
+    "host",
+    "instructions"
+  ],
+  "go_file": ""
+}

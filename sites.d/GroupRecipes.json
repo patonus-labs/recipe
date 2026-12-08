@@ -1,0 +1,24 @@
+{
+  "python_class": "GroupRecipes",
+  "python_module": "recipe_scrapers.grouprecipes",
+  "hosts": [
+    "grouprecipes.com"
+  ],
+  "fixtures": [
+    "tests/test_data/grouprecipes.com/grouprecipes.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "category",
+    "description",
+    "host",
+    "image",
+    "ingredients",
+    "instructions",
+    "site_name",
+    "title",
+    "total_time",
+    "yields"
+  ],
+  "go_file": ""
+}

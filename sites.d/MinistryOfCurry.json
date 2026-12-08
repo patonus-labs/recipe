@@ -1,0 +1,15 @@
+{
+  "python_class": "MinistryOfCurry",
+  "python_module": "recipe_scrapers.ministryofcurry",
+  "hosts": [
+    "ministryofcurry.com"
+  ],
+  "fixtures": [
+    "tests/test_data/ministryofcurry.com/ministryofcurry.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

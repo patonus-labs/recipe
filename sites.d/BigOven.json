@@ -1,0 +1,18 @@
+{
+  "python_class": "BigOven",
+  "python_module": "recipe_scrapers.bigoven",
+  "hosts": [
+    "bigoven.com"
+  ],
+  "fixtures": [
+    "tests/test_data/bigoven.com/bigoven_1.testhtml",
+    "tests/test_data/bigoven.com/bigoven_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "instructions",
+    "yields"
+  ],
+  "go_file": ""
+}

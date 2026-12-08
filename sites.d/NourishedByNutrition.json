@@ -1,0 +1,14 @@
+{
+  "python_class": "NourishedByNutrition",
+  "python_module": "recipe_scrapers.nourishedbynutrition",
+  "hosts": [
+    "nourishedbynutrition.com"
+  ],
+  "fixtures": [
+    "tests/test_data/nourishedbynutrition.com/nourishedbynutrition.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

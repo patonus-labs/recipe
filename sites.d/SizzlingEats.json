@@ -1,0 +1,17 @@
+{
+  "python_class": "SizzlingEats",
+  "python_module": "recipe_scrapers.sizzlingeats",
+  "hosts": [
+    "sizzlingeats.com"
+  ],
+  "fixtures": [
+    "tests/test_data/sizzlingeats.com/sizzlingeats_1.testhtml",
+    "tests/test_data/sizzlingeats.com/sizzlingeats_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host",
+    "instructions"
+  ],
+  "go_file": ""
+}

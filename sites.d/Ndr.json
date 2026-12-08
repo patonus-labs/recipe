@@ -1,0 +1,18 @@
+{
+  "python_class": "Ndr",
+  "python_module": "recipe_scrapers.ndr",
+  "hosts": [
+    "ndr.de"
+  ],
+  "fixtures": [
+    "tests/test_data/ndr.de/ndr_1.testhtml",
+    "tests/test_data/ndr.de/ndr_2.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "host",
+    "ingredient_groups",
+    "instructions"
+  ],
+  "go_file": ""
+}

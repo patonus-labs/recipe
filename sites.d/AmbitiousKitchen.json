@@ -1,0 +1,17 @@
+{
+  "python_class": "AmbitiousKitchen",
+  "python_module": "recipe_scrapers.ambitiouskitchen",
+  "hosts": [
+    "ambitiouskitchen.com"
+  ],
+  "fixtures": [
+    "tests/test_data/ambitiouskitchen.com/ambitiouskitchen_1.testhtml",
+    "tests/test_data/ambitiouskitchen.com/ambitiouskitchen_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "ingredients"
+  ],
+  "go_file": ""
+}

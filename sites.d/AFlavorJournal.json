@@ -1,0 +1,16 @@
+{
+  "python_class": "AFlavorJournal",
+  "python_module": "recipe_scrapers.aflavorjournal",
+  "hosts": [
+    "aflavorjournal.com"
+  ],
+  "fixtures": [
+    "tests/test_data/aflavorjournal.com/aflavorjournal_1.testhtml",
+    "tests/test_data/aflavorjournal.com/aflavorjournal_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

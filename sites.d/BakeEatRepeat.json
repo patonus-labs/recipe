@@ -1,0 +1,16 @@
+{
+  "python_class": "BakeEatRepeat",
+  "python_module": "recipe_scrapers.bakeeatrepeat",
+  "hosts": [
+    "bake-eat-repeat.com"
+  ],
+  "fixtures": [
+    "tests/test_data/bake-eat-repeat.com/bakeeatrepeat_1.testhtml",
+    "tests/test_data/bake-eat-repeat.com/bakeeatrepeat_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

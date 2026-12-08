@@ -1,0 +1,22 @@
+{
+  "python_class": "JoshuaWeissman",
+  "python_module": "recipe_scrapers.joshuaweissman",
+  "hosts": [
+    "joshuaweissman.com"
+  ],
+  "fixtures": [
+    "tests/test_data/joshuaweissman.com/joshuaweissman.testhtml"
+  ],
+  "implemented_fields": [
+    "cook_time",
+    "description",
+    "host",
+    "ingredient_groups",
+    "ingredients",
+    "instructions",
+    "prep_time",
+    "total_time",
+    "yields"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,18 @@
+{
+  "python_class": "WomensWeeklyFood",
+  "python_module": "recipe_scrapers.womensweeklyfood",
+  "hosts": [
+    "womensweeklyfood.com.au"
+  ],
+  "fixtures": [
+    "tests/test_data/womensweeklyfood.com.au/womensweeklyfood_1.testhtml",
+    "tests/test_data/womensweeklyfood.com.au/womensweeklyfood_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "ingredients",
+    "instructions"
+  ],
+  "go_file": ""
+}

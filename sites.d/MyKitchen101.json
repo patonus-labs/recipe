@@ -1,0 +1,20 @@
+{
+  "python_class": "MyKitchen101",
+  "python_module": "recipe_scrapers.mykitchen101",
+  "hosts": [
+    "mykitchen101.com"
+  ],
+  "fixtures": [
+    "tests/test_data/mykitchen101.com/mykitchen101.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "equipment",
+    "host",
+    "ingredients",
+    "instructions",
+    "title",
+    "yields"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,19 @@
+{
+  "python_class": "RosannaPansino",
+  "python_module": "recipe_scrapers.rosannapansino",
+  "hosts": [
+    "rosannapansino.com"
+  ],
+  "fixtures": [
+    "tests/test_data/rosannapansino.com/rosannapansino.testhtml"
+  ],
+  "implemented_fields": [
+    "description",
+    "host",
+    "ingredients",
+    "instructions",
+    "title",
+    "total_time"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,23 @@
+{
+  "python_class": "GrimGrains",
+  "python_module": "recipe_scrapers.grimgrains",
+  "hosts": [
+    "grimgrains.com"
+  ],
+  "fixtures": [
+    "tests/test_data/grimgrains.com/grimgrains_1.testhtml",
+    "tests/test_data/grimgrains.com/grimgrains_2.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "host",
+    "image",
+    "ingredient_groups",
+    "ingredients",
+    "instructions",
+    "title",
+    "total_time",
+    "yields"
+  ],
+  "go_file": ""
+}

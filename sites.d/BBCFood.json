@@ -1,0 +1,18 @@
+{
+  "python_class": "BBCFood",
+  "python_module": "recipe_scrapers.bbcfood",
+  "hosts": [
+    "bbc.co.uk",
+    "bbc.com"
+  ],
+  "fixtures": [
+    "tests/test_data/bbc.com/bbcfood_1.testhtml",
+    "tests/test_data/bbc.com/bbcfood_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "title"
+  ],
+  "go_file": ""
+}

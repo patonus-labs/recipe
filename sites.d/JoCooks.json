@@ -1,0 +1,15 @@
+{
+  "python_class": "JoCooks",
+  "python_module": "recipe_scrapers.jocooks",
+  "hosts": [
+    "jocooks.com"
+  ],
+  "fixtures": [
+    "tests/test_data/jocooks.com/jocooks.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

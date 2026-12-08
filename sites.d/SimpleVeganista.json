@@ -1,0 +1,14 @@
+{
+  "python_class": "SimpleVeganista",
+  "python_module": "recipe_scrapers.simpleveganista",
+  "hosts": [
+    "simple-veganista.com"
+  ],
+  "fixtures": [
+    "tests/test_data/simple-veganista.com/simpleveganista.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

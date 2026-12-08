@@ -1,0 +1,15 @@
+{
+  "python_class": "Miljuschka",
+  "python_module": "recipe_scrapers.miljuschka",
+  "hosts": [
+    "miljuschka.nl"
+  ],
+  "fixtures": [
+    "tests/test_data/miljuschka.nl/miljuschka.testhtml",
+    "tests/test_data/miljuschka.nl/miljuschka_groups.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

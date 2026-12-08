@@ -1,0 +1,16 @@
+{
+  "python_class": "GlutenFreeOnAShoeString",
+  "python_module": "recipe_scrapers.glutenfreeonashoestring",
+  "hosts": [
+    "glutenfreeonashoestring.com"
+  ],
+  "fixtures": [
+    "tests/test_data/glutenfreeonashoestring.com/glutenfreeonashoestring_1.testhtml",
+    "tests/test_data/glutenfreeonashoestring.com/glutenfreeonashoestring_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

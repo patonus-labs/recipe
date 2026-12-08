@@ -1,0 +1,20 @@
+{
+  "python_class": "Yamasa",
+  "python_module": "recipe_scrapers.yamasa",
+  "hosts": [
+    "recipe.yamasa.com"
+  ],
+  "fixtures": [
+    "tests/test_data/recipe.yamasa.com/yamasa_1.testhtml",
+    "tests/test_data/recipe.yamasa.com/yamasa_2.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "cuisine",
+    "host",
+    "ingredient_groups",
+    "ingredients",
+    "instructions"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,17 @@
+{
+  "python_class": "ReceitasNestleBR",
+  "python_module": "recipe_scrapers.receitasnestlebr",
+  "hosts": [
+    "receitasnestle.com.br"
+  ],
+  "fixtures": [
+    "tests/test_data/receitasnestle.com.br/receitasnestlebr_1.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "instructions",
+    "ratings",
+    "total_time"
+  ],
+  "go_file": ""
+}

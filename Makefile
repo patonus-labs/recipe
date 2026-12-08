@@ -2,12 +2,16 @@ GO ?= go
 GOLANGCI_LINT ?= golangci-lint
 STATICCHECK ?= staticcheck
 GOVULNCHECK ?= govulncheck
+ROOT_COVER_MIN ?= 95
+EVAL_COVER_MIN ?= 30
+LIB_PKGS := $(shell go list ./... | grep -v '/cmd/')
+EVAL_PKGS := $(shell cd eval && go list ./... | grep -v '/cmd/')
 
-.PHONY: all check fmt fmt-check tidy-check vet staticcheck lint test test-race vuln build eval-check eval-test eval-lint eval-vet eval-vuln eval-build
+.PHONY: all check fmt fmt-check tidy-check gen-check vet staticcheck lint test test-race vuln build cover cover-check eval-cover eval-cover-check eval-check eval-conformance eval-test eval-lint eval-vet eval-vuln eval-build
 
 all: check
 
-check: fmt-check tidy-check vet staticcheck lint test build vuln eval-check
+check: fmt-check tidy-check gen-check vet staticcheck lint test build vuln cover-check eval-check eval-cover-check
 
 fmt:
 	gofmt -w $$(find . -name '*.go' -not -path './eval/datasets/*' -not -path './eval/.venv/*')
@@ -19,7 +23,12 @@ fmt-check:
 
 tidy-check:
 	$(GO) mod tidy
-	git diff --exit-code -- go.mod go.sum
+	cd eval && $(GO) mod tidy
+	git diff --exit-code -- go.mod go.sum eval/go.mod eval/go.sum
+
+gen-check:
+	$(GO) generate ./internal/sites
+	git diff --exit-code -- internal/sites/registry.go sites.json
 
 vet:
 	$(GO) vet ./...
@@ -39,10 +48,29 @@ test-race:
 vuln:
 	$(GOVULNCHECK) ./...
 
+cover:
+	$(GO) test -coverprofile=coverage.out $(LIB_PKGS)
+	$(GO) tool cover -func=coverage.out | tail -1
+
+cover-check:
+	$(GO) test -coverprofile=coverage.out $(LIB_PKGS)
+	./scripts/coverage-check.sh coverage.out $(ROOT_COVER_MIN)
+
+eval-cover:
+	cd eval && $(GO) test -coverprofile=coverage.out $(EVAL_PKGS)
+	cd eval && $(GO) tool cover -func=coverage.out | tail -1
+
+eval-cover-check:
+	cd eval && $(GO) test -coverprofile=coverage.out $(EVAL_PKGS)
+	cd eval && ../scripts/coverage-check.sh coverage.out $(EVAL_COVER_MIN)
+
 build:
 	$(GO) build ./...
 
 eval-check: eval-tidy-check eval-vet eval-test eval-lint eval-build eval-vuln
+
+eval-conformance:
+	cd eval && RECIPE_CONFORMANCE=1 $(GO) test -tags=conformance ./conformance -run TestFixtures -count=1
 
 eval-tidy-check:
 	cd eval && $(GO) mod tidy

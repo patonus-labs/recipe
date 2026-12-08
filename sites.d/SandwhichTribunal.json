@@ -1,0 +1,14 @@
+{
+  "python_class": "SandwhichTribunal",
+  "python_module": "recipe_scrapers.sandwhichtribunal",
+  "hosts": [
+    "sandwichtribunal.com"
+  ],
+  "fixtures": [
+    "tests/test_data/sandwichtribunal.com/sandwhichtribunal.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

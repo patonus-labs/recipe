@@ -8,6 +8,10 @@ The module currently contains the public contract only. `Scrape` and
 scrapers are implemented. The eval harness in [`eval/`](eval/) captures the
 pinned Python baseline and compares a Go candidate against it.
 
+Site metadata lives in [`sites.d/`](sites.d/). Generated aggregates are
+`sites.json` and `internal/sites/registry.go`; regenerate them with
+`go generate ./internal/sites`.
+
 ## Contract
 
 ```go
@@ -22,10 +26,14 @@ for the full design and the public `Recipe` contract.
 ## Checks
 
 ```sh
-make check      # format, tidy, vet, staticcheck, lint, tests, build
-make test-race  # requires a C toolchain (CI runs this)
+make check             # format, tidy, generation, vet, staticcheck, lint,
+                        # tests, build, vuln, coverage, eval checks
+make test-race         # requires a C toolchain (CI runs this)
 make vuln
+make cover-check       # root library statement coverage floor
+make eval-cover-check  # eval harness statement coverage floor
 make eval-check
+make eval-conformance  # red until the corresponding sites are ported
 ```
 
 CI runs formatting, tidy, vet, staticcheck, golangci-lint, race tests, and

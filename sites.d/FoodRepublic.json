@@ -1,0 +1,17 @@
+{
+  "python_class": "FoodRepublic",
+  "python_module": "recipe_scrapers.foodrepublic",
+  "hosts": [
+    "foodrepublic.com"
+  ],
+  "fixtures": [
+    "tests/test_data/foodrepublic.com/foodrepublic_1.testhtml",
+    "tests/test_data/foodrepublic.com/foodrepublic_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "yields"
+  ],
+  "go_file": ""
+}

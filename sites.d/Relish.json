@@ -1,0 +1,14 @@
+{
+  "python_class": "Relish",
+  "python_module": "recipe_scrapers.relish",
+  "hosts": [
+    "relish.com"
+  ],
+  "fixtures": [
+    "tests/test_data/relish.com/relish.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

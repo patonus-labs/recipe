@@ -1,0 +1,16 @@
+{
+  "python_class": "ErinsCozyKitchen",
+  "python_module": "recipe_scrapers.erinscozykitchen",
+  "hosts": [
+    "erinscozykitchen.com"
+  ],
+  "fixtures": [
+    "tests/test_data/erinscozykitchen.com/erinscozykitchen_1.testhtml",
+    "tests/test_data/erinscozykitchen.com/erinscozykitchen_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

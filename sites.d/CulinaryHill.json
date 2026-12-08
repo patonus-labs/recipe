@@ -1,0 +1,17 @@
+{
+  "python_class": "CulinaryHill",
+  "python_module": "recipe_scrapers.culinaryhill",
+  "hosts": [
+    "culinaryhill.com"
+  ],
+  "fixtures": [
+    "tests/test_data/culinaryhill.com/culinaryhill_1.testhtml",
+    "tests/test_data/culinaryhill.com/culinaryhill_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host",
+    "ingredients"
+  ],
+  "go_file": ""
+}

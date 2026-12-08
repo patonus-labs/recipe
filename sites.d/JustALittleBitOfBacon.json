@@ -1,0 +1,15 @@
+{
+  "python_class": "JustALittleBitOfBacon",
+  "python_module": "recipe_scrapers.justalittlebitofbacon",
+  "hosts": [
+    "justalittlebitofbacon.com"
+  ],
+  "fixtures": [
+    "tests/test_data/justalittlebitofbacon.com/justalittlebitofbacon_1.testhtml",
+    "tests/test_data/justalittlebitofbacon.com/justalittlebitofbacon_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

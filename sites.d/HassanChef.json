@@ -1,0 +1,16 @@
+{
+  "python_class": "HassanChef",
+  "python_module": "recipe_scrapers.hassanchef",
+  "hosts": [
+    "hassanchef.com"
+  ],
+  "fixtures": [
+    "tests/test_data/hassanchef.com/hassanchef.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

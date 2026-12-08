@@ -1,0 +1,18 @@
+{
+  "python_class": "LinasMatkasse",
+  "python_module": "recipe_scrapers.linasmatkasse",
+  "hosts": [
+    "linasmatkasse.se"
+  ],
+  "fixtures": [
+    "tests/test_data/linasmatkasse.se/linasmatkasse_1.testhtml",
+    "tests/test_data/linasmatkasse.se/linasmatkasse_2.testhtml",
+    "tests/test_data/linasmatkasse.se/linasmatkasse_3.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

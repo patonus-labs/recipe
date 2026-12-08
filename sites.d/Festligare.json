@@ -1,0 +1,23 @@
+{
+  "python_class": "Festligare",
+  "python_module": "recipe_scrapers.festligare",
+  "hosts": [
+    "festligare.se"
+  ],
+  "fixtures": [
+    "tests/test_data/festligare.se/festligare_1.testhtml",
+    "tests/test_data/festligare.se/festligare_2.testhtml"
+  ],
+  "implemented_fields": [
+    "category",
+    "host",
+    "ingredient_groups",
+    "ingredients",
+    "instructions",
+    "keywords",
+    "ratings",
+    "ratings_count",
+    "yields"
+  ],
+  "go_file": ""
+}

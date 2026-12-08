@@ -1,0 +1,15 @@
+{
+  "python_class": "KennyMcGovern",
+  "python_module": "recipe_scrapers.kennymcgovern",
+  "hosts": [
+    "kennymcgovern.com"
+  ],
+  "fixtures": [
+    "tests/test_data/kennymcgovern.com/kennymcgovern.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "instructions"
+  ],
+  "go_file": ""
+}

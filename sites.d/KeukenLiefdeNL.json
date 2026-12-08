@@ -1,0 +1,24 @@
+{
+  "python_class": "KeukenLiefdeNL",
+  "python_module": "recipe_scrapers.keukenliefdenl",
+  "hosts": [
+    "keukenliefde.nl"
+  ],
+  "fixtures": [
+    "tests/test_data/keukenliefde.nl/keukenliefdenl_1.testhtml",
+    "tests/test_data/keukenliefde.nl/keukenliefdenl_2.testhtml",
+    "tests/test_data/keukenliefde.nl/keukenliefdenl_3.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "category",
+    "description",
+    "host",
+    "ingredients",
+    "instructions",
+    "title",
+    "total_time",
+    "yields"
+  ],
+  "go_file": ""
+}

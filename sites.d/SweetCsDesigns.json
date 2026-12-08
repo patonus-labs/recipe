@@ -1,0 +1,14 @@
+{
+  "python_class": "SweetCsDesigns",
+  "python_module": "recipe_scrapers.sweetcsdesigns",
+  "hosts": [
+    "sweetcsdesigns.com"
+  ],
+  "fixtures": [
+    "tests/test_data/sweetcsdesigns.com/sweetcsdesigns.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

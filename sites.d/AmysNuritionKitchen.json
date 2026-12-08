@@ -1,0 +1,14 @@
+{
+  "python_class": "AmysNuritionKitchen",
+  "python_module": "recipe_scrapers.amysnuritionkitchen",
+  "hosts": [
+    "amysnutritionkitchen.com"
+  ],
+  "fixtures": [
+    "tests/test_data/amysnutritionkitchen.com/amysnuritionkitchen.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

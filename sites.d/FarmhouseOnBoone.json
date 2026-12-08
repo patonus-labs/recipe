@@ -1,0 +1,17 @@
+{
+  "python_class": "FarmhouseOnBoone",
+  "python_module": "recipe_scrapers.farmhouseonboone",
+  "hosts": [
+    "farmhouseonboone.com"
+  ],
+  "fixtures": [
+    "tests/test_data/farmhouseonboone.com/farmhouseonboone_1.testhtml",
+    "tests/test_data/farmhouseonboone.com/farmhouseonboone_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

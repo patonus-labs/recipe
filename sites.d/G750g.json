@@ -1,0 +1,15 @@
+{
+  "python_class": "G750g",
+  "python_module": "recipe_scrapers.g750g",
+  "hosts": [
+    "750g.com"
+  ],
+  "fixtures": [
+    "tests/test_data/750g.com/g750g.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "site_name"
+  ],
+  "go_file": ""
+}

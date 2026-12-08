@@ -1,0 +1,17 @@
+{
+  "python_class": "DobruChutAktualitySK",
+  "python_module": "recipe_scrapers.dobruchutaktualitysk",
+  "hosts": [
+    "dobruchut.aktuality.sk"
+  ],
+  "fixtures": [
+    "tests/test_data/dobruchut.aktuality.sk/dobruchutaktualitysk.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "instructions",
+    "keywords"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,20 @@
+{
+  "python_class": "FarmhouseDelivery",
+  "python_module": "recipe_scrapers.farmhousedelivery",
+  "hosts": [
+    "recipes.farmhousedelivery.com"
+  ],
+  "fixtures": [
+    "tests/test_data/recipes.farmhousedelivery.com/farmhousedelivery_1.testhtml",
+    "tests/test_data/recipes.farmhousedelivery.com/farmhousedelivery_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "image",
+    "ingredients",
+    "instructions",
+    "title",
+    "total_time"
+  ],
+  "go_file": ""
+}

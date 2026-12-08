@@ -1,0 +1,19 @@
+{
+  "python_class": "KalciRecept",
+  "python_module": "recipe_scrapers.kalcirecept",
+  "hosts": [
+    "kalcirecept.hu"
+  ],
+  "fixtures": [
+    "tests/test_data/kalcirecept.hu/kalcirecept.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "image",
+    "ingredients",
+    "instructions",
+    "site_name",
+    "title"
+  ],
+  "go_file": ""
+}

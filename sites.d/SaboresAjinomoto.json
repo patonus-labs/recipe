@@ -1,0 +1,21 @@
+{
+  "python_class": "SaboresAjinomoto",
+  "python_module": "recipe_scrapers.saboresajinomoto",
+  "hosts": [
+    "saboresajinomoto.com.br"
+  ],
+  "fixtures": [
+    "tests/test_data/saboresajinomoto.com.br/saboresanjinomoto_1.testhtml",
+    "tests/test_data/saboresajinomoto.com.br/saboresanjinomoto_2.testhtml"
+  ],
+  "implemented_fields": [
+    "category",
+    "host",
+    "ingredient_groups",
+    "ingredients",
+    "instructions",
+    "site_name",
+    "title"
+  ],
+  "go_file": ""
+}

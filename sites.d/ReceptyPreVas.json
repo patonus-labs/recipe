@@ -1,0 +1,16 @@
+{
+  "python_class": "ReceptyPreVas",
+  "python_module": "recipe_scrapers.receptyprevas",
+  "hosts": [
+    "receptyprevas.sk"
+  ],
+  "fixtures": [
+    "tests/test_data/receptyprevas.sk/receptyprevas.testhtml"
+  ],
+  "implemented_fields": [
+    "description",
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

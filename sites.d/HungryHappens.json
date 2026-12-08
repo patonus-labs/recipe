@@ -1,0 +1,16 @@
+{
+  "python_class": "HungryHappens",
+  "python_module": "recipe_scrapers.hungryhappens",
+  "hosts": [
+    "hungryhappens.net"
+  ],
+  "fixtures": [
+    "tests/test_data/hungryhappens.net/hungryhappens_1.testhtml",
+    "tests/test_data/hungryhappens.net/hungryhappens_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

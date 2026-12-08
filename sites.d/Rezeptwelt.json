@@ -1,0 +1,21 @@
+{
+  "python_class": "Rezeptwelt",
+  "python_module": "recipe_scrapers.rezeptwelt",
+  "hosts": [
+    "rezeptwelt.de"
+  ],
+  "fixtures": [
+    "tests/test_data/rezeptwelt.de/rezeptwelt_1.testhtml",
+    "tests/test_data/rezeptwelt.de/rezeptwelt_2.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "cuisine",
+    "description",
+    "host",
+    "instructions",
+    "language",
+    "site_name"
+  ],
+  "go_file": ""
+}

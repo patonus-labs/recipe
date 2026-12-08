@@ -1,0 +1,16 @@
+{
+  "python_class": "TheCleverCarrot",
+  "python_module": "recipe_scrapers.theclevercarrot",
+  "hosts": [
+    "theclevercarrot.com"
+  ],
+  "fixtures": [
+    "tests/test_data/theclevercarrot.com/theclevercarrot_1.testhtml",
+    "tests/test_data/theclevercarrot.com/theclevercarrot_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

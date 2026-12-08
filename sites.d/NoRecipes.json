@@ -1,0 +1,16 @@
+{
+  "python_class": "NoRecipes",
+  "python_module": "recipe_scrapers.norecipes",
+  "hosts": [
+    "norecipes.com"
+  ],
+  "fixtures": [
+    "tests/test_data/norecipes.com/norecipes_1.testhtml",
+    "tests/test_data/norecipes.com/norecipes_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredients"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,19 @@
+{
+  "python_class": "VelocidadCuchara",
+  "python_module": "recipe_scrapers.velocidadcuchara",
+  "hosts": [
+    "velocidadcuchara.com"
+  ],
+  "fixtures": [
+    "tests/test_data/velocidadcuchara.com/velocidadcuchara_1.testhtml",
+    "tests/test_data/velocidadcuchara.com/velocidadcuchara_2.testhtml",
+    "tests/test_data/velocidadcuchara.com/velocidadcuchara_3.testhtml",
+    "tests/test_data/velocidadcuchara.com/velocidadcuchara_4.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "ingredients"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,19 @@
+{
+  "python_class": "BongEats",
+  "python_module": "recipe_scrapers.bongeats",
+  "hosts": [
+    "bongeats.com"
+  ],
+  "fixtures": [
+    "tests/test_data/bongeats.com/bongeats_1.testhtml",
+    "tests/test_data/bongeats.com/bongeats_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "ingredients",
+    "instructions",
+    "site_name"
+  ],
+  "go_file": ""
+}

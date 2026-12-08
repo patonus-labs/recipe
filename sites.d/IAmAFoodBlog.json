@@ -1,0 +1,17 @@
+{
+  "python_class": "IAmAFoodBlog",
+  "python_module": "recipe_scrapers.iamafoodblog",
+  "hosts": [
+    "iamafoodblog.com"
+  ],
+  "fixtures": [
+    "tests/test_data/iamafoodblog.com/iamafoodblog_1.testhtml",
+    "tests/test_data/iamafoodblog.com/iamafoodblog_2.testhtml",
+    "tests/test_data/iamafoodblog.com/iamafoodblog_3.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

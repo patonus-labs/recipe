@@ -1,0 +1,14 @@
+{
+  "python_class": "EatingWell",
+  "python_module": "recipe_scrapers.eatingwell",
+  "hosts": [
+    "eatingwell.com"
+  ],
+  "fixtures": [
+    "tests/test_data/eatingwell.com/eatingwell.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

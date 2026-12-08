@@ -1,0 +1,17 @@
+{
+  "python_class": "TheFlavorBender",
+  "python_module": "recipe_scrapers.theflavorbender",
+  "hosts": [
+    "theflavorbender.com"
+  ],
+  "fixtures": [
+    "tests/test_data/theflavorbender.com/theflavorbender_1.testhtml",
+    "tests/test_data/theflavorbender.com/theflavorbender_2.testhtml",
+    "tests/test_data/theflavorbender.com/theflavorbender_3.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

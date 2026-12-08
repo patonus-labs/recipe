@@ -1,0 +1,17 @@
+{
+  "python_class": "EthanChlebowski",
+  "python_module": "recipe_scrapers.ethanchlebowski",
+  "hosts": [
+    "ethanchlebowski.com"
+  ],
+  "fixtures": [
+    "tests/test_data/ethanchlebowski.com/ethanchlebowski.testhtml"
+  ],
+  "implemented_fields": [
+    "cuisine",
+    "description",
+    "host",
+    "ratings"
+  ],
+  "go_file": ""
+}

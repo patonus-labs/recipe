@@ -1,0 +1,16 @@
+{
+  "python_class": "CookFastRecipes",
+  "python_module": "recipe_scrapers.cookfastrecipes",
+  "hosts": [
+    "cookfastrecipes.com"
+  ],
+  "fixtures": [
+    "tests/test_data/cookfastrecipes.com/cookfastrecipes_1.testhtml",
+    "tests/test_data/cookfastrecipes.com/cookfastrecipes_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

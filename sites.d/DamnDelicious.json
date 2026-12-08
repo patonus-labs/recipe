@@ -1,0 +1,15 @@
+{
+  "python_class": "DamnDelicious",
+  "python_module": "recipe_scrapers.damndelicious",
+  "hosts": [
+    "damndelicious.net"
+  ],
+  "fixtures": [
+    "tests/test_data/damndelicious.net/damndelicious_1.testhtml",
+    "tests/test_data/damndelicious.net/damndelicious_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

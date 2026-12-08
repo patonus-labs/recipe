@@ -1,0 +1,28 @@
+{
+  "python_class": "DonalSkehan",
+  "python_module": "recipe_scrapers.donalskehan",
+  "hosts": [
+    "donalskehan.com"
+  ],
+  "fixtures": [
+    "tests/test_data/donalskehan.com/donalskehan_1.testhtml",
+    "tests/test_data/donalskehan.com/donalskehan_2.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "category",
+    "description",
+    "equipment",
+    "host",
+    "image",
+    "ingredient_groups",
+    "ingredients",
+    "instructions",
+    "keywords",
+    "site_name",
+    "title",
+    "total_time",
+    "yields"
+  ],
+  "go_file": ""
+}

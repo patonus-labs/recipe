@@ -1,0 +1,17 @@
+{
+  "python_class": "HilahCooking",
+  "python_module": "recipe_scrapers.hilahcooking",
+  "hosts": [
+    "hilahcooking.com"
+  ],
+  "fixtures": [
+    "tests/test_data/hilahcooking.com/hilahcooking_1.testhtml",
+    "tests/test_data/hilahcooking.com/hilahcooking_2.testhtml"
+  ],
+  "implemented_fields": [
+    "description",
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

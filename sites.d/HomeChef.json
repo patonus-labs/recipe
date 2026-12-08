@@ -1,0 +1,15 @@
+{
+  "python_class": "HomeChef",
+  "python_module": "recipe_scrapers.homechef",
+  "hosts": [
+    "homechef.com"
+  ],
+  "fixtures": [
+    "tests/test_data/homechef.com/homechef.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "instructions"
+  ],
+  "go_file": ""
+}

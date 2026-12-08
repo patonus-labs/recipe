@@ -1,0 +1,90 @@
+name: Eval gate
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "eval/**"
+      - "internal/sites/**"
+      - "recipe.go"
+      - "scrape.go"
+      - "options.go"
+      - "errors.go"
+      - "sites.d/**"
+      - "sites.json"
+      - "go.mod"
+      - "go.sum"
+  pull_request:
+    paths:
+      - "eval/**"
+      - "internal/sites/**"
+      - "recipe.go"
+      - "scrape.go"
+      - "options.go"
+      - "errors.go"
+      - "sites.d/**"
+      - "sites.json"
+      - "go.mod"
+      - "go.sum"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  GO_VERSION: "1.27.x"
+  UPSTREAM_REPO: https://github.com/hhursev/recipe-scrapers.git
+  UPSTREAM_TAG: 15.14.0
+
+jobs:
+  gate:
+    name: Pinned baseline gate
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: eval
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: ${{ env.GO_VERSION }}
+          cache: true
+          cache-dependency-path: eval/go.sum
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+      - uses: astral-sh/setup-uv@v10.1.0
+        with:
+          enable-cache: true
+          cache-dependency-glob: eval/baseline/python.lock
+      - name: Restore pinned corpus and baseline
+        uses: actions/cache@v4
+        with:
+          path: |
+            eval/datasets/recipe-scrapers-15.14.0
+            eval/datasets/baseline-15.14.0
+          key: recipe-eval-${{ hashFiles('eval/baseline/upstream.lock', 'eval/baseline/fixtures.lock', 'eval/baseline/python.lock') }}
+      - name: Clone pinned corpus
+        run: |
+          if [ ! -d datasets/recipe-scrapers-15.14.0/tests/test_data ]; then
+            git clone --depth 1 --branch "$UPSTREAM_TAG" "$UPSTREAM_REPO" datasets/recipe-scrapers-15.14.0
+          fi
+      - name: Install pinned Python environment
+        run: |
+          uv venv --python 3.14 .venv
+          uv pip install --python .venv/bin/python -r baseline/python.lock
+      - name: Capture baseline if missing
+        run: |
+          if [ ! -f datasets/baseline-15.14.0/baseline.jsonl ]; then
+            go run ./cmd/eval capture-baseline
+          fi
+      - name: Validate locks, manifest, bugs, and baseline
+        run: go run ./cmd/eval validate
+      - name: Build candidate
+        run: go build -o /tmp/recipe-candidate ./cmd/candidate
+      - name: Regression gate
+        run: |
+          go run ./cmd/eval gate \
+            --status ported \
+            --since snapshots/phase-0.json \
+            --candidate-command /tmp/recipe-candidate

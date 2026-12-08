@@ -1,0 +1,16 @@
+{
+  "python_class": "MexicanPlease",
+  "python_module": "recipe_scrapers.mexicanplease",
+  "hosts": [
+    "mexicanplease.com"
+  ],
+  "fixtures": [
+    "tests/test_data/mexicanplease.com/mexicanplease.testhtml",
+    "tests/test_data/mexicanplease.com/mexicanplease_1.testhtml",
+    "tests/test_data/mexicanplease.com/mexicanplease_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

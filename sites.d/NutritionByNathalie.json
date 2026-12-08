@@ -1,0 +1,19 @@
+{
+  "python_class": "NutritionByNathalie",
+  "python_module": "recipe_scrapers.nutritionbynathalie",
+  "hosts": [
+    "nutritionbynathalie.com"
+  ],
+  "fixtures": [
+    "tests/test_data/nutritionbynathalie.com/nutritionbynathalie.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "image",
+    "ingredients",
+    "instructions",
+    "ratings",
+    "title"
+  ],
+  "go_file": ""
+}

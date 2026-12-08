@@ -1,0 +1,17 @@
+{
+  "python_class": "Tasteline",
+  "python_module": "recipe_scrapers.tasteline",
+  "hosts": [
+    "tasteline.com"
+  ],
+  "fixtures": [
+    "tests/test_data/tasteline.com/tasteline_1.testhtml",
+    "tests/test_data/tasteline.com/tasteline_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "ingredients"
+  ],
+  "go_file": ""
+}
