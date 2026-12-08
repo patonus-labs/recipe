@@ -19,5 +19,5 @@
     "ratings_count",
     "yields"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/festligare.go"
 }

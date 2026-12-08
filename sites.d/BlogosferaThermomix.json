@@ -90,5 +90,6 @@
     "title",
     "yields"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/blogosfera_thermomix.go",
+  "canonical_host": "blogosferathermomix.es"
 }

@@ -20,5 +20,5 @@
     "total_time",
     "yields"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/latelier_de_roxane.go"
 }

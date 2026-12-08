@@ -18,5 +18,5 @@
     "nutrients",
     "prep_time"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/kikkoman.go"
 }

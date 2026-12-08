@@ -148,7 +148,8 @@
         "nutrients",
         "prep_time",
         "total_time"
-      ]
+      ],
+      "go_file": "internal/sites/alittle_bit_yummy.go"
     },
     {
       "python_class": "ASweetPeaChef",
@@ -277,7 +278,8 @@
         "site_name",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/afghan_kitchen_recipes.go"
     },
     {
       "python_class": "AfricanBites",
@@ -581,7 +583,8 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/amazing_oriental.go"
     },
     {
       "python_class": "AmazingRibs",
@@ -936,7 +939,9 @@
         "ingredients",
         "instructions",
         "title"
-      ]
+      ],
+      "canonical_host": "bakels.com.au",
+      "go_file": "internal/sites/bakels.go"
     },
     {
       "python_class": "BakerByNature",
@@ -1202,7 +1207,8 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/billa.go"
     },
     {
       "python_class": "BillyParisi",
@@ -1358,7 +1364,9 @@
         "site_name",
         "title",
         "yields"
-      ]
+      ],
+      "canonical_host": "blogosferathermomix.es",
+      "go_file": "internal/sites/blogosfera_thermomix.go"
     },
     {
       "python_class": "BlueApron",
@@ -1409,7 +1417,8 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/bodybuilding.go"
     },
     {
       "python_class": "Bofrost",
@@ -1525,7 +1534,8 @@
         "site_name",
         "title",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/bricel_et_baklava.go"
     },
     {
       "python_class": "BrokenOvenBaking",
@@ -1828,7 +1838,8 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/chefnini.go"
     },
     {
       "python_class": "ChewOutLoud",
@@ -1883,7 +1894,8 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/choose_homemade.go"
     },
     {
       "python_class": "CleanEatingKitchen",
@@ -3368,7 +3380,8 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/felix_kitchen.go"
     },
     {
       "python_class": "Festligare",
@@ -3390,7 +3403,8 @@
         "ratings",
         "ratings_count",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/festligare.go"
     },
     {
       "python_class": "FifteenGram",
@@ -4098,7 +4112,8 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/grim_grains.go"
     },
     {
       "python_class": "GroupRecipes",
@@ -4682,7 +4697,8 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/irish_central.go"
     },
     {
       "python_class": "ItDoesntTasteLikeChicken",
@@ -4811,7 +4827,8 @@
         "prep_time",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/joshua_weissman.go"
     },
     {
       "python_class": "JournalDesFemmes",
@@ -4927,7 +4944,8 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/julie_goodwin.go"
     },
     {
       "python_class": "Jumbo",
@@ -5004,7 +5022,8 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/just_bento.go"
     },
     {
       "python_class": "JustOneCookbook",
@@ -5106,7 +5125,8 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/kellys_clean_kitchen.go"
     },
     {
       "python_class": "KennethTemple",
@@ -5158,7 +5178,8 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/keuken_liefde_nl.go"
     },
     {
       "python_class": "KeyToMyLime",
@@ -5211,7 +5232,8 @@
         "ingredients",
         "nutrients",
         "prep_time"
-      ]
+      ],
+      "go_file": "internal/sites/kikkoman.go"
     },
     {
       "python_class": "KingArthur",
@@ -5484,7 +5506,8 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/latelier_de_roxane.go"
     },
     {
       "python_class": "LaCucinaItaliana",
@@ -6103,7 +6126,8 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/meat_church.go"
     },
     {
       "python_class": "MeganVsKitchen",
@@ -6367,7 +6391,8 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/molly_baz.go"
     },
     {
       "python_class": "MomOnTimeout",
@@ -6632,7 +6657,8 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/nhshealthier_families.go"
     },
     {
       "python_class": "NIHHealthyEating",
@@ -7049,7 +7075,8 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/one_seven_seven_milk_street.go"
     },
     {
       "python_class": "OneSweetAppetite",
@@ -7188,7 +7215,8 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/panini_happy.go"
     },
     {
       "python_class": "PanlasangPinoy",
@@ -7524,7 +7552,8 @@
         "instructions",
         "title",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/poppy_cooks.go"
     },
     {
       "python_class": "PostPunkKitchen",
@@ -8128,7 +8157,8 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/rick_bayless.go"
     },
     {
       "python_class": "RosannaPansino",
@@ -8189,7 +8219,8 @@
         "instructions",
         "title",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/rutger_bakt.go"
     },
     {
       "python_class": "SaboresAjinomoto",
@@ -8460,7 +8491,8 @@
         "instructions",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/shark_ninja.go"
     },
     {
       "python_class": "SheLikesFood",
@@ -8832,7 +8864,8 @@
         "nutrients",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/spis_bedre.go"
     },
     {
       "python_class": "Springlane",
@@ -9414,7 +9447,8 @@
         "site_name",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/the_cooking_guy.go"
     },
     {
       "python_class": "TheCountryCook",
@@ -9887,7 +9921,8 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/thirty_seconds.go"
     },
     {
       "python_class": "ThisHealthyTable",
@@ -10114,7 +10149,8 @@
         "prep_time",
         "site_name",
         "total_time"
-      ]
+      ],
+      "go_file": "internal/sites/usdamy_plate.go"
     },
     {
       "python_class": "UitPaulinesKeukenNL",
@@ -10263,7 +10299,8 @@
         "ingredients",
         "instructions",
         "title"
-      ]
+      ],
+      "go_file": "internal/sites/vegan_society.go"
     },
     {
       "python_class": "Vegetarbloggen",
@@ -10334,7 +10371,8 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/veronique_cloutier.go"
     },
     {
       "python_class": "WDR",
@@ -10521,7 +10559,8 @@
         "title",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/wiki_cookbook.go"
     },
     {
       "python_class": "WilliamsSonoma",

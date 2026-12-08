@@ -18,5 +18,5 @@
     "instructions",
     "title"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/vegan_society.go"
 }

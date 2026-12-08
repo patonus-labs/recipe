@@ -21,5 +21,6 @@
     "instructions",
     "title"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/bakels.go",
+  "canonical_host": "bakels.com.au"
 }
