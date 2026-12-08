@@ -121,7 +121,8 @@ var Registry = map[string]Site{
 		Implemented:   []string{"author", "category", "cook_time", "description", "host", "ingredients", "instructions", "nutrients", "prep_time", "ratings", "ratings_count", "title", "total_time", "yields"},
 		SchemaMode:    "",
 		CanonicalHost: "",
-		GoFile:        "",
+		GoFile:        "internal/sites/aberle_home.go",
+		Scraper:       aberleHomeScraper,
 	},
 	"claudia.abril.com.br": {
 		PythonClass:   "Abril",
@@ -206,7 +207,8 @@ var Registry = map[string]Site{
 		Implemented:   []string{"author", "category", "cuisine", "description", "host", "image", "ingredients", "instructions", "ratings", "site_name", "title", "total_time", "yields"},
 		SchemaMode:    "",
 		CanonicalHost: "",
-		GoFile:        "",
+		GoFile:        "internal/sites/albert_cz.go",
+		Scraper:       albertCzScraper,
 	},
 	"ah.be": {
 		PythonClass:   "AlbertHeijn",
@@ -238,7 +240,8 @@ var Registry = map[string]Site{
 		Implemented:   []string{"author", "category", "cook_time", "host", "image", "ingredients", "instructions", "prep_time", "site_name", "title", "total_time", "yields"},
 		SchemaMode:    "",
 		CanonicalHost: "",
-		GoFile:        "",
+		GoFile:        "internal/sites/aldi.go",
+		Scraper:       aldiScraper,
 	},
 	"aldi-nord.de": {
 		PythonClass:   "AldiNord",
@@ -390,7 +393,8 @@ var Registry = map[string]Site{
 		Implemented:   []string{"author", "category", "cuisine", "description", "host", "image", "ingredients", "instructions", "ratings", "title", "total_time", "yields"},
 		SchemaMode:    "",
 		CanonicalHost: "",
-		GoFile:        "",
+		GoFile:        "internal/sites/all_nutritious.go",
+		Scraper:       allNutritiousScraper,
 	},
 	"allrecipes.com": {
 		PythonClass:   "AllRecipes",
@@ -561,7 +565,8 @@ var Registry = map[string]Site{
 		Implemented:   []string{"author", "category", "cook_time", "description", "equipment", "host", "ingredient_groups", "ingredients", "instructions", "prep_time", "title", "total_time", "yields"},
 		SchemaMode:    "",
 		CanonicalHost: "",
-		GoFile:        "",
+		GoFile:        "internal/sites/argiro.go",
+		Scraper:       argiroScraper,
 	},
 	"arla.se": {
 		PythonClass:   "Arla",
@@ -2537,7 +2542,8 @@ var Registry = map[string]Site{
 		Implemented:   []string{"author", "category", "cuisine", "description", "host", "image", "ingredient_groups", "ingredients", "instructions", "ratings", "title", "total_time", "yields"},
 		SchemaMode:    "",
 		CanonicalHost: "",
-		GoFile:        "",
+		GoFile:        "internal/sites/dishnz.go",
+		Scraper:       dishnzScraper,
 	},
 	"dobruchut.aktuality.sk": {
 		PythonClass:   "DobruChutAktualitySK",
@@ -2569,7 +2575,8 @@ var Registry = map[string]Site{
 		Implemented:   []string{"author", "category", "description", "equipment", "host", "image", "ingredient_groups", "ingredients", "instructions", "keywords", "site_name", "title", "total_time", "yields"},
 		SchemaMode:    "",
 		CanonicalHost: "",
-		GoFile:        "",
+		GoFile:        "internal/sites/donal_skehan.go",
+		Scraper:       donalSkehanScraper,
 	},
 	"donnahay.com.au": {
 		PythonClass:   "DonnaHay",
@@ -2579,7 +2586,8 @@ var Registry = map[string]Site{
 		Implemented:   []string{"author", "host", "image", "ingredient_groups", "ingredients", "instructions", "keywords", "site_name", "title", "total_time", "yields"},
 		SchemaMode:    "",
 		CanonicalHost: "",
-		GoFile:        "",
+		GoFile:        "internal/sites/donna_hay.go",
+		Scraper:       donnaHayScraper,
 	},
 	"downshiftology.com": {
 		PythonClass:   "Downshiftology",
@@ -3131,7 +3139,8 @@ var Registry = map[string]Site{
 		Implemented:   []string{"author", "category", "cook_time", "description", "host", "image", "ingredients", "instructions", "prep_time", "title", "total_time", "yields"},
 		SchemaMode:    "",
 		CanonicalHost: "",
-		GoFile:        "",
+		GoFile:        "internal/sites/flavors_by_linbie.go",
+		Scraper:       flavorsByLinbieScraper,
 	},
 	"food.com": {
 		PythonClass:   "Food",
@@ -3485,7 +3494,8 @@ var Registry = map[string]Site{
 		Implemented:   []string{"author", "category", "cook_time", "cuisine", "description", "host", "image", "ingredients", "instructions", "nutrients", "prep_time", "ratings", "total_time"},
 		SchemaMode:    "",
 		CanonicalHost: "",
-		GoFile:        "",
+		GoFile:        "internal/sites/grand_frais.go",
+		Scraper:       grandFraisScraper,
 	},
 	"grandbaby-cakes.com": {
 		PythonClass:   "GrandbabyCakes",
@@ -3528,7 +3538,8 @@ var Registry = map[string]Site{
 		Implemented:   []string{"author", "category", "description", "host", "image", "ingredients", "instructions", "site_name", "title", "total_time", "yields"},
 		SchemaMode:    "",
 		CanonicalHost: "",
-		GoFile:        "",
+		GoFile:        "internal/sites/group_recipes.go",
+		Scraper:       groupRecipesScraper,
 	},
 	"heb.com": {
 		PythonClass:   "HEB",
@@ -4859,7 +4870,8 @@ var Registry = map[string]Site{
 		Implemented:   []string{"author", "category", "cook_time", "cuisine", "description", "host", "image", "ingredient_groups", "ingredients", "instructions", "prep_time", "title", "total_time", "yields"},
 		SchemaMode:    "",
 		CanonicalHost: "",
-		GoFile:        "",
+		GoFile:        "internal/sites/love_food.go",
+		Scraper:       loveFoodScraper,
 	},
 	"lovingitvegan.com": {
 		PythonClass:   "Lovingitvegan",
@@ -4890,7 +4902,8 @@ var Registry = map[string]Site{
 		Implemented:   []string{"author", "category", "cuisine", "description", "equipment", "host", "image", "ingredients", "instructions", "title", "total_time", "yields"},
 		SchemaMode:    "",
 		CanonicalHost: "",
-		GoFile:        "",
+		GoFile:        "internal/sites/madame_cuisine.go",
+		Scraper:       madameCuisineScraper,
 	},
 	"madame.lefigaro.fr": {
 		PythonClass:   "MadameLeFigaro",
@@ -5037,7 +5050,8 @@ var Registry = map[string]Site{
 		Implemented:   []string{"author", "category", "cook_time", "host", "ingredient_groups", "ingredients", "instructions", "language", "prep_time", "title", "total_time", "yields"},
 		SchemaMode:    "",
 		CanonicalHost: "",
-		GoFile:        "",
+		GoFile:        "internal/sites/meljoulwan.go",
+		Scraper:       meljoulwanScraper,
 	},
 	"melissaknorris.com": {
 		PythonClass:   "MellisaKNorris",
@@ -5378,7 +5392,8 @@ var Registry = map[string]Site{
 		Implemented:   []string{"cook_time", "description", "host", "image", "ingredient_groups", "ingredients", "instructions", "nutrients", "prep_time", "site_name", "title", "total_time", "yields"},
 		SchemaMode:    "",
 		CanonicalHost: "",
-		GoFile:        "",
+		GoFile:        "internal/sites/nihhealthy_eating.go",
+		Scraper:       nIHHealthyEatingScraper,
 	},
 	"nrk.no": {
 		PythonClass:   "NRKMat",
@@ -5666,7 +5681,8 @@ var Registry = map[string]Site{
 		Implemented:   []string{"author", "category", "description", "dietary_restrictions", "host", "ingredient_groups", "ingredients", "instructions", "keywords", "title", "yields"},
 		SchemaMode:    "",
 		CanonicalHost: "",
-		GoFile:        "",
+		GoFile:        "internal/sites/ottolenghi_books.go",
+		Scraper:       ottolenghiBooksScraper,
 	},
 	"ourbestbites.com": {
 		PythonClass:   "OurBestBites",
@@ -5806,7 +5822,8 @@ var Registry = map[string]Site{
 		Implemented:   []string{"author", "description", "host", "ingredients", "instructions", "language", "prep_time", "site_name", "title", "total_time", "yields"},
 		SchemaMode:    "",
 		CanonicalHost: "",
-		GoFile:        "",
+		GoFile:        "internal/sites/picnic.go",
+		Scraper:       picnicScraper,
 	},
 	"piesandplots.net": {
 		PythonClass:   "PiesAndPlots",
@@ -6053,7 +6070,8 @@ var Registry = map[string]Site{
 		Implemented:   []string{"author", "cook_time", "description", "host", "ingredient_groups", "ingredients", "instructions", "language", "prep_time", "title", "total_time", "yields"},
 		SchemaMode:    "",
 		CanonicalHost: "",
-		GoFile:        "",
+		GoFile:        "internal/sites/quaker_oats.go",
+		Scraper:       quakerOatsScraper,
 	},
 	"quitoque.fr": {
 		PythonClass:   "QuiToque",
@@ -6063,7 +6081,8 @@ var Registry = map[string]Site{
 		Implemented:   []string{"author", "canonical_url", "category", "description", "equipment", "host", "image", "ingredients", "instructions", "keywords", "nutrients", "prep_time", "title", "total_time", "yields"},
 		SchemaMode:    "",
 		CanonicalHost: "",
-		GoFile:        "",
+		GoFile:        "internal/sites/qui_toque.go",
+		Scraper:       quiToqueScraper,
 	},
 	"rachlmansfield.com": {
 		PythonClass:   "RachlMansfield",
@@ -6489,7 +6508,8 @@ var Registry = map[string]Site{
 		Implemented:   []string{"author", "cuisine", "description", "host", "image", "ingredient_groups", "ingredients", "instructions", "site_name", "title", "total_time", "yields"},
 		SchemaMode:    "",
 		CanonicalHost: "",
-		GoFile:        "",
+		GoFile:        "internal/sites/school_of_wok.go",
+		Scraper:       schoolOfWokScraper,
 	},
 	"scrambledandscrumptious.com": {
 		PythonClass:   "ScrambledAndScrumptious",
@@ -7072,7 +7092,8 @@ var Registry = map[string]Site{
 		Implemented:   []string{"author", "category", "description", "host", "image", "ingredient_groups", "ingredients", "instructions", "site_name", "title", "total_time", "yields"},
 		SchemaMode:    "",
 		CanonicalHost: "",
-		GoFile:        "",
+		GoFile:        "internal/sites/tasting_history.go",
+		Scraper:       tastingHistoryScraper,
 	},
 	"tasty.co": {
 		PythonClass:   "Tasty",
@@ -7559,7 +7580,8 @@ var Registry = map[string]Site{
 		Implemented:   []string{"author", "cook_time", "host", "ingredient_groups", "ingredients", "instructions", "keywords", "prep_time", "title", "total_time", "yields"},
 		SchemaMode:    "",
 		CanonicalHost: "",
-		GoFile:        "",
+		GoFile:        "internal/sites/tofoo.go",
+		Scraper:       tofooScraper,
 	},
 	"toriavey.com": {
 		PythonClass:   "ToriAvey",
@@ -7951,10 +7973,11 @@ var Registry = map[string]Site{
 		PythonModule:  "recipe_scrapers.xiachufang",
 		Hosts:         []string{"xiachufang.com"},
 		Fixtures:      []string{"tests/test_data/xiachufang.com/xiachufang_1.testhtml", "tests/test_data/xiachufang.com/xiachufang_2.testhtml"},
-		Implemented:   []string{"author", "category", "description", "host", "ingredient_groups", "ingredients", "instructions", "keywords", "language", "site_name", "title", "total_time", "yields"},
+		Implemented:   []string{"author", "category", "description", "host", "ingredient_groups", "ingredients", "instructions", "keywords", "language", "site_name", "title", "total_time", "yields", "ratings", "ratings_count"},
 		SchemaMode:    "",
 		CanonicalHost: "",
-		GoFile:        "",
+		GoFile:        "internal/sites/xiachufang.go",
+		Scraper:       xiachufangScraper,
 	},
 	"recipe.yamasa.com": {
 		PythonClass:   "Yamasa",

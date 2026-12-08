@@ -23,5 +23,9 @@
     "total_time",
     "yields"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/xiachufang.go",
+  "overrides": [
+    "ratings",
+    "ratings_count"
+  ]
 }
