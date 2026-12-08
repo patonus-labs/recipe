@@ -1,0 +1,25 @@
+{
+  "repo": "hhursev/recipe-scrapers",
+  "version": "15.14.0",
+  "commit": "1146a5788f5ee0419569f129ca64f116edce49af",
+  "fixture_revision": "1146a5788f5ee0419569f129ca64f116edce49af",
+  "fixture_root": "tests/test_data",
+  "python": {
+    "version": "3.14.4",
+    "environment": "baseline/python.lock"
+  },
+  "settings": {
+    "best_image_selection": true,
+    "suppress_exceptions": false,
+    "plugins": [
+      "ExceptionHandlingPlugin",
+      "BestImagePlugin",
+      "StaticValueExceptionHandlingPlugin",
+      "HTMLTagStripperPlugin",
+      "NormalizeStringPlugin",
+      "OpenGraphImageFetchPlugin",
+      "OpenGraphFillPlugin",
+      "SchemaOrgFillPlugin"
+    ]
+  }
+}

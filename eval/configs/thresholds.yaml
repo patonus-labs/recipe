@@ -1,0 +1,26 @@
+# Initial gate thresholds. Changes require review.
+modes:
+  parity:
+    exact_rate: 0.98
+    fuzzy_threshold: 0.90
+    list_f1: 0.98
+    metadata_match: 0.95
+    time_tolerance_minutes: 1
+  correctness:
+    exact_rate: 0.95
+    fuzzy_threshold: 0.85
+    list_f1: 0.95
+    metadata_match: 0.90
+    time_tolerance_minutes: 1
+fields:
+  title: {match: 1.0}
+  ingredients: {match: 1.0, metric: list_f1}
+  instructions_list: {match: 1.0, metric: list_f1}
+  image: {match: 1.0, metric: url}
+  total_time: {match: 1.0, metric: time}
+  prep_time: {match: 1.0, metric: time}
+  cook_time: {match: 1.0, metric: time}
+  yields: {match: 0.95}
+  ratings: {match: 0.95}
+  ratings_count: {match: 0.95}
+  ingredient_groups: {match: 0.95}

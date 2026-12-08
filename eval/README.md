@@ -1,0 +1,87 @@
+# recipe-scrapers migration eval
+
+This is the nested eval module for
+[`github.com/patonus-labs/recipe`](../). It captures a pinned Python
+recipe-scrapers baseline and compares a Go candidate against it.
+
+The design is in [`docs/specs/2026-12-08-eval-design.md`](../docs/specs/2026-12-08-eval-design.md).
+
+## Layout
+
+- `baseline/upstream.lock` — repo, version, commit, plugin settings
+- `baseline/python.lock` — pinned Python dependencies
+- `baseline/fixtures.lock` — per-file hashes of the upstream corpus
+- `baseline/capture.py` — Python baseline runner
+- `baseline/gen_manifest.py` — generates `manifest/sites.json`
+- `manifest/sites.json` — site states, fixture sets, implemented fields
+- `bugs/` — one JSON file per Python bug
+- `known-divergences/` — reviewed comparison exceptions
+- `configs/` — field adapters and gate thresholds
+- `datasets/` — cached corpus and captured baselines (gitignored)
+- `reports/` — generated reports (gitignored)
+
+## Setup
+
+The baseline was captured with Python 3.14.4 and recipe-scrapers 15.14.0.
+
+```sh
+cd eval
+uv venv --python 3.14 .venv
+uv pip install --python .venv/bin/python -r baseline/python.lock
+git clone --depth 1 --branch 15.14.0 \
+  https://github.com/hhursev/recipe-scrapers.git \
+  datasets/recipe-scrapers-15.14.0
+```
+
+## Commands
+
+```sh
+# Hash the pinned corpus without running Python (already committed)
+go run ./cmd/eval lock-fixtures
+
+# Capture the Python baseline (all 1,132 fixture pairs)
+go run ./cmd/eval capture-baseline
+
+# Write reports from the captured baseline
+go run ./cmd/eval report
+
+# Validate locks, manifest, bugs, and the capture manifest
+go run ./cmd/eval validate
+
+# Inspect one case
+go run ./cmd/eval diff --case kwestiasmaku.com/kwestiasmaku_1
+
+# Compare a Go candidate (JSONL stdin/stdout protocol)
+go run ./cmd/eval run --candidate-command '/path/to/candidate'
+
+# Gate ported sites only
+go run ./cmd/eval gate --status ported --candidate-command '/path/to/candidate'
+```
+
+The CLI binary is `recipe-eval`; `go run ./cmd/eval` also works. The examples use
+`recipe-eval` in the design spec, but never plain `eval`, which is a shell
+builtin.
+
+## Candidate protocol
+
+A candidate reads one JSON object per line on stdin:
+
+```json
+{"id":"host/fixture","host":"host","url":"host","html_path":"/abs/path.testhtml","expected_path":"/abs/path.json"}
+```
+
+and writes one prediction per line:
+
+```json
+{"case_id":"host/fixture","fields":{"title":{"value":"...","error":null,"duration_ms":1.2}}}
+```
+
+Prediction values use the Python baseline names. Times are minutes. Lists are
+JSON arrays. Errors are `{type, message}`. Missing fields are omitted or have a
+null value.
+
+## Current status
+
+The Python baseline is captured for recipe-scrapers 15.14.0. The Go library
+core and site ports are the next phase; until they exist, `run` with no
+candidate writes the Python baseline report.
