@@ -101,3 +101,27 @@ func TestScrapeUnsupportedSite(t *testing.T) {
 		t.Fatalf("error = %v, want ErrUnsupportedSite", err)
 	}
 }
+
+func TestScrapeRatingsWithoutCount(t *testing.T) {
+	t.Parallel()
+	html := `<html><head><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Rated Recipe",
+  "recipeIngredient": ["1 thing"],
+  "recipeInstructions": ["do it"],
+  "aggregateRating": {"@type": "AggregateRating", "ratingValue": "5"}
+}</script></head></html>`
+	got, err := Scrape([]byte(html), "")
+	if err != nil {
+		t.Fatal(err)
+	}
+	if got.RatingValue == nil || *got.RatingValue != 5 {
+		t.Fatalf("RatingValue = %v", got.RatingValue)
+	}
+	for _, field := range got.Missing {
+		if field == FieldRatings {
+			t.Fatalf("Missing unexpectedly contains ratings: %v", got.Missing)
+		}
+	}
+}

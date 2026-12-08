@@ -12,5 +12,5 @@
     "ingredients",
     "nutrients"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/giallo_zafferano.go"
 }

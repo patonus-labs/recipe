@@ -14,5 +14,5 @@
     "instructions",
     "nutrients"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/samsung_food.go"
 }

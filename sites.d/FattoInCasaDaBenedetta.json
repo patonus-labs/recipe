@@ -12,5 +12,5 @@
     "host",
     "instructions"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/fatto_in_casa_da_benedetta.go"
 }

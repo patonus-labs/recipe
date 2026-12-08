@@ -13,6 +13,9 @@ type Context struct {
 	DOM       *dom.Document
 	Schema    *schema.Data
 	OpenGraph *opengraph.Data
+	// Ingredients is the effective ingredient list after site overrides. It is
+	// used by ingredient-group helpers so custom groups match custom ingredients.
+	Ingredients []string
 }
 
 // FieldFunc returns a site-specific field value. handled is false when the

@@ -33,12 +33,14 @@
         "tests/test_data/acouplecooks.com/acouplecooks_1.testhtml",
         "tests/test_data/acouplecooks.com/acouplecooks_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredient_groups",
         "ingredients"
-      ]
+      ],
+      "go_file": "internal/sites/acouple_cooks.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -68,12 +70,14 @@
         "tests/test_data/adozensundays.com/adozensundays_1.testhtml",
         "tests/test_data/adozensundays.com/adozensundays_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "equipment",
         "host",
         "ingredient_groups"
-      ]
+      ],
+      "go_file": "internal/sites/adozen_sundays.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -230,13 +234,15 @@
       "fixtures": [
         "tests/test_data/claudia.abril.com.br/abril.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "cook_time",
         "host",
         "instructions",
         "prep_time"
-      ]
+      ],
+      "go_file": "internal/sites/abril.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -284,12 +290,14 @@
         "tests/test_data/adrianasbestrecipes.com/adrianasbestrecipes_1.testhtml",
         "tests/test_data/adrianasbestrecipes.com/adrianasbestrecipes_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "equipment",
         "host",
         "instructions"
-      ]
+      ],
+      "go_file": "internal/sites/adrianas_best_recipes.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -429,13 +437,15 @@
       "fixtures": [
         "tests/test_data/aldi-nord.de/aldinord.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "host",
         "instructions",
         "site_name"
-      ]
+      ],
+      "go_file": "internal/sites/aldi_nord.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -449,7 +459,7 @@
         "tests/test_data/aldi-sued.de/aldisued_legacy_aem.testhtml",
         "tests/test_data/aldi-sued.de/aldisued_vue_nuxt.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredients",
@@ -457,7 +467,9 @@
       ],
       "known_bugs": [
         "PYBUG-0012"
-      ]
+      ],
+      "go_file": "internal/sites/aldi_sued.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -468,12 +480,14 @@
       "fixtures": [
         "tests/test_data/aldi-suisse.ch/aldi-suisse.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredients",
         "instructions"
-      ]
+      ],
+      "go_file": "internal/sites/aldi_suisse.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -501,13 +515,15 @@
         "tests/test_data/alisoneroman.com/alisoneroman_1.testhtml",
         "tests/test_data/alisoneroman.com/alisoneroman_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "description",
         "host",
         "ingredient_groups",
         "ingredients"
-      ]
+      ],
+      "go_file": "internal/sites/alisone_roman.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -560,12 +576,14 @@
         "tests/test_data/allsavoryrecipes.com/allsavoryrecipes_1.testhtml",
         "tests/test_data/allsavoryrecipes.com/allsavoryrecipes_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "equipment",
         "host",
         "instructions"
-      ]
+      ],
+      "go_file": "internal/sites/all_savory_recipes.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -686,12 +704,14 @@
         "tests/test_data/ambitiouskitchen.com/ambitiouskitchen_1.testhtml",
         "tests/test_data/ambitiouskitchen.com/ambitiouskitchen_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredient_groups",
         "ingredients"
-      ]
+      ],
+      "go_file": "internal/sites/ambitious_kitchen.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -703,13 +723,15 @@
         "tests/test_data/ameessavorydish.com/ameessavorydish_1.testhtml",
         "tests/test_data/ameessavorydish.com/ameessavorydish_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "equipment",
         "host",
         "ingredient_groups",
         "ingredients"
-      ]
+      ],
+      "go_file": "internal/sites/amees_savory_dish.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -790,12 +812,14 @@
         "tests/test_data/archanaskitchen.com/archanaskitchen_1.testhtml",
         "tests/test_data/archanaskitchen.com/archanaskitchen_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredient_groups",
         "site_name"
-      ]
+      ],
+      "go_file": "internal/sites/archanas_kitchen.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -837,13 +861,15 @@
         "tests/test_data/arla.se/arla_1.testhtml",
         "tests/test_data/arla.se/arla_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredient_groups",
         "ingredients",
         "instructions"
-      ]
+      ],
+      "go_file": "internal/sites/arla.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -909,12 +935,14 @@
         "tests/test_data/bbc.com/bbcfood_1.testhtml",
         "tests/test_data/bbc.com/bbcfood_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredient_groups",
         "title"
-      ]
+      ],
+      "go_file": "internal/sites/bbcfood.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -1125,12 +1153,14 @@
         "tests/test_data/barefootinthepines.com/barefootinthepines_1.testhtml",
         "tests/test_data/barefootinthepines.com/barefootinthepines_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredient_groups",
         "nutrients"
-      ]
+      ],
+      "go_file": "internal/sites/barefoot_in_the_pines.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -1276,13 +1306,15 @@
         "tests/test_data/bigoven.com/bigoven_1.testhtml",
         "tests/test_data/bigoven.com/bigoven_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredient_groups",
         "instructions",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/big_oven.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -1844,13 +1876,15 @@
         "tests/test_data/carriesexperimentalkitchen.com/carriesexperimentalkitchen_1.testhtml",
         "tests/test_data/carriesexperimentalkitchen.com/carriesexperimentalkitchen_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "equipment",
         "host",
         "ingredient_groups",
         "ingredients"
-      ]
+      ],
+      "go_file": "internal/sites/carries_experimental_kitchen.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -1896,12 +1930,14 @@
         "tests/test_data/cdkitchen.com/cdkitchen_1.testhtml",
         "tests/test_data/cdkitchen.com/cdkitchen_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredient_groups",
         "ingredients"
-      ]
+      ],
+      "go_file": "internal/sites/cd_kitchen.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -2084,12 +2120,14 @@
         "tests/test_data/cleaneatingkitchen.com/cleaneatingkitchen_1.testhtml",
         "tests/test_data/cleaneatingkitchen.com/cleaneatingkitchen_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredient_groups",
         "ingredients"
-      ]
+      ],
+      "go_file": "internal/sites/clean_eating_kitchen.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -2182,12 +2220,14 @@
         "tests/test_data/comidinhasdochef.com/comidinhasdochef_1.testhtml",
         "tests/test_data/comidinhasdochef.com/comidinhasdochef_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredient_groups",
         "instructions"
-      ]
+      ],
+      "go_file": "internal/sites/comidinhas_do_chef.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -2319,12 +2359,14 @@
         "tests/test_data/cookiesandcups.com/cookiesandcups_1.testhtml",
         "tests/test_data/cookiesandcups.com/cookiesandcups_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "equipment",
         "host"
-      ]
+      ],
+      "go_file": "internal/sites/cookies_and_cups.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -2335,13 +2377,15 @@
       "fixtures": [
         "tests/test_data/cookingcircle.com/cookingcircle.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "host",
         "ingredients",
         "instructions"
-      ]
+      ],
+      "go_file": "internal/sites/cooking_circle.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -2384,7 +2428,7 @@
       "fixtures": [
         "tests/test_data/cookinglight.com/cookinglight.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredients",
@@ -2394,7 +2438,9 @@
       "known_bugs": [
         "PYBUG-0001",
         "PYBUG-0011"
-      ]
+      ],
+      "go_file": "internal/sites/cooking_light.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -2455,12 +2501,14 @@
         "tests/test_data/corriecooks.com/corriecooks_1.testhtml",
         "tests/test_data/corriecooks.com/corriecooks_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredient_groups",
         "ingredients"
-      ]
+      ],
+      "go_file": "internal/sites/corrie_cooks.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -2492,13 +2540,15 @@
         "tests/test_data/countryliving.com/countryliving_1.testhtml",
         "tests/test_data/countryliving.com/countryliving_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "host",
         "ingredient_groups",
         "keywords"
-      ]
+      ],
+      "go_file": "internal/sites/country_living.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -2575,12 +2625,14 @@
         "tests/test_data/cuisinez-pour-bebe.fr/cuisinezpourbebe_1.testhtml",
         "tests/test_data/cuisinez-pour-bebe.fr/cuisinezpourbebe_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "description",
         "host",
         "instructions"
-      ]
+      ],
+      "go_file": "internal/sites/cuisinez_pour_bebe.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -2592,12 +2644,14 @@
         "tests/test_data/culinaryhill.com/culinaryhill_1.testhtml",
         "tests/test_data/culinaryhill.com/culinaryhill_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "equipment",
         "host",
         "ingredients"
-      ]
+      ],
+      "go_file": "internal/sites/culinary_hill.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -2609,7 +2663,7 @@
         "tests/test_data/culy.nl/culy_1.testhtml",
         "tests/test_data/culy.nl/culy_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredient_groups",
@@ -2617,7 +2671,9 @@
       ],
       "known_bugs": [
         "PYBUG-0011"
-      ]
+      ],
+      "go_file": "internal/sites/culy.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -2645,12 +2701,14 @@
       "fixtures": [
         "tests/test_data/dagelijksekost.vrt.be/dagelijksekost.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "canonical_url",
         "host",
         "instructions"
-      ]
+      ],
+      "go_file": "internal/sites/dagelijkse_kost.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -2898,7 +2956,7 @@
       "fixtures": [
         "tests/test_data/dobruchut.aktuality.sk/dobruchutaktualitysk.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredient_groups",
@@ -2907,7 +2965,9 @@
       ],
       "known_bugs": [
         "PYBUG-0017"
-      ]
+      ],
+      "go_file": "internal/sites/dobru_chut_aktuality_sk.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -3025,7 +3085,7 @@
         "tests/test_data/drinkoteket.se/drinkoteket_1.testhtml",
         "tests/test_data/drinkoteket.se/drinkoteket_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "equipment",
         "host",
@@ -3034,7 +3094,9 @@
       ],
       "known_bugs": [
         "PYBUG-0010"
-      ]
+      ],
+      "go_file": "internal/sites/drinkoteket.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -3046,12 +3108,14 @@
         "tests/test_data/drizzleanddip.com/drizzleanddip_1.testhtml",
         "tests/test_data/drizzleanddip.com/drizzleanddip_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredients",
         "instructions"
-      ]
+      ],
+      "go_file": "internal/sites/drizzle_and_dip.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -3062,12 +3126,14 @@
       "fixtures": [
         "tests/test_data/edeka.de/edeka.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredients",
         "instructions"
-      ]
+      ],
+      "go_file": "internal/sites/edeka.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -3095,12 +3161,14 @@
       "fixtures": [
         "tests/test_data/eatthismuch.com/eatthismuch.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "host",
         "site_name"
-      ]
+      ],
+      "go_file": "internal/sites/eat_this_much.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -3261,13 +3329,15 @@
         "tests/test_data/eggs.ca/eggsca_1.testhtml",
         "tests/test_data/eggs.ca/eggsca_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "host",
         "ingredient_groups",
         "ingredients"
-      ]
+      ],
+      "go_file": "internal/sites/eggs_ca.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -3344,12 +3414,14 @@
         "tests/test_data/empirecipes.com/empirecipes_1.testhtml",
         "tests/test_data/empirecipes.com/empirecipes_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "equipment",
         "host",
         "instructions"
-      ]
+      ],
+      "go_file": "internal/sites/empirecipes.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -3434,12 +3506,14 @@
         "tests/test_data/essen-und-trinken.de/essenundtrinken_1.testhtml",
         "tests/test_data/essen-und-trinken.de/essenundtrinken_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredient_groups",
         "ingredients"
-      ]
+      ],
+      "go_file": "internal/sites/essen_und_trinken.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -3450,13 +3524,15 @@
       "fixtures": [
         "tests/test_data/ethanchlebowski.com/ethanchlebowski.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "cuisine",
         "description",
         "host",
         "ratings"
-      ]
+      ],
+      "go_file": "internal/sites/ethan_chlebowski.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -3583,12 +3659,14 @@
         "tests/test_data/farmtojar.com/farmtojar_1.testhtml",
         "tests/test_data/farmtojar.com/farmtojar_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "equipment",
         "host"
-      ]
+      ],
+      "go_file": "internal/sites/farm_to_jar.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -3620,12 +3698,14 @@
         "tests/test_data/farmhouseonboone.com/farmhouseonboone_1.testhtml",
         "tests/test_data/farmhouseonboone.com/farmhouseonboone_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "equipment",
         "host",
         "ingredient_groups"
-      ]
+      ],
+      "go_file": "internal/sites/farmhouse_on_boone.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -3636,12 +3716,14 @@
       "fixtures": [
         "tests/test_data/fattoincasadabenedetta.it/fattoincasadabenedetta.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "equipment",
         "host",
         "instructions"
-      ]
+      ],
+      "go_file": "internal/sites/fatto_in_casa_da_benedetta.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -3731,12 +3813,14 @@
       "fixtures": [
         "tests/test_data/15gram.be/fifteengram.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "canonical_url",
         "host"
-      ]
+      ],
+      "go_file": "internal/sites/fifteen_gram.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -3969,7 +4053,7 @@
       "fixtures": [
         "tests/test_data/foodnetwork.co.uk/foodnetwork.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "host",
@@ -3978,7 +4062,9 @@
       "known_bugs": [
         "PYBUG-0021",
         "PYBUG-0025"
-      ]
+      ],
+      "go_file": "internal/sites/food_network.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -3990,12 +4076,14 @@
         "tests/test_data/foodrepublic.com/foodrepublic_1.testhtml",
         "tests/test_data/foodrepublic.com/foodrepublic_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredient_groups",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/food_republic.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -4024,7 +4112,7 @@
       "fixtures": [
         "tests/test_data/forksoverknives.com/forksoverknives.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "host",
@@ -4032,7 +4120,9 @@
       ],
       "known_bugs": [
         "PYBUG-0010"
-      ]
+      ],
+      "go_file": "internal/sites/forks_over_knives.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -4044,12 +4134,14 @@
         "tests/test_data/40aprons.com/fortyaprons_1.testhtml",
         "tests/test_data/40aprons.com/fortyaprons_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "equipment",
         "host",
         "ingredient_groups"
-      ]
+      ],
+      "go_file": "internal/sites/forty_aprons.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -4060,13 +4152,15 @@
       "fixtures": [
         "tests/test_data/franzoesischkochen.de/franzoesischkochen.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "host",
         "instructions",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/franzoesisch_kochen.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -4078,12 +4172,14 @@
         "tests/test_data/fresh.iprima.cz/freshiprima_1.testhtml",
         "tests/test_data/fresh.iprima.cz/freshiprima_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredient_groups",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/freshi_prima.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -4145,12 +4241,14 @@
       "fixtures": [
         "tests/test_data/gesund-aktiv.com/gesundaktiv.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "host",
         "ingredients"
-      ]
+      ],
+      "go_file": "internal/sites/gesund_aktiv.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -4161,12 +4259,14 @@
       "fixtures": [
         "tests/test_data/ricette.giallozafferano.it/giallozafferano.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredients",
         "nutrients"
-      ]
+      ],
+      "go_file": "internal/sites/giallo_zafferano.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -4333,13 +4433,15 @@
         "tests/test_data/goodfooddiscoveries.com/goodfooddiscoveries_1.testhtml",
         "tests/test_data/goodfooddiscoveries.com/goodfooddiscoveries_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "description",
         "host",
         "ingredient_groups",
         "ingredients"
-      ]
+      ],
+      "go_file": "internal/sites/good_food_discoveries.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -4389,7 +4491,7 @@
       "fixtures": [
         "tests/test_data/gourmandize.com/gourmandize.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "title",
@@ -4397,7 +4499,9 @@
       ],
       "known_bugs": [
         "PYBUG-0015"
-      ]
+      ],
+      "go_file": "internal/sites/gourmandize.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -4408,13 +4512,15 @@
       "fixtures": [
         "tests/test_data/gourmettraveller.com.au/gourmettraveller.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "category",
         "host",
         "ingredient_groups",
         "ingredients"
-      ]
+      ],
+      "go_file": "internal/sites/gourmet_traveller.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -4470,12 +4576,14 @@
         "tests/test_data/greatbritishchefs.com/greatbritishchefs_1.testhtml",
         "tests/test_data/greatbritishchefs.com/greatbritishchefs_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredient_groups",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/great_british_chefs.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -4588,12 +4696,14 @@
       "fixtures": [
         "tests/test_data/hassanchef.com/hassanchef.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "host",
         "ingredient_groups"
-      ]
+      ],
+      "go_file": "internal/sites/hassan_chef.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -4671,13 +4781,15 @@
         "tests/test_data/hellofresh.com/hellofresh.testhtml",
         "tests/test_data/hellofresh.com/hellofresh_adhoc.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "cook_time",
         "host",
         "prep_time",
         "total_time"
-      ]
+      ],
+      "go_file": "internal/sites/hello_fresh.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -4707,7 +4819,7 @@
         "tests/test_data/hilahcooking.com/hilahcooking_1.testhtml",
         "tests/test_data/hilahcooking.com/hilahcooking_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "description",
         "host",
@@ -4715,7 +4827,9 @@
       ],
       "known_bugs": [
         "PYBUG-0026"
-      ]
+      ],
+      "go_file": "internal/sites/hilah_cooking.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -4727,12 +4841,14 @@
       "fixtures": [
         "tests/test_data/hofer.at/hofer.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredients",
         "instructions"
-      ]
+      ],
+      "go_file": "internal/sites/hofer.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -4868,12 +4984,14 @@
         "tests/test_data/howtofeedaloon.com/howtofeedaloon_1.testhtml",
         "tests/test_data/howtofeedaloon.com/howtofeedaloon_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "equipment",
         "host",
         "ingredients"
-      ]
+      ],
+      "go_file": "internal/sites/how_to_feed_a_loon.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -4937,7 +5055,7 @@
       "fixtures": [
         "tests/test_data/receitas.ig.com.br/ig.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "host",
@@ -4947,7 +5065,9 @@
       "known_bugs": [
         "PYBUG-0010",
         "PYBUG-0011"
-      ]
+      ],
+      "go_file": "internal/sites/ig.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -5007,7 +5127,7 @@
         "tests/test_data/ingoodflavor.com/ingoodflavor_1.testhtml",
         "tests/test_data/ingoodflavor.com/ingoodflavor_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "host",
@@ -5015,7 +5135,9 @@
       ],
       "known_bugs": [
         "PYBUG-0025"
-      ]
+      ],
+      "go_file": "internal/sites/in_good_flavor.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -5110,13 +5232,15 @@
         "tests/test_data/iowagirleats.com/iowagirleats.testhtml",
         "tests/test_data/iowagirleats.com/iowagirleats_groups.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "host",
         "ingredient_groups",
         "instructions"
-      ]
+      ],
+      "go_file": "internal/sites/iowa_girl_eats.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -5202,13 +5326,15 @@
         "tests/test_data/jamieoliver.com/jamieoliver_1.testhtml",
         "tests/test_data/jamieoliver.com/jamieoliver_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredient_groups",
         "ingredients",
         "instructions"
-      ]
+      ],
+      "go_file": "internal/sites/jamie_oliver.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -5342,12 +5468,14 @@
       "fixtures": [
         "tests/test_data/joyfoodsunshine.com/joyfoodsunshine.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "equipment",
         "host",
         "ingredients"
-      ]
+      ],
+      "go_file": "internal/sites/joyfoodsunshine.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -5448,12 +5576,14 @@
         "tests/test_data/justapinch.com/justapinch_1.testhtml",
         "tests/test_data/justapinch.com/justapinch_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredient_groups",
         "ingredients"
-      ]
+      ],
+      "go_file": "internal/sites/just_apinch.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -5532,7 +5662,7 @@
       "fixtures": [
         "tests/test_data/kfoods.com/kfoods.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredients",
@@ -5541,7 +5671,9 @@
       ],
       "known_bugs": [
         "PYBUG-0014"
-      ]
+      ],
+      "go_file": "internal/sites/kfoods.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -5918,12 +6050,14 @@
         "tests/test_data/krollskorner.com/krollskorner_1.testhtml",
         "tests/test_data/krollskorner.com/krollskorner_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "equipment",
         "host"
-      ]
+      ],
+      "go_file": "internal/sites/krolls_korner.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -5934,13 +6068,15 @@
       "fixtures": [
         "tests/test_data/kuchnia-domowa.pl/kuchniadomowa.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "image",
         "instructions",
         "title"
-      ]
+      ],
+      "go_file": "internal/sites/kuchnia_domowa.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -6232,12 +6368,14 @@
         "tests/test_data/lifestyleofafoodie.com/lifestyleofafoodie_1.testhtml",
         "tests/test_data/lifestyleofafoodie.com/lifestyleofafoodie_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "equipment",
         "host",
         "ingredient_groups"
-      ]
+      ],
+      "go_file": "internal/sites/lifestyle_of_afoodie.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -6250,12 +6388,14 @@
         "tests/test_data/linasmatkasse.se/linasmatkasse_2.testhtml",
         "tests/test_data/linasmatkasse.se/linasmatkasse_3.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "host",
         "ingredient_groups"
-      ]
+      ],
+      "go_file": "internal/sites/linas_matkasse.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -6447,12 +6587,14 @@
       "fixtures": [
         "tests/test_data/maangchi.com/maangchi.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredients",
         "instructions"
-      ]
+      ],
+      "go_file": "internal/sites/maangchi.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -6536,7 +6678,7 @@
         "tests/test_data/magimix.com/magimix_1.testhtml",
         "tests/test_data/magimix.com/magimix_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "equipment",
         "host",
@@ -6544,7 +6686,9 @@
       ],
       "known_bugs": [
         "PYBUG-0012"
-      ]
+      ],
+      "go_file": "internal/sites/magimix.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -6574,12 +6718,14 @@
         "tests/test_data/marieclaire.fr/marieclaire_1.testhtml",
         "tests/test_data/marieclaire.fr/marieclaire_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredient_groups",
         "ingredients"
-      ]
+      ],
+      "go_file": "internal/sites/marie_claire.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -6641,12 +6787,14 @@
         "tests/test_data/mccormick.com/mccormick_1.testhtml",
         "tests/test_data/mccormick.com/mccormick_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredient_groups",
         "instructions"
-      ]
+      ],
+      "go_file": "internal/sites/mc_cormick.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -6848,13 +6996,15 @@
         "tests/test_data/mindmegette.hu/mindmegette_1.testhtml",
         "tests/test_data/mindmegette.hu/mindmegette_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredient_groups",
         "instructions",
         "title"
-      ]
+      ],
+      "go_file": "internal/sites/mindmegette.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -7059,12 +7209,14 @@
         "tests/test_data/moulinex.fr/moulinex_1.testhtml",
         "tests/test_data/moulinex.fr/moulinex_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredients",
         "site_name"
-      ]
+      ],
+      "go_file": "internal/sites/moulinex.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -7315,13 +7467,15 @@
         "tests/test_data/nrk.no/nrkmat_1.testhtml",
         "tests/test_data/nrk.no/nrkmat_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "host",
         "ingredient_groups",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/nrkmat.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -7385,7 +7539,7 @@
         "tests/test_data/ndr.de/ndr_1.testhtml",
         "tests/test_data/ndr.de/ndr_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "host",
@@ -7394,7 +7548,9 @@
       ],
       "known_bugs": [
         "PYBUG-0010"
-      ]
+      ],
+      "go_file": "internal/sites/ndr.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -7406,12 +7562,14 @@
         "tests/test_data/netacooks.com/netacooks_1.testhtml",
         "tests/test_data/netacooks.com/netacooks_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredient_groups",
         "ingredients"
-      ]
+      ],
+      "go_file": "internal/sites/neta_cooks.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -7440,12 +7598,14 @@
       "fixtures": [
         "tests/test_data/nibbledish.com/nibbledish.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredients",
         "instructions"
-      ]
+      ],
+      "go_file": "internal/sites/nibble_dish.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -7632,12 +7792,14 @@
         "tests/test_data/ohsweetbasil.com/ohsweetbasil_1.testhtml",
         "tests/test_data/ohsweetbasil.com/ohsweetbasil_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredient_groups",
         "ingredients"
-      ]
+      ],
+      "go_file": "internal/sites/oh_sweet_basil.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -7649,7 +7811,7 @@
         "tests/test_data/okokorecepten.nl/okokorecepten_1.testhtml",
         "tests/test_data/okokorecepten.nl/okokorecepten_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredient_groups",
@@ -7657,7 +7819,9 @@
       ],
       "known_bugs": [
         "PYBUG-0013"
-      ]
+      ],
+      "go_file": "internal/sites/okoko_recepten.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -7669,12 +7833,14 @@
         "tests/test_data/omnivorescookbook.com/omnivorescookbook_1.testhtml",
         "tests/test_data/omnivorescookbook.com/omnivorescookbook_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "description",
         "host",
         "ingredients"
-      ]
+      ],
+      "go_file": "internal/sites/omnivores_cookbook.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -7686,12 +7852,14 @@
         "tests/test_data/onceuponachef.com/onceuponachef_1.testhtml",
         "tests/test_data/onceuponachef.com/onceuponachef_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "host",
         "ingredient_groups"
-      ]
+      ],
+      "go_file": "internal/sites/once_upon_achef.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -7858,12 +8026,14 @@
         "tests/test_data/panelinha.com.br/panelinha_1.testhtml",
         "tests/test_data/panelinha.com.br/panelinha_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "total_time",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/panelinha.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -7911,12 +8081,14 @@
       "fixtures": [
         "tests/test_data/pastificiosorrentino.com/pastificiosorrentino.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "instructions",
         "site_name"
-      ]
+      ],
+      "go_file": "internal/sites/pastificio_sorrentino.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -8000,13 +8172,15 @@
         "tests/test_data/pickuplimes.com/pickuplimes_1.testhtml",
         "tests/test_data/pickuplimes.com/pickuplimes_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredient_groups",
         "ingredients",
         "instructions"
-      ]
+      ],
+      "go_file": "internal/sites/pick_up_limes.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -8089,13 +8263,15 @@
       "fixtures": [
         "tests/test_data/pingodoce.pt/pingodoce.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "category",
         "cuisine",
         "host",
         "instructions"
-      ]
+      ],
+      "go_file": "internal/sites/pingo_doce.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -8144,12 +8320,14 @@
         "tests/test_data/platingpixels.com/platingpixels_1.testhtml",
         "tests/test_data/platingpixels.com/platingpixels_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "host",
         "ingredient_groups"
-      ]
+      ],
+      "go_file": "internal/sites/plating_pixels.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -8386,13 +8564,15 @@
       "fixtures": [
         "tests/test_data/przepisy.pl/przepisy.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredients",
         "site_name",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/przepisy.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -8559,12 +8739,14 @@
         "tests/test_data/realmomnutrition.com/realmomnutrition_1.testhtml",
         "tests/test_data/realmomnutrition.com/realmomnutrition_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "equipment",
         "host",
         "ingredient_groups"
-      ]
+      ],
+      "go_file": "internal/sites/real_mom_nutrition.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -8590,7 +8772,7 @@
       "fixtures": [
         "tests/test_data/receitasnestle.com.br/receitasnestlebr_1.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "instructions",
@@ -8599,7 +8781,9 @@
       ],
       "known_bugs": [
         "PYBUG-0012"
-      ]
+      ],
+      "go_file": "internal/sites/receitas_nestle_br.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -8626,12 +8810,14 @@
         "tests/test_data/recepti.index.hr/receptiindex_1.testhtml",
         "tests/test_data/recepti.index.hr/receptiindex_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredient_groups",
         "instructions"
-      ]
+      ],
+      "go_file": "internal/sites/recepti_index.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -8642,12 +8828,14 @@
       "fixtures": [
         "tests/test_data/receptyprevas.sk/receptyprevas.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "description",
         "host",
         "ingredient_groups"
-      ]
+      ],
+      "go_file": "internal/sites/recepty_pre_vas.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -8708,12 +8896,14 @@
         "tests/test_data/recipeland.com/recipeland_1.testhtml",
         "tests/test_data/recipeland.com/recipeland_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredient_groups",
         "ingredients"
-      ]
+      ],
+      "go_file": "internal/sites/recipe_land.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -8774,13 +8964,15 @@
         "tests/test_data/reishunger.de/reishunger_2.testhtml",
         "tests/test_data/reishunger.de/reishunger_3.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "equipment",
         "host",
         "ingredients",
         "instructions"
-      ]
+      ],
+      "go_file": "internal/sites/reishunger.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -8806,12 +8998,14 @@
       "fixtures": [
         "tests/test_data/rewe.de/rewe.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "equipment",
         "host",
         "instructions"
-      ]
+      ],
+      "go_file": "internal/sites/rewe.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -8864,12 +9058,14 @@
       "fixtures": [
         "tests/test_data/ricetta.it/ricetta.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "instructions",
         "site_name"
-      ]
+      ],
+      "go_file": "internal/sites/ricetta.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -9022,13 +9218,15 @@
         "tests/test_data/sallys-blog.de/sallysblog_1.testhtml",
         "tests/test_data/sallys-blog.de/sallysblog_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "host",
         "ingredient_groups",
         "ingredients"
-      ]
+      ],
+      "go_file": "internal/sites/sallys_blog.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -9040,12 +9238,14 @@
         "tests/test_data/saltpepperskillet.com/saltpepperskillet_1.testhtml",
         "tests/test_data/saltpepperskillet.com/saltpepperskillet_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "equipment",
         "host"
-      ]
+      ],
+      "go_file": "internal/sites/salt_pepper_skillet.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -9057,13 +9257,15 @@
         "tests/test_data/app.samsungfood.com/samsungfood_1.testhtml",
         "tests/test_data/app.samsungfood.com/samsungfood_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredients",
         "instructions",
         "nutrients"
-      ]
+      ],
+      "go_file": "internal/sites/samsung_food.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -9157,12 +9359,14 @@
         "tests/test_data/savvysavingcouple.net/savvysavingcouple_1.testhtml",
         "tests/test_data/savvysavingcouple.net/savvysavingcouple_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "equipment",
         "host",
         "instructions"
-      ]
+      ],
+      "go_file": "internal/sites/savvy_saving_couple.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -9199,13 +9403,15 @@
         "tests/test_data/scrambledandscrumptious.com/scrambledandscrumptious_1.testhtml",
         "tests/test_data/scrambledandscrumptious.com/scrambledandscrumptious_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredient_groups",
         "ingredients",
         "instructions"
-      ]
+      ],
+      "go_file": "internal/sites/scrambled_and_scrumptious.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -9290,12 +9496,14 @@
         "tests/test_data/simplegreensmoothies.com/simplegreensmoothies_1.testhtml",
         "tests/test_data/simplegreensmoothies.com/simplegreensmoothies_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "equipment",
         "host",
         "ingredients"
-      ]
+      ],
+      "go_file": "internal/sites/simple_green_smoothies.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -9445,13 +9653,15 @@
         "tests/test_data/sizzlefish.com/sizzlefish_1.testhtml",
         "tests/test_data/sizzlefish.com/sizzlefish_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "category",
         "description",
         "host",
         "ingredient_groups"
-      ]
+      ],
+      "go_file": "internal/sites/sizzle_fish.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -9463,12 +9673,14 @@
         "tests/test_data/sizzlingeats.com/sizzlingeats_1.testhtml",
         "tests/test_data/sizzlingeats.com/sizzlingeats_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "equipment",
         "host",
         "instructions"
-      ]
+      ],
+      "go_file": "internal/sites/sizzling_eats.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -9722,12 +9934,14 @@
         "tests/test_data/staysnatched.com/staysnatched_1.testhtml",
         "tests/test_data/staysnatched.com/staysnatched_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "equipment",
         "host"
-      ]
+      ],
+      "go_file": "internal/sites/stay_snatched.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -9859,12 +10073,14 @@
       "fixtures": [
         "tests/test_data/sunbasket.com/sunbasket.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "instructions",
         "site_name"
-      ]
+      ],
+      "go_file": "internal/sites/sun_basket.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -9876,12 +10092,14 @@
         "tests/test_data/sundpaabudget.dk/sundpaabudget_1.testhtml",
         "tests/test_data/sundpaabudget.dk/sundpaabudget_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "description",
         "host",
         "nutrients"
-      ]
+      ],
+      "go_file": "internal/sites/sund_paa_budget.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -9994,13 +10212,15 @@
         "tests/test_data/taste.com.au/tasteau_1.testhtml",
         "tests/test_data/taste.com.au/tasteau_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredient_groups",
         "ingredients",
         "instructions"
-      ]
+      ],
+      "go_file": "internal/sites/taste_au.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -10027,12 +10247,14 @@
       "fixtures": [
         "tests/test_data/tasteatlas.com/tasteatlas.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "description",
         "host",
         "site_name"
-      ]
+      ],
+      "go_file": "internal/sites/taste_atlas.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -10044,12 +10266,14 @@
         "tests/test_data/tasteofhome.com/tasteofhome_1.testhtml",
         "tests/test_data/tasteofhome.com/tasteofhome_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredient_groups",
         "ingredients"
-      ]
+      ],
+      "go_file": "internal/sites/taste_of_home.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -10079,12 +10303,14 @@
         "tests/test_data/tasteline.com/tasteline_1.testhtml",
         "tests/test_data/tasteline.com/tasteline_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredient_groups",
         "ingredients"
-      ]
+      ],
+      "go_file": "internal/sites/tasteline.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -10415,12 +10641,14 @@
         "tests/test_data/theglutenfreeaustrian.com/theglutenfreeaustrian_1.testhtml",
         "tests/test_data/theglutenfreeaustrian.com/theglutenfreeaustrian_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredient_groups",
         "yields"
-      ]
+      ],
+      "go_file": "internal/sites/the_gluten_free_austrian.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -10449,12 +10677,14 @@
         "tests/test_data/thehappyfoodie.co.uk/thehappyfoodie_1.testhtml",
         "tests/test_data/thehappyfoodie.co.uk/thehappyfoodie_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredient_groups",
         "ingredients"
-      ]
+      ],
+      "go_file": "internal/sites/the_happy_foodie.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -10519,12 +10749,14 @@
         "tests/test_data/thekitchn.com/thekitchn_1.testhtml",
         "tests/test_data/thekitchn.com/thekitchn_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredient_groups",
         "site_name"
-      ]
+      ],
+      "go_file": "internal/sites/the_kitchn.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -10586,12 +10818,14 @@
         "tests/test_data/themodernproper.com/themodernproper_1.testhtml",
         "tests/test_data/themodernproper.com/themodernproper_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredient_groups",
         "nutrients"
-      ]
+      ],
+      "go_file": "internal/sites/the_modern_proper.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -10603,12 +10837,14 @@
         "tests/test_data/theoldwomanandthesea.com/theoldwomanandthesea_1.testhtml",
         "tests/test_data/theoldwomanandthesea.com/theoldwomanandthesea_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "description",
         "host",
         "ingredient_groups"
-      ]
+      ],
+      "go_file": "internal/sites/the_old_woman_and_the_sea.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -10637,12 +10873,14 @@
         "tests/test_data/thepioneerwoman.com/thepioneerwoman_2.testhtml",
         "tests/test_data/thepioneerwoman.com/thepioneerwoman_3.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredient_groups",
         "instructions"
-      ]
+      ],
+      "go_file": "internal/sites/the_pioneer_woman.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -10654,12 +10892,14 @@
         "tests/test_data/theplantbasedschool.com/theplantbasedschool_1.testhtml",
         "tests/test_data/theplantbasedschool.com/theplantbasedschool_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "equipment",
         "host",
         "instructions"
-      ]
+      ],
+      "go_file": "internal/sites/the_plant_based_school.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -10723,12 +10963,14 @@
         "tests/test_data/thespruceeats.com/thespruceeats_1.testhtml",
         "tests/test_data/thespruceeats.com/thespruceeats_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredient_groups",
         "ingredients"
-      ]
+      ],
+      "go_file": "internal/sites/the_spruce_eats.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -10916,13 +11158,15 @@
         "tests/test_data/tine.no/tineno_1.testhtml",
         "tests/test_data/tine.no/tineno_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "image",
         "ingredient_groups",
         "instructions"
-      ]
+      ],
+      "go_file": "internal/sites/tine_no.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -11014,7 +11258,7 @@
         "tests/test_data/24kitchen.nl/twentyfourkitchen_1.testhtml",
         "tests/test_data/24kitchen.nl/twentyfourkitchen_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredient_groups",
@@ -11022,7 +11266,9 @@
       ],
       "known_bugs": [
         "PYBUG-0022"
-      ]
+      ],
+      "go_file": "internal/sites/twenty_four_kitchen.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -11122,12 +11368,14 @@
         "tests/test_data/unsophisticook.com/unsophisticook_1.testhtml",
         "tests/test_data/unsophisticook.com/unsophisticook_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "equipment",
         "host",
         "ingredient_groups"
-      ]
+      ],
+      "go_file": "internal/sites/unsophisticook.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -11190,12 +11438,14 @@
         "tests/test_data/varecha.pravda.sk/varechapravdask_1.testhtml",
         "tests/test_data/varecha.pravda.sk/varechapravdask_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredient_groups",
         "ingredients"
-      ]
+      ],
+      "go_file": "internal/sites/varecha_pravda_sk.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -11260,12 +11510,14 @@
       "fixtures": [
         "tests/test_data/vegetarbloggen.no/vegetarbloggen.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "instructions",
         "site_name"
-      ]
+      ],
+      "go_file": "internal/sites/vegetarbloggen.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -11296,12 +11548,14 @@
         "tests/test_data/velocidadcuchara.com/velocidadcuchara_3.testhtml",
         "tests/test_data/velocidadcuchara.com/velocidadcuchara_4.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredient_groups",
         "ingredients"
-      ]
+      ],
+      "go_file": "internal/sites/velocidad_cuchara.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -11374,12 +11628,14 @@
       "fixtures": [
         "tests/test_data/watchwhatueat.com/watchwhatueat.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "equipment",
         "host",
         "ingredients"
-      ]
+      ],
+      "go_file": "internal/sites/watch_what_ueat.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -11539,12 +11795,14 @@
         "tests/test_data/williams-sonoma.com/williamssonoma_1.testhtml",
         "tests/test_data/williams-sonoma.com/williamssonoma_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "host",
         "ingredient_groups"
-      ]
+      ],
+      "go_file": "internal/sites/williams_sonoma.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -11556,13 +11814,15 @@
         "tests/test_data/womensweeklyfood.com.au/womensweeklyfood_1.testhtml",
         "tests/test_data/womensweeklyfood.com.au/womensweeklyfood_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredient_groups",
         "ingredients",
         "instructions"
-      ]
+      ],
+      "go_file": "internal/sites/womens_weekly_food.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -11689,12 +11949,14 @@
       "fixtures": [
         "tests/test_data/zaubertopf.de/zaubertopf.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host",
         "ingredients",
         "instructions"
-      ]
+      ],
+      "go_file": "internal/sites/zauber_topf.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -11705,13 +11967,15 @@
       "fixtures": [
         "tests/test_data/zeit.de/zeitwochenmarkt.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "author",
         "host",
         "ingredients",
         "instructions"
-      ]
+      ],
+      "go_file": "internal/sites/zeit_wochenmarkt.go",
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [

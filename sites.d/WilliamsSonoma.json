@@ -13,5 +13,5 @@
     "host",
     "ingredient_groups"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/williams_sonoma.go"
 }

@@ -12,5 +12,5 @@
     "host",
     "site_name"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/taste_atlas.go"
 }

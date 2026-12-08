@@ -98,6 +98,15 @@ func extract(htmlBytes []byte, sourceURL string, cfg config) (*Recipe, error) {
 	}
 
 	applySite(out, hostname, htmlBytes, sourceURL, doc, schemaData, og, missing)
+	if cfg.bestImage && hasSite && siteImplements(siteInfo, "image") && !missing[FieldImage] {
+		// Upstream decorates the site image method with BestImagePlugin, so the
+		// site value competes with schema and OpenGraph candidates rather than
+		// replacing the selected image.
+		out.Image = chooseBestImage(out.Image, schemaData, og, true, sourceURL)
+		if out.Image == "" {
+			missing[FieldImage] = true
+		}
+	}
 	out.Title = plugins.NormalizeTitle(out.Title)
 	out.Ingredients = plugins.StripValues(out.Ingredients)
 	if out.Instructions != nil {
@@ -136,27 +145,43 @@ func applySite(out *Recipe, hostname string, htmlBytes []byte, sourceURL string,
 	if !ok || site.Scraper == nil {
 		return
 	}
-	ctx := &sites.Context{HTML: htmlBytes, URL: sourceURL, DOM: doc, Schema: schemaData, OpenGraph: og}
-	for _, field := range site.Implemented {
+	ctx := &sites.Context{
+		HTML:        htmlBytes,
+		URL:         sourceURL,
+		DOM:         doc,
+		Schema:      schemaData,
+		OpenGraph:   og,
+		Ingredients: out.Ingredients,
+	}
+	apply := func(field string) {
 		if field == "host" {
-			continue
+			return
 		}
 		fn := site.Scraper.Fields[field]
 		if fn == nil {
-			continue
+			return
 		}
 		value, handled, err := fn(ctx)
 		if !handled {
-			continue
+			return
 		}
 		if err != nil {
 			missing[Field(field)] = true
-			continue
+			return
 		}
 		if setSiteField(out, field, value) {
 			delete(missing, Field(field))
+			if field == "ingredients" {
+				ctx.Ingredients = out.Ingredients
+			}
 		}
 	}
+	for _, field := range site.Implemented {
+		if field != "ingredient_groups" {
+			apply(field)
+		}
+	}
+	apply("ingredient_groups")
 }
 
 func siteImplements(site sites.Site, field string) bool {
@@ -253,6 +278,9 @@ func setSiteField(out *Recipe, field string, value any) bool {
 }
 
 func asString(value any) string {
+	if value == nil {
+		return ""
+	}
 	if text, ok := value.(string); ok {
 		return text
 	}
@@ -344,8 +372,6 @@ func fillFromSchema(out *Recipe, data *schema.Data, missing map[Field]bool) {
 	}
 	if count, err := data.RatingsCount(); err == nil {
 		out.RatingCount = &count
-	} else {
-		missing[FieldRatings] = true
 	}
 	if minutes, err := data.TotalTime(); err == nil {
 		out.TotalTime = time.Duration(minutes) * time.Minute
@@ -410,6 +436,17 @@ func fillImage(out *Recipe, data *schema.Data, og *opengraph.Data, best bool, mi
 	if err != nil {
 		primary = ""
 	}
+	image := chooseBestImage(primary, data, og, best, out.SourceURL)
+	if image == "" {
+		missing[FieldImage] = true
+		return
+	}
+	out.Image = image
+}
+
+// chooseBestImage applies the upstream BestImagePlugin semantics to primary,
+// schema images, and OpenGraph image metadata.
+func chooseBestImage(primary string, data *schema.Data, og *opengraph.Data, best bool, baseURL string) string {
 	ogImage := ""
 	if og != nil {
 		if value, err := og.Image(); err == nil {
@@ -419,10 +456,13 @@ func fillImage(out *Recipe, data *schema.Data, og *opengraph.Data, best bool, mi
 	if primary == "" {
 		primary = ogImage
 	}
-	images := data.Images()
-	schemaImages := make([]bestimage.Candidate, 0, len(images))
-	for _, image := range images {
-		schemaImages = append(schemaImages, bestimage.Candidate{URL: image.URL, Width: image.Width, Height: image.Height})
+	var schemaImages []bestimage.Candidate
+	if data != nil {
+		images := data.Images()
+		schemaImages = make([]bestimage.Candidate, 0, len(images))
+		for _, image := range images {
+			schemaImages = append(schemaImages, bestimage.Candidate{URL: image.URL, Width: image.Width, Height: image.Height})
+		}
 	}
 	metaImages := make([]bestimage.Candidate, 0)
 	if og != nil {
@@ -435,12 +475,7 @@ func fillImage(out *Recipe, data *schema.Data, og *opengraph.Data, best bool, mi
 	if len(metaImages) == 0 && ogImage != "" {
 		metaImages = append(metaImages, bestimage.Candidate{URL: ogImage})
 	}
-	image := bestimage.Select(primary, schemaImages, metaImages, best, out.SourceURL)
-	if image == "" {
-		missing[FieldImage] = true
-		return
-	}
-	out.Image = image
+	return bestimage.Select(primary, schemaImages, metaImages, best, baseURL)
 }
 
 func fillFromOpenGraph(out *Recipe, og *opengraph.Data, missing map[Field]bool) {

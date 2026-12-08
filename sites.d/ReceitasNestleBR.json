@@ -13,5 +13,5 @@
     "ratings",
     "total_time"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/receitas_nestle_br.go"
 }

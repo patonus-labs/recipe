@@ -13,5 +13,5 @@
     "instructions",
     "keywords"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/dobru_chut_aktuality_sk.go"
 }

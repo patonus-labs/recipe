@@ -13,5 +13,5 @@
     "instructions",
     "title"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/kuchnia_domowa.go"
 }

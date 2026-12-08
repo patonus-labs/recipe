@@ -95,3 +95,22 @@ func TestOneField(t *testing.T) {
 		t.Run(c.ID, func(t *testing.T) { runCase(t, c) })
 	}
 }
+
+func TestMultiField(t *testing.T) {
+	if os.Getenv("RECIPE_CONFORMANCE_MULTI_FIELD") != "1" {
+		t.Skip("set RECIPE_CONFORMANCE_MULTI_FIELD=1 to run 2-3 field sites")
+	}
+	cases, err := Load(Root())
+	if err != nil {
+		t.Fatal(err)
+	}
+	hosts, err := MultiFieldHosts("../manifest/sites.json")
+	if err != nil {
+		t.Fatal(err)
+	}
+	cases = FilterHosts(cases, hosts)
+	for _, c := range cases {
+		c := c
+		t.Run(c.ID, func(t *testing.T) { runCase(t, c) })
+	}
+}

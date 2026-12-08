@@ -13,5 +13,5 @@
     "host",
     "instructions"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/adrianas_best_recipes.go"
 }

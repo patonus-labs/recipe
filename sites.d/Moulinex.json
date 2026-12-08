@@ -13,5 +13,5 @@
     "ingredients",
     "site_name"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/moulinex.go"
 }

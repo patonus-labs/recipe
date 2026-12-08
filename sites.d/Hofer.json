@@ -13,5 +13,5 @@
     "ingredients",
     "instructions"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/hofer.go"
 }

@@ -13,5 +13,5 @@
     "instructions",
     "language"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/kfoods.go"
 }

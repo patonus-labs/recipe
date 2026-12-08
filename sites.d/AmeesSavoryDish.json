@@ -14,5 +14,5 @@
     "ingredient_groups",
     "ingredients"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/amees_savory_dish.go"
 }

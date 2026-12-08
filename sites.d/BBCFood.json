@@ -14,5 +14,5 @@
     "ingredient_groups",
     "title"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/bbcfood.go"
 }

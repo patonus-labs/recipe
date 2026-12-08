@@ -14,5 +14,5 @@
     "instructions",
     "yields"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/big_oven.go"
 }

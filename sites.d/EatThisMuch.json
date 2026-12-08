@@ -12,5 +12,5 @@
     "host",
     "site_name"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/eat_this_much.go"
 }
