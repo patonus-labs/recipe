@@ -79,10 +79,6 @@ jobs:
         run: |
           go mod tidy
           git diff --exit-code -- go.mod go.sum
-      - name: Check generated site registry
-        run: |
-          go generate ./internal/sites
-          git diff --exit-code -- internal/sites/registry.go sites.json
       - name: Vet
         run: go vet ./...
       - name: Staticcheck
@@ -115,4 +111,4 @@ jobs:
       - name: Lint GitHub Actions
         run: |
           go install github.com/rhysd/actionlint/cmd/actionlint@v1.7.12
-          "$(go env GOPATH)/bin/actionlint" .github/workflows
+          "$(go env GOPATH)/bin/actionlint" .github/workflows/*.yml

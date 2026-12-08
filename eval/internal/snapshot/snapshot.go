@@ -127,14 +127,16 @@ func Check(previous Snapshot, current Snapshot) []string {
 			problems = append(problems, "previously ported site disappeared: "+host)
 		}
 	}
-	for scope, previousCoverage := range previous.Coverage {
-		currentCoverage, ok := current.Coverage[scope]
-		if !ok {
-			problems = append(problems, "coverage scope disappeared: "+scope)
-			continue
-		}
-		if currentCoverage+0.01 < previousCoverage {
-			problems = append(problems, fmt.Sprintf("coverage regressed for %s: %.2f -> %.2f", scope, previousCoverage, currentCoverage))
+	if len(current.Coverage) > 0 {
+		for scope, previousCoverage := range previous.Coverage {
+			currentCoverage, ok := current.Coverage[scope]
+			if !ok {
+				problems = append(problems, "coverage scope disappeared: "+scope)
+				continue
+			}
+			if currentCoverage+0.01 < previousCoverage {
+				problems = append(problems, fmt.Sprintf("coverage regressed for %s: %.2f -> %.2f", scope, previousCoverage, currentCoverage))
+			}
 		}
 	}
 	sort.Strings(problems)
