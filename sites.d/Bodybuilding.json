@@ -1,0 +1,23 @@
+{
+  "python_class": "Bodybuilding",
+  "python_module": "recipe_scrapers.bodybuilding",
+  "hosts": [
+    "bodybuilding.com"
+  ],
+  "fixtures": [
+    "tests/test_data/bodybuilding.com/bodybuilding.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "category",
+    "description",
+    "host",
+    "image",
+    "ingredients",
+    "instructions",
+    "title",
+    "total_time",
+    "yields"
+  ],
+  "go_file": ""
+}

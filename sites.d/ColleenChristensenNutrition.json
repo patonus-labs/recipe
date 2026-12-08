@@ -1,0 +1,15 @@
+{
+  "python_class": "ColleenChristensenNutrition",
+  "python_module": "recipe_scrapers.colleenchristensennutrition",
+  "hosts": [
+    "colleenchristensennutrition.com"
+  ],
+  "fixtures": [
+    "tests/test_data/colleenchristensennutrition.com/colleenchristensennutrition_1.testhtml",
+    "tests/test_data/colleenchristensennutrition.com/colleenchristensennutrition_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

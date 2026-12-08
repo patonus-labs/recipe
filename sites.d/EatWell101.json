@@ -1,0 +1,18 @@
+{
+  "python_class": "EatWell101",
+  "python_module": "recipe_scrapers.eatwell101",
+  "hosts": [
+    "eatwell101.com"
+  ],
+  "fixtures": [
+    "tests/test_data/eatwell101.com/eatwell101.testhtml"
+  ],
+  "implemented_fields": [
+    "category",
+    "description",
+    "host",
+    "ingredients",
+    "instructions"
+  ],
+  "go_file": ""
+}

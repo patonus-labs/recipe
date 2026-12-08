@@ -1,0 +1,29 @@
+{
+  "id": "PYBUG-0012",
+  "site": "fitmencook.com",
+  "python_class": "FitMenCook",
+  "fixture": "tests/test_data/fitmencook.com/fitmencook_1.testhtml",
+  "url": "https://fitmencook.com/recipes/healthy-chili-recipe/",
+  "field": "ratings",
+  "python_value": 0.0,
+  "expected_value": null,
+  "kind": "missing_value",
+  "severity": "minor",
+  "evidence": "SchemaOrg.ratings() returns 0.0 when schema ratingValue is the string '0'. The expected fixtures omit ratings and no ratings_count is present. 7 fixtures are affected.",
+  "discovered_by": "eval-baseline",
+  "discovered_at": "2026-12-08",
+  "upstream_issue": "",
+  "baseline_commit": "1146a5788f5ee0419569f129ca64f116edce49af",
+  "port_status": "pending_site",
+  "post_port_action": "fix_in_go",
+  "cases": [
+    "aldi-sued.de/aldisued_legacy_aem",
+    "fitmencook.com/fitmencook_1",
+    "fitmencook.com/fitmencook_2",
+    "fitmencook.com/fitmencook_3",
+    "magimix.com/magimix_1",
+    "receitasnestle.com.br/receitasnestlebr_1",
+    "spisbedre.dk/spisbedre_1"
+  ],
+  "review": "Confirmed against _schemaorg.py: the string '0' is truthy, unlike numeric 0."
+}

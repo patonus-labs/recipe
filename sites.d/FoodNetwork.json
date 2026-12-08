@@ -1,0 +1,17 @@
+{
+  "python_class": "FoodNetwork",
+  "python_module": "recipe_scrapers.foodnetwork",
+  "hosts": [
+    "foodnetwork.co.uk",
+    "foodnetwork.com"
+  ],
+  "fixtures": [
+    "tests/test_data/foodnetwork.co.uk/foodnetwork.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "host",
+    "site_name"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,17 @@
+{
+  "python_class": "JustAPinch",
+  "python_module": "recipe_scrapers.justapinch",
+  "hosts": [
+    "justapinch.com"
+  ],
+  "fixtures": [
+    "tests/test_data/justapinch.com/justapinch_1.testhtml",
+    "tests/test_data/justapinch.com/justapinch_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "ingredients"
+  ],
+  "go_file": ""
+}

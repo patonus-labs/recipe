@@ -1,0 +1,22 @@
+{
+  "python_class": "FitMenCook",
+  "python_module": "recipe_scrapers.fitmencook",
+  "hosts": [
+    "fitmencook.com"
+  ],
+  "fixtures": [
+    "tests/test_data/fitmencook.com/fitmencook_1.testhtml",
+    "tests/test_data/fitmencook.com/fitmencook_2.testhtml",
+    "tests/test_data/fitmencook.com/fitmencook_3.testhtml"
+  ],
+  "implemented_fields": [
+    "category",
+    "host",
+    "ingredients",
+    "instructions",
+    "nutrients",
+    "total_time",
+    "yields"
+  ],
+  "go_file": ""
+}

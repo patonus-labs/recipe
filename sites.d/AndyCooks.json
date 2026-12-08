@@ -1,0 +1,17 @@
+{
+  "python_class": "AndyCooks",
+  "python_module": "recipe_scrapers.andycooks",
+  "hosts": [
+    "andy-cooks.com"
+  ],
+  "fixtures": [
+    "tests/test_data/andy-cooks.com/andycooks_1.testhtml",
+    "tests/test_data/andy-cooks.com/andycooks_2.testhtml",
+    "tests/test_data/andy-cooks.com/andycooks_3.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

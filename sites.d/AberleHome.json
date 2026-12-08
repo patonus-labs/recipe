@@ -1,0 +1,28 @@
+{
+  "python_class": "AberleHome",
+  "python_module": "recipe_scrapers.aberlehome",
+  "hosts": [
+    "aberlehome.com"
+  ],
+  "fixtures": [
+    "tests/test_data/aberlehome.com/aberlehome.testhtml",
+    "tests/test_data/aberlehome.com/aberlehome_2.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "category",
+    "cook_time",
+    "description",
+    "host",
+    "ingredients",
+    "instructions",
+    "nutrients",
+    "prep_time",
+    "ratings",
+    "ratings_count",
+    "title",
+    "total_time",
+    "yields"
+  ],
+  "go_file": ""
+}

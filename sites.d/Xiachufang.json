@@ -1,0 +1,27 @@
+{
+  "python_class": "Xiachufang",
+  "python_module": "recipe_scrapers.xiachufang",
+  "hosts": [
+    "xiachufang.com"
+  ],
+  "fixtures": [
+    "tests/test_data/xiachufang.com/xiachufang_1.testhtml",
+    "tests/test_data/xiachufang.com/xiachufang_2.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "category",
+    "description",
+    "host",
+    "ingredient_groups",
+    "ingredients",
+    "instructions",
+    "keywords",
+    "language",
+    "site_name",
+    "title",
+    "total_time",
+    "yields"
+  ],
+  "go_file": ""
+}

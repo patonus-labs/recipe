@@ -1,0 +1,14 @@
+{
+  "python_class": "Madsvin",
+  "python_module": "recipe_scrapers.madsvin",
+  "hosts": [
+    "madsvin.com"
+  ],
+  "fixtures": [
+    "tests/test_data/madsvin.com/madsvin.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

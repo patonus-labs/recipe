@@ -1,0 +1,23 @@
+{
+  "id": "PYBUG-0002",
+  "site": "aberlehome.com",
+  "python_class": "AberleHome",
+  "fixture": "tests/test_data/aberlehome.com/aberlehome_2.testhtml",
+  "url": "https://aberlehome.com/sourdough-einkorn-donut-muffins/",
+  "field": "prep_time",
+  "python_value": "10 minutes",
+  "expected_value": 10,
+  "kind": "wrong_type",
+  "severity": "major",
+  "evidence": "AberleHome.prep_time() returns the fallback DOM text ('10 minutes'); prep time is a duration string instead of minutes. The expected fixture also stores the string. Source: aberlehome.py.",
+  "discovered_by": "eval-baseline",
+  "discovered_at": "2026-12-08",
+  "upstream_issue": "",
+  "baseline_commit": "1146a5788f5ee0419569f129ca64f116edce49af",
+  "port_status": "pending_site",
+  "post_port_action": "fix_in_go",
+  "cases": [
+    "aberlehome.com/aberlehome_2"
+  ],
+  "review": "Confirmed against the public method docs and the scraper fallback implementation."
+}

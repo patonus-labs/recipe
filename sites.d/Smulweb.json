@@ -1,0 +1,15 @@
+{
+  "python_class": "Smulweb",
+  "python_module": "recipe_scrapers.smulweb",
+  "hosts": [
+    "smulweb.nl"
+  ],
+  "fixtures": [
+    "tests/test_data/smulweb.nl/smulweb.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "instructions"
+  ],
+  "go_file": ""
+}

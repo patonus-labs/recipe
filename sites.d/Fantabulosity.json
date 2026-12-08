@@ -1,0 +1,16 @@
+{
+  "python_class": "Fantabulosity",
+  "python_module": "recipe_scrapers.fantabulosity",
+  "hosts": [
+    "fantabulosity.com"
+  ],
+  "fixtures": [
+    "tests/test_data/fantabulosity.com/fantabulosity_1.testhtml",
+    "tests/test_data/fantabulosity.com/fantabulosity_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

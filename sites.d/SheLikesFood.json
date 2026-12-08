@@ -1,0 +1,16 @@
+{
+  "python_class": "SheLikesFood",
+  "python_module": "recipe_scrapers.shelikesfood",
+  "hosts": [
+    "shelikesfood.com"
+  ],
+  "fixtures": [
+    "tests/test_data/shelikesfood.com/shelikesfood_1.testhtml",
+    "tests/test_data/shelikesfood.com/shelikesfood_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

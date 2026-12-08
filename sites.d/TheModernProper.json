@@ -1,0 +1,17 @@
+{
+  "python_class": "TheModernProper",
+  "python_module": "recipe_scrapers.themodernproper",
+  "hosts": [
+    "themodernproper.com"
+  ],
+  "fixtures": [
+    "tests/test_data/themodernproper.com/themodernproper_1.testhtml",
+    "tests/test_data/themodernproper.com/themodernproper_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "nutrients"
+  ],
+  "go_file": ""
+}

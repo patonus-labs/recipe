@@ -1,0 +1,23 @@
+{
+  "python_class": "Hogarmania",
+  "python_module": "recipe_scrapers.hogarmania",
+  "hosts": [
+    "hogarmania.com"
+  ],
+  "fixtures": [
+    "tests/test_data/hogarmania.com/hogarmania_1.testhtml",
+    "tests/test_data/hogarmania.com/hogarmania_2.testhtml",
+    "tests/test_data/hogarmania.com/hogarmania_3.testhtml",
+    "tests/test_data/hogarmania.com/hogarmania_4.testhtml",
+    "tests/test_data/hogarmania.com/hogarmania_5.testhtml"
+  ],
+  "implemented_fields": [
+    "cook_time",
+    "host",
+    "instructions",
+    "prep_time",
+    "site_name",
+    "total_time"
+  ],
+  "go_file": ""
+}

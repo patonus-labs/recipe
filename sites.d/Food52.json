@@ -1,0 +1,14 @@
+{
+  "python_class": "Food52",
+  "python_module": "recipe_scrapers.food52",
+  "hosts": [
+    "food52.com"
+  ],
+  "fixtures": [
+    "tests/test_data/food52.com/food52.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

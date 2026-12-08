@@ -1,0 +1,19 @@
+{
+  "python_class": "CookTalk",
+  "python_module": "recipe_scrapers.cooktalk",
+  "hosts": [
+    "cook-talk.com"
+  ],
+  "fixtures": [
+    "tests/test_data/cook-talk.com/cooktalk_1.testhtml",
+    "tests/test_data/cook-talk.com/cooktalk_2.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "category",
+    "host",
+    "ingredient_groups",
+    "site_name"
+  ],
+  "go_file": ""
+}

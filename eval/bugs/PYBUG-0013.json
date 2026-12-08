@@ -1,0 +1,48 @@
+{
+  "id": "PYBUG-0013",
+  "site": "bongeats.com",
+  "python_class": "BongEats",
+  "fixture": "tests/test_data/bongeats.com/bongeats_1.testhtml",
+  "url": "https://www.bongeats.com/recipe/lau-chingri",
+  "field": "ratings",
+  "python_value": {
+    "bongeats.com/bongeats_1": {
+      "ratings": 97.7,
+      "bestRating": 100
+    },
+    "bongeats.com/bongeats_2": {
+      "ratings": 98.4,
+      "bestRating": 100
+    },
+    "okokorecepten.nl/okokorecepten_1": {
+      "ratings": 7.9,
+      "bestRating": 10
+    },
+    "okokorecepten.nl/okokorecepten_2": {
+      "ratings": 8.3,
+      "bestRating": 10
+    }
+  },
+  "expected_value": {
+    "bongeats.com/bongeats_1": 4.89,
+    "bongeats.com/bongeats_2": 4.92,
+    "okokorecepten.nl/okokorecepten_1": 3.95,
+    "okokorecepten.nl/okokorecepten_2": 4.15
+  },
+  "kind": "wrong_value",
+  "severity": "major",
+  "evidence": "SchemaOrg.ratings() returns the raw ratingValue and ignores bestRating/worstRating. BongEats uses a 100-point scale and Okokorecepten a 10-point scale; consumers see 97.7/98.4 and 7.9/8.3 instead of a 5-point rating.",
+  "discovered_by": "eval-baseline",
+  "discovered_at": "2026-12-08",
+  "upstream_issue": "",
+  "baseline_commit": "1146a5788f5ee0419569f129ca64f116edce49af",
+  "port_status": "pending_site",
+  "post_port_action": "review_semantics",
+  "cases": [
+    "bongeats.com/bongeats_1",
+    "bongeats.com/bongeats_2",
+    "okokorecepten.nl/okokorecepten_1",
+    "okokorecepten.nl/okokorecepten_2"
+  ],
+  "review": "Needs product confirmation: either normalize to 5 points using bestRating/worstRating or expose the scale. Registered as a semantic review item, not a mechanical fixture fix."
+}

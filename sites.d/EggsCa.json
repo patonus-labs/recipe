@@ -1,0 +1,18 @@
+{
+  "python_class": "EggsCa",
+  "python_module": "recipe_scrapers.eggsca",
+  "hosts": [
+    "eggs.ca"
+  ],
+  "fixtures": [
+    "tests/test_data/eggs.ca/eggsca_1.testhtml",
+    "tests/test_data/eggs.ca/eggsca_2.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "host",
+    "ingredient_groups",
+    "ingredients"
+  ],
+  "go_file": ""
+}

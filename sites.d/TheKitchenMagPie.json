@@ -1,0 +1,16 @@
+{
+  "python_class": "TheKitchenMagPie",
+  "python_module": "recipe_scrapers.thekitchenmagpie",
+  "hosts": [
+    "thekitchenmagpie.com"
+  ],
+  "fixtures": [
+    "tests/test_data/thekitchenmagpie.com/thekitchenmagpie_1.testhtml",
+    "tests/test_data/thekitchenmagpie.com/thekitchenmagpie_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

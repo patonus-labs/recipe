@@ -1,0 +1,17 @@
+{
+  "python_class": "McCormick",
+  "python_module": "recipe_scrapers.mccormick",
+  "hosts": [
+    "mccormick.com"
+  ],
+  "fixtures": [
+    "tests/test_data/mccormick.com/mccormick_1.testhtml",
+    "tests/test_data/mccormick.com/mccormick_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "instructions"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,16 @@
+{
+  "python_class": "DomesticateMe",
+  "python_module": "recipe_scrapers.domesticateme",
+  "hosts": [
+    "domesticate-me.com"
+  ],
+  "fixtures": [
+    "tests/test_data/domesticate-me.com/domesticateme_1.testhtml",
+    "tests/test_data/domesticate-me.com/domesticateme_2.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "host"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,15 @@
+{
+  "python_class": "InBloomBakery",
+  "python_module": "recipe_scrapers.inbloombakery",
+  "hosts": [
+    "inbloombakery.com"
+  ],
+  "fixtures": [
+    "tests/test_data/inbloombakery.com/inbloombakery.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "site_name"
+  ],
+  "go_file": ""
+}

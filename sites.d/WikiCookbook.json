@@ -1,0 +1,22 @@
+{
+  "python_class": "WikiCookbook",
+  "python_module": "recipe_scrapers.wikicookbook",
+  "hosts": [
+    "en.wikibooks.org"
+  ],
+  "fixtures": [
+    "tests/test_data/en.wikibooks.org/wikicookbook.testhtml"
+  ],
+  "implemented_fields": [
+    "description",
+    "host",
+    "image",
+    "ingredients",
+    "instructions",
+    "site_name",
+    "title",
+    "total_time",
+    "yields"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,16 @@
+{
+  "python_class": "FattoInCasaDaBenedetta",
+  "python_module": "recipe_scrapers.fattoincasadabenedetta",
+  "hosts": [
+    "fattoincasadabenedetta.it"
+  ],
+  "fixtures": [
+    "tests/test_data/fattoincasadabenedetta.it/fattoincasadabenedetta.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host",
+    "instructions"
+  ],
+  "go_file": ""
+}

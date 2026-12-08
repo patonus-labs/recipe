@@ -1,0 +1,19 @@
+{
+  "python_class": "Reishunger",
+  "python_module": "recipe_scrapers.reishunger",
+  "hosts": [
+    "reishunger.de"
+  ],
+  "fixtures": [
+    "tests/test_data/reishunger.de/reishunger_1.testhtml",
+    "tests/test_data/reishunger.de/reishunger_2.testhtml",
+    "tests/test_data/reishunger.de/reishunger_3.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host",
+    "ingredients",
+    "instructions"
+  ],
+  "go_file": ""
+}

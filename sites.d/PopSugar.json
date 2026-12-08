@@ -1,0 +1,20 @@
+{
+  "python_class": "PopSugar",
+  "python_module": "recipe_scrapers.popsugar",
+  "hosts": [
+    "popsugar.com"
+  ],
+  "fixtures": [
+    "tests/test_data/popsugar.com/popsugar.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "image",
+    "ingredients",
+    "instructions",
+    "title",
+    "total_time",
+    "yields"
+  ],
+  "go_file": ""
+}

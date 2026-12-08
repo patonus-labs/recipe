@@ -1,0 +1,17 @@
+{
+  "python_class": "ItDoesntTasteLikeChicken",
+  "python_module": "recipe_scrapers.itdoesnttastelikechicken",
+  "hosts": [
+    "itdoesnttastelikechicken.com"
+  ],
+  "fixtures": [
+    "tests/test_data/itdoesnttastelikechicken.com/itdoesnttastelikechicken_1.testhtml",
+    "tests/test_data/itdoesnttastelikechicken.com/itdoesnttastelikechicken_2.testhtml",
+    "tests/test_data/itdoesnttastelikechicken.com/itdoesnttastelikechicken_3.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredients"
+  ],
+  "go_file": ""
+}

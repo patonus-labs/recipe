@@ -1,0 +1,17 @@
+{
+  "python_class": "SaltPepperSkillet",
+  "python_module": "recipe_scrapers.saltpepperskillet",
+  "hosts": [
+    "saltpepperskillet.com"
+  ],
+  "fixtures": [
+    "tests/test_data/saltpepperskillet.com/saltpepperskillet_1.testhtml",
+    "tests/test_data/saltpepperskillet.com/saltpepperskillet_2.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

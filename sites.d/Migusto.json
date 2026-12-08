@@ -1,0 +1,15 @@
+{
+  "python_class": "Migusto",
+  "python_module": "recipe_scrapers.migusto",
+  "hosts": [
+    "migusto.migros.ch"
+  ],
+  "fixtures": [
+    "tests/test_data/migusto.migros.ch/migusto.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "image"
+  ],
+  "go_file": ""
+}

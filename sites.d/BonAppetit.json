@@ -1,0 +1,15 @@
+{
+  "python_class": "BonAppetit",
+  "python_module": "recipe_scrapers.bonappetit",
+  "hosts": [
+    "bonappetit.com"
+  ],
+  "fixtures": [
+    "tests/test_data/bonappetit.com/bonappetit.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "total_time"
+  ],
+  "go_file": ""
+}

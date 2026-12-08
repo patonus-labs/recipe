@@ -1,0 +1,16 @@
+{
+  "python_class": "HowToCook",
+  "python_module": "recipe_scrapers.howtocook",
+  "hosts": [
+    "howtocook.recipes"
+  ],
+  "fixtures": [
+    "tests/test_data/howtocook.recipes/howtocook_1.testhtml",
+    "tests/test_data/howtocook.recipes/howtocook_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

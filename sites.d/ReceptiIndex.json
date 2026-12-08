@@ -1,0 +1,17 @@
+{
+  "python_class": "ReceptiIndex",
+  "python_module": "recipe_scrapers.receptiindex",
+  "hosts": [
+    "recepti.index.hr"
+  ],
+  "fixtures": [
+    "tests/test_data/recepti.index.hr/receptiindex_1.testhtml",
+    "tests/test_data/recepti.index.hr/receptiindex_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "instructions"
+  ],
+  "go_file": ""
+}

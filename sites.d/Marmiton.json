@@ -1,0 +1,14 @@
+{
+  "python_class": "Marmiton",
+  "python_module": "recipe_scrapers.marmiton",
+  "hosts": [
+    "marmiton.org"
+  ],
+  "fixtures": [
+    "tests/test_data/marmiton.org/marmiton.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,15 @@
+{
+  "python_class": "WhatsGabyCooking",
+  "python_module": "recipe_scrapers.whatsgabycooking",
+  "hosts": [
+    "whatsgabycooking.com"
+  ],
+  "fixtures": [
+    "tests/test_data/whatsgabycooking.com/whatsgabycooking_1.testhtml",
+    "tests/test_data/whatsgabycooking.com/whatsgabycooking_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

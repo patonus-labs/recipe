@@ -1,0 +1,22 @@
+{
+  "python_class": "WDR",
+  "python_module": "recipe_scrapers.wdr",
+  "hosts": [
+    "www1.wdr.de"
+  ],
+  "fixtures": [
+    "tests/test_data/www1.wdr.de/wdr_1.testhtml",
+    "tests/test_data/www1.wdr.de/wdr_2.testhtml",
+    "tests/test_data/www1.wdr.de/wdr_3.testhtml"
+  ],
+  "implemented_fields": [
+    "description",
+    "host",
+    "image",
+    "ingredients",
+    "instructions",
+    "site_name",
+    "title"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,16 @@
+{
+  "python_class": "AHealthySliceOfLife",
+  "python_module": "recipe_scrapers.ahealthysliceoflife",
+  "hosts": [
+    "ahealthysliceoflife.com"
+  ],
+  "fixtures": [
+    "tests/test_data/ahealthysliceoflife.com/ahealthysliceoflife_1.testhtml",
+    "tests/test_data/ahealthysliceoflife.com/ahealthysliceoflife_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredients"
+  ],
+  "go_file": ""
+}

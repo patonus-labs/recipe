@@ -1,0 +1,16 @@
+{
+  "python_class": "ZenBelly",
+  "python_module": "recipe_scrapers.zenbelly",
+  "hosts": [
+    "zenbelly.com"
+  ],
+  "fixtures": [
+    "tests/test_data/zenbelly.com/zenbelly_1.testhtml",
+    "tests/test_data/zenbelly.com/zenbelly_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

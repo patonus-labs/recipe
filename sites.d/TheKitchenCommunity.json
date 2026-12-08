@@ -1,0 +1,15 @@
+{
+  "python_class": "TheKitchenCommunity",
+  "python_module": "recipe_scrapers.thekitchencommunity",
+  "hosts": [
+    "thekitchencommunity.org"
+  ],
+  "fixtures": [
+    "tests/test_data/thekitchencommunity.org/thekitchencommunity.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,15 @@
+{
+  "python_class": "Food",
+  "python_module": "recipe_scrapers.food",
+  "hosts": [
+    "food.com"
+  ],
+  "fixtures": [
+    "tests/test_data/food.com/food.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "site_name"
+  ],
+  "go_file": ""
+}

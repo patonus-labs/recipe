@@ -1,0 +1,14 @@
+{
+  "python_class": "Ica",
+  "python_module": "recipe_scrapers.ica",
+  "hosts": [
+    "ica.se"
+  ],
+  "fixtures": [
+    "tests/test_data/ica.se/ica.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

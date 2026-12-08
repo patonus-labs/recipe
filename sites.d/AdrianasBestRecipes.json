@@ -1,0 +1,17 @@
+{
+  "python_class": "AdrianasBestRecipes",
+  "python_module": "recipe_scrapers.adrianasbestrecipes",
+  "hosts": [
+    "adrianasbestrecipes.com"
+  ],
+  "fixtures": [
+    "tests/test_data/adrianasbestrecipes.com/adrianasbestrecipes_1.testhtml",
+    "tests/test_data/adrianasbestrecipes.com/adrianasbestrecipes_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host",
+    "instructions"
+  ],
+  "go_file": ""
+}

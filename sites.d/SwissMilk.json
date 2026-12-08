@@ -1,0 +1,14 @@
+{
+  "python_class": "SwissMilk",
+  "python_module": "recipe_scrapers.swissmilk",
+  "hosts": [
+    "swissmilk.ch"
+  ],
+  "fixtures": [
+    "tests/test_data/swissmilk.ch/swissmilk.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

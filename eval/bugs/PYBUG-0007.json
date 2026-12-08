@@ -1,0 +1,41 @@
+{
+  "id": "PYBUG-0007",
+  "site": "argiro.gr",
+  "python_class": "Argiro",
+  "fixture": "tests/test_data/argiro.gr/argiro_1.testhtml",
+  "url": "http://www.argiro.gr/recipe/psita-avga-ston-fourno-mesa-se-avokanto/",
+  "field": "category",
+  "python_value": [
+    "ΑΥΓΑ",
+    "ΑΥΓΑ",
+    "30 ΛΕΠΤΑ ΓΕΥΜΑΤΑ",
+    "BRUNCH",
+    "ΠΡΩΙΝΟ",
+    "ΣΝΑΚ",
+    "ΣΥΝΤΑΓΕΣ ΓΙΑ ΠΑΙΔΙΑ",
+    "VEGETARIAN",
+    "ΑΥΓΑ",
+    "ΑΥΓΑ",
+    "30 ΛΕΠΤΑ ΓΕΥΜΑΤΑ",
+    "BRUNCH",
+    "ΠΡΩΙΝΟ",
+    "ΣΝΑΚ",
+    "ΣΥΝΤΑΓΕΣ ΓΙΑ ΠΑΙΔΙΑ",
+    "VEGETARIAN"
+  ],
+  "expected_value": "ΑΥΓΑ, 30 ΛΕΠΤΑ ΓΕΥΜΑΤΑ, BRUNCH, ΠΡΩΙΝΟ, ΣΝΑΚ, ΣΥΝΤΑΓΕΣ ΓΙΑ ΠΑΙΔΙΑ, VEGETARIAN",
+  "kind": "wrong_type",
+  "severity": "major",
+  "evidence": "Argiro.category() returns a list and duplicates every tag (16 entries, 7 unique). The documented type is str. Both Argiro fixtures exhibit the duplication.",
+  "discovered_by": "eval-baseline",
+  "discovered_at": "2026-12-08",
+  "upstream_issue": "",
+  "baseline_commit": "1146a5788f5ee0419569f129ca64f116edce49af",
+  "port_status": "pending_site",
+  "post_port_action": "fix_in_go",
+  "cases": [
+    "argiro.gr/argiro_1",
+    "argiro.gr/argiro_2"
+  ],
+  "review": "Confirmed against the docs type and argiro.py. Comma-joined unique values proposed as the simple string contract."
+}

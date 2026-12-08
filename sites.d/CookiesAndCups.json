@@ -1,0 +1,17 @@
+{
+  "python_class": "CookiesAndCups",
+  "python_module": "recipe_scrapers.cookiesandcups",
+  "hosts": [
+    "cookiesandcups.com"
+  ],
+  "fixtures": [
+    "tests/test_data/cookiesandcups.com/cookiesandcups_1.testhtml",
+    "tests/test_data/cookiesandcups.com/cookiesandcups_2.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,18 @@
+{
+  "python_class": "SizzleFish",
+  "python_module": "recipe_scrapers.sizzlefish",
+  "hosts": [
+    "sizzlefish.com"
+  ],
+  "fixtures": [
+    "tests/test_data/sizzlefish.com/sizzlefish_1.testhtml",
+    "tests/test_data/sizzlefish.com/sizzlefish_2.testhtml"
+  ],
+  "implemented_fields": [
+    "category",
+    "description",
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

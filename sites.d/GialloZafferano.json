@@ -1,0 +1,16 @@
+{
+  "python_class": "GialloZafferano",
+  "python_module": "recipe_scrapers.giallozafferano",
+  "hosts": [
+    "ricette.giallozafferano.it"
+  ],
+  "fixtures": [
+    "tests/test_data/ricette.giallozafferano.it/giallozafferano.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredients",
+    "nutrients"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,21 @@
+{
+  "python_class": "AfghanKitchenRecipes",
+  "python_module": "recipe_scrapers.afghankitchenrecipes",
+  "hosts": [
+    "afghankitchenrecipes.com"
+  ],
+  "fixtures": [
+    "tests/test_data/afghankitchenrecipes.com/afghankitchenrecipes.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "host",
+    "ingredients",
+    "instructions",
+    "ratings",
+    "site_name",
+    "total_time",
+    "yields"
+  ],
+  "go_file": ""
+}

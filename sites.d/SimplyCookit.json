@@ -1,0 +1,19 @@
+{
+  "python_class": "SimplyCookit",
+  "python_module": "recipe_scrapers.simplycookit",
+  "hosts": [
+    "simply-cookit.com"
+  ],
+  "fixtures": [
+    "tests/test_data/simply-cookit.com/simplycookit_1.testhtml",
+    "tests/test_data/simply-cookit.com/simplycookit_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "ingredients",
+    "instructions",
+    "site_name"
+  ],
+  "go_file": ""
+}

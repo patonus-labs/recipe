@@ -1,0 +1,17 @@
+{
+  "python_class": "TheHappyFoodie",
+  "python_module": "recipe_scrapers.thehappyfoodie",
+  "hosts": [
+    "thehappyfoodie.co.uk"
+  ],
+  "fixtures": [
+    "tests/test_data/thehappyfoodie.co.uk/thehappyfoodie_1.testhtml",
+    "tests/test_data/thehappyfoodie.co.uk/thehappyfoodie_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "ingredients"
+  ],
+  "go_file": ""
+}

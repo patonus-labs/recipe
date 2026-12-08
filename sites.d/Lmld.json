@@ -1,0 +1,16 @@
+{
+  "python_class": "Lmld",
+  "python_module": "recipe_scrapers.lmld",
+  "hosts": [
+    "lmld.org"
+  ],
+  "fixtures": [
+    "tests/test_data/lmld.org/lmld_1.testhtml",
+    "tests/test_data/lmld.org/lmld_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

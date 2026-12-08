@@ -1,0 +1,17 @@
+{
+  "python_class": "TheGlutenFreeAustrian",
+  "python_module": "recipe_scrapers.theglutenfreeaustrian",
+  "hosts": [
+    "theglutenfreeaustrian.com"
+  ],
+  "fixtures": [
+    "tests/test_data/theglutenfreeaustrian.com/theglutenfreeaustrian_1.testhtml",
+    "tests/test_data/theglutenfreeaustrian.com/theglutenfreeaustrian_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "yields"
+  ],
+  "go_file": ""
+}

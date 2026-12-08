@@ -1,0 +1,17 @@
+{
+  "python_class": "Moulinex",
+  "python_module": "recipe_scrapers.moulinex",
+  "hosts": [
+    "moulinex.fr"
+  ],
+  "fixtures": [
+    "tests/test_data/moulinex.fr/moulinex_1.testhtml",
+    "tests/test_data/moulinex.fr/moulinex_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredients",
+    "site_name"
+  ],
+  "go_file": ""
+}

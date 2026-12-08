@@ -1,0 +1,13 @@
+{
+  "python_class": "MobKitchen",
+  "python_module": "recipe_scrapers.mobkitchen",
+  "hosts": [
+    "mobkitchen.co.uk"
+  ],
+  "fixtures": [],
+  "implemented_fields": [
+    "author",
+    "host"
+  ],
+  "go_file": ""
+}

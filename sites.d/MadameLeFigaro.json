@@ -1,0 +1,15 @@
+{
+  "python_class": "MadameLeFigaro",
+  "python_module": "recipe_scrapers.madamelefigaro",
+  "hosts": [
+    "madame.lefigaro.fr"
+  ],
+  "fixtures": [
+    "tests/test_data/madame.lefigaro.fr/madamelefigaro.testhtml",
+    "tests/test_data/madame.lefigaro.fr/madamelefigaro_aubergines.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,26 @@
+{
+  "python_class": "Dishnz",
+  "python_module": "recipe_scrapers.dishnz",
+  "hosts": [
+    "dish.co.nz"
+  ],
+  "fixtures": [
+    "tests/test_data/dish.co.nz/dishnz.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "category",
+    "cuisine",
+    "description",
+    "host",
+    "image",
+    "ingredient_groups",
+    "ingredients",
+    "instructions",
+    "ratings",
+    "title",
+    "total_time",
+    "yields"
+  ],
+  "go_file": ""
+}

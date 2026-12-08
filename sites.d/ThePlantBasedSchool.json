@@ -1,0 +1,17 @@
+{
+  "python_class": "ThePlantBasedSchool",
+  "python_module": "recipe_scrapers.theplantbasedschool",
+  "hosts": [
+    "theplantbasedschool.com"
+  ],
+  "fixtures": [
+    "tests/test_data/theplantbasedschool.com/theplantbasedschool_1.testhtml",
+    "tests/test_data/theplantbasedschool.com/theplantbasedschool_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host",
+    "instructions"
+  ],
+  "go_file": ""
+}

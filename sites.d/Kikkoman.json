@@ -1,0 +1,22 @@
+{
+  "python_class": "Kikkoman",
+  "python_module": "recipe_scrapers.kikkoman",
+  "hosts": [
+    "kikkoman.eu"
+  ],
+  "fixtures": [
+    "tests/test_data/kikkoman.eu/kikkoman_1.testhtml",
+    "tests/test_data/kikkoman.eu/kikkoman_2.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "category",
+    "cook_time",
+    "host",
+    "ingredient_groups",
+    "ingredients",
+    "nutrients",
+    "prep_time"
+  ],
+  "go_file": ""
+}

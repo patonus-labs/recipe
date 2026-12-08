@@ -1,0 +1,15 @@
+{
+  "python_class": "CookPad",
+  "python_module": "recipe_scrapers.cookpad",
+  "hosts": [
+    "cookpad.com"
+  ],
+  "fixtures": [
+    "tests/test_data/cookpad.com/cookpad.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "site_name"
+  ],
+  "go_file": ""
+}

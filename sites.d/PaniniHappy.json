@@ -1,0 +1,21 @@
+{
+  "python_class": "PaniniHappy",
+  "python_module": "recipe_scrapers.paninihappy",
+  "hosts": [
+    "paninihappy.com"
+  ],
+  "fixtures": [
+    "tests/test_data/paninihappy.com/paninihappy.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "image",
+    "ingredients",
+    "instructions",
+    "site_name",
+    "title",
+    "total_time",
+    "yields"
+  ],
+  "go_file": ""
+}

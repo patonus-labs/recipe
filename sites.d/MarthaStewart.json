@@ -1,0 +1,14 @@
+{
+  "python_class": "MarthaStewart",
+  "python_module": "recipe_scrapers.marthastewart",
+  "hosts": [
+    "marthastewart.com"
+  ],
+  "fixtures": [
+    "tests/test_data/marthastewart.com/marthastewart.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,20 @@
+{
+  "python_class": "OwenHan",
+  "python_module": "recipe_scrapers.owenhan",
+  "hosts": [
+    "owen-han.com"
+  ],
+  "fixtures": [
+    "tests/test_data/owen-han.com/owenhan.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "host",
+    "ingredients",
+    "instructions",
+    "instructions_list",
+    "title",
+    "total_time"
+  ],
+  "go_file": ""
+}

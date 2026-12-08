@@ -1,0 +1,16 @@
+{
+  "python_class": "ASweetPeaChef",
+  "python_module": "recipe_scrapers.asweetpeachef",
+  "hosts": [
+    "asweetpeachef.com"
+  ],
+  "fixtures": [
+    "tests/test_data/asweetpeachef.com/asweetpeachef_1.testhtml",
+    "tests/test_data/asweetpeachef.com/asweetpeachef_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

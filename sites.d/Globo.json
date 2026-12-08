@@ -1,0 +1,14 @@
+{
+  "python_class": "Globo",
+  "python_module": "recipe_scrapers.globo",
+  "hosts": [
+    "receitas.globo.com"
+  ],
+  "fixtures": [
+    "tests/test_data/receitas.globo.com/globo.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

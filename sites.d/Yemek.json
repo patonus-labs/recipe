@@ -1,0 +1,14 @@
+{
+  "python_class": "Yemek",
+  "python_module": "recipe_scrapers.yemek",
+  "hosts": [
+    "yemek.com"
+  ],
+  "fixtures": [
+    "tests/test_data/yemek.com/yemek.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

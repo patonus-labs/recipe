@@ -1,0 +1,17 @@
+{
+  "python_class": "RecipeLand",
+  "python_module": "recipe_scrapers.recipeland",
+  "hosts": [
+    "recipeland.com"
+  ],
+  "fixtures": [
+    "tests/test_data/recipeland.com/recipeland_1.testhtml",
+    "tests/test_data/recipeland.com/recipeland_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "ingredients"
+  ],
+  "go_file": ""
+}

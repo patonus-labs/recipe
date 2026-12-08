@@ -1,0 +1,18 @@
+{
+  "python_class": "GoodFoodDiscoveries",
+  "python_module": "recipe_scrapers.goodfooddiscoveries",
+  "hosts": [
+    "goodfooddiscoveries.com"
+  ],
+  "fixtures": [
+    "tests/test_data/goodfooddiscoveries.com/goodfooddiscoveries_1.testhtml",
+    "tests/test_data/goodfooddiscoveries.com/goodfooddiscoveries_2.testhtml"
+  ],
+  "implemented_fields": [
+    "description",
+    "host",
+    "ingredient_groups",
+    "ingredients"
+  ],
+  "go_file": ""
+}

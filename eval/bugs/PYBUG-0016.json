@@ -1,0 +1,26 @@
+{
+  "id": "PYBUG-0016",
+  "site": "brewersfriend.com",
+  "python_class": "BrewersFriend",
+  "fixture": "tests/test_data/brewersfriend.com/brewersfriend_1.testhtml",
+  "url": "https://brewersfriend.com/",
+  "field": "description",
+  "python_value": {
+    "error": "FieldNotProvidedByWebsiteException: Suggested return value None is not from recipe source."
+  },
+  "expected_value": null,
+  "kind": "error",
+  "severity": "major",
+  "evidence": "BrewersFriend.description() raises FieldNotProvidedByWebsiteException(return_value=None), but description is not in StaticValueExceptionHandlingPlugin.run_on_methods, so the exception escapes instead of returning None. 2 fixtures.",
+  "discovered_by": "eval-baseline",
+  "discovered_at": "2026-12-08",
+  "upstream_issue": "",
+  "baseline_commit": "1146a5788f5ee0419569f129ca64f116edce49af",
+  "port_status": "pending_site",
+  "post_port_action": "fix_in_go",
+  "cases": [
+    "brewersfriend.com/brewersfriend_1",
+    "brewersfriend.com/brewersfriend_2"
+  ],
+  "review": "Confirmed against plugins/static_values.py."
+}

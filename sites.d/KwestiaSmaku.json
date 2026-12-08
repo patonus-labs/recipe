@@ -1,0 +1,20 @@
+{
+  "python_class": "KwestiaSmaku",
+  "python_module": "recipe_scrapers.kwestiasmaku",
+  "hosts": [
+    "kwestiasmaku.com"
+  ],
+  "fixtures": [
+    "tests/test_data/kwestiasmaku.com/kwestiasmaku_1.testhtml",
+    "tests/test_data/kwestiasmaku.com/kwestiasmaku_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "image",
+    "ingredients",
+    "instructions",
+    "total_time",
+    "yields"
+  ],
+  "go_file": ""
+}

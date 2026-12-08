@@ -1,0 +1,16 @@
+{
+  "python_class": "TasteAtlas",
+  "python_module": "recipe_scrapers.tasteatlas",
+  "hosts": [
+    "tasteatlas.com"
+  ],
+  "fixtures": [
+    "tests/test_data/tasteatlas.com/tasteatlas.testhtml"
+  ],
+  "implemented_fields": [
+    "description",
+    "host",
+    "site_name"
+  ],
+  "go_file": ""
+}

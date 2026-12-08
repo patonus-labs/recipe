@@ -1,0 +1,17 @@
+{
+  "python_class": "IG",
+  "python_module": "recipe_scrapers.ig",
+  "hosts": [
+    "receitas.ig.com.br"
+  ],
+  "fixtures": [
+    "tests/test_data/receitas.ig.com.br/ig.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "host",
+    "instructions",
+    "yields"
+  ],
+  "go_file": ""
+}

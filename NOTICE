@@ -1,0 +1,7 @@
+recipe
+Copyright (c) 2026 Patonus Labs
+
+This project is a Go port of recipe-scrapers:
+https://github.com/hhursev/recipe-scrapers
+Copyright (c) recipe-scrapers contributors
+Licensed under the MIT License.

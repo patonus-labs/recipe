@@ -1,0 +1,16 @@
+{
+  "python_class": "ChefJackOvens",
+  "python_module": "recipe_scrapers.chefjackovens",
+  "hosts": [
+    "chefjackovens.com"
+  ],
+  "fixtures": [
+    "tests/test_data/chefjackovens.com/chefjackovens_1.testhtml",
+    "tests/test_data/chefjackovens.com/chefjackovens_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "instructions"
+  ],
+  "go_file": ""
+}

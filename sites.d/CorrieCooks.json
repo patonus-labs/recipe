@@ -1,0 +1,17 @@
+{
+  "python_class": "CorrieCooks",
+  "python_module": "recipe_scrapers.corriecooks",
+  "hosts": [
+    "corriecooks.com"
+  ],
+  "fixtures": [
+    "tests/test_data/corriecooks.com/corriecooks_1.testhtml",
+    "tests/test_data/corriecooks.com/corriecooks_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "ingredients"
+  ],
+  "go_file": ""
+}

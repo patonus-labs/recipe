@@ -1,0 +1,18 @@
+{
+  "python_class": "PickUpLimes",
+  "python_module": "recipe_scrapers.pickuplimes",
+  "hosts": [
+    "pickuplimes.com"
+  ],
+  "fixtures": [
+    "tests/test_data/pickuplimes.com/pickuplimes_1.testhtml",
+    "tests/test_data/pickuplimes.com/pickuplimes_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "ingredients",
+    "instructions"
+  ],
+  "go_file": ""
+}

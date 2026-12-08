@@ -1,0 +1,15 @@
+{
+  "python_class": "SouthernLiving",
+  "python_module": "recipe_scrapers.southernliving",
+  "hosts": [
+    "southernliving.com"
+  ],
+  "fixtures": [
+    "tests/test_data/southernliving.com/southernliving.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "yields"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,16 @@
+{
+  "python_class": "SpendWithPennies",
+  "python_module": "recipe_scrapers.spendwithpennies",
+  "hosts": [
+    "spendwithpennies.com"
+  ],
+  "fixtures": [
+    "tests/test_data/spendwithpennies.com/spendwithpennies_1.testhtml",
+    "tests/test_data/spendwithpennies.com/spendwithpennies_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

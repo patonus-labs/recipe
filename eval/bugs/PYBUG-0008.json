@@ -1,0 +1,27 @@
+{
+  "id": "PYBUG-0008",
+  "site": "projectgezond.nl",
+  "python_class": "ProjectGezond",
+  "fixture": "tests/test_data/projectgezond.nl/projectgezond.testhtml",
+  "url": "https://www.projectgezond.nl/recepten/boeuf-bourguignon",
+  "field": "category",
+  "python_value": [
+    "altijd-lekker",
+    "diner",
+    "kerst"
+  ],
+  "expected_value": "altijd-lekker, diner, kerst",
+  "kind": "wrong_type",
+  "severity": "major",
+  "evidence": "ProjectGezond.category() returns a list parsed from pageCategory. The documented type is str.",
+  "discovered_by": "eval-baseline",
+  "discovered_at": "2026-12-08",
+  "upstream_issue": "",
+  "baseline_commit": "1146a5788f5ee0419569f129ca64f116edce49af",
+  "port_status": "pending_site",
+  "post_port_action": "fix_in_go",
+  "cases": [
+    "projectgezond.nl/projectgezond"
+  ],
+  "review": "Confirmed against the docs type and projectgezond.py."
+}

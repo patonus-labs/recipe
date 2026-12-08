@@ -1,0 +1,14 @@
+{
+  "python_class": "Jumbo",
+  "python_module": "recipe_scrapers.jumbo",
+  "hosts": [
+    "jumbo.com"
+  ],
+  "fixtures": [
+    "tests/test_data/jumbo.com/jumbo.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

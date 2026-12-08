@@ -1,0 +1,14 @@
+{
+  "python_class": "Godt",
+  "python_module": "recipe_scrapers.godt",
+  "hosts": [
+    "godt.no"
+  ],
+  "fixtures": [
+    "tests/test_data/godt.no/godt.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

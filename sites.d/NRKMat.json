@@ -1,0 +1,18 @@
+{
+  "python_class": "NRKMat",
+  "python_module": "recipe_scrapers.nrkmat",
+  "hosts": [
+    "nrk.no"
+  ],
+  "fixtures": [
+    "tests/test_data/nrk.no/nrkmat_1.testhtml",
+    "tests/test_data/nrk.no/nrkmat_2.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "host",
+    "ingredient_groups",
+    "yields"
+  ],
+  "go_file": ""
+}

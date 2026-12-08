@@ -1,0 +1,14 @@
+{
+  "python_class": "MyJewishLearning",
+  "python_module": "recipe_scrapers.myjewishlearning",
+  "hosts": [
+    "myjewishlearning.com"
+  ],
+  "fixtures": [
+    "tests/test_data/myjewishlearning.com/myjewishlearning.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

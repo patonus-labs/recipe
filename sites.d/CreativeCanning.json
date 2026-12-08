@@ -1,0 +1,15 @@
+{
+  "python_class": "CreativeCanning",
+  "python_module": "recipe_scrapers.creativecanning",
+  "hosts": [
+    "creativecanning.com"
+  ],
+  "fixtures": [
+    "tests/test_data/creativecanning.com/creativecanning.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

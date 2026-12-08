@@ -1,0 +1,48 @@
+{
+  "id": "PYBUG-0022",
+  "site": "24kitchen.nl",
+  "python_class": "TwentyFourKitchen",
+  "fixture": "tests/test_data/24kitchen.nl/twentyfourkitchen_1.testhtml",
+  "url": "https://www.24kitchen.nl/recepten/vegan-oliebollen",
+  "field": "instructions_list",
+  "python_value": [
+    "Verwarm de plantaardige melk in pan op laag vuur tot handwarm (lauwwarm). Voeg de gist en de suiker toe. Doe de plantaardige margarine erbij en laat smelten. Laat staan tot het mengsel begint te schuimen.",
+    "Zeef de bloem en mix het zout er doorheen. Voeg het schuimige gistmengsel toe en mix goed door.",
+    "Dek het beslag af met een vochtige theedoek en zet weg op een warme, tochtvrije plek. Laat het beslag 1 uur rijzen of tot het in volume verdubbeld is.",
+    "Verwarm de olie tot 180°C.",
+    "Roer het beslag door. Schep met een ijslepel bolletjes beslag in de hete olie. Bak zoveel oliebollen tegelijk als er in de pan passen zonder dat ze elkaar raken.",
+    "Bak de oliebollen in 6-8 minuten goudbruin en gaar. Draai ze halverwege om.",
+    "Laat de oliebollen uitlekken op keukenpapier en bestrooi ze met poedersuiker voor het serveren.",
+    "Verwarm de plantaardige melk in pan op laag vuur tot handwarm (lauwwarm). Voeg de gist en de suiker toe. Doe de plantaardige margarine erbij en laat smelten. Laat staan tot het mengsel begint te schuimen.",
+    "Zeef de bloem en mix het zout er doorheen. Voeg het schuimige gistmengsel toe en mix goed door.",
+    "Liever krentenbollen? Voeg gewelde krenten, stukjes appel of sinaasappel- of citroenschil toe aan je beslag.",
+    "Dek het beslag af met een vochtige theedoek en zet weg op een warme, tochtvrije plek. Laat het beslag 1 uur rijzen of tot het in volume verdubbeld is.",
+    "Verwarm de olie tot 180°C.",
+    "Roer het beslag door. Schep met een ijslepel bolletjes beslag in de hete olie. Bak zoveel oliebollen tegelijk als er in de pan passen zonder dat ze elkaar raken.",
+    "Bak de oliebollen in 6-8 minuten goudbruin en gaar. Draai ze halverwege om.",
+    "Laat de oliebollen uitlekken op keukenpapier en bestrooi ze met poedersuiker voor het serveren."
+  ],
+  "expected_value": [
+    "Verwarm de plantaardige melk in pan op laag vuur tot handwarm (lauwwarm). Voeg de gist en de suiker toe. Doe de plantaardige margarine erbij en laat smelten. Laat staan tot het mengsel begint te schuimen.",
+    "Zeef de bloem en mix het zout er doorheen. Voeg het schuimige gistmengsel toe en mix goed door.",
+    "Dek het beslag af met een vochtige theedoek en zet weg op een warme, tochtvrije plek. Laat het beslag 1 uur rijzen of tot het in volume verdubbeld is.",
+    "Verwarm de olie tot 180°C.",
+    "Roer het beslag door. Schep met een ijslepel bolletjes beslag in de hete olie. Bak zoveel oliebollen tegelijk als er in de pan passen zonder dat ze elkaar raken.",
+    "Bak de oliebollen in 6-8 minuten goudbruin en gaar. Draai ze halverwege om.",
+    "Laat de oliebollen uitlekken op keukenpapier en bestrooi ze met poedersuiker voor het serveren.",
+    "Liever krentenbollen? Voeg gewelde krenten, stukjes appel of sinaasappel- of citroenschil toe aan je beslag."
+  ],
+  "kind": "duplicate",
+  "severity": "critical",
+  "evidence": "TwentyFourKitchen.instructions() reads both .preparation-step and .preparation-text formats and appends both, so every step is duplicated (15 results, 7 duplicate pairs; 8 unique steps). The expected fixture also contains the duplicates.",
+  "discovered_by": "eval-baseline",
+  "discovered_at": "2026-12-08",
+  "upstream_issue": "",
+  "baseline_commit": "1146a5788f5ee0419569f129ca64f116edce49af",
+  "port_status": "pending_site",
+  "post_port_action": "fix_in_go",
+  "cases": [
+    "24kitchen.nl/twentyfourkitchen_1"
+  ],
+  "review": "Confirmed against twentyfourkitchen.py. De-duplicate or choose the format that exists."
+}

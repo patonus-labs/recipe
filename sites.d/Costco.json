@@ -1,0 +1,20 @@
+{
+  "python_class": "Costco",
+  "python_module": "recipe_scrapers.costco",
+  "hosts": [
+    "costco.com"
+  ],
+  "fixtures": [
+    "tests/test_data/costco.com/costco.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "host",
+    "image",
+    "ingredients",
+    "instructions",
+    "site_name",
+    "title"
+  ],
+  "go_file": ""
+}

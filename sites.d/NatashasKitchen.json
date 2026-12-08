@@ -1,0 +1,15 @@
+{
+  "python_class": "NatashasKitchen",
+  "python_module": "recipe_scrapers.natashaskitchen",
+  "hosts": [
+    "natashaskitchen.com"
+  ],
+  "fixtures": [
+    "tests/test_data/natashaskitchen.com/natashaskitchen_1.testhtml",
+    "tests/test_data/natashaskitchen.com/natashaskitchen_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

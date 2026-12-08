@@ -1,0 +1,21 @@
+{
+  "python_class": "LidiasItaly",
+  "python_module": "recipe_scrapers.lidiasitaly",
+  "hosts": [
+    "lidiasitaly.com"
+  ],
+  "fixtures": [
+    "tests/test_data/lidiasitaly.com/lidiasitaly_1.testhtml",
+    "tests/test_data/lidiasitaly.com/lidiasitaly_2.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "host",
+    "image",
+    "ingredients",
+    "instructions",
+    "title",
+    "yields"
+  ],
+  "go_file": ""
+}

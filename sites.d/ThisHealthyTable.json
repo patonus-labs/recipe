@@ -1,0 +1,14 @@
+{
+  "python_class": "ThisHealthyTable",
+  "python_module": "recipe_scrapers.thishealthytable",
+  "hosts": [
+    "thishealthytable.com"
+  ],
+  "fixtures": [
+    "tests/test_data/thishealthytable.com/thishealthytable.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

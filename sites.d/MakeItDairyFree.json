@@ -1,0 +1,16 @@
+{
+  "python_class": "MakeItDairyFree",
+  "python_module": "recipe_scrapers.makeitdairyfree",
+  "hosts": [
+    "makeitdairyfree.com"
+  ],
+  "fixtures": [
+    "tests/test_data/makeitdairyfree.com/makeitdairyfree_1.testhtml",
+    "tests/test_data/makeitdairyfree.com/makeitdairyfree_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

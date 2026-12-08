@@ -1,8 +1,10 @@
 # Go recipe-scrapers port — Migration eval design
 
 Date: 2026-12-08
-Status: Draft for review
+Status: Reviewed
 Companion: `2026-12-08-library-design.md`
+Baseline: recipe-scrapers 15.14.0, commit
+`1146a5788f5ee0419569f129ca64f116edce49af`
 
 ## Goal
 
@@ -26,7 +28,7 @@ are reproduced during migration and fixed only after site porting ends.
 
 | Decision | Choice |
 |---|---|
-| Baseline | Pinned Python recipe-scrapers version and environment |
+| Baseline | recipe-scrapers 15.14.0, pinned environment and commit |
 | Candidate | Go library, same fixtures |
 | Default mode | `parity` during migration |
 | Post-port mode | `correctness`, with non-bug parity as regression |
@@ -35,7 +37,23 @@ are reproduced during migration and fixed only after site porting ends.
 | Bug tracking | Machine-readable registry with reproduction fixtures |
 | Corpus | Upstream fixtures, pinned, cached, not committed |
 | Harness location | Nested Go module `eval/` in the library repo |
+| CLI binary | `recipe-eval` (never `eval`, which is a shell builtin) |
 | CI gate | Ported sites only, plus known-bug reproduction and zero undocumented divergences |
+
+## Pinned baseline
+
+The baseline is fixed in `eval/baseline/upstream.lock`:
+
+- repository: `hhursev/recipe-scrapers`
+- version: `15.14.0`
+- commit: `1146a5788f5ee0419569f129ca64f116edce49af`
+- Python version, dependency lock, and container image digest
+- plugin settings: `PLUGINS` default stack, `BEST_IMAGE_SELECTION=True`,
+  `SUPPRESS_EXCEPTIONS=False`
+- fixture revision: the same commit
+
+No capture runs without a complete lock. Updating the lock is a reviewed
+change.
 
 ## Two-phase model
 
@@ -46,8 +64,8 @@ are reproduced during migration and fixed only after site porting ends.
   known Python bugs.
 - Human gold: used only to discover Python bugs; it does not gate the port.
 - Bug fixes: not allowed. A fix is a parity failure.
-- Allowed deviations: representation normalization and parser differences,
-  both reviewed and recorded.
+- Allowed deviations: representation normalization, parser differences, and
+  environment-specific behavior, all reviewed and recorded.
 
 ### Phase B: correctness (post-port)
 
@@ -59,27 +77,21 @@ are reproduced during migration and fixed only after site porting ends.
 
 ## Inputs
 
-1. **Pinned Python baseline**
-   - repository commit
-   - Python version
-   - dependency lock
-   - plugin settings (`PLUGINS`, `BEST_IMAGE_SELECTION`, `SUPPRESS_EXCEPTIONS`)
-2. **Port manifest**
-   - per-site migration state and metadata
-3. **Go candidate**
-   - the library working tree, imported by the eval module
-4. **Corpus**
-   - upstream fixtures (`tests/test_data/<domain>/*.testhtml` + `*.json`)
-   - cached locally, pinned by hash, never committed
+1. **Pinned Python baseline** — commit, Python, dependencies, plugin settings,
+   container digest.
+2. **Port manifest** — per-site migration state and metadata.
+3. **Go candidate** — the library working tree, imported by the eval module.
+4. **Corpus** — upstream fixtures (`tests/test_data/<domain>/*.testhtml` and
+   `*.json`), cached locally, pinned by hash, never committed.
 
 ## Corpus and splits
 
 | Dataset | Purpose | Notes |
 |---|---|---|
-| Parity corpus | Go vs Python on all upstream fixtures | About 1,156 fixtures across 659 domains; cached |
-| Gold corpus | Bug discovery and post-port correctness | 150–300 pages, human-annotated |
+| Parity corpus | Go vs Python on all upstream fixtures | Counts are reported from the pinned corpus, not hard-coded |
+| Gold corpus | Bug discovery and post-port correctness | 150–300 pages initially; power-limited, see statistics |
 | Negative corpus | Page-level false positives | Index pages, blog posts, product pages, 404s |
-| Edge-case corpus | Parser and normalization cases | `HowToSection`, `HowToTip`, arrays, entities, encodings, malformed HTML |
+| Edge-case corpus | Parser and normalization cases | `HowToSection`, `HowToTip`, arrays, entities, UTF-8 boundaries |
 | Metamorphic corpus | Invariance under benign mutations | Generated from fixtures |
 | Unseen-site holdout | Generic fallback quality | Domains outside the registry |
 | Temporal corpus | Drift detection | Repeated snapshots of the same sites |
@@ -92,30 +104,46 @@ Split rules:
 - Stratify by site type, language, page size, and recipe complexity.
 - Do not tune thresholds on the holdout.
 
+The upstream corpus is cached under `eval/datasets/` and gitignored. The fixture
+lock records the upstream revision and per-file hashes. Per-site committed
+fixtures, if any, are synthetic or reviewed and are not a copy of the upstream
+corpus.
+
 ## Baseline capture
 
 The Python runner:
 
 - runs in a pinned container or virtual environment
 - loads HTML and URL from JSONL
+- constructs each scraper with `supported_only=False`, matching wild-mode
+  evaluation, while supported domains still route to their site class
+- captures the implemented-field set **before** the first instantiation,
+  because upstream plugins mutate class attributes during `__init__`
 - calls each public method individually, catching exceptions
-- records `implemented`, `implemented_by`, `value`, `error_type`, and `duration`
+- records `implemented`, `implemented_by`, `value`, `error_type`,
+  `error_message`, `duration`, `filled_by` when available, and warnings
+- records `schema_present`, `opengraph_present`, and the pinned settings
 - never relies on `to_json()` alone
-- uses `supported_only=False` so unported domains exercise Python's wild-mode
-  schema fallback
+
+The public method set mirrors `recipe_scrapers._utils.get_abstract_methods()`:
+all public `AbstractScraper` methods except `links` and `to_json`, plus `host`.
+Calling `links()` is explicitly out of scope.
 
 ### Implemented-field detection
 
-For each public method:
+For each public method, before any plugin wrapper is installed:
 
-- inspect the scraper class MRO
+- inspect the scraper class MRO with `inspect.getattr_static`
 - if `AbstractScraper` defines the method, mark `implemented: false`
 - if a subclass or mixin defines it, mark `implemented: true` and record
   `implemented_by`
-- handle inheritance and mixins such as `WPRMMixin`
-- record `NotImplementedError` separately from other exceptions
+- handle classmethods such as `host` and mixins such as `WPRMMixin`
+- record runtime `NotImplementedError` separately from other exceptions
 
-This set drives the Go site scraper's `overrides` field.
+The implementation set is captured once per class and cached. This is necessary
+because upstream's plugin installation writes wrappers into the subclass
+`__dict__`; an MRO inspection after instantiation would attribute every method
+to the site class.
 
 ### Baseline output
 
@@ -125,10 +153,17 @@ This set drives the Go site scraper's `overrides` field.
   "host": "kwestiasmaku.com",
   "url": "https://www.kwestiasmaku.com/przepis/...",
   "python": {
-    "version": "3.x",
-    "library_commit": "...",
-    "environment": "..."
+    "version": "3.14.4",
+    "library_version": "15.14.0",
+    "library_commit": "1146a5788f5ee0419569f129ca64f116edce49af",
+    "environment": "eval/baseline/python.lock"
   },
+  "settings": {
+    "best_image_selection": true,
+    "suppress_exceptions": false
+  },
+  "schema_present": true,
+  "opengraph_present": true,
   "fields": {
     "title": {
       "implemented": false,
@@ -148,7 +183,8 @@ This set drives the Go site scraper's `overrides` field.
 ```
 
 Also capture the upstream expected JSON and compare it with the live Python
-output. A mismatch flags stale fixtures.
+output. A mismatch flags stale fixtures. Do not use the expected JSON as the
+oracle; the live baseline is the oracle.
 
 ## Port manifest
 
@@ -156,8 +192,8 @@ output. A mismatch flags stale fixtures.
 {
   "upstream": {
     "repo": "hhursev/recipe-scrapers",
-    "commit": "...",
-    "version": "..."
+    "commit": "1146a5788f5ee0419569f129ca64f116edce49af",
+    "version": "15.14.0"
   },
   "sites": [
     {
@@ -167,7 +203,13 @@ output. A mismatch flags stale fixtures.
       "fixtures": ["tests/test_data/kwestiasmaku.com/..."],
       "go_file": "internal/sites/kwestiasmaku.go",
       "status": "ported",
-      "implemented_fields": ["image", "ingredients", "instructions", "yields"],
+      "implemented_fields": [
+        "image",
+        "ingredients",
+        "instructions",
+        "total_time",
+        "yields"
+      ],
       "known_bugs": ["PYBUG-0001"],
       "exceptions": [],
       "owner": "...",
@@ -188,12 +230,15 @@ Statuses:
 
 Validation:
 
-- every upstream site has an entry
+- every upstream host in `SCRAPERS` has an entry, including aliases
 - every entry has a valid status
-- `ported` and `verified` entries have a Go file and fixtures
-- `implemented_fields` matches the baseline capture
+- `ported` and `verified` entries have a Go file and fixture set
+- `implemented_fields` is generated from the baseline, not hand-written
 - `known_bugs` reference existing registry entries
 - `excluded` entries have a reason and review
+
+The manifest stores status and ownership. `sites.json` in the root module stores
+the host-to-Go-file mapping. A generator keeps them in sync; R14/R15 validate.
 
 ## Bug registry
 
@@ -213,7 +258,7 @@ Validation:
   "discovered_by": "human-review",
   "discovered_at": "2026-12-08",
   "upstream_issue": "...",
-  "baseline_commit": "...",
+  "baseline_commit": "1146a5788f5ee0419569f129ca64f116edce49af",
   "port_status": "must_reproduce",
   "post_port_action": "fix_in_go"
 }
@@ -234,9 +279,11 @@ Rules:
 - Every discovered bug gets an entry and a fixture.
 - Go reproduces the Python value during migration.
 - No silent exceptions. A divergence is a failure unless it is a reviewed
-  `env_specific` or representation normalization.
+  allowed deviation.
 - Code comments reference the bug ID.
 - Post-port fixes update the entry and add a correctness test.
+- A bug may affect multiple fixtures; use one entry per fixture/field or an
+  explicit `cases` list.
 
 Discovery sources:
 
@@ -258,7 +305,22 @@ Discovery sources:
 | time | minutes, tolerance ±1 |
 | URL | resolve, normalize scheme/host/path/query |
 | map | key-by-key normalized match |
+| ingredient groups | group-name normalized match, then ingredient list adapter |
 | error | success/failure and category |
+
+### Field source and presence
+
+The candidate result carries internal provenance. The comparator uses it only
+for debugging and classification.
+
+- `Missing` on the Go side and `None`/empty/exception on the Python side define
+  presence.
+- Representation normalization such as `time.Duration` vs minutes is allowed.
+- `instructions_list` is the canonical instruction representation. Go
+  `Instructions` maps one-to-one to it.
+- `ingredient_groups` maps to the upstream dataclass list, including purpose.
+- `ratings_count` maps to `Recipe.RatingCount`; `ratings` maps to
+  `Recipe.RatingValue`. They are compared separately.
 
 ### Normalization tiers
 
@@ -267,18 +329,19 @@ Discovery sources:
 - **Heavy**: casefold, punctuation, number/fraction parsing.
 - **Semantic**: fuzzy or human review.
 
-Report all tiers. Gate on light and heavy.
+Report all tiers. Gate on light and heavy, except known representation adapters.
 
 ### Matching
 
 - Strings: normalized equality, fuzzy threshold, token F1.
-- Lists: one-to-one maximum matching (Hungarian or greedy) after normalization;
-  set precision, recall, and F1.
+- Lists: one-to-one maximum matching (Hungarian or deterministic greedy) after
+  normalization; set precision, recall, and F1.
 - Instructions: compare `instructions_list`, joined text, step count, and
   alignment.
 - Times: convert to minutes; tolerance ±1.
 - URLs: normalize before comparison; image CDN parameters may differ.
 - Errors: compare presence or absence and category, not messages.
+- Groups: purpose normalized; ingredients matched one-to-one.
 
 ### Diff taxonomy
 
@@ -293,10 +356,39 @@ Severity:
 - major: title, image, or core metadata wrong
 - minor: formatting or optional field
 
+### Fixture and site gates
+
+A fixture passes when:
+
+- there is no panic, timeout, or undocumented error-category difference
+- every core field (title, ingredients, instructions, image) passes its field
+  threshold
+- every compared metadata field passes its threshold or has a reviewed
+  exception
+- every registered bug for the fixture is reproduced
+
+A site is `ported` only when every fixture passes. The initial thresholds are
+stored in `eval/configs/thresholds.yaml`; changing one requires review.
+
 ## Eval catalog
 
 Scope: **P** = ported sites, **U** = unported or fallback, **A** = all,
-**M** = manifest or workflow.
+**M** = manifest or workflow. Speed IDs `P1`–`P20` are historical and distinct
+from the scope letter `P`.
+
+### Priority tiers
+
+The catalog is broader than the merge gate. Only P0 evals block a PR:
+
+- M5, M6, M7
+- S1, S2, S5, S7, S14, S15, S16, S18
+- G1, G2, G4, G8
+- R3, R4, R6, R11, R14, R15
+- B9, B10, B13
+- Q9, Q10, Q12
+
+P1 evals run nightly or on release. P2 evals are reports only. Q11 checks that
+every P0 eval is present and wired.
 
 ### M. Migration coverage and readiness
 
@@ -331,10 +423,10 @@ Scope: **P** = ported sites, **U** = unported or fallback, **A** = all,
 | S7 | Error parity | Both succeed or both return no recipe | Threshold | P |
 | S8 | Image parity | Same image after URL normalization | Threshold | P |
 | S9 | Time and yield parity | Minutes within ±1; normalized yields | Threshold | P |
-| S10 | Ingredient-group parity | Groups and names, when supported | Threshold | P |
-| S11 | Instruction-structure parity | Step, section, and tip structure | Threshold | P |
+| S10 | Ingredient-group parity | Groups and names | Threshold | P |
+| S11 | Instruction parity | `instructions_list` values, order, count | Threshold | P |
 | S12 | Language and canonical parity | Language code and canonical URL | Threshold | P |
-| S13 | Extended-field parity | Ratings, nutrients, equipment, keywords, diets | Threshold or exception | P |
+| S13 | Extended-field parity | Ratings, nutrients, equipment, keywords, diets, notes | Threshold or exception | P |
 | S14 | Site pass/fail | All fixtures for the site pass | Must pass | P |
 | S15 | Divergence severity | Critical, major, and minor diffs | Zero critical | P |
 | S16 | Determinism | Repeated runs produce identical output | 100% | P |
@@ -363,13 +455,13 @@ Scope: **P** = ported sites, **U** = unported or fallback, **A** = all,
 | F14 | Step count | Exact count agreement | Report | A |
 | F15 | Step boundaries | Aligned step-to-step matching | Report | A |
 | F16 | Instruction order | Kendall tau or LCS | Report | A |
-| F17 | Category | Set or normalized match | Threshold | A |
+| F17 | Category | Normalized string | Threshold | A |
 | F18 | Cuisine | Normalized match | Report | A |
 | F19 | Yields | Normalized value | Threshold | A |
 | F20 | Prep time | Minutes within ±1 | Threshold | A |
 | F21 | Cook time | Minutes within ±1 | Threshold | A |
 | F22 | Total time | Minutes within ±1 | Threshold | A |
-| F23 | Ratings | Value tolerance and count tolerance | Report | A |
+| F23 | Ratings | Value and count, each with presence | Report | A |
 | F24 | Nutrients | Key/value set match | Report | A |
 | F25 | Equipment | Set F1 | Report | A |
 | F26 | Keywords | Set F1 | Report | A |
@@ -381,6 +473,7 @@ Scope: **P** = ported sites, **U** = unported or fallback, **A** = all,
 | F32 | Missing-value rate | Present in Python, missing in Go | Track | A |
 | F33 | Extra-value rate | Present in Go, absent in Python | Track | A |
 | F34 | Confidence interval | Wilson or bootstrap per field | Report | A |
+| F35 | Ingredient groups | Purpose and ingredients | Report | A |
 
 ### X. Fixture-level parity
 
@@ -410,7 +503,7 @@ Scope: **P** = ported sites, **U** = unported or fallback, **A** = all,
 | U5 | Fallback FP/FN | False positives and negatives | Track | U |
 | U6 | JSON-LD success | Schema extraction succeeded | Report | U |
 | U7 | Microdata success | Microdata extraction succeeded | Report | U |
-| U8 | OpenGraph fill | Title, description, and image filled | Report | U |
+| U8 | OpenGraph fill | `site_name`/`image` plugin fill and simple-OpenGraph fallback tracked separately | Report | U |
 | U9 | Fallback delta | Gap between fallback and Python | Track trend | U |
 | U10 | Fallback improvement | Delta vs previous Go release | Must not regress | U |
 | U11 | Go-better cases | Fallback beats Python, reviewed | Review sample | U |
@@ -426,11 +519,11 @@ Scope: **P** = ported sites, **U** = unported or fallback, **A** = all,
 | R1 | Diff taxonomy | Equal, formatting, ordering, segmentation, missing, extra, wrong, error | Report | A |
 | R2 | Go vs previous Go | Field-level change against last release | No regression above threshold | A |
 | R3 | Ported-site regression | New code does not break old sites | Zero regressions | P |
-| R4 | Host normalization parity | `www`, case, ports, IDN, trailing dot | 100% | A |
-| R5 | Unknown-host behavior | Both fall back or both reject | Parity | A |
-| R6 | Error semantics | Invalid URL, no recipe, incomplete | Parity | A |
-| R7 | Partial-result behavior | Both expose partial fields the same way | Parity | A |
-| R8 | Option behavior | Best image, strict, partial | Parity | A |
+| R4 | Host normalization parity | Case, `www`, ports, trailing dot, IDN, userinfo | 100% upstream behavior | A |
+| R5 | Unknown-host behavior | Supported-only default and wild mode match | Parity | A |
+| R6 | Error semantics | Invalid URL, no recipe, incomplete | Mapped parity | A |
+| R7 | Partial-result behavior | Python partial method results and Go `Missing` agree | Parity | A |
+| R8 | Option behavior | Best image, supported-only, simple OpenGraph, require-complete | Parity or documented extension | A |
 | R9 | Merge behavior | Site-over-schema precedence | Parity | P |
 | R10 | OpenGraph fill parity | Same fields filled | Parity | A |
 | R11 | Determinism | Same input across runs | 100% | A |
@@ -450,7 +543,7 @@ Scope: **P** = ported sites, **U** = unported or fallback, **A** = all,
 | G5 | Representation normalization | Canonical forms do not hide real differences | Reviewed mapping | A |
 | G6 | Order and duplication parity | Python order and duplicates reproduced | 100% | P |
 | G7 | Absence and error parity | Python empty fields and errors reproduced | 100% | P |
-| G8 | Override authority parity | Go suppresses schema and OpenGraph exactly where Python does | 100% | P |
+| G8 | Override authority parity | Go defers to schema/OpenGraph exactly where Python does | 100% | P |
 | G9 | Bug discovery rate | Bugs found per 100 reviewed pages | Report | A |
 | G10 | Bug severity distribution | Critical, major, and minor counts | Report | A |
 | G11 | Baseline vs expected JSON | Live Python output vs upstream expected JSON | Report; flag stale | A |
@@ -461,7 +554,7 @@ Scope: **P** = ported sites, **U** = unported or fallback, **A** = all,
 | G16 | Bug code and test linkage | Every bug has a fixture, test, or code reference | 100% | A |
 | G17 | Deferred divergences | Explicit, reviewed, and minimal | Zero or approved | A |
 | G18 | Bug reproduction determinism | Reproduced across runs | 100% | P |
-| G19 | Parser-difference accounting | BeautifulSoup and `x/net/html` differences documented | 100% reviewed | A |
+| G19 | Parser and selector difference accounting | BeautifulSoup/`html.parser`, extruct, soupsieve vs `x/net/html`/cascadia | 100% reviewed | A |
 | G20 | Bug registry freshness | Entries record the baseline version | Report | A |
 
 ### P. Speed
@@ -494,7 +587,7 @@ Scope: **P** = ported sites, **U** = unported or fallback, **A** = all,
 | ID | Eval | What it checks | Pass condition | Scope |
 |---|---|---|---|---|
 | B1 | Malformed HTML parity | Truncated, unclosed, invalid nesting | Parity or reviewed | A |
-| B2 | Encoding parity | UTF-8, ISO-8859-2, Windows-1250, entities | Threshold | A |
+| B2 | Encoding parity | UTF-8, entities, and Unicode normalization; non-UTF-8 deferred | Threshold | A |
 | B3 | Metamorphic invariance | Benign DOM change produces the same output | Threshold | A |
 | B4 | Attribute and class reorder | Reordered attributes and classes | Invariant | A |
 | B5 | Wrapper injection | Extra benign elements | Invariant | A |
@@ -507,7 +600,7 @@ Scope: **P** = ported sites, **U** = unported or fallback, **A** = all,
 | B12 | Empty input | Empty or whitespace HTML | Correct error | A |
 | B13 | Fuzz panic | Random HTML and JSON-LD | Zero panics | A |
 | B14 | Fuzz divergence | Go and Python error or value differences | Classified | A |
-| B15 | Selector-failure fallback | Site selector misses; schema fills | Parity with expected | P |
+| B15 | Missing field fallback | An unimplemented field defers to schema; an implemented field that misses stays empty or errors | Parity with Python | P |
 | B16 | Site-redesign simulation | Rename classes and ids | Graceful or parity | P |
 
 ### W. Migration workflow
@@ -538,7 +631,7 @@ Scope: **P** = ported sites, **U** = unported or fallback, **A** = all,
 | Q4 | Stratification | Site, field, language, and size | Reported | A |
 | Q5 | Macro and micro | Per-page and per-item averages | Both reported | A |
 | Q6 | Power and sample size | Enough cases for claimed differences | Documented | A |
-| Q7 | Review agreement | Human agreement on known divergences | Kappa threshold | A |
+| Q7 | Review agreement | Human agreement on known divergences | Kappa threshold defined in config | A |
 | Q8 | Flakiness | Same run repeated produces the same result | 100% | A |
 | Q9 | Reproducibility | Baseline and candidate hashes recorded | Complete | A |
 | Q10 | Baseline pinning | Python version, commit, and environment recorded | Complete | A |
@@ -550,11 +643,11 @@ Scope: **P** = ported sites, **U** = unported or fallback, **A** = all,
 ```
 eval/
 ├── go.mod
-├── cmd/eval/                 # capture, run, diff, gate, report
+├── cmd/eval/                 # recipe-eval: capture, run, diff, gate, report
 ├── internal/
 │   ├── manifest/             # site states, bugs, exceptions, ownership
 │   ├── corpus/               # fixture discovery, pinning, hashing
-│   ├── baseline/             # Python runner and output normalization
+│   ├── baseline/             # Python runner invocation and output parsing
 │   ├── candidate/            # Go runner
 │   ├── compare/              # field adapters, normalizers, matchers
 │   ├── metrics/              # parity, coverage, speed, robustness
@@ -562,47 +655,60 @@ eval/
 │   ├── report/               # Markdown, HTML, JSON
 │   └── stats/                # confidence intervals, significance
 ├── baseline/
+│   ├── upstream.lock         # repo, version, commit, fixture revision
 │   ├── python.lock           # pinned Python environment
-│   └── fixtures.lock         # pinned upstream corpus revision
+│   ├── fixtures.lock         # per-file fixture hashes
+│   └── capture.py            # Python runner
 ├── configs/
 │   ├── thresholds.yaml       # per-field and per-state gates
 │   └── fields.yaml           # field adapters and comparison rules
 ├── known-divergences/        # reviewed exceptions, one file per site
-├── datasets/                 # cached HTML, gitignored
+├── bugs/                     # bug registry entries
+├── datasets/                 # cached HTML and baselines, gitignored
 └── reports/                  # generated artifacts, gitignored
 ```
+
+The corpus cache and generated baselines are not committed. The lock files and
+the capture script are. CI restores the cache from a pinned artifact or
+re-captures from the pinned container; the baseline artifact hash is recorded in
+the run manifest.
 
 ### CLI
 
 ```bash
-# One-time baseline capture for the upstream corpus
-eval capture-baseline --upstream <commit> --out baseline/
+# One-time baseline capture for the pinned corpus
+recipe-eval capture-baseline --lock baseline/upstream.lock --out datasets/baseline
+
+# Validate manifests, registry, bugs, and baseline completeness
+recipe-eval validate
 
 # Port a single site; strict parity against Python
-eval run --site kwestiasmaku.com --baseline baseline/ --mode parity
+recipe-eval run --site kwestiasmaku.com --baseline datasets/baseline --mode parity
 
 # Check only ported sites before merge
-eval gate --status ported --baseline baseline/ --mode parity
+recipe-eval gate --status ported --baseline datasets/baseline --mode parity
 
 # Measure fallback quality on unported sites
-eval run --status not_started --mode fallback --baseline baseline/
+recipe-eval run --status not_started --mode fallback --baseline datasets/baseline
 
 # Full corpus, nightly
-eval run --status all --baseline baseline/ --report out/
+recipe-eval run --status all --baseline datasets/baseline --report reports/
 
 # Inspect a single divergent fixture
-eval diff --fixture kwestiasmaku.com/recipe-1
+recipe-eval diff --fixture kwestiasmaku.com/recipe-1
 
 # Update the migration manifest
-eval manifest set kwestiasmaku.com ported --file internal/sites/kwestiasmaku.go
+recipe-eval manifest set kwestiasmaku.com ported --file internal/sites/kwestiasmaku.go
 ```
 
 ### Python baseline runner
 
 - Runs in a pinned container or virtual environment.
 - Reads JSONL: `{id, html_path, url}`.
+- Captures the implementation set before constructing scrapers.
 - Calls each upstream method individually, catching exceptions.
-- Records value, error type, implemented field, and duration.
+- Records value, error type, implemented field, fill source when available,
+  warnings, and duration.
 - Runs one long-lived process for speed; startup measured separately.
 - Pins plugin settings that affect output.
 
@@ -613,6 +719,7 @@ eval manifest set kwestiasmaku.com ported --file internal/sites/kwestiasmaku.go
 - For `not_started` sites, uses fallback only.
 - Records value, error, duration, allocations, and bytes.
 - Runs in-process.
+- Supports a baseline-only report when the library is not yet present.
 
 ### Outputs
 
@@ -632,33 +739,34 @@ Reproducibility:
 - Seed all mutations.
 - Cache HTTP fetches and LLM calls; never re-fetch during a scored run.
 - Keep raw predictions so metrics can be recomputed.
+- Record the baseline artifact hash.
 
 ## Partial-port workflow
 
 1. **Initialize the manifest** from upstream `SCRAPERS` and
    `tests/test_data/*`; every site starts `not_started`.
 2. **Capture the Python baseline once** for all fixtures.
-3. **Port one site**: add the Go file, register it, add fixtures.
-4. **Run `eval run --site <host>`**: strict parity against Python.
+3. **Port one site**: add the Go file, register it, add its fixture set.
+4. **Run `recipe-eval run --site <host>`**: strict parity against Python.
 5. **Inspect field diffs**; fix until the readiness checklist passes.
 6. **Mark `ported`** in the manifest.
-7. **Run `eval gate --status ported`**: confirms no regressions in previously
-   ported sites.
-8. **Commit** the site, fixtures, manifest update, and eval report.
+7. **Run `recipe-eval gate --status ported`**: confirms no regressions in
+   previously ported sites.
+8. **Commit** the site, its reviewable fixtures, manifest update, and report.
 9. **Run the full corpus periodically** for fallback quality, migration
    progress, and drift.
 
-At any point the harness can run one site, all `ported` sites, all
-`not_started` sites, a sample, or the full corpus.
+Upstream corpus fixtures are not committed. A port PR commits only the site,
+its synthetic or reviewed fixtures, the manifest, and the report.
 
 ## CI gates
 
 | Trigger | Command | Blocking |
 |---|---|---|
-| PR adding a site | `eval run --site <host> --mode parity` | Yes |
-| PR touching core | `eval gate --status ported` | Yes |
+| PR adding a site | `recipe-eval run --site <host> --mode parity` | Yes |
+| PR touching core | `recipe-eval gate --status ported` | Yes |
 | PR benchmark | `benchstat` against previous merge | Only large regressions |
-| Nightly | `eval run --status all` plus robustness and speed | Report; fail on ported regression |
+| Nightly | `recipe-eval run --status all` plus robustness and speed | Report; fail on ported regression |
 | Release | Full suite plus sample human review | Yes |
 
 A port PR includes the site file, fixtures, manifest update, and a passing site
@@ -694,8 +802,9 @@ Artifacts: `report.html`, `report.md`, `metrics.json`, `predictions.jsonl`,
 - Multiple comparisons: Holm-Bonferroni or Benjamini-Hochberg.
 - Effect size: absolute and relative deltas.
 - Stratified reporting: site type, language, field, and page-size bucket.
-- Power analysis: choose the gold-set size needed to detect a 2–3 percentage
-  point difference with 80% power.
+- Power analysis: the 150–300 page gold set is sufficient for bug discovery,
+  not for detecting 2–3 percentage point differences at 80% power. Increase the
+  sample or limit significance claims to the parity corpus.
 - Pre-register primary metrics and thresholds; keep a holdout.
 
 ## Speed methodology
@@ -707,7 +816,7 @@ Fair comparison:
   reported separately.
 - Go: in-process per-call timing; `testing.B` for microbenchmarks.
 - Warm-up and repeated runs; report p50, p95, and p99, not means.
-- Separate parse, extract, and normalize costs.
+- Separate parse, extract, plugins, and normalize costs.
 - Report Go/Python ratios per site and per size bucket.
 - Track Go benchmarks with `benchstat` across commits.
 - Memory: allocations per page, bytes per page, peak RSS, CPU per page.
@@ -720,7 +829,7 @@ Use the Python baseline as the reference for benign transformations:
 - reorder attributes and classes
 - inject ads, comments, scripts, and wrappers
 - encode entities
-- convert charsets
+- normalize Unicode
 - truncate the page at several points
 - remove sections
 - rename classes and ids
@@ -738,15 +847,18 @@ For each mutation:
 Only three exception categories are allowed during migration:
 
 1. **Representation normalization**: Python and Go represent the same value
-   differently, such as minutes vs duration or joined text vs list.
-2. **Parser difference**: BeautifulSoup and `x/net/html` disagree on malformed
-   HTML.
+   differently, such as minutes vs duration, joined text vs list, or a
+   dataclass vs struct.
+2. **Parser difference**: BeautifulSoup/`html.parser`, extruct, and soupsieve
+   disagree with `x/net/html` and cascadia on malformed HTML or selector
+   semantics.
 3. **Environment-specific**: behavior depends on the Python environment and
    cannot be reproduced exactly.
 
 Each exception records the site, fixture, field, reason, reviewer, and date. An
 exception does not bypass the gate; it changes the comparison rule. The
-exception list is reviewed and kept small.
+exception list is reviewed and kept small. Non-UTF-8 charset handling is not an
+allowed exception; it is out of scope until the library adds decoding.
 
 ## Phasing
 
@@ -778,13 +890,14 @@ A site is ready for `ported` when:
 - every registered Python bug is reproduced
 - no undocumented divergences exist
 - speed is within budget
-- fixtures are committed and CI passes
+- the fixture set is available through the pinned cache or committed synthetic
+  fixtures, and CI passes
 
 A site is ready for `verified` when:
 
 - it is `ported`
 - edge cases are covered
-- a reviewer approves the site file and overrides set
+- a reviewer approves the site file and implemented set
 
 A fixed bug is ready when:
 
@@ -796,6 +909,7 @@ A fixed bug is ready when:
 ## References
 
 - recipe-scrapers: https://github.com/hhursev/recipe-scrapers
+- Pinned baseline: https://github.com/hhursev/recipe-scrapers/tree/15.14.0
 - Library design: `2026-12-08-library-design.md`
 - Go module layout: https://go.dev/doc/modules/layout
 - Go benchmarks: https://pkg.go.dev/testing

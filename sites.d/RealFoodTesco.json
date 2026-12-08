@@ -1,0 +1,16 @@
+{
+  "python_class": "RealFoodTesco",
+  "python_module": "recipe_scrapers.realfoodtesco",
+  "hosts": [
+    "realfood.tesco.com"
+  ],
+  "fixtures": [
+    "tests/test_data/realfood.tesco.com/realfoodtesco_1.testhtml",
+    "tests/test_data/realfood.tesco.com/realfoodtesco_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,14 @@
+{
+  "python_class": "PaleoRunningMomma",
+  "python_module": "recipe_scrapers.paleorunningmomma",
+  "hosts": [
+    "paleorunningmomma.com"
+  ],
+  "fixtures": [
+    "tests/test_data/paleorunningmomma.com/paleorunningmomma.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

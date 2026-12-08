@@ -1,0 +1,15 @@
+{
+  "python_class": "MyriadRecipes",
+  "python_module": "recipe_scrapers.myriadrecipes",
+  "hosts": [
+    "myriadrecipes.com"
+  ],
+  "fixtures": [
+    "tests/test_data/myriadrecipes.com/myriadrecipes_1.testhtml",
+    "tests/test_data/myriadrecipes.com/myriadrecipes_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

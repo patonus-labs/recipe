@@ -1,0 +1,26 @@
+{
+  "python_class": "AlbertCz",
+  "python_module": "recipe_scrapers.albertcz",
+  "hosts": [
+    "albert.cz"
+  ],
+  "fixtures": [
+    "tests/test_data/albert.cz/albertcz.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "category",
+    "cuisine",
+    "description",
+    "host",
+    "image",
+    "ingredients",
+    "instructions",
+    "ratings",
+    "site_name",
+    "title",
+    "total_time",
+    "yields"
+  ],
+  "go_file": ""
+}

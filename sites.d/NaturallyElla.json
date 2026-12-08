@@ -1,0 +1,16 @@
+{
+  "python_class": "NaturallyElla",
+  "python_module": "recipe_scrapers.naturallyella",
+  "hosts": [
+    "naturallyella.com"
+  ],
+  "fixtures": [
+    "tests/test_data/naturallyella.com/naturallyella_1.testhtml",
+    "tests/test_data/naturallyella.com/naturallyella_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

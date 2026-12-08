@@ -1,0 +1,17 @@
+{
+  "python_class": "BarefootInThePines",
+  "python_module": "recipe_scrapers.barefootinthepines",
+  "hosts": [
+    "barefootinthepines.com"
+  ],
+  "fixtures": [
+    "tests/test_data/barefootinthepines.com/barefootinthepines_1.testhtml",
+    "tests/test_data/barefootinthepines.com/barefootinthepines_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "nutrients"
+  ],
+  "go_file": ""
+}

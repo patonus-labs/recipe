@@ -1,0 +1,15 @@
+{
+  "python_class": "PrimalEdgeHealth",
+  "python_module": "recipe_scrapers.primaledgehealth",
+  "hosts": [
+    "primaledgehealth.com"
+  ],
+  "fixtures": [
+    "tests/test_data/primaledgehealth.com/primaledgehealth.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredients"
+  ],
+  "go_file": ""
+}

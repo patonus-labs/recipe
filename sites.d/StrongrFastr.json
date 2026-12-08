@@ -1,0 +1,15 @@
+{
+  "python_class": "StrongrFastr",
+  "python_module": "recipe_scrapers.strongrfastr",
+  "hosts": [
+    "strongrfastr.com"
+  ],
+  "fixtures": [
+    "tests/test_data/strongrfastr.com/strongrfastr.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "site_name"
+  ],
+  "go_file": ""
+}

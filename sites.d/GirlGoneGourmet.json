@@ -1,0 +1,15 @@
+{
+  "python_class": "GirlGoneGourmet",
+  "python_module": "recipe_scrapers.girlgonegourmet",
+  "hosts": [
+    "girlgonegourmet.com"
+  ],
+  "fixtures": [
+    "tests/test_data/girlgonegourmet.com/girlgonegourmet_1.testhtml",
+    "tests/test_data/girlgonegourmet.com/girlgonegourmet_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

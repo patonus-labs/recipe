@@ -1,0 +1,17 @@
+{
+  "python_class": "Hofer",
+  "python_module": "recipe_scrapers.hofer",
+  "hosts": [
+    "hofer.at",
+    "hofer.si"
+  ],
+  "fixtures": [
+    "tests/test_data/hofer.at/hofer.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredients",
+    "instructions"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,23 @@
+{
+  "python_class": "RutgerBakt",
+  "python_module": "recipe_scrapers.rutgerbakt",
+  "hosts": [
+    "rutgerbakt.nl"
+  ],
+  "fixtures": [
+    "tests/test_data/rutgerbakt.nl/rutgerbakt_1.testhtml",
+    "tests/test_data/rutgerbakt.nl/rutgerbakt_2.testhtml",
+    "tests/test_data/rutgerbakt.nl/rutgerbakt_3.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "category",
+    "description",
+    "host",
+    "ingredient_groups",
+    "instructions",
+    "title",
+    "yields"
+  ],
+  "go_file": ""
+}

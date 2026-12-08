@@ -1,0 +1,18 @@
+{
+  "python_class": "JoyTheBaker",
+  "python_module": "recipe_scrapers.joythebaker",
+  "hosts": [
+    "joythebaker.com"
+  ],
+  "fixtures": [
+    "tests/test_data/joythebaker.com/joythebaker.testhtml"
+  ],
+  "implemented_fields": [
+    "cook_time",
+    "host",
+    "ingredient_groups",
+    "prep_time",
+    "total_time"
+  ],
+  "go_file": ""
+}

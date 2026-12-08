@@ -1,0 +1,15 @@
+{
+  "python_class": "PracticalSelfReliance",
+  "python_module": "recipe_scrapers.practicalselfreliance",
+  "hosts": [
+    "practicalselfreliance.com"
+  ],
+  "fixtures": [
+    "tests/test_data/practicalselfreliance.com/practicalselfreliance.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

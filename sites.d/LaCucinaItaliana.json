@@ -1,0 +1,17 @@
+{
+  "python_class": "LaCucinaItaliana",
+  "python_module": "recipe_scrapers.lacucinaitaliana",
+  "hosts": [
+    "lacucinaitaliana.com",
+    "lacucinaitaliana.it"
+  ],
+  "fixtures": [
+    "tests/test_data/lacucinaitaliana.com/lacucinaitaliana.testhtml",
+    "tests/test_data/lacucinaitaliana.it/lacucinaitaliana.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "host"
+  ],
+  "go_file": ""
+}

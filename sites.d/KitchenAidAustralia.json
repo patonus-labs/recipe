@@ -1,0 +1,20 @@
+{
+  "python_class": "KitchenAidAustralia",
+  "python_module": "recipe_scrapers.kitchenaidaustralia",
+  "hosts": [
+    "kitchenaid.com.au"
+  ],
+  "fixtures": [
+    "tests/test_data/kitchenaid.com.au/kitchenaidaustralia_1.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "ingredients",
+    "instructions",
+    "instructions_list",
+    "total_time",
+    "yields"
+  ],
+  "go_file": ""
+}

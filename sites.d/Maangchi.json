@@ -1,0 +1,16 @@
+{
+  "python_class": "Maangchi",
+  "python_module": "recipe_scrapers.maangchi",
+  "hosts": [
+    "maangchi.com"
+  ],
+  "fixtures": [
+    "tests/test_data/maangchi.com/maangchi.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredients",
+    "instructions"
+  ],
+  "go_file": ""
+}

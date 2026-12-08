@@ -1,0 +1,22 @@
+{
+  "python_class": "ThirtySeconds",
+  "python_module": "recipe_scrapers.thirtyseconds",
+  "hosts": [
+    "30seconds.com"
+  ],
+  "fixtures": [
+    "tests/test_data/30seconds.com/30seconds.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "host",
+    "image",
+    "ingredients",
+    "instructions",
+    "site_name",
+    "title",
+    "total_time",
+    "yields"
+  ],
+  "go_file": ""
+}

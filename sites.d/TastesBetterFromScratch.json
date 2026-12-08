@@ -1,0 +1,15 @@
+{
+  "python_class": "TastesBetterFromScratch",
+  "python_module": "recipe_scrapers.tastesbetterfromscratch",
+  "hosts": [
+    "tastesbetterfromscratch.com"
+  ],
+  "fixtures": [
+    "tests/test_data/tastesbetterfromscratch.com/tastesbetterfromscratch.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

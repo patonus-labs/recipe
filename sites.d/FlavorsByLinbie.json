@@ -1,0 +1,27 @@
+{
+  "python_class": "FlavorsByLinbie",
+  "python_module": "recipe_scrapers.flavorsbylinbie",
+  "hosts": [
+    "flavorsbylinbie.com"
+  ],
+  "fixtures": [
+    "tests/test_data/flavorsbylinbie.com/flavorsbylinbie.testhtml",
+    "tests/test_data/flavorsbylinbie.com/flavorsbylinbie_1.testhtml",
+    "tests/test_data/flavorsbylinbie.com/flavorsbylinbie_2.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "category",
+    "cook_time",
+    "description",
+    "host",
+    "image",
+    "ingredients",
+    "instructions",
+    "prep_time",
+    "title",
+    "total_time",
+    "yields"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,15 @@
+{
+  "python_class": "MotherThyme",
+  "python_module": "recipe_scrapers.motherthyme",
+  "hosts": [
+    "motherthyme.com"
+  ],
+  "fixtures": [
+    "tests/test_data/motherthyme.com/motherthyme.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "site_name"
+  ],
+  "go_file": ""
+}

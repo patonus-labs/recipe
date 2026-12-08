@@ -1,0 +1,14 @@
+{
+  "python_class": "NewDadsKitchen",
+  "python_module": "recipe_scrapers.newdadskitchen",
+  "hosts": [
+    "newdadskitchen.com"
+  ],
+  "fixtures": [
+    "tests/test_data/newdadskitchen.com/newdadskitchen_1.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

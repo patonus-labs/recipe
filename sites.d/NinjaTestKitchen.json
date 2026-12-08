@@ -1,0 +1,21 @@
+{
+  "python_class": "NinjaTestKitchen",
+  "python_module": "recipe_scrapers.ninjatestkitchen",
+  "hosts": [
+    "ninjatestkitchen.eu"
+  ],
+  "fixtures": [
+    "tests/test_data/ninjatestkitchen.eu/ninjatestkitchen_1.testhtml",
+    "tests/test_data/ninjatestkitchen.eu/ninjatestkitchen_2.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "equipment",
+    "host",
+    "ingredient_groups",
+    "ingredients",
+    "instructions",
+    "keywords"
+  ],
+  "go_file": ""
+}

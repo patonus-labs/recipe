@@ -1,0 +1,17 @@
+{
+  "python_class": "BitsOfCarey",
+  "python_module": "recipe_scrapers.bitsofcarey",
+  "hosts": [
+    "bitsofcarey.com"
+  ],
+  "fixtures": [
+    "tests/test_data/bitsofcarey.com/bitsofcarey_1.testhtml",
+    "tests/test_data/bitsofcarey.com/bitsofcarey_2.testhtml",
+    "tests/test_data/bitsofcarey.com/bitsofcarey_3.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

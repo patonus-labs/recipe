@@ -1,0 +1,16 @@
+{
+  "python_class": "MoscatoMom",
+  "python_module": "recipe_scrapers.moscatomom",
+  "hosts": [
+    "moscatomom.com"
+  ],
+  "fixtures": [
+    "tests/test_data/moscatomom.com/moscatomom_1.testhtml",
+    "tests/test_data/moscatomom.com/moscatomom_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

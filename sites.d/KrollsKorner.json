@@ -1,0 +1,17 @@
+{
+  "python_class": "KrollsKorner",
+  "python_module": "recipe_scrapers.krollskorner",
+  "hosts": [
+    "krollskorner.com"
+  ],
+  "fixtures": [
+    "tests/test_data/krollskorner.com/krollskorner_1.testhtml",
+    "tests/test_data/krollskorner.com/krollskorner_2.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

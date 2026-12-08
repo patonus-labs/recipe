@@ -1,0 +1,18 @@
+{
+  "python_class": "ThePioneerWoman",
+  "python_module": "recipe_scrapers.thepioneerwoman",
+  "hosts": [
+    "thepioneerwoman.com"
+  ],
+  "fixtures": [
+    "tests/test_data/thepioneerwoman.com/thepioneerwoman_1.testhtml",
+    "tests/test_data/thepioneerwoman.com/thepioneerwoman_2.testhtml",
+    "tests/test_data/thepioneerwoman.com/thepioneerwoman_3.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "instructions"
+  ],
+  "go_file": ""
+}

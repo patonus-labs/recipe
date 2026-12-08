@@ -1,0 +1,16 @@
+{
+  "python_class": "EatingOnADime",
+  "python_module": "recipe_scrapers.eatingonadime",
+  "hosts": [
+    "eatingonadime.com"
+  ],
+  "fixtures": [
+    "tests/test_data/eatingonadime.com/eatingonadime_1.testhtml",
+    "tests/test_data/eatingonadime.com/eatingonadime_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

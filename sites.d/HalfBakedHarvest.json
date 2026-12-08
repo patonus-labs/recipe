@@ -1,0 +1,17 @@
+{
+  "python_class": "HalfBakedHarvest",
+  "python_module": "recipe_scrapers.halfbakedharvest",
+  "hosts": [
+    "halfbakedharvest.com"
+  ],
+  "fixtures": [
+    "tests/test_data/halfbakedharvest.com/halfbakedharvest.testhtml",
+    "tests/test_data/halfbakedharvest.com/halfbakedharvest_concatenated.testhtml",
+    "tests/test_data/halfbakedharvest.com/halfbakedharvest_groups.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "instructions"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,15 @@
+{
+  "python_class": "AnItalianInMyKitchen",
+  "python_module": "recipe_scrapers.anitalianinmykitchen",
+  "hosts": [
+    "anitalianinmykitchen.com"
+  ],
+  "fixtures": [
+    "tests/test_data/anitalianinmykitchen.com/anitalianinmykitchen_1.testhtml",
+    "tests/test_data/anitalianinmykitchen.com/anitalianinmykitchen_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

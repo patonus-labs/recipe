@@ -1,0 +1,19 @@
+{
+  "python_class": "TimesOfIndia",
+  "python_module": "recipe_scrapers.timesofindia",
+  "hosts": [
+    "recipes.timesofindia.com"
+  ],
+  "fixtures": [
+    "tests/test_data/recipes.timesofindia.com/timesofindia_1.testhtml",
+    "tests/test_data/recipes.timesofindia.com/timesofindia_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "ingredients",
+    "language",
+    "site_name"
+  ],
+  "go_file": ""
+}

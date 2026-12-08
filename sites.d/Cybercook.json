@@ -1,0 +1,15 @@
+{
+  "python_class": "Cybercook",
+  "python_module": "recipe_scrapers.cybercook",
+  "hosts": [
+    "cybercook.com.br"
+  ],
+  "fixtures": [
+    "tests/test_data/cybercook.com.br/cybercook.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "site_name"
+  ],
+  "go_file": ""
+}

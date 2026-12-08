@@ -1,0 +1,16 @@
+{
+  "python_class": "CookWell",
+  "python_module": "recipe_scrapers.cookwell",
+  "hosts": [
+    "cookwell.com"
+  ],
+  "fixtures": [
+    "tests/test_data/cookwell.com/cookwell_1.testhtml",
+    "tests/test_data/cookwell.com/cookwell_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "nutrients"
+  ],
+  "go_file": ""
+}

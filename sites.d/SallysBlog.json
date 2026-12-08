@@ -1,0 +1,18 @@
+{
+  "python_class": "SallysBlog",
+  "python_module": "recipe_scrapers.sallysblog",
+  "hosts": [
+    "sallys-blog.de"
+  ],
+  "fixtures": [
+    "tests/test_data/sallys-blog.de/sallysblog_1.testhtml",
+    "tests/test_data/sallys-blog.de/sallysblog_2.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "host",
+    "ingredient_groups",
+    "ingredients"
+  ],
+  "go_file": ""
+}

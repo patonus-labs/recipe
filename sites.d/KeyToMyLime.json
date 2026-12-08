@@ -1,0 +1,16 @@
+{
+  "python_class": "KeyToMyLime",
+  "python_module": "recipe_scrapers.keytomylime",
+  "hosts": [
+    "keytomylime.com"
+  ],
+  "fixtures": [
+    "tests/test_data/keytomylime.com/keytomylime_1.testhtml",
+    "tests/test_data/keytomylime.com/keytomylime_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

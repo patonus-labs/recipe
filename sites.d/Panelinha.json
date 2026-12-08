@@ -1,0 +1,17 @@
+{
+  "python_class": "Panelinha",
+  "python_module": "recipe_scrapers.panelinha",
+  "hosts": [
+    "panelinha.com.br"
+  ],
+  "fixtures": [
+    "tests/test_data/panelinha.com.br/panelinha_1.testhtml",
+    "tests/test_data/panelinha.com.br/panelinha_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "total_time",
+    "yields"
+  ],
+  "go_file": ""
+}

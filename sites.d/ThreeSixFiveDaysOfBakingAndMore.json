@@ -1,0 +1,15 @@
+{
+  "python_class": "ThreeSixFiveDaysOfBakingAndMore",
+  "python_module": "recipe_scrapers.threesixfivedaysofbakingandmore",
+  "hosts": [
+    "365daysofbakingandmore.com"
+  ],
+  "fixtures": [
+    "tests/test_data/365daysofbakingandmore.com/threesixfivedaysofbakingandmore_1.testhtml",
+    "tests/test_data/365daysofbakingandmore.com/threesixfivedaysofbakingandmore_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

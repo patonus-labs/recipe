@@ -1,0 +1,17 @@
+{
+  "python_class": "AllSavoryRecipes",
+  "python_module": "recipe_scrapers.allsavoryrecipes",
+  "hosts": [
+    "allsavoryrecipes.com"
+  ],
+  "fixtures": [
+    "tests/test_data/allsavoryrecipes.com/allsavoryrecipes_1.testhtml",
+    "tests/test_data/allsavoryrecipes.com/allsavoryrecipes_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host",
+    "instructions"
+  ],
+  "go_file": ""
+}

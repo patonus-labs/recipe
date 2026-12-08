@@ -1,0 +1,15 @@
+{
+  "python_class": "EverydayPie",
+  "python_module": "recipe_scrapers.everydaypie",
+  "hosts": [
+    "everydaypie.com"
+  ],
+  "fixtures": [
+    "tests/test_data/everydaypie.com/everydaypie_1.testhtml",
+    "tests/test_data/everydaypie.com/everydaypie_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

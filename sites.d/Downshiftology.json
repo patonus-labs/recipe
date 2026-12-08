@@ -1,0 +1,15 @@
+{
+  "python_class": "Downshiftology",
+  "python_module": "recipe_scrapers.downshiftology",
+  "hosts": [
+    "downshiftology.com"
+  ],
+  "fixtures": [
+    "tests/test_data/downshiftology.com/downshiftology.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

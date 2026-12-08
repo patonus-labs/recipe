@@ -1,0 +1,15 @@
+{
+  "python_class": "ModernHoney",
+  "python_module": "recipe_scrapers.modernhoney",
+  "hosts": [
+    "modernhoney.com"
+  ],
+  "fixtures": [
+    "tests/test_data/modernhoney.com/modernhoney_1.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

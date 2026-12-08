@@ -1,0 +1,15 @@
+{
+  "python_class": "RachlMansfield",
+  "python_module": "recipe_scrapers.rachlmansfield",
+  "hosts": [
+    "rachlmansfield.com"
+  ],
+  "fixtures": [
+    "tests/test_data/rachlmansfield.com/rachlmansfield.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "total_time"
+  ],
+  "go_file": ""
+}

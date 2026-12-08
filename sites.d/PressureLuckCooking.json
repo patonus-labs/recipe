@@ -1,0 +1,14 @@
+{
+  "python_class": "PressureLuckCooking",
+  "python_module": "recipe_scrapers.pressureluckcooking",
+  "hosts": [
+    "pressureluckcooking.com"
+  ],
+  "fixtures": [
+    "tests/test_data/pressureluckcooking.com/pressureluckcooking.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

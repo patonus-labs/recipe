@@ -1,0 +1,16 @@
+{
+  "python_class": "ForkToSpoon",
+  "python_module": "recipe_scrapers.forktospoon",
+  "hosts": [
+    "forktospoon.com"
+  ],
+  "fixtures": [
+    "tests/test_data/forktospoon.com/forktospoon_1.testhtml",
+    "tests/test_data/forktospoon.com/forktospoon_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

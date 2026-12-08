@@ -1,0 +1,15 @@
+{
+  "python_class": "CuisineAZ",
+  "python_module": "recipe_scrapers.cuisineaz",
+  "hosts": [
+    "cuisineaz.com"
+  ],
+  "fixtures": [
+    "tests/test_data/cuisineaz.com/cuisineaz.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredients"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,14 @@
+{
+  "python_class": "RealSimple",
+  "python_module": "recipe_scrapers.realsimple",
+  "hosts": [
+    "realsimple.com"
+  ],
+  "fixtures": [
+    "tests/test_data/realsimple.com/realsimple.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

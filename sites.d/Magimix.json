@@ -1,0 +1,17 @@
+{
+  "python_class": "Magimix",
+  "python_module": "recipe_scrapers.magimix",
+  "hosts": [
+    "magimix.com"
+  ],
+  "fixtures": [
+    "tests/test_data/magimix.com/magimix_1.testhtml",
+    "tests/test_data/magimix.com/magimix_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host",
+    "instructions"
+  ],
+  "go_file": ""
+}

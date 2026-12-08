@@ -1,0 +1,26 @@
+{
+  "python_class": "NIHHealthyEating",
+  "python_module": "recipe_scrapers.nihhealthyeating",
+  "hosts": [
+    "healthyeating.nhlbi.nih.gov"
+  ],
+  "fixtures": [
+    "tests/test_data/healthyeating.nhlbi.nih.gov/nihhealthyeating_3.testhtml"
+  ],
+  "implemented_fields": [
+    "cook_time",
+    "description",
+    "host",
+    "image",
+    "ingredient_groups",
+    "ingredients",
+    "instructions",
+    "nutrients",
+    "prep_time",
+    "site_name",
+    "title",
+    "total_time",
+    "yields"
+  ],
+  "go_file": ""
+}

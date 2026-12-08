@@ -1,0 +1,16 @@
+{
+  "python_class": "SavoringTheGood",
+  "python_module": "recipe_scrapers.savoringthegood",
+  "hosts": [
+    "savoringthegood.com"
+  ],
+  "fixtures": [
+    "tests/test_data/savoringthegood.com/savoringthegood_1.testhtml",
+    "tests/test_data/savoringthegood.com/savoringthegood_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

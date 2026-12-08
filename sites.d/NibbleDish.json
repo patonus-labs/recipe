@@ -1,0 +1,16 @@
+{
+  "python_class": "NibbleDish",
+  "python_module": "recipe_scrapers.nibbledish",
+  "hosts": [
+    "nibbledish.com"
+  ],
+  "fixtures": [
+    "tests/test_data/nibbledish.com/nibbledish.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredients",
+    "instructions"
+  ],
+  "go_file": ""
+}

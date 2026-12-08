@@ -1,0 +1,18 @@
+{
+  "python_class": "IowaGirlEats",
+  "python_module": "recipe_scrapers.iowagirleats",
+  "hosts": [
+    "iowagirleats.com"
+  ],
+  "fixtures": [
+    "tests/test_data/iowagirleats.com/iowagirleats.testhtml",
+    "tests/test_data/iowagirleats.com/iowagirleats_groups.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "host",
+    "ingredient_groups",
+    "instructions"
+  ],
+  "go_file": ""
+}

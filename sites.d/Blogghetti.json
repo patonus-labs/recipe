@@ -1,0 +1,16 @@
+{
+  "python_class": "Blogghetti",
+  "python_module": "recipe_scrapers.blogghetti",
+  "hosts": [
+    "blogghetti.com"
+  ],
+  "fixtures": [
+    "tests/test_data/blogghetti.com/blogghetti_1.testhtml",
+    "tests/test_data/blogghetti.com/blogghetti_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

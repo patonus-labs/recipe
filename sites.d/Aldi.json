@@ -1,0 +1,25 @@
+{
+  "python_class": "Aldi",
+  "python_module": "recipe_scrapers.aldi",
+  "hosts": [
+    "aldi.com.au"
+  ],
+  "fixtures": [
+    "tests/test_data/aldi.com.au/aldi.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "category",
+    "cook_time",
+    "host",
+    "image",
+    "ingredients",
+    "instructions",
+    "prep_time",
+    "site_name",
+    "title",
+    "total_time",
+    "yields"
+  ],
+  "go_file": ""
+}

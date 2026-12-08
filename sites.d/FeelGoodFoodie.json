@@ -1,0 +1,16 @@
+{
+  "python_class": "FeelGoodFoodie",
+  "python_module": "recipe_scrapers.feelgoodfoodie",
+  "hosts": [
+    "feelgoodfoodie.net"
+  ],
+  "fixtures": [
+    "tests/test_data/feelgoodfoodie.net/feelgoodfoodie_1.testhtml",
+    "tests/test_data/feelgoodfoodie.net/feelgoodfoodie_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

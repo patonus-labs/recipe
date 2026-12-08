@@ -1,0 +1,17 @@
+{
+  "python_class": "InGoodFlavor",
+  "python_module": "recipe_scrapers.ingoodflavor",
+  "hosts": [
+    "ingoodflavor.com"
+  ],
+  "fixtures": [
+    "tests/test_data/ingoodflavor.com/ingoodflavor_1.testhtml",
+    "tests/test_data/ingoodflavor.com/ingoodflavor_2.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

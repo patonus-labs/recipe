@@ -1,0 +1,16 @@
+{
+  "python_class": "ChewOutLoud",
+  "python_module": "recipe_scrapers.chewoutloud",
+  "hosts": [
+    "chewoutloud.com"
+  ],
+  "fixtures": [
+    "tests/test_data/chewoutloud.com/chewoutloud_1.testhtml",
+    "tests/test_data/chewoutloud.com/chewoutloud_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

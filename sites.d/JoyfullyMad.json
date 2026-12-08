@@ -1,0 +1,16 @@
+{
+  "python_class": "JoyfullyMad",
+  "python_module": "recipe_scrapers.joyfullymad",
+  "hosts": [
+    "joyfullymad.com"
+  ],
+  "fixtures": [
+    "tests/test_data/joyfullymad.com/joyfullymad_1.testhtml",
+    "tests/test_data/joyfullymad.com/joyfullymad_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

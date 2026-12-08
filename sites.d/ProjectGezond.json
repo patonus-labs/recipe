@@ -1,0 +1,19 @@
+{
+  "python_class": "ProjectGezond",
+  "python_module": "recipe_scrapers.projectgezond",
+  "hosts": [
+    "projectgezond.nl"
+  ],
+  "fixtures": [
+    "tests/test_data/projectgezond.nl/projectgezond.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "category",
+    "cuisine",
+    "host",
+    "nutrients",
+    "ratings"
+  ],
+  "go_file": ""
+}

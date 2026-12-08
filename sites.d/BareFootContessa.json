@@ -1,0 +1,19 @@
+{
+  "python_class": "BareFootContessa",
+  "python_module": "recipe_scrapers.barefootcontessa",
+  "hosts": [
+    "barefootcontessa.com"
+  ],
+  "fixtures": [
+    "tests/test_data/barefootcontessa.com/barefootcontessa_1.testhtml",
+    "tests/test_data/barefootcontessa.com/barefootcontessa_2.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "host",
+    "ingredient_groups",
+    "ingredients",
+    "instructions"
+  ],
+  "go_file": ""
+}

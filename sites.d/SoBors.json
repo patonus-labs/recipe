@@ -1,0 +1,14 @@
+{
+  "python_class": "SoBors",
+  "python_module": "recipe_scrapers.sobors",
+  "hosts": [
+    "sobors.hu"
+  ],
+  "fixtures": [
+    "tests/test_data/sobors.hu/sobors.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

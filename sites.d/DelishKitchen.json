@@ -1,0 +1,16 @@
+{
+  "python_class": "DelishKitchen",
+  "python_module": "recipe_scrapers.delishkitchen",
+  "hosts": [
+    "delishkitchen.tv"
+  ],
+  "fixtures": [
+    "tests/test_data/delishkitchen.tv/delishkitchen_1.testhtml",
+    "tests/test_data/delishkitchen.tv/delishkitchen_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

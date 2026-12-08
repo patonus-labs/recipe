@@ -1,0 +1,18 @@
+{
+  "python_class": "ScrambledAndScrumptious",
+  "python_module": "recipe_scrapers.scrambledandscrumptious",
+  "hosts": [
+    "scrambledandscrumptious.com"
+  ],
+  "fixtures": [
+    "tests/test_data/scrambledandscrumptious.com/scrambledandscrumptious_1.testhtml",
+    "tests/test_data/scrambledandscrumptious.com/scrambledandscrumptious_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "ingredients",
+    "instructions"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,17 @@
+{
+  "python_class": "StaySnatched",
+  "python_module": "recipe_scrapers.staysnatched",
+  "hosts": [
+    "staysnatched.com"
+  ],
+  "fixtures": [
+    "tests/test_data/staysnatched.com/staysnatched_1.testhtml",
+    "tests/test_data/staysnatched.com/staysnatched_2.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

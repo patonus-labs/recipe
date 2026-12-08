@@ -1,0 +1,15 @@
+{
+  "python_class": "Innit",
+  "python_module": "recipe_scrapers.innit",
+  "hosts": [
+    "innit.com"
+  ],
+  "fixtures": [
+    "tests/test_data/innit.com/innit.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "site_name"
+  ],
+  "go_file": ""
+}

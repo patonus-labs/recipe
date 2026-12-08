@@ -1,0 +1,17 @@
+{
+  "python_class": "Abril",
+  "python_module": "recipe_scrapers.abril",
+  "hosts": [
+    "claudia.abril.com.br"
+  ],
+  "fixtures": [
+    "tests/test_data/claudia.abril.com.br/abril.testhtml"
+  ],
+  "implemented_fields": [
+    "cook_time",
+    "host",
+    "instructions",
+    "prep_time"
+  ],
+  "go_file": ""
+}

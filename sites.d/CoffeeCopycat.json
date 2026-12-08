@@ -1,0 +1,16 @@
+{
+  "python_class": "CoffeeCopycat",
+  "python_module": "recipe_scrapers.coffeecopycat",
+  "hosts": [
+    "coffeecopycat.com"
+  ],
+  "fixtures": [
+    "tests/test_data/coffeecopycat.com/coffeecopycat_1.testhtml",
+    "tests/test_data/coffeecopycat.com/coffeecopycat_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

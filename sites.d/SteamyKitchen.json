@@ -1,0 +1,16 @@
+{
+  "python_class": "SteamyKitchen",
+  "python_module": "recipe_scrapers.steamykitchen",
+  "hosts": [
+    "steamykitchen.com"
+  ],
+  "fixtures": [
+    "tests/test_data/steamykitchen.com/steamykitchen_1.testhtml",
+    "tests/test_data/steamykitchen.com/steamykitchen_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ratings"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,19 @@
+{
+  "python_class": "MundoDeReceitasBimby",
+  "python_module": "recipe_scrapers.mundodereceitasbimby",
+  "hosts": [
+    "mundodereceitasbimby.com.pt"
+  ],
+  "fixtures": [
+    "tests/test_data/mundodereceitasbimby.com.pt/mundodereceitasbimby_1.testhtml",
+    "tests/test_data/mundodereceitasbimby.com.pt/mundodereceitasbimby_2.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "host",
+    "ingredient_groups",
+    "language",
+    "site_name"
+  ],
+  "go_file": ""
+}

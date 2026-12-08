@@ -1,0 +1,14 @@
+{
+  "python_class": "Cucchiaio",
+  "python_module": "recipe_scrapers.cucchiaio",
+  "hosts": [
+    "cucchiaio.it"
+  ],
+  "fixtures": [
+    "tests/test_data/cucchiaio.it/cucchiaio.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

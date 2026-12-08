@@ -1,0 +1,21 @@
+{
+  "python_class": "PotatoRolls",
+  "python_module": "recipe_scrapers.potatorolls",
+  "hosts": [
+    "potatorolls.com"
+  ],
+  "fixtures": [
+    "tests/test_data/potatorolls.com/potatorolls_1.testhtml",
+    "tests/test_data/potatorolls.com/potatorolls_2.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "host",
+    "ingredient_groups",
+    "ingredients",
+    "instructions",
+    "language",
+    "yields"
+  ],
+  "go_file": ""
+}

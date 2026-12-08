@@ -1,0 +1,17 @@
+{
+  "python_class": "CleanEatingKitchen",
+  "python_module": "recipe_scrapers.cleaneatingkitchen",
+  "hosts": [
+    "cleaneatingkitchen.com"
+  ],
+  "fixtures": [
+    "tests/test_data/cleaneatingkitchen.com/cleaneatingkitchen_1.testhtml",
+    "tests/test_data/cleaneatingkitchen.com/cleaneatingkitchen_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "ingredients"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,17 @@
+{
+  "python_class": "ACoupleCooks",
+  "python_module": "recipe_scrapers.acouplecooks",
+  "hosts": [
+    "acouplecooks.com"
+  ],
+  "fixtures": [
+    "tests/test_data/acouplecooks.com/acouplecooks_1.testhtml",
+    "tests/test_data/acouplecooks.com/acouplecooks_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "ingredients"
+  ],
+  "go_file": ""
+}

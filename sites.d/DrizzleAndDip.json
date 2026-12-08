@@ -1,0 +1,17 @@
+{
+  "python_class": "DrizzleAndDip",
+  "python_module": "recipe_scrapers.drizzleanddip",
+  "hosts": [
+    "drizzleanddip.com"
+  ],
+  "fixtures": [
+    "tests/test_data/drizzleanddip.com/drizzleanddip_1.testhtml",
+    "tests/test_data/drizzleanddip.com/drizzleanddip_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredients",
+    "instructions"
+  ],
+  "go_file": ""
+}

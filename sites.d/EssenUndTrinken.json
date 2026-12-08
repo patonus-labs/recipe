@@ -1,0 +1,17 @@
+{
+  "python_class": "EssenUndTrinken",
+  "python_module": "recipe_scrapers.essenundtrinken",
+  "hosts": [
+    "essen-und-trinken.de"
+  ],
+  "fixtures": [
+    "tests/test_data/essen-und-trinken.de/essenundtrinken_1.testhtml",
+    "tests/test_data/essen-und-trinken.de/essenundtrinken_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "ingredients"
+  ],
+  "go_file": ""
+}

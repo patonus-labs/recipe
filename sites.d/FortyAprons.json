@@ -1,0 +1,17 @@
+{
+  "python_class": "FortyAprons",
+  "python_module": "recipe_scrapers.fortyaprons",
+  "hosts": [
+    "40aprons.com"
+  ],
+  "fixtures": [
+    "tests/test_data/40aprons.com/fortyaprons_1.testhtml",
+    "tests/test_data/40aprons.com/fortyaprons_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

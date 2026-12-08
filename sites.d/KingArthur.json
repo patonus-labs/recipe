@@ -1,0 +1,15 @@
+{
+  "python_class": "KingArthur",
+  "python_module": "recipe_scrapers.kingarthur",
+  "hosts": [
+    "kingarthurbaking.com"
+  ],
+  "fixtures": [
+    "tests/test_data/kingarthurbaking.com/kingarthur.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "instructions"
+  ],
+  "go_file": ""
+}

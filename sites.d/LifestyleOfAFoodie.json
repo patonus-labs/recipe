@@ -1,0 +1,17 @@
+{
+  "python_class": "LifestyleOfAFoodie",
+  "python_module": "recipe_scrapers.lifestyleofafoodie",
+  "hosts": [
+    "lifestyleofafoodie.com"
+  ],
+  "fixtures": [
+    "tests/test_data/lifestyleofafoodie.com/lifestyleofafoodie_1.testhtml",
+    "tests/test_data/lifestyleofafoodie.com/lifestyleofafoodie_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

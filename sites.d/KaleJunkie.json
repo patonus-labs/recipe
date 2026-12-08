@@ -1,0 +1,16 @@
+{
+  "python_class": "KaleJunkie",
+  "python_module": "recipe_scrapers.kalejunkie",
+  "hosts": [
+    "kalejunkie.com"
+  ],
+  "fixtures": [
+    "tests/test_data/kalejunkie.com/kalejunkie_1.testhtml",
+    "tests/test_data/kalejunkie.com/kalejunkie_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "instructions"
+  ],
+  "go_file": ""
+}

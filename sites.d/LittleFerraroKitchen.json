@@ -1,0 +1,16 @@
+{
+  "python_class": "LittleFerraroKitchen",
+  "python_module": "recipe_scrapers.littleferrarokitchen",
+  "hosts": [
+    "littleferrarokitchen.com"
+  ],
+  "fixtures": [
+    "tests/test_data/littleferrarokitchen.com/littleferrarokitchen_1.testhtml",
+    "tests/test_data/littleferrarokitchen.com/littleferrarokitchen_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

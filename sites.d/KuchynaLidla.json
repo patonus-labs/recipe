@@ -1,0 +1,20 @@
+{
+  "python_class": "KuchynaLidla",
+  "python_module": "recipe_scrapers.kuchynalidla",
+  "hosts": [
+    "kuchynalidla.sk"
+  ],
+  "fixtures": [
+    "tests/test_data/kuchynalidla.sk/kuchynalidla.testhtml"
+  ],
+  "implemented_fields": [
+    "category",
+    "host",
+    "ingredient_groups",
+    "ingredients",
+    "instructions_list",
+    "language",
+    "yields"
+  ],
+  "go_file": ""
+}

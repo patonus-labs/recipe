@@ -1,0 +1,16 @@
+{
+  "python_class": "Gourmandize",
+  "python_module": "recipe_scrapers.gourmandize",
+  "hosts": [
+    "gourmandize.com"
+  ],
+  "fixtures": [
+    "tests/test_data/gourmandize.com/gourmandize.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "title",
+    "yields"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,21 @@
+{
+  "python_class": "MellosChourico",
+  "python_module": "recipe_scrapers.melloschourico",
+  "hosts": [
+    "melloschourico.com"
+  ],
+  "fixtures": [
+    "tests/test_data/melloschourico.com/melloschourico_1.testhtml",
+    "tests/test_data/melloschourico.com/melloschourico_2.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "host",
+    "ingredients",
+    "instructions",
+    "title",
+    "total_time",
+    "yields"
+  ],
+  "go_file": ""
+}

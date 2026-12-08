@@ -1,0 +1,16 @@
+{
+  "python_class": "LazyCatKitchen",
+  "python_module": "recipe_scrapers.lazycatkitchen",
+  "hosts": [
+    "lazycatkitchen.com"
+  ],
+  "fixtures": [
+    "tests/test_data/lazycatkitchen.com/lazycatkitchen_1.testhtml",
+    "tests/test_data/lazycatkitchen.com/lazycatkitchen_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

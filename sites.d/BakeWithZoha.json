@@ -1,0 +1,16 @@
+{
+  "python_class": "BakeWithZoha",
+  "python_module": "recipe_scrapers.bakewithzoha",
+  "hosts": [
+    "bakewithzoha.com"
+  ],
+  "fixtures": [
+    "tests/test_data/bakewithzoha.com/bakewithzoha_1.testhtml",
+    "tests/test_data/bakewithzoha.com/bakewithzoha_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

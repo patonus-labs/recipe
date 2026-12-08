@@ -1,0 +1,17 @@
+{
+  "python_class": "SimpleGreenSmoothies",
+  "python_module": "recipe_scrapers.simplegreensmoothies",
+  "hosts": [
+    "simplegreensmoothies.com"
+  ],
+  "fixtures": [
+    "tests/test_data/simplegreensmoothies.com/simplegreensmoothies_1.testhtml",
+    "tests/test_data/simplegreensmoothies.com/simplegreensmoothies_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host",
+    "ingredients"
+  ],
+  "go_file": ""
+}

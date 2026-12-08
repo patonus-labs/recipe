@@ -1,0 +1,16 @@
+{
+  "python_class": "KiddoKitchen",
+  "python_module": "recipe_scrapers.kiddokitchen",
+  "hosts": [
+    "kiddokitchen.se"
+  ],
+  "fixtures": [
+    "tests/test_data/kiddokitchen.se/kiddokitchen_1.testhtml",
+    "tests/test_data/kiddokitchen.se/kiddokitchen_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

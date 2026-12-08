@@ -1,0 +1,17 @@
+{
+  "python_class": "FarmToJar",
+  "python_module": "recipe_scrapers.farmtojar",
+  "hosts": [
+    "farmtojar.com"
+  ],
+  "fixtures": [
+    "tests/test_data/farmtojar.com/farmtojar_1.testhtml",
+    "tests/test_data/farmtojar.com/farmtojar_2.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

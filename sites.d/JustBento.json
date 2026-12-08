@@ -1,0 +1,21 @@
+{
+  "python_class": "JustBento",
+  "python_module": "recipe_scrapers.justbento",
+  "hosts": [
+    "justbento.com"
+  ],
+  "fixtures": [
+    "tests/test_data/justbento.com/justbento.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "image",
+    "ingredients",
+    "instructions",
+    "site_name",
+    "title",
+    "total_time",
+    "yields"
+  ],
+  "go_file": ""
+}

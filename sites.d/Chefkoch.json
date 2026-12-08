@@ -1,0 +1,14 @@
+{
+  "python_class": "Chefkoch",
+  "python_module": "recipe_scrapers.chefkoch",
+  "hosts": [
+    "chefkoch.de"
+  ],
+  "fixtures": [
+    "tests/test_data/chefkoch.de/chefkoch.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

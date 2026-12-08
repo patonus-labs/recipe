@@ -1,0 +1,16 @@
+{
+  "python_class": "PastificioSorrentino",
+  "python_module": "recipe_scrapers.pastificiosorrentino",
+  "hosts": [
+    "pastificiosorrentino.com"
+  ],
+  "fixtures": [
+    "tests/test_data/pastificiosorrentino.com/pastificiosorrentino.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "instructions",
+    "site_name"
+  ],
+  "go_file": ""
+}

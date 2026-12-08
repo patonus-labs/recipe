@@ -1,0 +1,16 @@
+{
+  "python_class": "BowlOfDelicious",
+  "python_module": "recipe_scrapers.bowlofdelicious",
+  "hosts": [
+    "bowlofdelicious.com"
+  ],
+  "fixtures": [
+    "tests/test_data/bowlofdelicious.com/bowlofdelicious_1.testhtml",
+    "tests/test_data/bowlofdelicious.com/bowlofdelicious_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,20 @@
+{
+  "python_class": "StreetKitchen",
+  "python_module": "recipe_scrapers.streetkitchen",
+  "hosts": [
+    "streetkitchen.hu"
+  ],
+  "fixtures": [
+    "tests/test_data/streetkitchen.hu/streetkitchen_1.testhtml",
+    "tests/test_data/streetkitchen.hu/streetkitchen_2.testhtml",
+    "tests/test_data/streetkitchen.hu/streetkitchen_3.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "ingredients",
+    "instructions",
+    "total_time"
+  ],
+  "go_file": ""
+}

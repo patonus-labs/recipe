@@ -1,0 +1,14 @@
+{
+  "python_class": "AllRecipes",
+  "python_module": "recipe_scrapers.allrecipes",
+  "hosts": [
+    "allrecipes.com"
+  ],
+  "fixtures": [
+    "tests/test_data/allrecipes.com/allrecipescurated.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,15 @@
+{
+  "python_class": "CookieAndKate",
+  "python_module": "recipe_scrapers.cookieandkate",
+  "hosts": [
+    "cookieandkate.com"
+  ],
+  "fixtures": [
+    "tests/test_data/cookieandkate.com/cookieandkate_1.testhtml",
+    "tests/test_data/cookieandkate.com/cookieandkate_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

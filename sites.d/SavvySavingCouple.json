@@ -1,0 +1,17 @@
+{
+  "python_class": "SavvySavingCouple",
+  "python_module": "recipe_scrapers.savvysavingcouple",
+  "hosts": [
+    "savvysavingcouple.net"
+  ],
+  "fixtures": [
+    "tests/test_data/savvysavingcouple.net/savvysavingcouple_1.testhtml",
+    "tests/test_data/savvysavingcouple.net/savvysavingcouple_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host",
+    "instructions"
+  ],
+  "go_file": ""
+}

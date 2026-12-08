@@ -1,0 +1,15 @@
+{
+  "python_class": "Whole30",
+  "python_module": "recipe_scrapers.whole30",
+  "hosts": [
+    "whole30.com"
+  ],
+  "fixtures": [
+    "tests/test_data/whole30.com/whole30.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

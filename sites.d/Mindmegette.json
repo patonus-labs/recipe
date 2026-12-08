@@ -1,0 +1,18 @@
+{
+  "python_class": "Mindmegette",
+  "python_module": "recipe_scrapers.mindmegette",
+  "hosts": [
+    "mindmegette.hu"
+  ],
+  "fixtures": [
+    "tests/test_data/mindmegette.hu/mindmegette_1.testhtml",
+    "tests/test_data/mindmegette.hu/mindmegette_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "instructions",
+    "title"
+  ],
+  "go_file": ""
+}

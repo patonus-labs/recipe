@@ -1,0 +1,16 @@
+{
+  "python_class": "AverieCooks",
+  "python_module": "recipe_scrapers.averiecooks",
+  "hosts": [
+    "averiecooks.com"
+  ],
+  "fixtures": [
+    "tests/test_data/averiecooks.com/averiecooks_1.testhtml",
+    "tests/test_data/averiecooks.com/averiecooks_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

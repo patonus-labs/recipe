@@ -1,0 +1,18 @@
+{
+  "python_class": "Dr",
+  "python_module": "recipe_scrapers.dr",
+  "hosts": [
+    "dr.dk"
+  ],
+  "fixtures": [
+    "tests/test_data/dr.dk/dr.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "host",
+    "ingredients",
+    "instructions",
+    "title"
+  ],
+  "go_file": ""
+}

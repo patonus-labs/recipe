@@ -1,0 +1,16 @@
+{
+  "python_class": "Joyfoodsunshine",
+  "python_module": "recipe_scrapers.joyfoodsunshine",
+  "hosts": [
+    "joyfoodsunshine.com"
+  ],
+  "fixtures": [
+    "tests/test_data/joyfoodsunshine.com/joyfoodsunshine.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host",
+    "ingredients"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,17 @@
+{
+  "python_class": "ZeitWochenmarkt",
+  "python_module": "recipe_scrapers.zeitwochenmarkt",
+  "hosts": [
+    "zeit.de"
+  ],
+  "fixtures": [
+    "tests/test_data/zeit.de/zeitwochenmarkt.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "host",
+    "ingredients",
+    "instructions"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,22 @@
+{
+  "python_class": "USAPears",
+  "python_module": "recipe_scrapers.usapears",
+  "hosts": [
+    "usapears.org"
+  ],
+  "fixtures": [
+    "tests/test_data/usapears.org/usapears_1.testhtml",
+    "tests/test_data/usapears.org/usapears_2.testhtml",
+    "tests/test_data/usapears.org/usapears_3.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "host",
+    "ingredient_groups",
+    "ingredients",
+    "nutrients",
+    "ratings",
+    "total_time"
+  ],
+  "go_file": ""
+}

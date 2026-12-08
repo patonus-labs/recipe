@@ -1,0 +1,15 @@
+{
+  "python_class": "LeCremeDeLaCrumb",
+  "python_module": "recipe_scrapers.lecremedelacrumb",
+  "hosts": [
+    "lecremedelacrumb.com"
+  ],
+  "fixtures": [
+    "tests/test_data/lecremedelacrumb.com/lecremedelacrumb_1.testhtml",
+    "tests/test_data/lecremedelacrumb.com/lecremedelacrumb_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,15 @@
+{
+  "python_class": "OneSweetAppetite",
+  "python_module": "recipe_scrapers.onesweetappetite",
+  "hosts": [
+    "onesweetappetite.com"
+  ],
+  "fixtures": [
+    "tests/test_data/onesweetappetite.com/onesweetappetite.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

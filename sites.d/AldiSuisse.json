@@ -1,0 +1,16 @@
+{
+  "python_class": "AldiSuisse",
+  "python_module": "recipe_scrapers.aldisuisse",
+  "hosts": [
+    "aldi-suisse.ch"
+  ],
+  "fixtures": [
+    "tests/test_data/aldi-suisse.ch/aldi-suisse.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredients",
+    "instructions"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,23 @@
+{
+  "python_class": "KellysCleanKitchen",
+  "python_module": "recipe_scrapers.kellyscleankitchen",
+  "hosts": [
+    "kellyscleankitchen.com"
+  ],
+  "fixtures": [
+    "tests/test_data/kellyscleankitchen.com/kellyscleankitchen_1.testhtml",
+    "tests/test_data/kellyscleankitchen.com/kellyscleankitchen_2.testhtml"
+  ],
+  "implemented_fields": [
+    "cook_time",
+    "description",
+    "host",
+    "ingredients",
+    "instructions",
+    "prep_time",
+    "title",
+    "total_time",
+    "yields"
+  ],
+  "go_file": ""
+}

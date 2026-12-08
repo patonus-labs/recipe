@@ -1,0 +1,19 @@
+{
+  "python_class": "DirectoAlPaladar",
+  "python_module": "recipe_scrapers.directoalpaladar",
+  "hosts": [
+    "directoalpaladar.com"
+  ],
+  "fixtures": [
+    "tests/test_data/directoalpaladar.com/directoalpaladar_1.testhtml",
+    "tests/test_data/directoalpaladar.com/directoalpaladar_2.testhtml",
+    "tests/test_data/directoalpaladar.com/directoalpaladar_3.testhtml",
+    "tests/test_data/directoalpaladar.com/directoalpaladar_4.testhtml",
+    "tests/test_data/directoalpaladar.com/directoalpaladar_5.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "site_name"
+  ],
+  "go_file": ""
+}

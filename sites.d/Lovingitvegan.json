@@ -1,0 +1,14 @@
+{
+  "python_class": "Lovingitvegan",
+  "python_module": "recipe_scrapers.lovingitvegan",
+  "hosts": [
+    "lovingitvegan.com"
+  ],
+  "fixtures": [
+    "tests/test_data/lovingitvegan.com/lovingitvegan.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,18 @@
+{
+  "python_class": "TasteAU",
+  "python_module": "recipe_scrapers.tasteau",
+  "hosts": [
+    "taste.com.au"
+  ],
+  "fixtures": [
+    "tests/test_data/taste.com.au/tasteau_1.testhtml",
+    "tests/test_data/taste.com.au/tasteau_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "ingredients",
+    "instructions"
+  ],
+  "go_file": ""
+}

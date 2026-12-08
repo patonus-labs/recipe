@@ -1,0 +1,16 @@
+{
+  "python_class": "StacyLing",
+  "python_module": "recipe_scrapers.stacyling",
+  "hosts": [
+    "stacyling.com"
+  ],
+  "fixtures": [
+    "tests/test_data/stacyling.com/stacyling_1.testhtml",
+    "tests/test_data/stacyling.com/stacyling_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

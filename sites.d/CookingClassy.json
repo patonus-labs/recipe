@@ -1,0 +1,15 @@
+{
+  "python_class": "CookingClassy",
+  "python_module": "recipe_scrapers.cookingclassy",
+  "hosts": [
+    "cookingclassy.com"
+  ],
+  "fixtures": [
+    "tests/test_data/cookingclassy.com/cookingclassy_1.testhtml",
+    "tests/test_data/cookingclassy.com/cookingclassy_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

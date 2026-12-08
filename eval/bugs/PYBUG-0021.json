@@ -1,0 +1,28 @@
+{
+  "id": "PYBUG-0021",
+  "site": "foodnetwork.co.uk",
+  "python_class": "FoodNetwork",
+  "fixture": "tests/test_data/foodnetwork.co.uk/foodnetwork.testhtml",
+  "url": "https://foodnetwork.co.uk/recipes/tuscan-mushrooms-5389",
+  "field": "instructions_list",
+  "python_value": [],
+  "expected_value": [
+    "Preheat the oven to 200°C/gas mark 6.",
+    "In a medium bowl mix together the roasted red peppers, olives, cheese, spring onions, olive oil, salt, and pepper.",
+    "On a greaseproof paper-lined baking tray place the mushrooms, cavity side up. Spoon the filling into the cavity of the mushrooms. Bake until the mushrooms are tender, about 20 minutes.",
+    "Transfer the mushrooms to a serving platter, sprinkle with chopped basil, and serve."
+  ],
+  "kind": "wrong_value",
+  "severity": "critical",
+  "evidence": "The fixture page carries the method in an escaped JSON payload (method_legacy), but FoodNetwork only inherits schema instructions, so instructions() and instructions_list() return empty. The expected fixture also contains [], enshrining the loss.",
+  "discovered_by": "eval-baseline",
+  "discovered_at": "2026-12-08",
+  "upstream_issue": "",
+  "baseline_commit": "1146a5788f5ee0419569f129ca64f116edce49af",
+  "port_status": "pending_site",
+  "post_port_action": "fix_in_go",
+  "cases": [
+    "foodnetwork.co.uk/foodnetwork"
+  ],
+  "review": "Confirmed by inspecting the fixture payload. A scraper implementation is needed to parse the legacy method data."
+}

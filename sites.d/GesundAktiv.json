@@ -1,0 +1,16 @@
+{
+  "python_class": "GesundAktiv",
+  "python_module": "recipe_scrapers.gesundaktiv",
+  "hosts": [
+    "gesund-aktiv.com"
+  ],
+  "fixtures": [
+    "tests/test_data/gesund-aktiv.com/gesundaktiv.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "host",
+    "ingredients"
+  ],
+  "go_file": ""
+}

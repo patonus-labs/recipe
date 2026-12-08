@@ -1,0 +1,15 @@
+{
+  "python_class": "BettyBossi",
+  "python_module": "recipe_scrapers.bettybossi",
+  "hosts": [
+    "bettybossi.ch"
+  ],
+  "fixtures": [
+    "tests/test_data/bettybossi.ch/bettybossi.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "site_name"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,18 @@
+{
+  "python_class": "Waitrose",
+  "python_module": "recipe_scrapers.waitrose",
+  "hosts": [
+    "waitrose.com"
+  ],
+  "fixtures": [
+    "tests/test_data/waitrose.com/waitrose.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "host",
+    "ingredients",
+    "instructions",
+    "site_name"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,15 @@
+{
+  "python_class": "TheCountryCook",
+  "python_module": "recipe_scrapers.thecountrycook",
+  "hosts": [
+    "thecountrycook.net"
+  ],
+  "fixtures": [
+    "tests/test_data/thecountrycook.net/thecountrycook_1.testhtml",
+    "tests/test_data/thecountrycook.net/thecountrycook_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

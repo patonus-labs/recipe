@@ -1,0 +1,20 @@
+{
+  "python_class": "Matprat",
+  "python_module": "recipe_scrapers.matprat",
+  "hosts": [
+    "matprat.no"
+  ],
+  "fixtures": [
+    "tests/test_data/matprat.no/matprat_1.testhtml",
+    "tests/test_data/matprat.no/matprat_2.testhtml",
+    "tests/test_data/matprat.no/matprat_3.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "ingredients",
+    "nutrients",
+    "site_name"
+  ],
+  "go_file": ""
+}

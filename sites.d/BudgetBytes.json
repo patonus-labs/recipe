@@ -1,0 +1,16 @@
+{
+  "python_class": "BudgetBytes",
+  "python_module": "recipe_scrapers.budgetbytes",
+  "hosts": [
+    "budgetbytes.com"
+  ],
+  "fixtures": [
+    "tests/test_data/budgetbytes.com/budgetbytes.testhtml",
+    "tests/test_data/budgetbytes.com/budgetbytes_groups.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

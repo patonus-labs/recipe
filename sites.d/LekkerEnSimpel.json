@@ -1,0 +1,22 @@
+{
+  "python_class": "LekkerEnSimpel",
+  "python_module": "recipe_scrapers.lekkerensimpel",
+  "hosts": [
+    "lekkerensimpel.com"
+  ],
+  "fixtures": [
+    "tests/test_data/lekkerensimpel.com/lekkerensimpel_1.testhtml",
+    "tests/test_data/lekkerensimpel.com/lekkerensimpel_2.testhtml",
+    "tests/test_data/lekkerensimpel.com/lekkerensimpel_3.testhtml",
+    "tests/test_data/lekkerensimpel.com/lekkerensimpel_4.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "description",
+    "host",
+    "ingredients",
+    "instructions",
+    "title"
+  ],
+  "go_file": ""
+}

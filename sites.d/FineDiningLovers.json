@@ -1,0 +1,15 @@
+{
+  "python_class": "FineDiningLovers",
+  "python_module": "recipe_scrapers.finedininglovers",
+  "hosts": [
+    "finedininglovers.com"
+  ],
+  "fixtures": [
+    "tests/test_data/finedininglovers.com/finedininglovers.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "site_name"
+  ],
+  "go_file": ""
+}

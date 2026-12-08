@@ -1,0 +1,17 @@
+{
+  "python_class": "OhSweetBasil",
+  "python_module": "recipe_scrapers.ohsweetbasil",
+  "hosts": [
+    "ohsweetbasil.com"
+  ],
+  "fixtures": [
+    "tests/test_data/ohsweetbasil.com/ohsweetbasil_1.testhtml",
+    "tests/test_data/ohsweetbasil.com/ohsweetbasil_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "ingredients"
+  ],
+  "go_file": ""
+}

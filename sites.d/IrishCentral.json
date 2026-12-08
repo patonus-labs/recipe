@@ -1,0 +1,22 @@
+{
+  "python_class": "IrishCentral",
+  "python_module": "recipe_scrapers.irishcentral",
+  "hosts": [
+    "irishcentral.com"
+  ],
+  "fixtures": [
+    "tests/test_data/irishcentral.com/irishcentral.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "description",
+    "host",
+    "ingredients",
+    "instructions",
+    "keywords",
+    "title",
+    "total_time",
+    "yields"
+  ],
+  "go_file": ""
+}

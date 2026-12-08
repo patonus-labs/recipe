@@ -1,0 +1,16 @@
+{
+  "python_class": "OneHundredOneCookBooks",
+  "python_module": "recipe_scrapers.onehundredonecookbooks",
+  "hosts": [
+    "101cookbooks.com"
+  ],
+  "fixtures": [
+    "tests/test_data/101cookbooks.com/onehundredonecookbooks_1.testhtml",
+    "tests/test_data/101cookbooks.com/onehundredonecookbooks_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

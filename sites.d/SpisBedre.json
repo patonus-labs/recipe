@@ -1,0 +1,24 @@
+{
+  "python_class": "SpisBedre",
+  "python_module": "recipe_scrapers.spisbedre",
+  "hosts": [
+    "spisbedre.dk"
+  ],
+  "fixtures": [
+    "tests/test_data/spisbedre.dk/spisbedre_1.testhtml",
+    "tests/test_data/spisbedre.dk/spisbedre_2.testhtml",
+    "tests/test_data/spisbedre.dk/spisbedre_3.testhtml"
+  ],
+  "implemented_fields": [
+    "category",
+    "equipment",
+    "host",
+    "ingredient_groups",
+    "ingredients",
+    "instructions",
+    "nutrients",
+    "total_time",
+    "yields"
+  ],
+  "go_file": ""
+}

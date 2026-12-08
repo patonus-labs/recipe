@@ -1,0 +1,8 @@
+eval/datasets/
+eval/reports/
+eval/.venv/
+eval/**/__pycache__/
+*.tmp
+coverage.out
+dist/
+*.test

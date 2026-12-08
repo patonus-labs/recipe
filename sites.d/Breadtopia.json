@@ -1,0 +1,14 @@
+{
+  "python_class": "Breadtopia",
+  "python_module": "recipe_scrapers.breadtopia",
+  "hosts": [
+    "breadtopia.com"
+  ],
+  "fixtures": [
+    "tests/test_data/breadtopia.com/breadtopia.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

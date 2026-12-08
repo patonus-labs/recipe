@@ -1,0 +1,15 @@
+{
+  "python_class": "TheSaltyMarshmallow",
+  "python_module": "recipe_scrapers.thesaltymarshmallow",
+  "hosts": [
+    "thesaltymarshmallow.com"
+  ],
+  "fixtures": [
+    "tests/test_data/thesaltymarshmallow.com/thesaltymarshmallow_1.testhtml",
+    "tests/test_data/thesaltymarshmallow.com/thesaltymarshmallow_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

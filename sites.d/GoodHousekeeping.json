@@ -1,0 +1,21 @@
+{
+  "python_class": "GoodHousekeeping",
+  "python_module": "recipe_scrapers.goodhousekeeping",
+  "hosts": [
+    "goodhousekeeping.com"
+  ],
+  "fixtures": [
+    "tests/test_data/goodhousekeeping.com/goodhousekeeping_1.testhtml",
+    "tests/test_data/goodhousekeeping.com/goodhousekeeping_2.testhtml",
+    "tests/test_data/goodhousekeeping.com/goodhousekeeping_3.testhtml",
+    "tests/test_data/goodhousekeeping.com/goodhousekeeping_4.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "instructions",
+    "keywords",
+    "nutrients"
+  ],
+  "go_file": ""
+}

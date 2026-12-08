@@ -1,0 +1,19 @@
+{
+  "python_class": "PaulaDeen",
+  "python_module": "recipe_scrapers.pauladeen",
+  "hosts": [
+    "pauladeen.com"
+  ],
+  "fixtures": [
+    "tests/test_data/pauladeen.com/pauladeen_1.testhtml",
+    "tests/test_data/pauladeen.com/pauladeen_2.testhtml"
+  ],
+  "implemented_fields": [
+    "cuisine",
+    "description",
+    "host",
+    "instructions",
+    "ratings"
+  ],
+  "go_file": ""
+}

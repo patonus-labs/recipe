@@ -1,0 +1,16 @@
+{
+  "python_class": "AlltOmMat",
+  "python_module": "recipe_scrapers.alltommat",
+  "hosts": [
+    "alltommat.se"
+  ],
+  "fixtures": [
+    "tests/test_data/alltommat.se/alltommat_1.testhtml",
+    "tests/test_data/alltommat.se/alltommat_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

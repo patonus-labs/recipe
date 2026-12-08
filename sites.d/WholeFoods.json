@@ -1,0 +1,15 @@
+{
+  "python_class": "WholeFoods",
+  "python_module": "recipe_scrapers.wholefoods",
+  "hosts": [
+    "wholefoodsmarket.co.uk",
+    "wholefoodsmarket.com"
+  ],
+  "fixtures": [
+    "tests/test_data/wholefoodsmarket.com/wholefoods.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

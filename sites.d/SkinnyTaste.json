@@ -1,0 +1,16 @@
+{
+  "python_class": "SkinnyTaste",
+  "python_module": "recipe_scrapers.skinnytaste",
+  "hosts": [
+    "skinnytaste.com"
+  ],
+  "fixtures": [
+    "tests/test_data/skinnytaste.com/skinnytaste_1.testhtml",
+    "tests/test_data/skinnytaste.com/skinnytaste_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

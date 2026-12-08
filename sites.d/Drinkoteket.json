@@ -1,0 +1,18 @@
+{
+  "python_class": "Drinkoteket",
+  "python_module": "recipe_scrapers.drinkoteket",
+  "hosts": [
+    "drinkoteket.se"
+  ],
+  "fixtures": [
+    "tests/test_data/drinkoteket.se/drinkoteket_1.testhtml",
+    "tests/test_data/drinkoteket.se/drinkoteket_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host",
+    "ingredients",
+    "yields"
+  ],
+  "go_file": ""
+}

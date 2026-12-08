@@ -1,0 +1,15 @@
+{
+  "python_class": "PurpleCarrot",
+  "python_module": "recipe_scrapers.purplecarrot",
+  "hosts": [
+    "purplecarrot.com"
+  ],
+  "fixtures": [
+    "tests/test_data/purplecarrot.com/purplecarrot.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "site_name"
+  ],
+  "go_file": ""
+}

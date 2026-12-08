@@ -1,0 +1,16 @@
+{
+  "python_class": "BlueJeanChef",
+  "python_module": "recipe_scrapers.bluejeanchef",
+  "hosts": [
+    "bluejeanchef.com"
+  ],
+  "fixtures": [
+    "tests/test_data/bluejeanchef.com/bluejeanchef_1.testhtml",
+    "tests/test_data/bluejeanchef.com/bluejeanchef_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,16 @@
+{
+  "python_class": "Cookomix",
+  "python_module": "recipe_scrapers.cookomix",
+  "hosts": [
+    "cookomix.com"
+  ],
+  "fixtures": [
+    "tests/test_data/cookomix.com/cookomix.testhtml",
+    "tests/test_data/cookomix.com/cookomix_sections.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "instructions"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,17 @@
+{
+  "python_class": "KFoods",
+  "python_module": "recipe_scrapers.kfoods",
+  "hosts": [
+    "kfoods.com"
+  ],
+  "fixtures": [
+    "tests/test_data/kfoods.com/kfoods.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredients",
+    "instructions",
+    "language"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,14 @@
+{
+  "python_class": "OhSheGlows",
+  "python_module": "recipe_scrapers.ohsheglows",
+  "hosts": [
+    "ohsheglows.com"
+  ],
+  "fixtures": [
+    "tests/test_data/ohsheglows.com/ohsheglows.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

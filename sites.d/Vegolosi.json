@@ -1,0 +1,15 @@
+{
+  "python_class": "Vegolosi",
+  "python_module": "recipe_scrapers.vegolosi",
+  "hosts": [
+    "vegolosi.it"
+  ],
+  "fixtures": [
+    "tests/test_data/vegolosi.it/vegolosi.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "title"
+  ],
+  "go_file": ""
+}

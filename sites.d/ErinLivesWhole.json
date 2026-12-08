@@ -1,0 +1,16 @@
+{
+  "python_class": "ErinLivesWhole",
+  "python_module": "recipe_scrapers.erinliveswhole",
+  "hosts": [
+    "erinliveswhole.com"
+  ],
+  "fixtures": [
+    "tests/test_data/erinliveswhole.com/erinliveswhole_1.testhtml",
+    "tests/test_data/erinliveswhole.com/erinliveswhole_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

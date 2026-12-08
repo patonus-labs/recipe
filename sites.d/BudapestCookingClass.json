@@ -1,0 +1,19 @@
+{
+  "python_class": "BudapestCookingClass",
+  "python_module": "recipe_scrapers.budapestcookingclass",
+  "hosts": [
+    "budapestcookingclass.com"
+  ],
+  "fixtures": [
+    "tests/test_data/budapestcookingclass.com/budapestcookingclass_1.testhtml",
+    "tests/test_data/budapestcookingclass.com/budapestcookingclass_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host",
+    "image",
+    "ingredient_groups",
+    "ingredients"
+  ],
+  "go_file": ""
+}

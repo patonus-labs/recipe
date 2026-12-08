@@ -1,0 +1,18 @@
+{
+  "python_class": "Yummly",
+  "python_module": "recipe_scrapers.yummly",
+  "hosts": [
+    "yummly.com"
+  ],
+  "fixtures": [
+    "tests/test_data/yummly.com/yummly.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "host",
+    "ingredients",
+    "instructions",
+    "site_name"
+  ],
+  "go_file": ""
+}

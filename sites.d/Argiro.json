@@ -1,0 +1,27 @@
+{
+  "python_class": "Argiro",
+  "python_module": "recipe_scrapers.argiro",
+  "hosts": [
+    "argiro.gr"
+  ],
+  "fixtures": [
+    "tests/test_data/argiro.gr/argiro_1.testhtml",
+    "tests/test_data/argiro.gr/argiro_2.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "category",
+    "cook_time",
+    "description",
+    "equipment",
+    "host",
+    "ingredient_groups",
+    "ingredients",
+    "instructions",
+    "prep_time",
+    "title",
+    "total_time",
+    "yields"
+  ],
+  "go_file": ""
+}

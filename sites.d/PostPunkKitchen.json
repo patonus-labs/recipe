@@ -1,0 +1,17 @@
+{
+  "python_class": "PostPunkKitchen",
+  "python_module": "recipe_scrapers.postpunkkitchen",
+  "hosts": [
+    "theppk.com"
+  ],
+  "fixtures": [
+    "tests/test_data/theppk.com/postpunkkitchen_1.testhtml",
+    "tests/test_data/theppk.com/postpunkkitchen_2.testhtml",
+    "tests/test_data/theppk.com/postpunkkitchen_3.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "total_time"
+  ],
+  "go_file": ""
+}

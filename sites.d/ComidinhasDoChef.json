@@ -1,0 +1,17 @@
+{
+  "python_class": "ComidinhasDoChef",
+  "python_module": "recipe_scrapers.comidinhasdochef",
+  "hosts": [
+    "comidinhasdochef.com"
+  ],
+  "fixtures": [
+    "tests/test_data/comidinhasdochef.com/comidinhasdochef_1.testhtml",
+    "tests/test_data/comidinhasdochef.com/comidinhasdochef_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "instructions"
+  ],
+  "go_file": ""
+}

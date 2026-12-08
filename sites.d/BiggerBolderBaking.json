@@ -1,0 +1,15 @@
+{
+  "python_class": "BiggerBolderBaking",
+  "python_module": "recipe_scrapers.biggerbolderbaking",
+  "hosts": [
+    "biggerbolderbaking.com"
+  ],
+  "fixtures": [
+    "tests/test_data/biggerbolderbaking.com/biggerbolderbaking_1.testhtml",
+    "tests/test_data/biggerbolderbaking.com/biggerbolderbaking_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

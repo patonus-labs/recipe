@@ -1,13 +1,15 @@
 # Go recipe-scrapers port — Library design
 
 Date: 2026-12-08
-Status: Draft for review
+Status: Reviewed
 Companion: `2026-12-08-eval-design.md`
+Baseline: recipe-scrapers 15.14.0, commit
+`1146a5788f5ee0419569f129ca64f116edce49af`
 
 ## Goal
 
 Build a standalone Go library, `github.com/patonus-labs/recipe`, that extracts
-recipe data from HTML with behavior faithful to the Python
+recipe data from HTML with behavior faithful to the pinned Python
 [recipe-scrapers](https://github.com/hhursev/recipe-scrapers) library.
 
 The migration is bug-for-bug. The Go library reproduces the pinned Python
@@ -24,12 +26,16 @@ fetch, render JavaScript, manage cookies, or bypass bot protection.
 | Repository | Standalone module `github.com/patonus-labs/recipe` |
 | Eval location | Nested module `eval/` in the same repository |
 | Go version | 1.26+ |
+| Baseline | recipe-scrapers 15.14.0, pinned commit and environment |
 | Package | `recipe` |
 | HTML parser | `golang.org/x/net/html` |
 | CSS selectors | `github.com/PuerkitoBio/goquery`, internal only |
 | Public API | Typed `Recipe` result; parse-only entry points |
-| Fallback semantics | Python method-override semantics; implemented fields authoritative |
-| Migration behavior | Bug-for-bug parity with a pinned Python baseline |
+| Plugin behavior | Full upstream default plugin chain, including best image |
+| Fallback semantics | Runtime exception semantics, not static class membership |
+| Presence | Explicit `Missing`; zero values do not imply absence |
+| Validation | Opt-in `WithRequireComplete()`; partial results by default |
+| Migration behavior | Bug-for-bug parity with the pinned Python baseline |
 | Bug fixes | Post-port only, driven by the eval bug registry |
 | Versioning | v0.x during migration and correctness work; v1 when stable |
 | License | MIT, with upstream attribution |
@@ -40,9 +46,11 @@ In scope:
 
 - Parse HTML bytes or an `io.Reader`.
 - Extract schema.org recipe data from JSON-LD and microdata.
-- Fill fields from OpenGraph only where Python's plugin does.
-- Site-specific extractors keyed by normalized host.
-- Normalize text, entities, whitespace, durations, fractions, yields, and URLs.
+- Fill fields through the same plugin chain and precedence as upstream.
+- Site-specific extractors keyed by the upstream-normalized host.
+- Normalize text, entities, whitespace, durations, fractions, yields, and URLs
+  per field, matching upstream helper boundaries.
+- Reproduce the best-image selection algorithm.
 - Return a typed `Recipe` with missing-field and warning diagnostics.
 - Generate site scaffolds, fixtures, and registry entries.
 
@@ -55,6 +63,11 @@ Out of scope for v1:
 - Bug fixes during the porting phase.
 - Full parity with every upstream site on day one.
 - Logging, metrics, or global state.
+- The upstream `links()` field. It is excluded from the baseline method set and
+  from the public result. `to_json()` is likewise not ported.
+
+Callers must provide UTF-8 HTML. The eval's encoding cases are scoped to UTF-8
+and entities until charset decoding becomes an explicit library option.
 
 ## Public API
 
@@ -83,16 +96,18 @@ type Recipe struct {
     CanonicalURL string
     Image        string
 
-    Ingredients  []string
-    Instructions []Instruction
+    Ingredients      []string
+    Instructions     []string
+    IngredientGroups []IngredientGroup
 
-    Categories          []string
+    Category            string
     Cuisine             string
     Yields              string
     PrepTime            time.Duration
     CookTime            time.Duration
     TotalTime           time.Duration
-    Ratings             *Ratings
+    RatingValue         *float64
+    RatingCount         *int
     Nutrients           map[string]string
     Equipment           []string
     Keywords            []string
@@ -104,24 +119,9 @@ type Recipe struct {
     Warnings []string
 }
 
-type Instruction struct {
-    Name     string
-    Text     string
-    ImageURL string
-    Kind     InstructionKind
-}
-
-type InstructionKind string
-
-const (
-    Step InstructionKind = "step"
-    Tip  InstructionKind = "tip"
-)
-
-type Ratings struct {
-    Value float64
-    Count int
-    Best  float64
+type IngredientGroup struct {
+    Purpose     string
+    Ingredients []string
 }
 
 type Field string
@@ -149,8 +149,36 @@ const (
     FieldDiets          Field = "dietary_restrictions"
     FieldCookingMethod  Field = "cooking_method"
     FieldNotes          Field = "notes"
+    FieldIngredientGroups Field = "ingredient_groups"
 )
 ```
+
+`Instructions` mirrors upstream `instructions_list()`: a flat list of lines.
+Upstream loses section and tip structure when it joins and splits the text. The
+Go API does not invent structure the baseline does not expose. A future
+structured view can be additive after the correctness phase.
+
+`Category` mirrors upstream `category()`, including its comma-joined string
+form. `RatingValue` and `RatingCount` are separate because upstream exposes
+`ratings()` and `ratings_count()` separately and either may be absent.
+
+`Ingredients` is the flat list. `IngredientGroups` mirrors the public
+`ingredient_groups()` method, including its default WPRM/Tasty grouping logic
+and its ability to raise when selector counts disagree.
+
+`Notes` mirrors the default `notes()` heuristic. `Equipment` is site-specific
+only; upstream's schema layer does not fill it.
+
+### Presence
+
+`Missing` is authoritative. It records fields that no layer provided, not
+fields whose value happens to be zero, empty, or false.
+
+- A present empty string is not in `Missing`.
+- A present empty ingredient list is not in `Missing`.
+- A present rating of `0` is represented by a non-nil `RatingValue`.
+- Durations are zero when absent; `Missing` distinguishes them from a
+  present zero, which upstream normalizes to `None` anyway.
 
 ### Errors
 
@@ -173,28 +201,37 @@ func (e *IncompleteError) Unwrap() error { return ErrIncomplete }
 Contract:
 
 - `ErrInvalidURL`: the URL is present but unparsable.
-- `ErrUnsupportedSite`: `WithSupportedOnly()` is set and the host is not
+- `ErrUnsupportedSite`: supported-only mode is enabled and the host is not
   registered.
 - `ErrNotFound`: no recipe-shaped data exists. Returns `nil, err`.
-- `ErrIncomplete`: ingredients or instructions are missing. Returns the partial
-  `*Recipe` and an `*IncompleteError`.
-- `WithPartial()` suppresses `ErrIncomplete` and returns the partial recipe with
-  `Missing` populated.
-- `Missing` lists zero-valued fields. `Warnings` lists non-fatal normalization
-  issues.
-- No panics. No logging.
+- Partial results are the default. Empty ingredients or instructions do not
+  produce an error unless `WithRequireComplete()` is set.
+- `ErrIncomplete`: only with `WithRequireComplete()` and missing ingredients or
+  instructions. Returns the partial `*Recipe` and an `*IncompleteError`.
+- `Missing` lists fields no layer provided. `Warnings` lists non-fatal
+  normalization and plugin issues.
+- No panics. No logging. Upstream exceptions map to errors or empty fields
+  according to the plugin rules below, never to panics.
 
 ### Options
 
 ```go
 type Option func(*config)
 
-func WithBestImage(enabled bool) Option // default true
-func WithSupportedOnly() Option         // default false
-func WithPartial() Option               // default false
+func WithBestImage(enabled bool) Option   // default true, matches upstream
+func WithSupportedOnly(enabled bool) Option // default true, matches scrape_html
+func WithSimpleOpenGraph() Option         // default false
+func WithRequireComplete() Option         // default false
 ```
 
 Options are additive. New options are new functions.
+
+`WithSupportedOnly(true)` matches upstream's default `supported_only=None`
+behavior. Wild mode requires `WithSupportedOnly(false)`.
+
+`WithSimpleOpenGraph()` mirrors upstream `simple_opengraph=True` for wild mode:
+when schema data is absent, fill `title`, `description`, and `image` from
+OpenGraph if any exist.
 
 ## Extraction architecture
 
@@ -205,89 +242,148 @@ Options are additive. New options are new functions.
 html.Parse → dom.Document
       │
       ▼
-normalize host → registry lookup → site scraper (optional)
+normalize host (Python-compatible) → registry lookup → site scraper (optional)
       │
       ▼
-JSON-LD → microdata
+site method or default implementation
       │
       ▼
-fill only fields the site scraper does not implement
+SchemaOrgFillPlugin
+  on NotImplementedError / FillPluginException
       │
       ▼
-OpenGraph fill for non-implemented site_name and image
+OpenGraphFillPlugin        site_name, image
       │
       ▼
-normalize text, durations, yields, URLs, fractions
+OpenGraphImageFetchPlugin  image, on any error or empty
       │
       ▼
-validate ingredients and instructions
+NormalizeStringPlugin      title
+      │
+      ▼
+HTMLTagStripperPlugin      title, instructions, ingredients
+      │
+      ▼
+StaticValue handling       author, site_name, language, cuisine,
+                           cooking_method, total_time, yields
+      │
+      ▼
+BestImagePlugin            image
+      │
+      ▼
+ExceptionHandlingPlugin    only when SUPPRESS_EXCEPTIONS is enabled (off)
       │
       ▼
 *Recipe
 ```
 
-The pipeline mirrors upstream's plugin model:
+This is the default upstream plugin chain. The order is part of the behavior.
+Go implements it internally in `internal/plugins`; it is not a public extension
+point.
 
-- `SchemaOrgFillPlugin` fills a field only when the scraper method raises
-  `NotImplementedError` or `FillPluginException`.
-- `OpenGraphFillPlugin` does the same for `site_name` and `image`.
-- `StaticValueException` and `FieldNotProvidedByWebsiteException` return
-  declared constants.
-- An implemented method that returns `None`, an empty list, or raises another
-  exception is authoritative; schema does not fill it.
+### Plugin behavior
+
+| Plugin | Methods | Behavior |
+|---|---|---|
+| `SchemaOrgFillPlugin` | author, site_name, title, category, total_time, yields, image, ingredients, instructions, ratings, links, language, nutrients, cooking_method, cuisine, description, cook_time, prep_time, keywords, ratings_count, dietary_restrictions | Fill on `NotImplementedError` or `FillPluginException`; raise `RecipeSchemaNotFound` when schema data is absent |
+| `OpenGraphFillPlugin` | site_name, image | Fill on the same exceptions; OpenGraph is a fallback, not a standalone recipe source |
+| `OpenGraphImageFetchPlugin` | image | Catch any error; if the image is empty, use `og:image` |
+| `NormalizeStringPlugin` | title | Apply upstream `normalize_string` |
+| `HTMLTagStripperPlugin` | title, instructions, ingredients | Strip HTML and double-encoded entities; list-aware |
+| `StaticValueExceptionHandlingPlugin` | author, site_name, language, cuisine, cooking_method, total_time, yields | Return the declared constant and record a warning |
+| `BestImagePlugin` | image | Rank primary, schema, and OpenGraph/Twitter image candidates when enabled |
+| `ExceptionHandlingPlugin` | upstream list | Silence exceptions only when `SUPPRESS_EXCEPTIONS` is enabled; pinned off |
+
+`SchemaOrgFillPlugin` is not a generic "use schema whenever the site field is
+empty" rule. It applies only when the site method raised a fillable exception.
 
 ### Implemented-field authority
 
-A field is **implemented** when the Python scraper class, including mixins,
-defines the public method below `AbstractScraper`.
+A field is **implemented** when the pinned scraper class, including mixins,
+defines the public method below `AbstractScraper`. The baseline records the
+defining class and a runtime flag for whether the method raised a fillable
+exception.
 
-The eval baseline captures this set per site:
+Rules:
 
-- For each public method, find the defining class in the MRO.
-- Record `implemented: true` and `implemented_by` when a subclass or mixin
-  defines it.
-- Record `implemented: false` when `AbstractScraper` defines it.
-- Record the value or exception.
+1. An implemented method that **returns** a value, including `None`, `""`, or
+   `[]`, is authoritative. Schema and OpenGraph do not fill it. Image is the
+   exception: `OpenGraphImageFetchPlugin` and `BestImagePlugin` can replace an
+   empty or failed image.
+2. An implemented method that raises `NotImplementedError` or
+   `FillPluginException` defers to schema, then OpenGraph for `site_name` and
+   `image`.
+3. An implemented method that raises `StaticValueException` or its
+   `FieldNotProvidedByWebsiteException` subclass returns the declared constant
+   for the seven static-handled methods. Schema does not fill it.
+4. An implemented method that raises another exception is an error unless a
+   plugin catches it. Go returns an empty field, records the error in
+   `Warnings`, and marks the field as not provided. Schema does not fill it.
+5. If a non-implemented field remains empty, record it in `Missing`.
 
-The Go site scraper declares the same set:
+Go site scrapers must be able to signal "not handled on this page" at runtime,
+because upstream has conditional `NotImplementedError`. The site scraper
+declares its implemented set and each field function returns
+`(value, handled, error)`; `handled == false` enters the schema fallback.
+
+Example, corrected against the pinned baseline:
 
 ```go
 type siteScraper struct {
-    host      string
-    overrides FieldSet
+    host       string
+    implements FieldSet
     // optional field functions
 }
 
 var kwestiaSmaku = &siteScraper{
-    host:         "kwestiasmaku.com",
-    overrides:    fieldSet(FieldImage, FieldIngredients, FieldInstructions),
+    host:       "kwestiasmaku.com",
+    implements: fieldSet(
+        FieldImage,
+        FieldIngredients,
+        FieldInstructions,
+        FieldYields,
+        FieldTotalTime,
+    ),
     image:        dom.Attr(".view-zdjecia li.first img", "src"),
     ingredients:  dom.Texts(".field-name-field-skladniki li"),
     instructions: dom.TextSteps(".field-name-field-przygotowanie li"),
+    yields:       kwestiaYields,
+    totalTime:    staticDuration(0), // FieldNotProvidedByWebsiteException(None)
 }
 ```
 
-Pipeline rule:
+The eval manifest and `cmd/scrapergen` derive this set from the baseline; they
+do not hand-maintain it.
 
-1. If the site scraper implements a field, use its result, even when empty or
-   nil. Do not fill from schema or OpenGraph.
-2. If the site scraper does not implement a field, use schema extraction.
-3. If schema does not provide a non-implemented field, use OpenGraph for
-   `site_name` and `image` only.
-4. If the field remains empty, record it in `Missing`.
+### Best image
 
-Static values count as implemented. A field whose implementation raises a
-non-`NotImplementedError` exception is also implemented: the Go result is empty
-and `Missing`, and schema does not fill it.
+When enabled (default), image selection matches upstream:
 
-This rule is the core of bug-for-bug parity. Without it, Go would fill fields
-Python leaves empty and produce constant parity failures.
+1. Collect the primary image (site or filled), schema image(s), and
+   OpenGraph/Twitter images, including width/height metadata.
+2. Resolve relative and protocol-relative URLs against the source URL.
+3. Discard data URLs, invalid URLs, and junk URLs matching upstream's
+   favicon/icon/logo pattern.
+4. Score by area (dimensions or dimensions embedded in the URL), source
+   priority (`primary` > `schema` > `opengraph`/`twitter`), HTTPS, and first
+   seen order.
+5. Return the best candidate, or the original image if no candidate wins.
+
+`WithBestImage(false)` disables the plugin and returns the primary result.
 
 ### Host normalization
 
-`internal/host` lowercases the host, strips a leading `www.`, removes a trailing
-dot, drops the port, and handles IDNA. The registry stores bare hosts; `www`
-variants do not need duplicate entries.
+`internal/host` reproduces upstream `get_host_name`:
+
+- replace the literal `://www.` with `://`
+- parse with the same host/path/query shape
+- drop the port
+- preserve case, trailing dots, and IDNA input
+- do not lowercase, strip trailing dots, or normalize IDNA
+
+This is deliberately bug-for-bug. The registry keys are bare lowercase hosts
+as upstream defines them. A host that upstream fails to match must also fail in
+Go. `SupportedHosts` returns a sorted copy.
 
 ### Registry and site scrapers
 
@@ -302,40 +398,73 @@ var registry = map[string]*siteScraper{
 }
 ```
 
-No `init()` registration. A site file declares `host`, `overrides`, and optional
-field functions. Complex sites use normal Go functions; simple sites use `dom`
-helpers.
+No `init()` registration. A site file declares `host`, `implements`, and
+optional field functions. Complex sites use normal Go functions; simple sites
+use `dom` helpers.
+
+`sites.json` is the single source of truth for the host-to-file mapping. The
+eval manifest references it and validates it; the eval manifest does not
+duplicate the overrides list without a generated cross-check.
 
 ### Schema extraction
 
 `internal/schema` extracts an internal typed recipe from:
 
-- JSON-LD `Recipe` nodes, including `@graph` and `mainEntity`.
+- JSON-LD `Recipe` nodes, including one-level `@graph` and `mainEntity` on a
+  `WebPage`, with a schema.org `@context`.
 - Microdata `itemscope`/`itemprop` trees.
 
-RDFa is out of scope for v1. OpenGraph is a fill layer, not a standalone recipe
-source. `internal/schema` also handles schema variants: string/array fields,
-`HowToStep`/`HowToSection`/`HowToTip`, image arrays, legacy `ingredients`,
-relative URLs, and entity-decoded text.
+RDFa is out of scope. OpenGraph is a plugin fallback, not a standalone recipe
+source. The parser follows `extruct`'s `uniform=True` shape.
 
-### Merge and validation
+The field set mirrors the pinned `SchemaOrg` class:
 
-The internal merge starts with site results for implemented fields. Schema fills
-only non-implemented fields. OpenGraph fills `site_name` and `image` only when
-not implemented. Normalization runs after merge. Validation requires at least
-one ingredient and one instruction unless `WithPartial()` is set.
+- site_name from `WebSite`
+- language from `inLanguage`/`language`
+- title, category (comma-joined list), author (including `Person` references),
+  total/cook/prep times, yields, image, ingredients, nutrients, instructions,
+  ratings, ratings_count (including `reviewCount`), cuisine, description,
+  cooking_method, keywords, dietary_restrictions
+- no best rating, equipment, notes, ingredient groups, or links
+- relative image URLs return `""` from the schema layer; the best-image plugin
+  may still resolve a primary or OpenGraph candidate
+- `HowToStep` and `HowToSection` are flattened; section names become lines;
+  `HowToTip` is dropped, as upstream drops it
+- array/string variants, `PropertyValue` ingredients, image arrays/dicts,
+  legacy `ingredients`, entity-decoded text, and the upstream duration/yield
+  helpers
+
+The eval compares schema-derived values against Python, not against schema.org
+ideals.
+
+### Normalization and merge
+
+Normalization is per field and per source, not a global post-processing pass:
+
+- title: `normalize_string` + HTML tag strip
+- ingredients: HTML tag strip; site helpers and schema helpers normalize
+- instructions: HTML tag strip; schema joins and normalizes per step
+- description, author, cuisine, cooking_method, keywords,
+  dietary_restrictions: schema helpers
+- durations: upstream `get_minutes`
+- yields: upstream `get_yields`
+- URLs: image candidate resolution and URL normalization only where upstream
+  does it
+
+The merge starts with the site method result. Schema and OpenGraph fill only
+through the plugin rules above. Validation for completeness is opt-in.
 
 ### Provenance
 
 `internal/extract` records which layer produced each field (`site`, `jsonld`,
-`microdata`, `opengraph`). Provenance stays internal. `cmd/scrape` uses it for
-debugging; the public `Recipe` exposes only `Missing` and `Warnings`.
+`microdata`, `opengraph`, `static`, `best_image`). Provenance stays internal.
+`cmd/scrape` uses it for debugging; the public `Recipe` exposes only `Missing`
+and `Warnings`.
 
 ## Bug-for-bug policy
 
 The pinned Python baseline is the oracle during migration. The baseline is
-defined by a repository commit and a pinned Python environment. The eval spec
-defines the capture and comparison.
+defined by the commit in the header and the lock files in the eval module.
 
 Rules:
 
@@ -345,9 +474,12 @@ Rules:
   failure.
 - Bug fixes happen after site porting. The registry is the post-port backlog.
 - Go code comments reference the bug ID when reproducing a known bug.
-- Only two deviations are allowed during migration: representation
-  normalization and parser differences. Both require review and a registry
-  entry.
+- Only three deviations are allowed during migration:
+  1. representation normalization, such as minutes vs duration
+  2. parser differences between BeautifulSoup and `x/net/html`
+  3. environment-specific behavior that cannot be reproduced
+
+  Each requires review and a registry entry.
 - A Go improvement is a divergence, not a success, until the correctness phase.
 
 The bug registry lives in the eval module; the library spec treats it as an
@@ -374,6 +506,7 @@ external input.
 ├── internal/
 │   ├── dom/
 │   ├── host/
+│   ├── plugins/
 │   ├── schema/
 │   ├── extract/
 │   ├── normalize/
@@ -384,14 +517,16 @@ external input.
 │   ├── corpus/
 │   └── scrape/
 ├── testdata/
-│   └── sites/
-├── eval/                 # nested Go module
+│   └── sites/           # small, synthetic or reviewed fixtures only
+├── sites.json
+├── eval/                # nested Go module
 │   ├── go.mod
 │   ├── cmd/eval/
 │   ├── internal/
+│   ├── baseline/
 │   ├── manifest/
 │   ├── bugs/
-│   └── datasets/         # cached, gitignored
+│   └── datasets/        # cached, gitignored
 └── .github/workflows/
 ```
 
@@ -418,26 +553,29 @@ The root module is the published library. The `eval` module is not published.
 `cmd/scrapergen` takes a host, URL, and saved HTML and produces:
 
 - `internal/sites/<host>.go` with a scaffolded `siteScraper`.
-- `testdata/sites/<host>/<name>.html`.
+- `testdata/sites/<host>/<name>.html` when the fixture is synthetic or cleared
+  for commit.
 - A golden `Recipe` JSON file.
 - A `sites.json` manifest entry.
 - A regenerated `registry.go`.
 
-The scaffold includes the `overrides` set from the eval baseline when
-available. For sites without a baseline, the set is derived from the Python
-class or left empty and marked for manual review.
+The scaffold includes the implemented set and runtime fill behavior from the
+eval baseline. For sites without a baseline, the set is derived from the Python
+class and marked for manual review.
 
 `cmd/corpus` runs the eval corpus against the ported library for development
 checks. The eval module owns the full baseline and parity report.
 
 ## Testing
 
-- Unit tests for `internal/dom`, `internal/schema`, `internal/normalize`, and
-  `internal/host`.
+- Unit tests for `internal/dom`, `internal/plugins`, `internal/schema`,
+  `internal/normalize`, and `internal/host`.
+- Plugin-order conformance tests for every default plugin.
 - Golden tests for curated site fixtures under `testdata/sites`.
 - Eval integration: the migration gate runs in the `eval` module; the library
   repo does not commit the full upstream corpus.
-- Fuzz targets for JSON-LD, microdata, durations, fractions, and yields.
+- Fuzz targets for JSON-LD, microdata, durations, fractions, yields, and
+  malformed HTML.
 - `go test -race ./...`.
 - Example tests for pkg.go.dev.
 
@@ -446,9 +584,10 @@ checks. The eval module owns the full baseline and parity report.
 - `Scrape` is stateless and safe for concurrent use.
 - Parse once per call. Do not retain documents between calls.
 - No global mutable state. Compiled selectors and the registry are immutable.
-- Benchmarks cover parse, extract, normalize, and end-to-end paths.
+- Benchmarks cover parse, extract, plugins, normalize, and end-to-end paths.
 - The eval suite compares p50/p95/p99 latency, allocations, and memory against
-  Python.
+  Python where meaningful. Go allocation budgets are separate from Python
+  comparisons.
 
 ## Versioning and compatibility
 
@@ -464,8 +603,10 @@ checks. The eval module owns the full baseline and parity report.
 
 - Library code: MIT.
 - Include upstream recipe-scrapers copyright and MIT notice in `NOTICE`.
-- Do not commit upstream fixtures to the published module. The eval corpus is
-  cached and gitignored; fixtures remain test data under fair use.
+- Do not commit upstream corpus HTML or upstream expected JSON to the published
+  module. The eval corpus is cached, pinned by hash, and gitignored.
+- Committed `testdata/sites` fixtures must be synthetic, minimal, or reviewed
+  for distribution. They are not a copy of the upstream corpus.
 - Site scrapers are derivative works of the upstream modules; preserve
   attribution in `NOTICE`.
 
@@ -482,8 +623,8 @@ supplies deterministic extraction only.
 
 1. **Eval foundation**: baseline capture, port manifest, bug registry,
    comparison engine.
-2. **Library core**: public API, DOM, schema extraction, normalization, registry,
-   golden harness.
+2. **Library core**: public API, DOM, plugins, schema extraction,
+   normalization, registry, golden harness.
 3. **First sites**: four `rcpr` domains plus upstream `kwestiasmaku.com` for
    parity.
 4. **Site ports**: bug-for-bug, driven by the eval gate.
@@ -501,4 +642,5 @@ The eval foundation precedes the library core so every site port has a gate.
 - Go doc comments: https://go.dev/doc/comment
 - Go code review comments: https://go.dev/wiki/CodeReviewComments
 - recipe-scrapers: https://github.com/hhursev/recipe-scrapers
+- Pinned baseline: https://github.com/hhursev/recipe-scrapers/tree/15.14.0
 - Eval design: `2026-12-08-eval-design.md`

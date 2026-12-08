@@ -1,0 +1,17 @@
+{
+  "python_class": "VarechaPravdaSK",
+  "python_module": "recipe_scrapers.varechapravdask",
+  "hosts": [
+    "varecha.pravda.sk"
+  ],
+  "fixtures": [
+    "tests/test_data/varecha.pravda.sk/varechapravdask_1.testhtml",
+    "tests/test_data/varecha.pravda.sk/varechapravdask_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "ingredients"
+  ],
+  "go_file": ""
+}

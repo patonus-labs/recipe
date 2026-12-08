@@ -1,0 +1,16 @@
+{
+  "python_class": "LivelyTable",
+  "python_module": "recipe_scrapers.livelytable",
+  "hosts": [
+    "livelytable.com"
+  ],
+  "fixtures": [
+    "tests/test_data/livelytable.com/livelytable_1.testhtml",
+    "tests/test_data/livelytable.com/livelytable_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,14 @@
+{
+  "python_class": "JustineSnacks",
+  "python_module": "recipe_scrapers.justinesnacks",
+  "hosts": [
+    "justinesnacks.com"
+  ],
+  "fixtures": [
+    "tests/test_data/justinesnacks.com/justinesnacks.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

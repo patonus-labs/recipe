@@ -1,0 +1,22 @@
+{
+  "python_class": "RickBayless",
+  "python_module": "recipe_scrapers.rickbayless",
+  "hosts": [
+    "rickbayless.com"
+  ],
+  "fixtures": [
+    "tests/test_data/rickbayless.com/rickbayless.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "description",
+    "host",
+    "ingredients",
+    "instructions",
+    "site_name",
+    "title",
+    "total_time",
+    "yields"
+  ],
+  "go_file": ""
+}

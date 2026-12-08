@@ -1,0 +1,15 @@
+{
+  "python_class": "ChefSavvy",
+  "python_module": "recipe_scrapers.chefsavvy",
+  "hosts": [
+    "chefsavvy.com"
+  ],
+  "fixtures": [
+    "tests/test_data/chefsavvy.com/chefsavvy_1.testhtml",
+    "tests/test_data/chefsavvy.com/chefsavvy_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

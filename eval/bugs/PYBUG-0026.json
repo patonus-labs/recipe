@@ -1,0 +1,143 @@
+{
+  "id": "PYBUG-0026",
+  "site": "177milkstreet.com",
+  "python_class": "OneSevenSevenMilkStreet",
+  "fixture": "tests/test_data/177milkstreet.com/onesevensevenmilkstreet_1.testhtml",
+  "url": "https://177milkstreet.com/",
+  "field": "multiple",
+  "python_value": [
+    {
+      "case_id": "177milkstreet.com/onesevensevenmilkstreet_1",
+      "field": "prep_time",
+      "error": "ElementNotFoundInHtml: recipe-scrapers (15.14.0) exception: Element not found in html (self.soup.find returned None). Check traceback."
+    },
+    {
+      "case_id": "chefnini.com/chefnini_2",
+      "field": "description",
+      "error": "AttributeError: 'NoneType' object has no attribute 'get_text'"
+    },
+    {
+      "case_id": "hilahcooking.com/hilahcooking_2",
+      "field": "description",
+      "error": "AttributeError: 'NoneType' object has no attribute 'get'"
+    },
+    {
+      "case_id": "meljoulwan.com/meljoulwan_1",
+      "field": "total_time",
+      "error": "AttributeError: 'NoneType' object has no attribute 'group'"
+    },
+    {
+      "case_id": "meljoulwan.com/meljoulwan_2",
+      "field": "cook_time",
+      "error": "AttributeError: 'NoneType' object has no attribute 'group'"
+    },
+    {
+      "case_id": "meljoulwan.com/meljoulwan_2",
+      "field": "prep_time",
+      "error": "AttributeError: 'NoneType' object has no attribute 'group'"
+    },
+    {
+      "case_id": "myplate.gov/usdamyplate_2",
+      "field": "cook_time",
+      "error": "AttributeError: 'NoneType' object has no attribute 'find'"
+    },
+    {
+      "case_id": "myplate.gov/usdamyplate_2",
+      "field": "total_time",
+      "error": "AttributeError: 'NoneType' object has no attribute 'find'"
+    },
+    {
+      "case_id": "rezeptwelt.de/rezeptwelt_2",
+      "field": "author",
+      "error": "AttributeError: 'NoneType' object has no attribute 'text'"
+    },
+    {
+      "case_id": "thecookingguy.com/thecookingguy_1",
+      "field": "description",
+      "error": "AttributeError: 'NoneType' object has no attribute 'find'"
+    },
+    {
+      "case_id": "usapears.org/usapears_3",
+      "field": "nutrients",
+      "error": "ElementNotFoundInHtml: recipe-scrapers (15.14.0) exception: Element not found in html (self.soup.find returned None). Check traceback."
+    }
+  ],
+  "expected_value": [
+    {
+      "case_id": "177milkstreet.com/onesevensevenmilkstreet_1",
+      "field": "prep_time",
+      "expected": "no exception; empty value or a guarded fallback"
+    },
+    {
+      "case_id": "chefnini.com/chefnini_2",
+      "field": "description",
+      "expected": "no exception; empty value or a guarded fallback"
+    },
+    {
+      "case_id": "hilahcooking.com/hilahcooking_2",
+      "field": "description",
+      "expected": "no exception; empty value or a guarded fallback"
+    },
+    {
+      "case_id": "meljoulwan.com/meljoulwan_1",
+      "field": "total_time",
+      "expected": "no exception; empty value or a guarded fallback"
+    },
+    {
+      "case_id": "meljoulwan.com/meljoulwan_2",
+      "field": "cook_time",
+      "expected": "no exception; empty value or a guarded fallback"
+    },
+    {
+      "case_id": "meljoulwan.com/meljoulwan_2",
+      "field": "prep_time",
+      "expected": "no exception; empty value or a guarded fallback"
+    },
+    {
+      "case_id": "myplate.gov/usdamyplate_2",
+      "field": "cook_time",
+      "expected": "no exception; empty value or a guarded fallback"
+    },
+    {
+      "case_id": "myplate.gov/usdamyplate_2",
+      "field": "total_time",
+      "expected": "no exception; empty value or a guarded fallback"
+    },
+    {
+      "case_id": "rezeptwelt.de/rezeptwelt_2",
+      "field": "author",
+      "expected": "no exception; empty value or a guarded fallback"
+    },
+    {
+      "case_id": "thecookingguy.com/thecookingguy_1",
+      "field": "description",
+      "expected": "no exception; empty value or a guarded fallback"
+    },
+    {
+      "case_id": "usapears.org/usapears_3",
+      "field": "nutrients",
+      "expected": "no exception; empty value or a guarded fallback"
+    }
+  ],
+  "kind": "missing_guard",
+  "severity": "major",
+  "evidence": "Implemented site methods crash when a selector is absent instead of returning an empty/absent value. This is a cross-site selector-robustness class; individual cases are listed in cases.",
+  "discovered_by": "eval-baseline",
+  "discovered_at": "2026-12-08",
+  "upstream_issue": "",
+  "baseline_commit": "1146a5788f5ee0419569f129ca64f116edce49af",
+  "port_status": "pending_site",
+  "post_port_action": "fix_in_go",
+  "cases": [
+    "177milkstreet.com/onesevensevenmilkstreet_1",
+    "chefnini.com/chefnini_2",
+    "hilahcooking.com/hilahcooking_2",
+    "meljoulwan.com/meljoulwan_1",
+    "meljoulwan.com/meljoulwan_2",
+    "myplate.gov/usdamyplate_2",
+    "rezeptwelt.de/rezeptwelt_2",
+    "thecookingguy.com/thecookingguy_1",
+    "usapears.org/usapears_3"
+  ],
+  "review": "Confirmed by the baseline exceptions. Each case still needs ground-truth review to decide the intended value."
+}

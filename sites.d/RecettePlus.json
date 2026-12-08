@@ -1,0 +1,15 @@
+{
+  "python_class": "RecettePlus",
+  "python_module": "recipe_scrapers.recetteplus",
+  "hosts": [
+    "recette.plus"
+  ],
+  "fixtures": [
+    "tests/test_data/recette.plus/recetteplus.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,15 @@
+{
+  "python_class": "Misya",
+  "python_module": "recipe_scrapers.misya",
+  "hosts": [
+    "misya.info"
+  ],
+  "fixtures": [
+    "tests/test_data/misya.info/misya.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "site_name"
+  ],
+  "go_file": ""
+}

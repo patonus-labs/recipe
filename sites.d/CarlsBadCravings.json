@@ -1,0 +1,16 @@
+{
+  "python_class": "CarlsBadCravings",
+  "python_module": "recipe_scrapers.carlsbadcravings",
+  "hosts": [
+    "carlsbadcravings.com"
+  ],
+  "fixtures": [
+    "tests/test_data/carlsbadcravings.com/carlsbadcravings_1.testhtml",
+    "tests/test_data/carlsbadcravings.com/carlsbadcravings_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups"
+  ],
+  "go_file": ""
+}

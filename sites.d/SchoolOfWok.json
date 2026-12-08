@@ -1,0 +1,25 @@
+{
+  "python_class": "SchoolOfWok",
+  "python_module": "recipe_scrapers.schoolofwok",
+  "hosts": [
+    "schoolofwok.co.uk"
+  ],
+  "fixtures": [
+    "tests/test_data/schoolofwok.co.uk/schoolofwok.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "cuisine",
+    "description",
+    "host",
+    "image",
+    "ingredient_groups",
+    "ingredients",
+    "instructions",
+    "site_name",
+    "title",
+    "total_time",
+    "yields"
+  ],
+  "go_file": ""
+}

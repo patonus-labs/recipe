@@ -1,0 +1,16 @@
+{
+  "python_class": "SundaySupperMovement",
+  "python_module": "recipe_scrapers.sundaysuppermovement",
+  "hosts": [
+    "sundaysuppermovement.com"
+  ],
+  "fixtures": [
+    "tests/test_data/sundaysuppermovement.com/sundaysuppermovement_1.testhtml",
+    "tests/test_data/sundaysuppermovement.com/sundaysuppermovement_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "instructions"
+  ],
+  "go_file": ""
+}

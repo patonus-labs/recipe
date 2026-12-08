@@ -1,0 +1,17 @@
+{
+  "python_class": "CdKitchen",
+  "python_module": "recipe_scrapers.cdkitchen",
+  "hosts": [
+    "cdkitchen.com"
+  ],
+  "fixtures": [
+    "tests/test_data/cdkitchen.com/cdkitchen_1.testhtml",
+    "tests/test_data/cdkitchen.com/cdkitchen_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "ingredients"
+  ],
+  "go_file": ""
+}

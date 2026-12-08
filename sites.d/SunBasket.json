@@ -1,0 +1,16 @@
+{
+  "python_class": "SunBasket",
+  "python_module": "recipe_scrapers.sunbasket",
+  "hosts": [
+    "sunbasket.com"
+  ],
+  "fixtures": [
+    "tests/test_data/sunbasket.com/sunbasket.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "instructions",
+    "site_name"
+  ],
+  "go_file": ""
+}

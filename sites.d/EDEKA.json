@@ -1,0 +1,16 @@
+{
+  "python_class": "EDEKA",
+  "python_module": "recipe_scrapers.edeka",
+  "hosts": [
+    "edeka.de"
+  ],
+  "fixtures": [
+    "tests/test_data/edeka.de/edeka.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredients",
+    "instructions"
+  ],
+  "go_file": ""
+}

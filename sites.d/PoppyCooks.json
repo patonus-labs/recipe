@@ -1,0 +1,22 @@
+{
+  "python_class": "PoppyCooks",
+  "python_module": "recipe_scrapers.poppycooks",
+  "hosts": [
+    "poppycooks.com"
+  ],
+  "fixtures": [
+    "tests/test_data/poppycooks.com/poppycooks_1.testhtml",
+    "tests/test_data/poppycooks.com/poppycooks_2.testhtml"
+  ],
+  "implemented_fields": [
+    "author",
+    "host",
+    "image",
+    "ingredient_groups",
+    "ingredients",
+    "instructions",
+    "title",
+    "yields"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,17 @@
+{
+  "python_class": "CookingLight",
+  "python_module": "recipe_scrapers.cookinglight",
+  "hosts": [
+    "cookinglight.com"
+  ],
+  "fixtures": [
+    "tests/test_data/cookinglight.com/cookinglight.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredients",
+    "instructions",
+    "ratings"
+  ],
+  "go_file": ""
+}

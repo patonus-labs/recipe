@@ -1,0 +1,15 @@
+{
+  "python_class": "ZestfulKitchen",
+  "python_module": "recipe_scrapers.zestfulkitchen",
+  "hosts": [
+    "zestfulkitchen.com"
+  ],
+  "fixtures": [
+    "tests/test_data/zestfulkitchen.com/zestfulkitchen_1.testhtml",
+    "tests/test_data/zestfulkitchen.com/zestfulkitchen_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}

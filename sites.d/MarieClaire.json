@@ -1,0 +1,17 @@
+{
+  "python_class": "MarieClaire",
+  "python_module": "recipe_scrapers.marieclaire",
+  "hosts": [
+    "marieclaire.fr"
+  ],
+  "fixtures": [
+    "tests/test_data/marieclaire.fr/marieclaire_1.testhtml",
+    "tests/test_data/marieclaire.fr/marieclaire_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host",
+    "ingredient_groups",
+    "ingredients"
+  ],
+  "go_file": ""
+}

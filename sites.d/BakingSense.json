@@ -1,0 +1,16 @@
+{
+  "python_class": "BakingSense",
+  "python_module": "recipe_scrapers.bakingsense",
+  "hosts": [
+    "baking-sense.com"
+  ],
+  "fixtures": [
+    "tests/test_data/baking-sense.com/bakingsense_1.testhtml",
+    "tests/test_data/baking-sense.com/bakingsense_2.testhtml"
+  ],
+  "implemented_fields": [
+    "equipment",
+    "host"
+  ],
+  "go_file": ""
+}

@@ -1,0 +1,15 @@
+{
+  "python_class": "HealthyWithAChanceOfSprinkles",
+  "python_module": "recipe_scrapers.healthywithachanceofsprinkles",
+  "hosts": [
+    "healthywithachanceofsprinkles.com"
+  ],
+  "fixtures": [
+    "tests/test_data/healthywithachanceofsprinkles.com/healthywithachanceofsprinkles_1.testhtml",
+    "tests/test_data/healthywithachanceofsprinkles.com/healthywithachanceofsprinkles_2.testhtml"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": ""
+}
