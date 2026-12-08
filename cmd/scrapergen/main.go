@@ -20,6 +20,7 @@ type fragment struct {
 	Hosts             []string `json:"hosts"`
 	Fixtures          []string `json:"fixtures"`
 	ImplementedFields []string `json:"implemented_fields"`
+	SchemaMode        string   `json:"schema_mode"`
 	GoFile            string   `json:"go_file"`
 }
 
@@ -29,6 +30,7 @@ type aggregateSite struct {
 	Hosts             []string `json:"hosts"`
 	Fixtures          []string `json:"fixtures"`
 	ImplementedFields []string `json:"implemented_fields"`
+	SchemaMode        string   `json:"schema_mode,omitempty"`
 	GoFile            string   `json:"go_file,omitempty"`
 }
 
@@ -170,6 +172,7 @@ func load(dir string) ([]aggregateSite, error) {
 			Hosts:             append([]string(nil), f.Hosts...),
 			Fixtures:          append([]string(nil), f.Fixtures...),
 			ImplementedFields: append([]string(nil), f.ImplementedFields...),
+			SchemaMode:        f.SchemaMode,
 			GoFile:            f.GoFile,
 		})
 	}
@@ -193,6 +196,7 @@ func writeRegistry(path string, sites []aggregateSite) error {
 			fmt.Fprintf(&b, "\t\tHosts: %s,\n", goStrings(site.Hosts))
 			fmt.Fprintf(&b, "\t\tFixtures: %s,\n", goStrings(site.Fixtures))
 			fmt.Fprintf(&b, "\t\tImplemented: %s,\n", goStrings(site.ImplementedFields))
+			fmt.Fprintf(&b, "\t\tSchemaMode: %q,\n", site.SchemaMode)
 			fmt.Fprintf(&b, "\t\tGoFile: %q,\n", site.GoFile)
 			b.WriteString("\t},\n")
 		}

@@ -14,6 +14,7 @@ import (
 	"github.com/patonus-labs/recipe/internal/opengraph"
 	"github.com/patonus-labs/recipe/internal/plugins"
 	"github.com/patonus-labs/recipe/internal/schema"
+	"github.com/patonus-labs/recipe/internal/sites"
 )
 
 func extract(htmlBytes []byte, sourceURL string, cfg config) (*Recipe, error) {
@@ -36,7 +37,11 @@ func extract(htmlBytes []byte, sourceURL string, cfg config) (*Recipe, error) {
 	canonical := canonicalURL(doc, sourceURL)
 	language := htmlLanguage(doc)
 
-	schemaData, err := schema.Parse(htmlBytes)
+	schemaMode := schema.DefaultMode
+	if site, ok := sites.Lookup(hostname); ok {
+		schemaMode = schema.Mode(site.SchemaMode)
+	}
+	schemaData, err := schema.ParseMode(htmlBytes, schemaMode)
 	if err != nil {
 		return nil, fmt.Errorf("%w: %w", ErrNotFound, err)
 	}

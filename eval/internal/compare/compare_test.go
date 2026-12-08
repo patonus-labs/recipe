@@ -113,3 +113,16 @@ func TestCandidateErrorMarksFieldsAsDiff(t *testing.T) {
 		t.Fatalf("summary errors = %+v", summary)
 	}
 }
+
+func TestUnavailableMatchesAbsent(t *testing.T) {
+	py := model.BaselineCase{CaseID: "example.com/one", Fields: map[string]model.FieldResult{
+		"equipment": {Error: &model.Error{Type: "NotImplementedError"}},
+	}}
+	goPred := model.Prediction{CaseID: "example.com/one", Fields: map[string]model.PredictionField{
+		"equipment": {Value: nil},
+	}}
+	got := Case(py, goPred, Options{})
+	if len(got.Fields) != 1 || got.Fields[0].Status != "equal" {
+		t.Fatalf("fields = %+v", got.Fields)
+	}
+}

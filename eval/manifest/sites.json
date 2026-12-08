@@ -113,10 +113,11 @@
         "tests/test_data/afullliving.com/afullliving_1.testhtml",
         "tests/test_data/afullliving.com/afullliving_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -304,10 +305,11 @@
       "fixtures": [
         "tests/test_data/africanbites.com/africanbites.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -318,10 +320,11 @@
       "fixtures": [
         "tests/test_data/akispetretzikis.com/akispetretzikis.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -464,10 +467,11 @@
         "tests/test_data/alexandracooks.com/alexandracooks_1.testhtml",
         "tests/test_data/alexandracooks.com/alexandracooks_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -522,10 +526,11 @@
       "fixtures": [
         "tests/test_data/allrecipes.com/allrecipescurated.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -639,10 +644,11 @@
         "tests/test_data/amberskitchencooks.com/amberskitchencooks_1.testhtml",
         "tests/test_data/amberskitchencooks.com/amberskitchencooks_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -705,10 +711,11 @@
       "fixtures": [
         "tests/test_data/amysnutritionkitchen.com/amysnuritionkitchen.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -720,10 +727,11 @@
         "tests/test_data/anitalianinmykitchen.com/anitalianinmykitchen_1.testhtml",
         "tests/test_data/anitalianinmykitchen.com/anitalianinmykitchen_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -986,10 +994,11 @@
         "tests/test_data/bakerbynature.com/bakerbynature_1.testhtml",
         "tests/test_data/bakerbynature.com/bakerbynature_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -1001,10 +1010,11 @@
         "tests/test_data/bakingmischief.com/bakingmischief_1.testhtml",
         "tests/test_data/bakingmischief.com/bakingmischief_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -1051,10 +1061,11 @@
         "tests/test_data/barefeetinthekitchen.com/barefeetinthekitchen_1.testhtml",
         "tests/test_data/barefeetinthekitchen.com/barefeetinthekitchen_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -1083,10 +1094,11 @@
         "tests/test_data/belleofthekitchen.com/belleofthekitchen_1.testhtml",
         "tests/test_data/belleofthekitchen.com/belleofthekitchen_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -1098,10 +1110,11 @@
         "tests/test_data/bellyfull.net/bellyfull_1.testhtml",
         "tests/test_data/bellyfull.net/bellyfull_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -1128,10 +1141,11 @@
         "tests/test_data/betterfoodguru.com/betterfoodguru_1.testhtml",
         "tests/test_data/betterfoodguru.com/betterfoodguru_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -1190,10 +1204,11 @@
         "tests/test_data/biancazapatka.com/biancazapatka_1.testhtml",
         "tests/test_data/biancazapatka.com/biancazapatka_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -1223,10 +1238,11 @@
         "tests/test_data/biggerbolderbaking.com/biggerbolderbaking_1.testhtml",
         "tests/test_data/biggerbolderbaking.com/biggerbolderbaking_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -1294,10 +1310,11 @@
         "tests/test_data/blessthismessplease.com/blessthismessplease_1.testhtml",
         "tests/test_data/blessthismessplease.com/blessthismessplease_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -1418,10 +1435,11 @@
       "fixtures": [
         "tests/test_data/blueapron.com/blueapron.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -1539,10 +1557,11 @@
       "fixtures": [
         "tests/test_data/breadtopia.com/breadtopia.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -1647,10 +1666,11 @@
         "tests/test_data/cafedelites.com/cafedelites_1.testhtml",
         "tests/test_data/cafedelites.com/cafedelites_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -1662,10 +1682,11 @@
         "tests/test_data/ciaoflorentina.com/caioflorentina_1.testhtml",
         "tests/test_data/ciaoflorentina.com/caioflorentina_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -1693,10 +1714,11 @@
         "tests/test_data/cakewhiz.com/cakewhiz_1.testhtml",
         "tests/test_data/cakewhiz.com/cakewhiz_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -1758,10 +1780,11 @@
         "tests/test_data/castironketo.net/castironketo_1.testhtml",
         "tests/test_data/castironketo.net/castironketo_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -1806,10 +1829,11 @@
         "tests/test_data/celebratingsweets.com/celebratingsweets_1.testhtml",
         "tests/test_data/celebratingsweets.com/celebratingsweets_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -1853,10 +1877,11 @@
         "tests/test_data/chefsavvy.com/chefsavvy_1.testhtml",
         "tests/test_data/chefsavvy.com/chefsavvy_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -1867,10 +1892,11 @@
       "fixtures": [
         "tests/test_data/chefkoch.de/chefkoch.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -1982,10 +2008,11 @@
       "fixtures": [
         "tests/test_data/closetcooking.com/closetcooking.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -1997,10 +2024,11 @@
         "tests/test_data/cloudykitchen.com/cloudykitchen_1.testhtml",
         "tests/test_data/cloudykitchen.com/cloudykitchen_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -2028,10 +2056,11 @@
         "tests/test_data/coleycooks.com/coleycooks_1.testhtml",
         "tests/test_data/coleycooks.com/coleycooks_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -2043,10 +2072,11 @@
         "tests/test_data/colleenchristensennutrition.com/colleenchristensennutrition_1.testhtml",
         "tests/test_data/colleenchristensennutrition.com/colleenchristensennutrition_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -2141,10 +2171,11 @@
         "tests/test_data/cookwithdana.com/cookwithdana_1.testhtml",
         "tests/test_data/cookwithdana.com/cookwithdana_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -2156,10 +2187,11 @@
         "tests/test_data/cookedandloved.com/cookedandloved_1.testhtml",
         "tests/test_data/cookedandloved.com/cookedandloved_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -2171,10 +2203,11 @@
         "tests/test_data/cookieandkate.com/cookieandkate_1.testhtml",
         "tests/test_data/cookieandkate.com/cookieandkate_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -2220,10 +2253,11 @@
         "tests/test_data/cookingclassy.com/cookingclassy_1.testhtml",
         "tests/test_data/cookingclassy.com/cookingclassy_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -2235,10 +2269,11 @@
         "tests/test_data/cookinglsl.com/cookinglsl_1.testhtml",
         "tests/test_data/cookinglsl.com/cookinglsl_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -2271,10 +2306,11 @@
         "tests/test_data/cookingwithjanica.com/cookingwithjanica_1.testhtml",
         "tests/test_data/cookingwithjanica.com/cookingwithjanica_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -2301,10 +2337,11 @@
       "fixtures": [
         "tests/test_data/copykat.com/copykat.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -2371,10 +2408,11 @@
         "tests/test_data/crazyforcrust.com/crazyforcrust_1.testhtml",
         "tests/test_data/crazyforcrust.com/crazyforcrust_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -2400,10 +2438,11 @@
       "fixtures": [
         "tests/test_data/cucchiaio.it/cucchiaio.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -2515,10 +2554,11 @@
         "tests/test_data/damndelicious.net/damndelicious_1.testhtml",
         "tests/test_data/damndelicious.net/damndelicious_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -2579,10 +2619,11 @@
         "tests/test_data/deliciouslyella.com/deliciouslyella_3.testhtml",
         "tests/test_data/deliciouslyella.com/deliciouslyella_4.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -2643,10 +2684,11 @@
         "tests/test_data/delscookingtwist.com/delscookingtwist_1.testhtml",
         "tests/test_data/delscookingtwist.com/delscookingtwist_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -2658,10 +2700,11 @@
         "tests/test_data/dinneratthezoo.com/dinneratthezoo_1.testhtml",
         "tests/test_data/dinneratthezoo.com/dinneratthezoo_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -2673,10 +2716,11 @@
         "tests/test_data/dinnerthendessert.com/dinnerthendessert_1.testhtml",
         "tests/test_data/dinnerthendessert.com/dinnerthendessert_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -2939,10 +2983,11 @@
       "fixtures": [
         "tests/test_data/eattolerant.de/eattolerant.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -2971,10 +3016,11 @@
       "fixtures": [
         "tests/test_data/eatwhattonight.com/eatwhattonight.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -2986,10 +3032,11 @@
         "tests/test_data/eatingbirdfood.com/eatingbirdfood_1.testhtml",
         "tests/test_data/eatingbirdfood.com/eatingbirdfood_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -3001,10 +3048,11 @@
         "tests/test_data/eatingeuropean.com/eatingeuropean_1.testhtml",
         "tests/test_data/eatingeuropean.com/eatingeuropean_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -3031,10 +3079,11 @@
       "fixtures": [
         "tests/test_data/eatingwell.com/eatingwell.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -3046,10 +3095,11 @@
       "fixtures": [
         "tests/test_data/eatsmarter.com/eatsmarter.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -3098,10 +3148,11 @@
       "fixtures": [
         "tests/test_data/einfachkochen.de/einfachkochen.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -3128,10 +3179,11 @@
       "fixtures": [
         "tests/test_data/emilybites.com/emilybites_1.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -3226,10 +3278,11 @@
         "tests/test_data/errenskitchen.com/errenskitchen_1.testhtml",
         "tests/test_data/errenskitchen.com/errenskitchen_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -3275,10 +3328,11 @@
         "tests/test_data/everyday-delicious.com/everydaydelicious_1.testhtml",
         "tests/test_data/everyday-delicious.com/everydaydelicious_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -3290,10 +3344,11 @@
         "tests/test_data/everydaypie.com/everydaypie_1.testhtml",
         "tests/test_data/everydaypie.com/everydaypie_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -3305,10 +3360,11 @@
         "tests/test_data/evolvingtable.com/evolvingtable_1.testhtml",
         "tests/test_data/evolvingtable.com/evolvingtable_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -3319,10 +3375,11 @@
       "fixtures": [
         "tests/test_data/experimenteausmeinerkueche.de/experimenteausmeinerkueche.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -3334,10 +3391,11 @@
         "tests/test_data/familyspice.com/familyspice_1.testhtml",
         "tests/test_data/familyspice.com/familyspice_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -3452,10 +3510,11 @@
         "tests/test_data/feastingathome.com/feastingathome_1.testhtml",
         "tests/test_data/feastingathome.com/feastingathome_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -3543,10 +3602,11 @@
         "tests/test_data/fifteenspatulas.com/fifteenspatulas_1.testhtml",
         "tests/test_data/fifteenspatulas.com/fifteenspatulas_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -3558,10 +3618,11 @@
         "tests/test_data/figjar.com/figjar_1.testhtml",
         "tests/test_data/figjar.com/figjar_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -3632,10 +3693,11 @@
         "tests/test_data/fitslowcookerqueen.com/fitslowcookerqueen_1.testhtml",
         "tests/test_data/fitslowcookerqueen.com/fitslowcookerqueen_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -3688,10 +3750,11 @@
       "fixtures": [
         "tests/test_data/food52.com/food52.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -3718,10 +3781,11 @@
         "tests/test_data/foodbymaria.com/foodbymaria_1.testhtml",
         "tests/test_data/foodbymaria.com/foodbymaria_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -3904,10 +3968,11 @@
         "tests/test_data/garnishandglaze.com/garnishandglaze_1.testhtml",
         "tests/test_data/garnishandglaze.com/garnishandglaze_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -3967,10 +4032,11 @@
         "tests/test_data/girlgonegourmet.com/girlgonegourmet_1.testhtml",
         "tests/test_data/girlgonegourmet.com/girlgonegourmet_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -3982,10 +4048,11 @@
         "tests/test_data/girlversusdough.com/girlversusdough_1.testhtml",
         "tests/test_data/girlversusdough.com/girlversusdough_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -3996,10 +4063,11 @@
       "fixtures": [
         "tests/test_data/receitas.globo.com/globo.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -4042,10 +4110,11 @@
       "fixtures": [
         "tests/test_data/godt.no/godt.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -4080,10 +4149,11 @@
         "tests/test_data/gonnawantseconds.com/gonnawantseconds_1.testhtml",
         "tests/test_data/gonnawantseconds.com/gonnawantseconds_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -4329,10 +4399,11 @@
         "tests/test_data/handletheheat.com/handletheheat_1.testhtml",
         "tests/test_data/handletheheat.com/handletheheat_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -4376,10 +4447,11 @@
         "tests/test_data/healthywithachanceofsprinkles.com/healthywithachanceofsprinkles_1.testhtml",
         "tests/test_data/healthywithachanceofsprinkles.com/healthywithachanceofsprinkles_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -4390,10 +4462,11 @@
       "fixtures": [
         "tests/test_data/heatherchristo.com/heatherchristo.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -4549,10 +4622,11 @@
         "tests/test_data/hostthetoast.com/hostthetoast_1.testhtml",
         "tests/test_data/hostthetoast.com/hostthetoast_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -4564,10 +4638,11 @@
         "tests/test_data/houseofnasheats.com/houseofnasheats_1.testhtml",
         "tests/test_data/houseofnasheats.com/houseofnasheats_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -4579,10 +4654,11 @@
         "tests/test_data/houseofyumm.com/houseofyumm_1.testhtml",
         "tests/test_data/houseofyumm.com/houseofyumm_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -4660,10 +4736,11 @@
         "tests/test_data/iambaker.net/iambaker_1.testhtml",
         "tests/test_data/iambaker.net/iambaker_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -4695,10 +4772,11 @@
       "fixtures": [
         "tests/test_data/ica.se/ica.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -4710,10 +4788,11 @@
         "tests/test_data/im-worthy.com/imworthy_1.testhtml",
         "tests/test_data/im-worthy.com/imworthy_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -4759,10 +4838,11 @@
       "fixtures": [
         "tests/test_data/indianhealthyrecipes.com/indianhealthyrecipes.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -4804,10 +4884,11 @@
       "fixtures": [
         "tests/test_data/inspiralized.com/inspiralized.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -4907,10 +4988,11 @@
       "fixtures": [
         "tests/test_data/izzycooking.com/izzycooking.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -4955,10 +5037,11 @@
       "fixtures": [
         "tests/test_data/jimcooksfoodgood.com/jimcooksfoodgood.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -5022,10 +5105,11 @@
       "fixtures": [
         "tests/test_data/jow.fr/jow.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -5087,10 +5171,11 @@
         "tests/test_data/juliasalbum.com/juliasalbum_1.testhtml",
         "tests/test_data/juliasalbum.com/juliasalbum_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -5125,10 +5210,11 @@
       "fixtures": [
         "tests/test_data/jumbo.com/jumbo.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -5140,10 +5226,11 @@
         "tests/test_data/justalittlebitofbacon.com/justalittlebitofbacon_1.testhtml",
         "tests/test_data/justalittlebitofbacon.com/justalittlebitofbacon_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -5171,10 +5258,11 @@
       "fixtures": [
         "tests/test_data/justataste.com/justataste.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -5221,10 +5309,11 @@
       "fixtures": [
         "tests/test_data/justinesnacks.com/justinesnacks.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -5314,10 +5403,11 @@
         "tests/test_data/kennethtemple.com/kennethtemple_1.testhtml",
         "tests/test_data/kennethtemple.com/kennethtemple_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -5503,10 +5593,11 @@
       "fixtures": [
         "tests/test_data/kitchenstories.com/kitchenstories.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -5517,10 +5608,11 @@
       "fixtures": [
         "tests/test_data/kochbar.de/kochbar.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -5551,10 +5643,11 @@
       "fixtures": [
         "tests/test_data/koket.se/koket.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -5585,10 +5678,11 @@
         "tests/test_data/kristineskitchenblog.com/kristineskitchenblog_1.testhtml",
         "tests/test_data/kristineskitchenblog.com/kristineskitchenblog_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -5718,10 +5812,11 @@
         "tests/test_data/lanascooking.com/lanascooking_1.testhtml",
         "tests/test_data/lanascooking.com/lanascooking_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -5733,10 +5828,11 @@
         "tests/test_data/laurenslatest.com/laurenslatest_1.testhtml",
         "tests/test_data/laurenslatest.com/laurenslatest_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -5764,10 +5860,11 @@
         "tests/test_data/lecremedelacrumb.com/lecremedelacrumb_1.testhtml",
         "tests/test_data/lecremedelacrumb.com/lecremedelacrumb_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -5811,10 +5908,11 @@
         "tests/test_data/leitesculinaria.com/leitesculinaria_1.testhtml",
         "tests/test_data/leitesculinaria.com/leitesculinaria_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -5847,10 +5945,11 @@
       "fixtures": [
         "tests/test_data/letscampsmore.com/letscampsmore.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -5861,13 +5960,14 @@
       "fixtures": [
         "tests/test_data/leukerecepten.nl/leukerecepten.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
       ],
       "known_bugs": [
         "PYBUG-0010"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -5950,10 +6050,11 @@
       "fixtures": [
         "tests/test_data/littlespicejar.com/littlespicejar.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -5965,10 +6066,11 @@
         "tests/test_data/littlespoonfarm.com/littlespoonfarm_1.testhtml",
         "tests/test_data/littlespoonfarm.com/littlespoonfarm_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -6086,10 +6188,11 @@
       "fixtures": [
         "tests/test_data/lovingitvegan.com/lovingitvegan.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -6143,10 +6246,11 @@
         "tests/test_data/madame.lefigaro.fr/madamelefigaro.testhtml",
         "tests/test_data/madame.lefigaro.fr/madamelefigaro_aubergines.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -6157,10 +6261,11 @@
       "fixtures": [
         "tests/test_data/madensverden.dk/madensverden.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -6171,10 +6276,11 @@
       "fixtures": [
         "tests/test_data/madsvin.com/madsvin.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -6238,10 +6344,11 @@
       "fixtures": [
         "tests/test_data/marmiton.org/marmiton.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -6252,10 +6359,11 @@
       "fixtures": [
         "tests/test_data/marthastewart.com/marthastewart.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -6341,10 +6449,11 @@
         "tests/test_data/meganvskitchen.com/meganvskitchen_1.testhtml",
         "tests/test_data/meganvskitchen.com/meganvskitchen_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -6438,10 +6547,11 @@
         "tests/test_data/mexicanplease.com/mexicanplease_1.testhtml",
         "tests/test_data/mexicanplease.com/mexicanplease_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -6468,10 +6578,11 @@
         "tests/test_data/miljuschka.nl/miljuschka.testhtml",
         "tests/test_data/miljuschka.nl/miljuschka_groups.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -6500,10 +6611,11 @@
       "fixtures": [
         "tests/test_data/minimalistbaker.com/minimalistbaker.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -6614,10 +6726,11 @@
         "tests/test_data/momontimeout.com/momontimeout_1.testhtml",
         "tests/test_data/momontimeout.com/momontimeout_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -6710,10 +6823,11 @@
       "fixtures": [
         "tests/test_data/mybakingaddiction.com/mybakingaddiction.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -6724,13 +6838,14 @@
       "fixtures": [
         "tests/test_data/myjewishlearning.com/myjewishlearning.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
       ],
       "known_bugs": [
         "PYBUG-0023"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -6808,10 +6923,11 @@
         "tests/test_data/mymessykitchenn.com/mymessykitchenn_1.testhtml",
         "tests/test_data/mymessykitchenn.com/mymessykitchenn_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -6822,13 +6938,14 @@
       "fixtures": [
         "tests/test_data/myrecipes.com/myrecipes.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
       ],
       "known_bugs": [
         "PYBUG-0011"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -6840,10 +6957,11 @@
         "tests/test_data/myvegetarianroots.com/myvegetarianroots_1.testhtml",
         "tests/test_data/myvegetarianroots.com/myvegetarianroots_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -6855,10 +6973,11 @@
         "tests/test_data/myriadrecipes.com/myriadrecipes_1.testhtml",
         "tests/test_data/myriadrecipes.com/myriadrecipes_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -6953,10 +7072,11 @@
         "tests/test_data/natashaskitchen.com/natashaskitchen_1.testhtml",
         "tests/test_data/natashaskitchen.com/natashaskitchen_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -7021,13 +7141,14 @@
       "fixtures": [
         "tests/test_data/newdadskitchen.com/newdadskitchen_1.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
       ],
       "known_bugs": [
         "PYBUG-0025"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -7110,10 +7231,11 @@
       "fixtures": [
         "tests/test_data/noracooks.com/noracooks.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -7125,10 +7247,11 @@
         "tests/test_data/notenoughcinnamon.com/notenoughcinnamon_1.testhtml",
         "tests/test_data/notenoughcinnamon.com/notenoughcinnamon_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -7139,10 +7262,11 @@
       "fixtures": [
         "tests/test_data/nourishedbynutrition.com/nourishedbynutrition.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -7192,10 +7316,11 @@
         "tests/test_data/nutritionfacts.org/nutritionfacts_1.testhtml",
         "tests/test_data/nutritionfacts.org/nutritionfacts_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -7206,10 +7331,11 @@
       "fixtures": [
         "tests/test_data/ohsheglows.com/ohsheglows.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -7349,10 +7475,11 @@
         "tests/test_data/organicallyaddison.com/organicallyaddison_1.testhtml",
         "tests/test_data/organicallyaddison.com/organicallyaddison_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -7424,10 +7551,11 @@
       "fixtures": [
         "tests/test_data/paleorunningmomma.com/paleorunningmomma.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -7477,10 +7605,11 @@
         "tests/test_data/panlasangpinoy.com/panlasangpinoy_1.testhtml",
         "tests/test_data/panlasangpinoy.com/panlasangpinoy_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -7618,10 +7747,11 @@
         "tests/test_data/piesandplots.net/piesandplots_1.testhtml",
         "tests/test_data/piesandplots.net/piesandplots_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -7632,10 +7762,11 @@
       "fixtures": [
         "tests/test_data/pilipinasrecipes.com/pilipinasrecipes_1.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -7646,10 +7777,11 @@
       "fixtures": [
         "tests/test_data/pinchofyum.com/pinchofyum.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -7886,10 +8018,11 @@
       "fixtures": [
         "tests/test_data/pressureluckcooking.com/pressureluckcooking.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -7955,10 +8088,11 @@
       "fixtures": [
         "tests/test_data/purelypope.com/purelypope.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -8054,10 +8188,11 @@
         "tests/test_data/rainbowplantlife.com/rainbowplantlife.testhtml",
         "tests/test_data/rainbowplantlife.com/rainbowplantlife_groups.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -8087,10 +8222,11 @@
       "fixtures": [
         "tests/test_data/realfoodwell.com/realfoodwell.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -8118,10 +8254,11 @@
       "fixtures": [
         "tests/test_data/realsimple.com/realsimple.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -8152,10 +8289,11 @@
       "fixtures": [
         "tests/test_data/recept.se/recept.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -8215,10 +8353,11 @@
         "tests/test_data/recipeforperfection.com/recipeforperfection_1.testhtml",
         "tests/test_data/recipeforperfection.com/recipeforperfection_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -8230,10 +8369,11 @@
         "tests/test_data/recipegirl.com/recipegirl_1.testhtml",
         "tests/test_data/recipegirl.com/recipegirl_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -8262,10 +8402,11 @@
         "tests/test_data/reciperunner.com/reciperunner_1.testhtml",
         "tests/test_data/reciperunner.com/reciperunner_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -8277,10 +8418,11 @@
         "tests/test_data/recipetineats.com/recipetineats_1.testhtml",
         "tests/test_data/recipetineats.com/recipetineats_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -8292,10 +8434,11 @@
         "tests/test_data/redhousespice.com/redhousespice_1.testhtml",
         "tests/test_data/redhousespice.com/redhousespice_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -8325,10 +8468,11 @@
       "fixtures": [
         "tests/test_data/relish.com/relish.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -8601,10 +8745,11 @@
       "fixtures": [
         "tests/test_data/sandwichtribunal.com/sandwhichtribunal.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -8615,10 +8760,11 @@
       "fixtures": [
         "tests/test_data/saveur.com/saveur.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -8662,10 +8808,11 @@
         "tests/test_data/savorythoughts.com/savorythoughts_1.testhtml",
         "tests/test_data/savorythoughts.com/savorythoughts_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -8752,10 +8899,11 @@
       "fixtures": [
         "tests/test_data/seriouseats.com/seriouseats.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -8837,10 +8985,11 @@
       "fixtures": [
         "tests/test_data/simple-veganista.com/simpleveganista.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -8874,10 +9023,11 @@
         "tests/test_data/simplyquinoa.com/simplyquinoa_1.testhtml",
         "tests/test_data/simplyquinoa.com/simplyquinoa_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -8920,10 +9070,11 @@
       "fixtures": [
         "tests/test_data/simplywhisked.com/simplywhisked.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -8935,10 +9086,11 @@
         "tests/test_data/sipandfeast.com/sipandfeast_1.testhtml",
         "tests/test_data/sipandfeast.com/sipandfeast_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -9001,10 +9153,11 @@
         "tests/test_data/smalltownwoman.com/smalltownwoman_1.testhtml",
         "tests/test_data/smalltownwoman.com/smalltownwoman_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -9030,10 +9183,11 @@
       "fixtures": [
         "tests/test_data/sobors.hu/sobors.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -9045,10 +9199,11 @@
         "tests/test_data/somuchfoodblog.com/somuchfoodblog_1.testhtml",
         "tests/test_data/somuchfoodblog.com/somuchfoodblog_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -9060,10 +9215,11 @@
         "tests/test_data/southernbite.com/southernbite_1.testhtml",
         "tests/test_data/southernbite.com/southernbite_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -9074,10 +9230,11 @@
       "fixtures": [
         "tests/test_data/southerncastiron.com/southerncastiron.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -9104,10 +9261,11 @@
         "tests/test_data/spainonafork.com/spainonafork_1.testhtml",
         "tests/test_data/spainonafork.com/spainonafork_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -9177,10 +9335,11 @@
       "fixtures": [
         "tests/test_data/springlane.de/springlane.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -9276,10 +9435,11 @@
         "tests/test_data/sudachirecipes.com/sudachirecipes_1.testhtml",
         "tests/test_data/sudachirecipes.com/sudachirecipes_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -9291,10 +9451,11 @@
         "tests/test_data/sugarhero.com/sugarhero_1.testhtml",
         "tests/test_data/sugarhero.com/sugarhero_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -9306,10 +9467,11 @@
         "tests/test_data/sugarmaplefarmhouse.com/sugarmaplefarmhouse_1.testhtml",
         "tests/test_data/sugarmaplefarmhouse.com/sugarmaplefarmhouse_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -9405,10 +9567,11 @@
       "fixtures": [
         "tests/test_data/sweetcsdesigns.com/sweetcsdesigns.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -9420,10 +9583,11 @@
         "tests/test_data/sweetpeasandsaffron.com/sweetpeasandsaffron_1.testhtml",
         "tests/test_data/sweetpeasandsaffron.com/sweetpeasandsaffron_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -9434,10 +9598,11 @@
       "fixtures": [
         "tests/test_data/swissmilk.ch/swissmilk.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -9448,10 +9613,11 @@
       "fixtures": [
         "tests/test_data/tableanddish.com/tableanddish.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -9481,10 +9647,11 @@
         "tests/test_data/tasteandtellblog.com/tasteandtellblog_1.testhtml",
         "tests/test_data/tasteandtellblog.com/tasteandtellblog_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -9577,10 +9744,11 @@
         "tests/test_data/tastesoflizzyt.com/tastesoflizzyt_1.testhtml",
         "tests/test_data/tastesoflizzyt.com/tastesoflizzyt_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -9668,10 +9836,11 @@
         "tests/test_data/tatyanaseverydayfood.com/tatyanaseverydayfood_1.testhtml",
         "tests/test_data/tatyanaseverydayfood.com/tatyanaseverydayfood_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -9683,10 +9852,11 @@
         "tests/test_data/teakandthyme.com/teakandthyme_1.testhtml",
         "tests/test_data/teakandthyme.com/teakandthyme_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -9698,10 +9868,11 @@
         "tests/test_data/thealmondeater.com/thealmondeater_1.testhtml",
         "tests/test_data/thealmondeater.com/thealmondeater_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -9713,10 +9884,11 @@
         "tests/test_data/thebigmansworld.com/thebigmansworld_1.testhtml",
         "tests/test_data/thebigmansworld.com/thebigmansworld_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -9744,10 +9916,11 @@
         "tests/test_data/thecookierookie.com/thecookierookie_1.testhtml",
         "tests/test_data/thecookierookie.com/thecookierookie_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -9784,10 +9957,11 @@
         "tests/test_data/thecountrycook.net/thecountrycook_1.testhtml",
         "tests/test_data/thecountrycook.net/thecountrycook_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -9799,10 +9973,11 @@
         "tests/test_data/thefirstmess.com/thefirstmess_1.testhtml",
         "tests/test_data/thefirstmess.com/thefirstmess_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -9831,10 +10006,11 @@
         "tests/test_data/thefoodcharlatan.com/thefoodcharlatan_1.testhtml",
         "tests/test_data/thefoodcharlatan.com/thefoodcharlatan_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -9846,10 +10022,11 @@
         "tests/test_data/thefoodietakesflight.com/thefoodietakesflight_1.testhtml",
         "tests/test_data/thefoodietakesflight.com/thefoodietakesflight_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -9879,10 +10056,11 @@
         "tests/test_data/theguardian.com/theguardian_2.testhtml",
         "tests/test_data/theguardian.com/theguardian_3.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -9975,10 +10153,11 @@
         "tests/test_data/theloopywhisk.com/theloopywhisk_1.testhtml",
         "tests/test_data/theloopywhisk.com/theloopywhisk_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -10006,10 +10185,11 @@
         "tests/test_data/themediterraneandish.com/themediterranedish_1.testhtml",
         "tests/test_data/themediterraneandish.com/themediterranedish_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -10055,10 +10235,11 @@
         "tests/test_data/thepalatablelife.com/thepalatablelife_1.testhtml",
         "tests/test_data/thepalatablelife.com/thepalatablelife_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -10121,10 +10302,11 @@
         "tests/test_data/thesaltymarshmallow.com/thesaltymarshmallow_1.testhtml",
         "tests/test_data/thesaltymarshmallow.com/thesaltymarshmallow_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -10201,10 +10383,11 @@
         "tests/test_data/thewoodenskillet.com/thewoodenskillet_1.testhtml",
         "tests/test_data/thewoodenskillet.com/thewoodenskillet_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -10216,10 +10399,11 @@
         "tests/test_data/thewoksoflife.com/thewoksoflife_1.testhtml",
         "tests/test_data/thewoksoflife.com/thewoksoflife_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -10268,10 +10452,11 @@
       "fixtures": [
         "tests/test_data/thishealthytable.com/thishealthytable.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -10283,10 +10468,11 @@
         "tests/test_data/365daysofbakingandmore.com/threesixfivedaysofbakingandmore_1.testhtml",
         "tests/test_data/365daysofbakingandmore.com/threesixfivedaysofbakingandmore_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -10379,10 +10565,11 @@
         "tests/test_data/toriavey.com/toriavey_1.testhtml",
         "tests/test_data/toriavey.com/toriavey_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -10446,10 +10633,11 @@
         "tests/test_data/twopeasandtheirpod.com/twopeasandtheirpod_1.testhtml",
         "tests/test_data/twopeasandtheirpod.com/twopeasandtheirpod_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -10569,10 +10757,11 @@
         "tests/test_data/valentinascorner.com/valentinascorner_1.testhtml",
         "tests/test_data/valentinascorner.com/valentinascorner_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -10584,10 +10773,11 @@
         "tests/test_data/vanillaandbean.com/vanillaandbean_1.testhtml",
         "tests/test_data/vanillaandbean.com/vanillaandbean_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -10616,10 +10806,11 @@
         "tests/test_data/vegrecipesofindia.com/vegrecipesofindia_1.testhtml",
         "tests/test_data/vegrecipesofindia.com/vegrecipesofindia_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -10631,10 +10822,11 @@
         "tests/test_data/veganricha.com/veganricha_1.testhtml",
         "tests/test_data/veganricha.com/veganricha_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -10796,10 +10988,11 @@
         "tests/test_data/wearenotmartha.com/wearenotmartha_1.testhtml",
         "tests/test_data/wearenotmartha.com/wearenotmartha_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -10868,10 +11061,11 @@
         "tests/test_data/whatsgabycooking.com/whatsgabycooking_1.testhtml",
         "tests/test_data/whatsgabycooking.com/whatsgabycooking_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -10898,10 +11092,11 @@
       "fixtures": [
         "tests/test_data/wholefoodsmarket.com/wholefoods.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -10990,10 +11185,11 @@
         "tests/test_data/wyseguide.com/wyseguide_1.testhtml",
         "tests/test_data/wyseguide.com/wyseguide_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -11051,10 +11247,11 @@
       "fixtures": [
         "tests/test_data/yemek.com/yemek.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     },
     {
       "hosts": [
@@ -11133,10 +11330,11 @@
         "tests/test_data/zestfulkitchen.com/zestfulkitchen_1.testhtml",
         "tests/test_data/zestfulkitchen.com/zestfulkitchen_2.testhtml"
       ],
-      "status": "not_started",
+      "status": "ported",
       "implemented_fields": [
         "host"
-      ]
+      ],
+      "ported_at": "2026-12-08"
     }
   ]
 }

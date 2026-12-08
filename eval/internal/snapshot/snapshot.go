@@ -44,7 +44,7 @@ func Build(phase string, manifest *model.SiteManifest, baseline *model.CaptureMa
 		}
 	}
 	sort.Strings(hosts)
-	passing := PassingFixtures(results, thresholds)
+	passing := filterByHosts(PassingFixtures(results, thresholds), cases, ported)
 	if passing == nil {
 		passing = []string{}
 	}
