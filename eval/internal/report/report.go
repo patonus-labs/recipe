@@ -17,7 +17,7 @@ func WriteMarkdown(path, content string) error {
 	if err := os.MkdirAll(filepath.Dir(path), 0o755); err != nil {
 		return err
 	}
-	return os.WriteFile(path, []byte(content), 0o644)
+	return os.WriteFile(path, []byte(content), 0o600)
 }
 
 func WriteHTML(path, title, markdown string) error {
@@ -29,7 +29,7 @@ func WriteHTML(path, title, markdown string) error {
 		"pre{white-space:pre-wrap;line-height:1.45}table{border-collapse:collapse}td,th{border:1px solid #ccc;padding:4px 8px}</style>"+
 		"</head><body><h1>%s</h1><pre>%s</pre></body></html>\n",
 		html.EscapeString(title), html.EscapeString(title), html.EscapeString(markdown))
-	return os.WriteFile(path, []byte(doc), 0o644)
+	return os.WriteFile(path, []byte(doc), 0o600)
 }
 
 func BaselineMarkdown(summary baseline.Summary, manifest *model.CaptureManifest) string {
@@ -94,7 +94,16 @@ func CompareMarkdown(summary compare.Summary, fieldOrder []string) string {
 	fmt.Fprintf(&b, "- failed: %d\n", summary.Failed)
 	fmt.Fprintf(&b, "- critical diffs: %d\n", summary.Critical)
 	fmt.Fprintf(&b, "- major diffs: %d\n", summary.Major)
-	fmt.Fprintf(&b, "- minor diffs: %d\n\n", summary.Minor)
+	fmt.Fprintf(&b, "- minor diffs: %d\n", summary.Minor)
+	fmt.Fprintf(&b, "- cases with candidate errors: %d\n\n", summary.CaseErrorCount)
+	if len(summary.CaseErrors) > 0 {
+		b.WriteString("## Candidate errors\n\n")
+		b.WriteString("| Error | Cases |\n|---|---:|\n")
+		for _, e := range summary.CaseErrors {
+			fmt.Fprintf(&b, "| %s | %d |\n", e.Type, e.Count)
+		}
+		b.WriteString("\n")
+	}
 	b.WriteString("## Fields\n\n")
 	b.WriteString("| Field | Compared | Passed | Exact | F1 |\n|---|---:|---:|---:|---:|\n")
 	stats := append([]compare.FieldSummary(nil), summary.FieldStats...)

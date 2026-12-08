@@ -35,7 +35,7 @@ func TestCompareCoreFields(t *testing.T) {
 			"image":             {Value: "https://EXAMPLE.com/a.jpg"},
 		},
 	}
-	got := CompareCase(py, goPred, Options{})
+	got := Case(py, goPred, Options{})
 	if !got.Pass {
 		t.Fatalf("expected pass, got critical=%d fields=%+v", got.Critical, got.Fields)
 	}
@@ -55,7 +55,7 @@ func TestCompareListF1(t *testing.T) {
 			"ingredients": {Value: []any{"1 cup flour", "2 large eggs"}},
 		},
 	}
-	got := CompareCase(py, goPred, Options{FuzzyThreshold: 0.5})
+	got := Case(py, goPred, Options{FuzzyThreshold: 0.5})
 	if len(got.Fields) != 1 {
 		t.Fatalf("fields = %+v", got.Fields)
 	}
@@ -77,8 +77,39 @@ func TestCompareErrors(t *testing.T) {
 			"ratings": {Error: &model.Error{Type: "SchemaOrgException"}},
 		},
 	}
-	got := CompareCase(py, goPred, Options{})
+	got := Case(py, goPred, Options{})
 	if len(got.Fields) != 1 || got.Fields[0].Status != "equal" {
 		t.Fatalf("got %+v", got.Fields)
+	}
+}
+
+func TestCandidateErrorMarksFieldsAsDiff(t *testing.T) {
+	py := model.BaselineCase{
+		CaseID: "example.com/one",
+		Host:   "example.com",
+		Fields: map[string]model.FieldResult{
+			"title":       {Value: "Cake"},
+			"ingredients": {Value: []any{"flour"}},
+		},
+	}
+	pred := model.Prediction{
+		CaseID: "example.com/one",
+		Error:  &model.Error{Type: "ErrNotFound", Message: "skeleton"},
+	}
+	got := Case(py, pred, Options{})
+	if got.Pass {
+		t.Fatal("candidate error case passed")
+	}
+	if got.ErrorType != "ErrNotFound" {
+		t.Fatalf("ErrorType = %q, want ErrNotFound", got.ErrorType)
+	}
+	for _, field := range got.Fields {
+		if field.Status != "error_difference" {
+			t.Fatalf("%s status = %q, want error_difference", field.Field, field.Status)
+		}
+	}
+	summary := Summarize([]CaseResult{got})
+	if summary.CaseErrorCount != 1 || len(summary.CaseErrors) != 1 || summary.CaseErrors[0].Count != 1 {
+		t.Fatalf("summary errors = %+v", summary)
 	}
 }

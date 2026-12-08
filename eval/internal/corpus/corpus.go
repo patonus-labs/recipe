@@ -136,7 +136,7 @@ func WriteJSON(path string, value any) error {
 		return err
 	}
 	data = append(data, '\n')
-	return os.WriteFile(path, data, 0o644)
+	return os.WriteFile(path, data, 0o600)
 }
 
 func ReadJSON(path string, value any) error {

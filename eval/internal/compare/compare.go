@@ -87,18 +87,26 @@ type CaseResult struct {
 	Major      int      `json:"major"`
 	Minor      int      `json:"minor"`
 	Error      string   `json:"error,omitempty"`
+	ErrorType  string   `json:"error_type,omitempty"`
 	DurationMS float64  `json:"duration_ms,omitempty"`
 }
 
 type Summary struct {
-	Cases       int            `json:"cases"`
-	Passed      int            `json:"passed"`
-	Failed      int            `json:"failed"`
-	Critical    int            `json:"critical"`
-	Major       int            `json:"major"`
-	Minor       int            `json:"minor"`
-	FieldStats  []FieldSummary `json:"field_stats"`
-	StatusCount map[string]int `json:"status_counts"`
+	Cases          int             `json:"cases"`
+	Passed         int             `json:"passed"`
+	Failed         int             `json:"failed"`
+	Critical       int             `json:"critical"`
+	Major          int             `json:"major"`
+	Minor          int             `json:"minor"`
+	CaseErrorCount int             `json:"case_error_count"`
+	CaseErrors     []CaseErrorStat `json:"case_errors"`
+	FieldStats     []FieldSummary  `json:"field_stats"`
+	StatusCount    map[string]int  `json:"status_counts"`
+}
+
+type CaseErrorStat struct {
+	Type  string `json:"type"`
+	Count int    `json:"count"`
 }
 
 type FieldSummary struct {
@@ -109,7 +117,7 @@ type FieldSummary struct {
 	Exact    float64 `json:"exact_rate"`
 }
 
-func CompareCase(py model.BaselineCase, candidate model.Prediction, opts Options) CaseResult {
+func Case(py model.BaselineCase, candidate model.Prediction, opts Options) CaseResult {
 	if opts.FuzzyThreshold == 0 {
 		opts.FuzzyThreshold = 0.90
 	}
@@ -117,8 +125,33 @@ func CompareCase(py model.BaselineCase, candidate model.Prediction, opts Options
 		opts.TimeTolerance = 1
 	}
 	out := CaseResult{CaseID: py.CaseID, Host: py.Host}
-	if candidate.Error != nil && py.Error == nil {
-		out.Error = "candidate error: " + candidate.Error.Type
+	if candidate.Error != nil {
+		out.Error = candidate.Error.Type + ": " + candidate.Error.Message
+		out.ErrorType = candidate.Error.Type
+		for _, field := range model.Fields {
+			pyField, ok := py.Fields[field]
+			if !ok {
+				continue
+			}
+			res := Result{
+				Field:    field,
+				Kind:     FieldKinds[field],
+				Status:   "error_difference",
+				Severity: severityFor(field),
+				Python:   pyField.Value,
+				Detail:   "candidate error: " + candidate.Error.Type,
+			}
+			out.Fields = append(out.Fields, res)
+			switch res.Severity {
+			case "critical":
+				out.Critical++
+			case "major":
+				out.Major++
+			case "minor":
+				out.Minor++
+			}
+		}
+		return out
 	}
 	for _, field := range model.Fields {
 		pyField, ok := py.Fields[field]
@@ -151,22 +184,23 @@ func compareField(field string, py model.FieldResult, goField model.PredictionFi
 	res := Result{Field: field, Kind: kind, Python: py.Value, Go: goField.Value}
 	severity := severityFor(field)
 	res.Severity = severity
-	if py.Error != nil || goField.Error != nil {
-		if py.Error != nil && goField.Error != nil {
-			if py.Error.Type == goField.Error.Type {
-				res.Status = "equal"
-				res.Score = 1
-			} else {
-				res.Status = "error_difference"
-				res.Detail = py.Error.Type + " vs " + goField.Error.Type
-			}
-		} else if py.Error != nil {
-			res.Status = "go_missing"
-			res.Detail = "python error: " + py.Error.Type
+	switch {
+	case py.Error != nil && goField.Error != nil:
+		if py.Error.Type == goField.Error.Type {
+			res.Status = "equal"
+			res.Score = 1
 		} else {
-			res.Status = "go_extra"
-			res.Detail = "go error: " + goField.Error.Type
+			res.Status = "error_difference"
+			res.Detail = py.Error.Type + " vs " + goField.Error.Type
 		}
+	case py.Error != nil:
+		res.Status = "go_missing"
+		res.Detail = "python error: " + py.Error.Type
+	case goField.Error != nil:
+		res.Status = "go_extra"
+		res.Detail = "go error: " + goField.Error.Type
+	}
+	if py.Error != nil || goField.Error != nil {
 		return res
 	}
 	if py.Value == nil && goField.Value == nil {
@@ -371,8 +405,9 @@ func compareMap(res *Result, a, b any, opts Options) {
 }
 
 func Summarize(results []CaseResult) Summary {
-	out := Summary{Cases: len(results), StatusCount: map[string]int{}}
+	out := Summary{Cases: len(results), StatusCount: map[string]int{}, CaseErrors: nil}
 	fields := map[string]*FieldSummary{}
+	caseErrors := map[string]int{}
 	for _, c := range results {
 		if c.Pass {
 			out.Passed++
@@ -382,6 +417,10 @@ func Summarize(results []CaseResult) Summary {
 		out.Critical += c.Critical
 		out.Major += c.Major
 		out.Minor += c.Minor
+		if c.ErrorType != "" {
+			out.CaseErrorCount++
+			caseErrors[c.ErrorType]++
+		}
 		for _, f := range c.Fields {
 			fs := fields[f.Field]
 			if fs == nil {
@@ -407,6 +446,15 @@ func Summarize(results []CaseResult) Summary {
 		out.FieldStats = append(out.FieldStats, *fs)
 	}
 	sort.Slice(out.FieldStats, func(i, j int) bool { return out.FieldStats[i].Field < out.FieldStats[j].Field })
+	for typ, count := range caseErrors {
+		out.CaseErrors = append(out.CaseErrors, CaseErrorStat{Type: typ, Count: count})
+	}
+	sort.Slice(out.CaseErrors, func(i, j int) bool {
+		if out.CaseErrors[i].Count != out.CaseErrors[j].Count {
+			return out.CaseErrors[i].Count > out.CaseErrors[j].Count
+		}
+		return out.CaseErrors[i].Type < out.CaseErrors[j].Type
+	})
 	return out
 }
 
@@ -660,7 +708,7 @@ func RunCandidate(ctx context.Context, command []string, cases []model.Case) ([]
 	if len(command) == 0 {
 		return nil, fmt.Errorf("empty candidate command")
 	}
-	cmd := exec.CommandContext(ctx, command[0], command[1:]...)
+	cmd := exec.CommandContext(ctx, command[0], command[1:]...) //nolint:gosec // candidate command is an explicit operator input.
 	stdin, err := cmd.StdinPipe()
 	if err != nil {
 		return nil, err

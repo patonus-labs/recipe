@@ -89,26 +89,26 @@ func Capture(ctx context.Context, opts CaptureOptions) (*model.CaptureManifest, 
 	}
 	if opts.VerifyFixtures {
 		var existing model.FixtureLock
-		if err := corpus.ReadJSON(fixturesLockPath, &existing); err != nil {
-			return nil, fmt.Errorf("read fixtures lock: %w", err)
+		if readErr := corpus.ReadJSON(fixturesLockPath, &existing); readErr != nil {
+			return nil, fmt.Errorf("read fixtures lock: %w", readErr)
 		}
 		if existing.Combined != fixtures.Combined {
 			return nil, fmt.Errorf("fixture hashes changed: lock %s, corpus %s", existing.Combined, fixtures.Combined)
 		}
 	} else {
-		if err := corpus.WriteJSON(fixturesLockPath, fixtures); err != nil {
-			return nil, fmt.Errorf("write fixtures lock: %w", err)
+		if writeErr := corpus.WriteJSON(fixturesLockPath, fixtures); writeErr != nil {
+			return nil, fmt.Errorf("write fixtures lock: %w", writeErr)
 		}
 	}
 
-	if err := os.MkdirAll(outDir, 0o755); err != nil {
-		return nil, err
+	if mkdirErr := os.MkdirAll(outDir, 0o755); mkdirErr != nil {
+		return nil, mkdirErr
 	}
 	casesPath := filepath.Join(outDir, "cases.jsonl")
 	baselinePath := filepath.Join(outDir, "baseline.jsonl")
 	metaPath := filepath.Join(outDir, "capture-meta.json")
-	if err := corpus.WriteCases(casesPath, cases); err != nil {
-		return nil, fmt.Errorf("write cases: %w", err)
+	if writeErr := corpus.WriteCases(casesPath, cases); writeErr != nil {
+		return nil, fmt.Errorf("write cases: %w", writeErr)
 	}
 
 	started := time.Now()
@@ -122,17 +122,17 @@ func Capture(ctx context.Context, opts CaptureOptions) (*model.CaptureManifest, 
 	if opts.Limit > 0 {
 		args = append(args, "--limit", fmt.Sprint(opts.Limit))
 	}
-	cmd := exec.CommandContext(ctx, opts.Python, args...)
+	cmd := exec.CommandContext(ctx, opts.Python, args...) //nolint:gosec // interpreter and script are pinned by the eval lock.
 	cmd.Dir = opts.EvalRoot
 	cmd.Stdout = os.Stdout
 	cmd.Stderr = os.Stderr
-	if err := cmd.Run(); err != nil {
-		return nil, fmt.Errorf("python capture failed: %w", err)
+	if runErr := cmd.Run(); runErr != nil {
+		return nil, fmt.Errorf("python capture failed: %w", runErr)
 	}
 
 	var meta captureMeta
-	if err := corpus.ReadJSON(metaPath, &meta); err != nil {
-		return nil, fmt.Errorf("read capture metadata: %w", err)
+	if readErr := corpus.ReadJSON(metaPath, &meta); readErr != nil {
+		return nil, fmt.Errorf("read capture metadata: %w", readErr)
 	}
 	if meta.Cases != len(cases) {
 		return nil, fmt.Errorf("captured %d cases, expected %d", meta.Cases, len(cases))
@@ -317,15 +317,16 @@ func Summarize(cases []model.BaselineCase, mismatchLimit int) Summary {
 			} else {
 				stat.Inherited++
 			}
-			if field.Error != nil {
+			switch {
+			case field.Error != nil:
 				stat.Errors++
 				if errors[name] == nil {
 					errors[name] = map[string]int{}
 				}
 				errors[name][field.Error.Type]++
-			} else if field.Value != nil {
+			case field.Value != nil:
 				stat.Present++
-			} else {
+			default:
 				stat.Missing++
 			}
 			if field.ExpectedMatch != nil {

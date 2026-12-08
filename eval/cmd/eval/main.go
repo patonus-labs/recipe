@@ -249,7 +249,7 @@ func cmdRun(ctx context.Context, args []string, gate bool) error {
 		if !ok {
 			p = model.Prediction{CaseID: c.CaseID, Error: &model.Error{Type: "MissingPrediction", Message: "candidate omitted case"}}
 		}
-		results = append(results, compare.CompareCase(c, p, compare.Options{
+		results = append(results, compare.Case(c, p, compare.Options{
 			FuzzyThreshold: modeThreshold.FuzzyThreshold,
 			TimeTolerance:  modeThreshold.TimeToleranceMinute,
 		}))
@@ -482,7 +482,7 @@ func buildManifest(cases []model.BaselineCase, cm *model.CaptureManifest) *model
 			short = class[idx+1:]
 		}
 		fields := map[string]bool{}
-		var fixtures []string
+		fixtures := make([]string, 0, len(group))
 		for _, c := range group {
 			fixtures = append(fixtures, fixtureRelPath(c.HTMLPath))
 			for name, f := range c.Fields {
@@ -492,7 +492,7 @@ func buildManifest(cases []model.BaselineCase, cm *model.CaptureManifest) *model
 			}
 		}
 		sort.Strings(fixtures)
-		var implemented []string
+		implemented := make([]string, 0, len(fields))
 		for name := range fields {
 			implemented = append(implemented, name)
 		}
