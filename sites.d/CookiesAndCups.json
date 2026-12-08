@@ -13,5 +13,5 @@
     "equipment",
     "host"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/cookies_and_cups.go"
 }

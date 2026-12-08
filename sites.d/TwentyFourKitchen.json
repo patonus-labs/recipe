@@ -13,5 +13,5 @@
     "ingredient_groups",
     "instructions"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/twenty_four_kitchen.go"
 }

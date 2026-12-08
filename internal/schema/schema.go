@@ -21,10 +21,11 @@ var ErrNotAvailable = errors.New("schema: field not available")
 type Mode string
 
 const (
-	DefaultMode       Mode = ""
-	ChefkochMode      Mode = "chefkoch"
-	MadameMode        Mode = "madame"
-	EinfachKochenMode Mode = "einfachkochen"
+	DefaultMode         Mode = ""
+	ChefkochMode        Mode = "chefkoch"
+	MadameMode          Mode = "madame"
+	EinfachKochenMode   Mode = "einfachkochen"
+	ZeitWochenmarktMode Mode = "zeitwochenmarkt"
 )
 
 // Data is the extracted schema.org recipe data and the reference maps needed
@@ -69,7 +70,18 @@ func ParseMode(htmlBytes []byte, mode Mode) (*Data, error) {
 	for _, item := range items {
 		out.collectReferences(item)
 	}
+	itemListRecipeFound := false
+	if mode == ZeitWochenmarktMode {
+		if recipe := itemListRecipe(items); recipe != nil {
+			out.recipe = recipe
+			out.format = "json-ld"
+			itemListRecipeFound = true
+		}
+	}
 	for _, item := range items {
+		if itemListRecipeFound {
+			break
+		}
 		for _, node := range flattenEntity(item) {
 			recipe := out.findRecipe(node)
 			if recipe == nil {
@@ -203,6 +215,28 @@ func flattenEntity(item any) []map[string]any {
 	default:
 		return nil
 	}
+}
+
+// itemListRecipe returns the first Recipe embedded in an ItemList entry. Some
+// sites (Zeit Wochenmarkt) publish the recipe only as itemListElement[0].item.
+func itemListRecipe(items []any) map[string]any {
+	for _, item := range items {
+		for _, node := range flattenEntity(item) {
+			if !containsType(node, "ItemList") {
+				continue
+			}
+			list, _ := node["itemListElement"].([]any)
+			if len(list) == 0 {
+				continue
+			}
+			entry, _ := list[0].(map[string]any)
+			recipe, _ := entry["item"].(map[string]any)
+			if containsType(recipe, "Recipe") {
+				return recipe
+			}
+		}
+	}
+	return nil
 }
 
 func findType(item any, typ string) map[string]any {
@@ -478,6 +512,11 @@ func (d *Data) Ratings() (float64, error) {
 	if err != nil {
 		return 0, ErrNotAvailable
 	}
+	// Upstream checks truthiness after reading ratingValue: numeric zero is
+	// falsy and raises, while the strings "0" and "0.0" are truthy.
+	if _, isString := value.(string); !isString && number == 0 {
+		return 0, ErrNotAvailable
+	}
 	return math.Round(number*100) / 100, nil
 }
 
@@ -519,10 +558,17 @@ func (d *Data) Description() (string, error) {
 	if !ok || value == nil {
 		return "", ErrNotAvailable
 	}
-	if list, isList := value.([]any); isList && len(list) > 0 {
+	if list, isList := value.([]any); isList {
+		if len(list) == 0 {
+			return "", ErrNotAvailable
+		}
 		value = list[0]
 	}
-	return normalizeString(fmt.Sprint(value)), nil
+	text, isString := value.(string)
+	if !isString {
+		return "", ErrNotAvailable
+	}
+	return normalizeString(text), nil
 }
 
 // CookingMethod returns cookingMethod.

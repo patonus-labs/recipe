@@ -13,5 +13,5 @@
     "ingredients",
     "instructions"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/drizzle_and_dip.go"
 }

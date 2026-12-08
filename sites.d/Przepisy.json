@@ -13,5 +13,5 @@
     "site_name",
     "yields"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/przepisy.go"
 }

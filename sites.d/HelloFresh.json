@@ -31,5 +31,5 @@
     "prep_time",
     "total_time"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/hello_fresh.go"
 }

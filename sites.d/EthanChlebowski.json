@@ -13,5 +13,5 @@
     "host",
     "ratings"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/ethan_chlebowski.go"
 }

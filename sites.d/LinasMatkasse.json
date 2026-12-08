@@ -14,5 +14,5 @@
     "host",
     "ingredient_groups"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/linas_matkasse.go"
 }

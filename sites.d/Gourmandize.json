@@ -12,5 +12,5 @@
     "title",
     "yields"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/gourmandize.go"
 }

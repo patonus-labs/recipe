@@ -13,5 +13,5 @@
     "equipment",
     "host"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/farm_to_jar.go"
 }

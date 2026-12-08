@@ -14,5 +14,5 @@
     "ingredient_groups",
     "keywords"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/country_living.go"
 }

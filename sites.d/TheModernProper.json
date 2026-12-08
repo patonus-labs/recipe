@@ -13,5 +13,5 @@
     "ingredient_groups",
     "nutrients"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/the_modern_proper.go"
 }

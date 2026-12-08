@@ -13,5 +13,5 @@
     "ingredient_groups",
     "yields"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/great_british_chefs.go"
 }

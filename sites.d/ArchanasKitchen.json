@@ -13,5 +13,5 @@
     "ingredient_groups",
     "site_name"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/archanas_kitchen.go"
 }

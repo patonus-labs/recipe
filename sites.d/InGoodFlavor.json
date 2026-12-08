@@ -13,5 +13,5 @@
     "host",
     "ingredient_groups"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/in_good_flavor.go"
 }

@@ -12,5 +12,5 @@
     "host",
     "yields"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/forks_over_knives.go"
 }

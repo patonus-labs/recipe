@@ -13,5 +13,6 @@
     "ingredients",
     "instructions"
   ],
-  "go_file": ""
+  "schema_mode": "zeitwochenmarkt",
+  "go_file": "internal/sites/zeit_wochenmarkt.go"
 }

@@ -14,5 +14,5 @@
     "ingredients",
     "yields"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/drinkoteket.go"
 }

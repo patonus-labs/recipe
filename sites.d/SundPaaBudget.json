@@ -13,5 +13,5 @@
     "host",
     "nutrients"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/sund_paa_budget.go"
 }

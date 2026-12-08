@@ -13,5 +13,5 @@
     "host",
     "instructions"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/the_plant_based_school.go"
 }

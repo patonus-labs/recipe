@@ -134,3 +134,50 @@ func contains(values []string, want string) bool {
 	}
 	return false
 }
+
+func TestZeitWochenmarktItemListMode(t *testing.T) {
+	body := `{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "itemListElement": [{
+    "@type": "ListItem",
+    "position": 1,
+    "item": {
+      "@type": "Recipe",
+      "name": "ItemList Recipe",
+      "recipeYield": "2 servings",
+      "totalTime": "PT30M"
+    }
+  }]
+}`
+	data, err := ParseMode([]byte(strings.Replace(pageTemplate, "%s", body, 1)), ZeitWochenmarktMode)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if !data.Available() {
+		t.Fatal("schema not available")
+	}
+	if got, _ := data.Title(); got != "ItemList Recipe" {
+		t.Fatalf("Title = %q", got)
+	}
+	if got, _ := data.Yields(); got != "2 servings" {
+		t.Fatalf("Yields = %q", got)
+	}
+	if got, _ := data.TotalTime(); got != 30 {
+		t.Fatalf("TotalTime = %d", got)
+	}
+}
+
+func TestRatingsZeroSemantics(t *testing.T) {
+	body := `{"@context":"https://schema.org","@type":"Recipe","name":"x","aggregateRating":{"@type":"AggregateRating","ratingValue":0}}`
+	data := parseJSONLD(t, body)
+	if _, err := data.Ratings(); err == nil {
+		t.Fatal("numeric zero rating should be unavailable")
+	}
+
+	body = `{"@context":"https://schema.org","@type":"Recipe","name":"x","aggregateRating":{"@type":"AggregateRating","ratingValue":"0.0"}}`
+	data = parseJSONLD(t, body)
+	if got, err := data.Ratings(); err != nil || got != 0 {
+		t.Fatalf("string zero rating = %v, %v", got, err)
+	}
+}

@@ -14,5 +14,5 @@
     "ingredient_groups",
     "instructions"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/the_pioneer_woman.go"
 }

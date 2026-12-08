@@ -15,5 +15,5 @@
     "ingredients",
     "instructions"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/aldi_sued.go"
 }

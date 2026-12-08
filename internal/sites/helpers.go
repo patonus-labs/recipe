@@ -67,7 +67,11 @@ func Grouped(ctx *Context, headingSelector, elementSelector string) (any, bool, 
 	if ctx == nil || ctx.Schema == nil {
 		return nil, false, nil
 	}
-	groups, err := grouping.WithSelectors(ctx.Schema.Ingredients(), ctx.HTML, headingSelector, elementSelector)
+	ingredients := ctx.Ingredients
+	if ingredients == nil && ctx.Schema != nil {
+		ingredients = ctx.Schema.Ingredients()
+	}
+	groups, err := grouping.WithSelectors(ingredients, ctx.HTML, headingSelector, elementSelector)
 	if err != nil {
 		return nil, true, err
 	}
