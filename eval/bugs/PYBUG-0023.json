@@ -1,0 +1,23 @@
+{
+  "id": "PYBUG-0023",
+  "site": "myjewishlearning.com",
+  "python_class": "MyJewishLearning",
+  "fixture": "tests/test_data/myjewishlearning.com/myjewishlearning.testhtml",
+  "url": "https://www.myjewishlearning.com/the-nosher/foolproof-sourdough-challah-recipe/",
+  "field": "prep_time",
+  "python_value": 28519422,
+  "expected_value": null,
+  "kind": "wrong_value",
+  "severity": "major",
+  "evidence": "The page has prepTime/cookTime = 'PT-475323H41M52S'. isodate rejects the negative duration, then get_minutes falls through to TIME_REGEX, which ignores the sign and produces 28,519,422 minutes. cook_time has the same value; total_time is 1,290.",
+  "discovered_by": "eval-baseline",
+  "discovered_at": "2026-12-08",
+  "upstream_issue": "",
+  "baseline_commit": "1146a5788f5ee0419569f129ca64f116edce49af",
+  "port_status": "pending_site",
+  "post_port_action": "fix_in_go",
+  "cases": [
+    "myjewishlearning.com/myjewishlearning"
+  ],
+  "review": "Confirmed against get_minutes in _utils.py. The parser should reject malformed negative ISO durations, likely returning None."
+}

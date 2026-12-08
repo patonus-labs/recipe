@@ -1,0 +1,25 @@
+{
+  "id": "PYBUG-0018",
+  "site": "projectgezond.nl",
+  "python_class": "ProjectGezond",
+  "fixture": "tests/test_data/projectgezond.nl/projectgezond.testhtml",
+  "url": "https://www.projectgezond.nl/recepten/boeuf-bourguignon",
+  "field": "ratings",
+  "python_value": {
+    "error": "FieldNotProvidedByWebsiteException: Suggested return value None is not from recipe source."
+  },
+  "expected_value": null,
+  "kind": "error",
+  "severity": "minor",
+  "evidence": "ProjectGezond.ratings() raises FieldNotProvidedByWebsiteException(return_value=None), but ratings is not handled by the static-value plugin, so the exception escapes.",
+  "discovered_by": "eval-baseline",
+  "discovered_at": "2026-12-08",
+  "upstream_issue": "",
+  "baseline_commit": "1146a5788f5ee0419569f129ca64f116edce49af",
+  "port_status": "pending_site",
+  "post_port_action": "fix_in_go",
+  "cases": [
+    "projectgezond.nl/projectgezond"
+  ],
+  "review": "Confirmed against plugins/static_values.py."
+}

@@ -1,0 +1,25 @@
+{
+  "id": "PYBUG-0020",
+  "site": "simply-cookit.com",
+  "python_class": "SimplyCookit",
+  "fixture": "tests/test_data/simply-cookit.com/simplycookit_2.testhtml",
+  "url": "https://www.simply-cookit.com/de/rezepte/pumpkin-pie",
+  "field": "instructions",
+  "python_value": {
+    "error": "AttributeError: 'NoneType' object has no attribute 'find_all'"
+  },
+  "expected_value": null,
+  "kind": "error",
+  "severity": "critical",
+  "evidence": "SimplyCookit.instructions() calls .find_all on a missing DOM node, raising AttributeError on a core field. The fixture omits instructions and expects the exception.",
+  "discovered_by": "eval-baseline",
+  "discovered_at": "2026-12-08",
+  "upstream_issue": "",
+  "baseline_commit": "1146a5788f5ee0419569f129ca64f116edce49af",
+  "port_status": "pending_site",
+  "post_port_action": "fix_in_go",
+  "cases": [
+    "simply-cookit.com/simplycookit_2"
+  ],
+  "review": "Confirmed. At minimum the scraper should return an empty string/list; the page may also provide instructions that the selector misses."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "PYBUG-0009",
+  "site": "tofoo.co.uk",
+  "python_class": "Tofoo",
+  "fixture": "tests/test_data/tofoo.co.uk/tofoo_1.testhtml",
+  "url": "https://tofoo.co.uk/recipes/banh-mi-2/",
+  "field": "yields",
+  "python_value": [
+    1,
+    2
+  ],
+  "expected_value": [
+    "1 serving",
+    "2 servings"
+  ],
+  "kind": "wrong_type",
+  "severity": "minor",
+  "evidence": "Tofoo.yields() returns an int parsed from 'Serves: N'. The documented type is str and the value must include the unit. Both fixtures return ints.",
+  "discovered_by": "eval-baseline",
+  "discovered_at": "2026-12-08",
+  "upstream_issue": "",
+  "baseline_commit": "1146a5788f5ee0419569f129ca64f116edce49af",
+  "port_status": "pending_site",
+  "post_port_action": "fix_in_go",
+  "cases": [
+    "tofoo.co.uk/tofoo_1",
+    "tofoo.co.uk/tofoo_2"
+  ],
+  "review": "Confirmed against the docs type and tofoo.py."
+}

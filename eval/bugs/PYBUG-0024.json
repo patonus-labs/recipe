@@ -1,0 +1,23 @@
+{
+  "id": "PYBUG-0024",
+  "site": "finedininglovers.com",
+  "python_class": "FineDiningLovers",
+  "fixture": "tests/test_data/finedininglovers.com/finedininglovers.testhtml",
+  "url": "https://www.finedininglovers.com/recipes/main-course/zucchini-raw-vegan-lasagna",
+  "field": "author",
+  "python_value": "<a href=\"/people/uno-cookbook\" hreflang=\"en\">Uno Cookbook</a>",
+  "expected_value": "Uno Cookbook",
+  "kind": "wrong_value",
+  "severity": "minor",
+  "evidence": "SchemaOrg.author() returns the raw author value, which on this fixture is an HTML anchor. The expected fixture stores the markup. Author is not covered by HTMLTagStripperPlugin.",
+  "discovered_by": "eval-baseline",
+  "discovered_at": "2026-12-08",
+  "upstream_issue": "",
+  "baseline_commit": "1146a5788f5ee0419569f129ca64f116edce49af",
+  "port_status": "pending_site",
+  "post_port_action": "fix_in_go",
+  "cases": [
+    "finedininglovers.com/finedininglovers"
+  ],
+  "review": "Confirmed against _schemaorg.py and the HTMLTagStripperPlugin method list."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "PYBUG-0001",
+  "site": "cookinglight.com",
+  "python_class": "CookingLight",
+  "fixture": "tests/test_data/cookinglight.com/cookinglight.testhtml",
+  "url": "https://www.cookinglight.com/recipes/avocado-black-bean-and-charred-tomato-bowl",
+  "field": "ingredients",
+  "python_value": "1/2 cup Savory Stewed Black Beans, warmed\n1 teaspoon olive oil\n1/2 cup grape tomatoes\n1/4 cup fresh corn kernels (from 1 ear)\n1/2 medium-sized ripe avocado, thinly sliced\n1 medium radish, very thinly sliced\n2 tablespoons fresh cilantro leaves\n1/4 teaspoon kosher salt\n1/8 teaspoon black pepper",
+  "expected_value": [
+    "1/2 cup Savory Stewed Black Beans, warmed",
+    "1 teaspoon olive oil",
+    "1/2 cup grape tomatoes",
+    "1/4 cup fresh corn kernels (from 1 ear)",
+    "1/2 medium-sized ripe avocado, thinly sliced",
+    "1 medium radish, very thinly sliced",
+    "2 tablespoons fresh cilantro leaves",
+    "1/4 teaspoon kosher salt",
+    "1/8 teaspoon black pepper"
+  ],
+  "kind": "wrong_type",
+  "severity": "critical",
+  "evidence": "CookingLight.ingredients() returns a newline-joined string. The public contract is List[str], and ingredient_groups() consequently stores a string in its ingredients field. The expected fixture also contains the string, so the fixture enshrines the bug.",
+  "discovered_by": "eval-baseline",
+  "discovered_at": "2026-12-08",
+  "upstream_issue": "",
+  "baseline_commit": "1146a5788f5ee0419569f129ca64f116edce49af",
+  "port_status": "pending_site",
+  "post_port_action": "fix_in_go",
+  "cases": [
+    "cookinglight.com/cookinglight"
+  ],
+  "review": "Confirmed against docs/contributing/in-depth-guide-scraper-functions.md and cookinglight.py."
+}

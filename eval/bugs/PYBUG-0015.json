@@ -1,0 +1,25 @@
+{
+  "id": "PYBUG-0015",
+  "site": "gourmandize.com",
+  "python_class": "Gourmandize",
+  "fixture": "tests/test_data/gourmandize.com/gourmandize.testhtml",
+  "url": "https://www.gourmandize.com/recipe-55698-lemon-meringue-tartlets.html",
+  "field": "yields",
+  "python_value": {
+    "error": "TypeError: StaticValueException.__init__() takes 1 positional argument but 2 were given"
+  },
+  "expected_value": null,
+  "kind": "error",
+  "severity": "minor",
+  "evidence": "Gourmandize.yields() raises FieldNotProvidedByWebsiteException with a positional message, but StaticValueException requires keyword-only return_value. The result is TypeError instead of None.",
+  "discovered_by": "eval-baseline",
+  "discovered_at": "2026-12-08",
+  "upstream_issue": "",
+  "baseline_commit": "1146a5788f5ee0419569f129ca64f116edce49af",
+  "port_status": "pending_site",
+  "post_port_action": "fix_in_go",
+  "cases": [
+    "gourmandize.com/gourmandize"
+  ],
+  "review": "Confirmed against _exceptions.py and gourmandize.py."
+}

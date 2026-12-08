@@ -1,0 +1,43 @@
+{
+  "id": "PYBUG-0025",
+  "site": "goldnplump.com",
+  "python_class": "GoldnPlump",
+  "fixture": "tests/test_data/goldnplump.com/goldnplump_1.testhtml",
+  "url": "https://www.goldnplump.com/recipes/chicken-breasts-mushrooms-white-wine-cream-sauce",
+  "field": "image",
+  "python_value": [
+    {
+      "case_id": "foodnetwork.co.uk/foodnetwork",
+      "url": "https://d2vsf1hynzxim7.cloudfront.net/production/media/21503/conversions/foodnetwork-image-9b081a76-feaf-4b63-baea-077714959bc7-default.webp"
+    },
+    {
+      "case_id": "goldnplump.com/goldnplump_1",
+      "url": "https://www.goldnplump.com/sites/default/files/default_images/recipe_placeholder_1.jpg"
+    },
+    {
+      "case_id": "ingoodflavor.com/ingoodflavor_1",
+      "url": "https://ingoodflavor.com/wp-content/uploads/2021/12/Favicon2020-copy-1024x1024.jpg"
+    },
+    {
+      "case_id": "newdadskitchen.com/newdadskitchen_1",
+      "url": "https://newdadskitchen.com/wp-content/uploads/2024/07/cropped-New-Dad_s-Kitchen-LOGO_F3.jpg"
+    }
+  ],
+  "expected_value": null,
+  "kind": "junk_value",
+  "severity": "major",
+  "evidence": "BestImagePlugin's junk-URL regex misses placeholder, favicon, logo, and default image patterns: goldnplump recipe_placeholder, ingoodflavor Favicon2020, newdadskitchen LOGO_F3, and foodnetwork -default.webp. These become the recipe image when no better candidate wins.",
+  "discovered_by": "eval-baseline",
+  "discovered_at": "2026-12-08",
+  "upstream_issue": "",
+  "baseline_commit": "1146a5788f5ee0419569f129ca64f116edce49af",
+  "port_status": "pending_site",
+  "post_port_action": "fix_in_go",
+  "cases": [
+    "foodnetwork.co.uk/foodnetwork",
+    "goldnplump.com/goldnplump_1",
+    "ingoodflavor.com/ingoodflavor_1",
+    "newdadskitchen.com/newdadskitchen_1"
+  ],
+  "review": "Confirmed against plugins/best_image.py. Extend the junk pattern and add regression fixtures."
+}

@@ -1,0 +1,25 @@
+{
+  "id": "PYBUG-0014",
+  "site": "kfoods.com",
+  "python_class": "KFoods",
+  "fixture": "tests/test_data/kfoods.com/kfoods.testhtml",
+  "url": "https://kfoods.com/recipes/gol-gappay_urid34",
+  "field": "language",
+  "python_value": {
+    "error": "TypeError: StaticValueException.__init__() missing 1 required keyword-only argument: 'return_value'"
+  },
+  "expected_value": null,
+  "kind": "error",
+  "severity": "major",
+  "evidence": "KFoods.language() raises FieldNotProvidedByWebsiteException() without the required keyword-only return_value argument, producing TypeError instead of a declared absent value.",
+  "discovered_by": "eval-baseline",
+  "discovered_at": "2026-12-08",
+  "upstream_issue": "",
+  "baseline_commit": "1146a5788f5ee0419569f129ca64f116edce49af",
+  "port_status": "pending_site",
+  "post_port_action": "fix_in_go",
+  "cases": [
+    "kfoods.com/kfoods"
+  ],
+  "review": "Confirmed against _exceptions.py and kfoods.py."
+}

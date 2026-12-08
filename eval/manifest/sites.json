@@ -199,6 +199,13 @@
         "title",
         "total_time",
         "yields"
+      ],
+      "known_bugs": [
+        "PYBUG-0002",
+        "PYBUG-0003",
+        "PYBUG-0004",
+        "PYBUG-0005",
+        "PYBUG-0006"
       ]
     },
     {
@@ -340,6 +347,9 @@
         "title",
         "total_time",
         "yields"
+      ],
+      "known_bugs": [
+        "PYBUG-0011"
       ]
     },
     {
@@ -423,6 +433,9 @@
         "host",
         "ingredients",
         "instructions"
+      ],
+      "known_bugs": [
+        "PYBUG-0012"
       ]
     },
     {
@@ -771,6 +784,9 @@
         "title",
         "total_time",
         "yields"
+      ],
+      "known_bugs": [
+        "PYBUG-0007"
       ]
     },
     {
@@ -1493,6 +1509,9 @@
         "ingredients",
         "instructions",
         "site_name"
+      ],
+      "known_bugs": [
+        "PYBUG-0013"
       ]
     },
     {
@@ -1539,6 +1558,9 @@
       "implemented_fields": [
         "description",
         "host"
+      ],
+      "known_bugs": [
+        "PYBUG-0016"
       ]
     },
     {
@@ -1872,6 +1894,10 @@
         "title",
         "total_time",
         "yields"
+      ],
+      "known_bugs": [
+        "PYBUG-0019",
+        "PYBUG-0026"
       ]
     },
     {
@@ -2229,6 +2255,10 @@
         "ingredients",
         "instructions",
         "ratings"
+      ],
+      "known_bugs": [
+        "PYBUG-0001",
+        "PYBUG-0011"
       ]
     },
     {
@@ -2439,6 +2469,9 @@
         "host",
         "ingredient_groups",
         "instructions"
+      ],
+      "known_bugs": [
+        "PYBUG-0011"
       ]
     },
     {
@@ -2705,6 +2738,9 @@
         "ingredient_groups",
         "instructions",
         "keywords"
+      ],
+      "known_bugs": [
+        "PYBUG-0017"
       ]
     },
     {
@@ -2825,6 +2861,9 @@
         "host",
         "ingredients",
         "yields"
+      ],
+      "known_bugs": [
+        "PYBUG-0010"
       ]
     },
     {
@@ -3171,6 +3210,10 @@
       "implemented_fields": [
         "host",
         "ingredient_groups"
+      ],
+      "known_bugs": [
+        "PYBUG-0010",
+        "PYBUG-0011"
       ]
     },
     {
@@ -3533,6 +3576,9 @@
       "implemented_fields": [
         "host",
         "site_name"
+      ],
+      "known_bugs": [
+        "PYBUG-0024"
       ]
     },
     {
@@ -3571,6 +3617,9 @@
         "nutrients",
         "total_time",
         "yields"
+      ],
+      "known_bugs": [
+        "PYBUG-0012"
       ]
     },
     {
@@ -3705,6 +3754,10 @@
         "author",
         "host",
         "site_name"
+      ],
+      "known_bugs": [
+        "PYBUG-0021",
+        "PYBUG-0025"
       ]
     },
     {
@@ -3754,6 +3807,9 @@
         "author",
         "host",
         "yields"
+      ],
+      "known_bugs": [
+        "PYBUG-0010"
       ]
     },
     {
@@ -4009,6 +4065,9 @@
         "ingredient_groups",
         "ingredients",
         "total_time"
+      ],
+      "known_bugs": [
+        "PYBUG-0025"
       ]
     },
     {
@@ -4095,6 +4154,9 @@
         "host",
         "title",
         "yields"
+      ],
+      "known_bugs": [
+        "PYBUG-0015"
       ]
     },
     {
@@ -4401,6 +4463,9 @@
         "description",
         "host",
         "ingredient_groups"
+      ],
+      "known_bugs": [
+        "PYBUG-0026"
       ]
     },
     {
@@ -4615,6 +4680,10 @@
         "host",
         "instructions",
         "yields"
+      ],
+      "known_bugs": [
+        "PYBUG-0010",
+        "PYBUG-0011"
       ]
     },
     {
@@ -4676,6 +4745,9 @@
         "author",
         "host",
         "ingredient_groups"
+      ],
+      "known_bugs": [
+        "PYBUG-0025"
       ]
     },
     {
@@ -5169,6 +5241,9 @@
         "ingredients",
         "instructions",
         "language"
+      ],
+      "known_bugs": [
+        "PYBUG-0014"
       ]
     },
     {
@@ -5628,6 +5703,9 @@
       "implemented_fields": [
         "author",
         "host"
+      ],
+      "known_bugs": [
+        "PYBUG-0010"
       ]
     },
     {
@@ -5786,6 +5864,9 @@
       "status": "not_started",
       "implemented_fields": [
         "host"
+      ],
+      "known_bugs": [
+        "PYBUG-0010"
       ]
     },
     {
@@ -6110,6 +6191,9 @@
         "equipment",
         "host",
         "instructions"
+      ],
+      "known_bugs": [
+        "PYBUG-0012"
       ]
     },
     {
@@ -6286,6 +6370,9 @@
         "title",
         "total_time",
         "yields"
+      ],
+      "known_bugs": [
+        "PYBUG-0026"
       ]
     },
     {
@@ -6640,6 +6727,9 @@
       "status": "not_started",
       "implemented_fields": [
         "host"
+      ],
+      "known_bugs": [
+        "PYBUG-0023"
       ]
     },
     {
@@ -6735,6 +6825,9 @@
       "status": "not_started",
       "implemented_fields": [
         "host"
+      ],
+      "known_bugs": [
+        "PYBUG-0011"
       ]
     },
     {
@@ -6897,6 +6990,9 @@
         "host",
         "ingredient_groups",
         "instructions"
+      ],
+      "known_bugs": [
+        "PYBUG-0010"
       ]
     },
     {
@@ -6928,6 +7024,9 @@
       "status": "not_started",
       "implemented_fields": [
         "host"
+      ],
+      "known_bugs": [
+        "PYBUG-0025"
       ]
     },
     {
@@ -6965,6 +7064,9 @@
         "ingredients",
         "instructions",
         "keywords"
+      ],
+      "known_bugs": [
+        "PYBUG-0011"
       ]
     },
     {
@@ -7141,6 +7243,9 @@
         "host",
         "ingredient_groups",
         "instructions"
+      ],
+      "known_bugs": [
+        "PYBUG-0013"
       ]
     },
     {
@@ -7214,6 +7319,9 @@
         "title",
         "total_time",
         "yields"
+      ],
+      "known_bugs": [
+        "PYBUG-0026"
       ]
     },
     {
@@ -7815,6 +7923,10 @@
         "host",
         "nutrients",
         "ratings"
+      ],
+      "known_bugs": [
+        "PYBUG-0008",
+        "PYBUG-0018"
       ]
     },
     {
@@ -7961,6 +8073,9 @@
       "implemented_fields": [
         "host",
         "ingredient_groups"
+      ],
+      "known_bugs": [
+        "PYBUG-0010"
       ]
     },
     {
@@ -8023,6 +8138,9 @@
         "instructions",
         "ratings",
         "total_time"
+      ],
+      "known_bugs": [
+        "PYBUG-0012"
       ]
     },
     {
@@ -8247,6 +8365,9 @@
         "instructions",
         "language",
         "site_name"
+      ],
+      "known_bugs": [
+        "PYBUG-0026"
       ]
     },
     {
@@ -8738,6 +8859,9 @@
         "ingredients",
         "instructions",
         "site_name"
+      ],
+      "known_bugs": [
+        "PYBUG-0020"
       ]
     },
     {
@@ -9039,6 +9163,9 @@
         "nutrients",
         "total_time",
         "yields"
+      ],
+      "known_bugs": [
+        "PYBUG-0012"
       ]
     },
     {
@@ -9263,6 +9390,10 @@
       "implemented_fields": [
         "host",
         "ingredient_groups"
+      ],
+      "known_bugs": [
+        "PYBUG-0010",
+        "PYBUG-0011"
       ]
     },
     {
@@ -9638,6 +9769,9 @@
         "site_name",
         "total_time",
         "yields"
+      ],
+      "known_bugs": [
+        "PYBUG-0026"
       ]
     },
     {
@@ -10230,6 +10364,9 @@
         "title",
         "total_time",
         "yields"
+      ],
+      "known_bugs": [
+        "PYBUG-0009"
       ]
     },
     {
@@ -10294,6 +10431,9 @@
         "host",
         "ingredient_groups",
         "instructions"
+      ],
+      "known_bugs": [
+        "PYBUG-0022"
       ]
     },
     {
@@ -10331,6 +10471,11 @@
         "nutrients",
         "ratings",
         "total_time"
+      ],
+      "known_bugs": [
+        "PYBUG-0010",
+        "PYBUG-0011",
+        "PYBUG-0026"
       ]
     },
     {
@@ -10354,6 +10499,9 @@
         "prep_time",
         "site_name",
         "total_time"
+      ],
+      "known_bugs": [
+        "PYBUG-0026"
       ]
     },
     {
@@ -10688,6 +10836,10 @@
         "language",
         "nutrients",
         "site_name"
+      ],
+      "known_bugs": [
+        "PYBUG-0010",
+        "PYBUG-0011"
       ]
     },
     {

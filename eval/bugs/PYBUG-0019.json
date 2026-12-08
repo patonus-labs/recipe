@@ -1,0 +1,25 @@
+{
+  "id": "PYBUG-0019",
+  "site": "chefnini.com",
+  "python_class": "Chefnini",
+  "fixture": "tests/test_data/chefnini.com/chefnini_2.testhtml",
+  "url": "https://www.chefnini.com/porridge-vitamine-a-lorange-sanguine-et-grenade/",
+  "field": "instructions",
+  "python_value": {
+    "error": "AttributeError: 'NoneType' object has no attribute 'children'"
+  },
+  "expected_value": null,
+  "kind": "error",
+  "severity": "critical",
+  "evidence": "ChefNini.instructions() calls .children on a missing DOM node, raising AttributeError on a core field. The fixture omits instructions and therefore expects an exception rather than an empty list.",
+  "discovered_by": "eval-baseline",
+  "discovered_at": "2026-12-08",
+  "upstream_issue": "",
+  "baseline_commit": "1146a5788f5ee0419569f129ca64f116edce49af",
+  "port_status": "pending_site",
+  "post_port_action": "fix_in_go",
+  "cases": [
+    "chefnini.com/chefnini_2"
+  ],
+  "review": "Confirmed. At minimum the scraper should return an empty string/list; the page may also provide instructions that the selector misses."
+}
