@@ -21,5 +21,18 @@
       "OpenGraphFillPlugin",
       "SchemaOrgFillPlugin"
     ]
+  },
+  "distribution": {
+    "index": "https://pypi.org/project/recipe-scrapers/15.14.0/",
+    "version": "15.14.0",
+    "uploaded_at": "2026-11-15T18:06:08.588211Z",
+    "sdist": {
+      "filename": "recipe_scrapers-15.14.0.tar.gz",
+      "sha256": "ad1dee3ddd8044bf83956b91742e10cd4d56fbd10edd59ec19d0b0922bfb18fb"
+    },
+    "wheel": {
+      "filename": "recipe_scrapers-15.14.0-py3-none-any.whl",
+      "sha256": "0a014c0d83d7935b92a77a6abc1b0e7d3d0f0724ca3217f642cb70be885b6df4"
+    }
   }
 }
