@@ -55,7 +55,7 @@ func Build(phase string, manifest *model.SiteManifest, baseline *model.CaptureMa
 		BaselineSHA256:     baseline.BaselineSHA256,
 		PortedSites:        hosts,
 		PassingFixtures:    passing,
-		NoCriticalFixtures: noCriticalFixtures(results),
+		NoCriticalFixtures: filterByHosts(noCriticalFixtures(results), cases, ported),
 		CaseErrors:         map[string]int{},
 	}
 	for _, result := range results {
@@ -186,6 +186,23 @@ func noCriticalFixtures(results []compare.CaseResult) []string {
 		}
 	}
 	sort.Strings(out)
+	if out == nil {
+		return []string{}
+	}
+	return out
+}
+
+func filterByHosts(ids []string, cases []model.BaselineCase, hosts map[string]bool) []string {
+	byID := make(map[string]model.BaselineCase, len(cases))
+	for _, c := range cases {
+		byID[c.CaseID] = c
+	}
+	out := make([]string, 0, len(ids))
+	for _, id := range ids {
+		if c, ok := byID[id]; ok && hosts[c.Host] {
+			out = append(out, id)
+		}
+	}
 	if out == nil {
 		return []string{}
 	}
