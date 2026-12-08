@@ -3,10 +3,11 @@
 `github.com/patonus-labs/recipe` is a parse-only Go port of
 [recipe-scrapers](https://github.com/hhursev/recipe-scrapers).
 
-The module currently implements generic JSON-LD, microdata, OpenGraph,
-plugin, normalization, grouping, and notes extraction. Site-specific scrapers
-are being ported in phases. The eval harness in [`eval/`](eval/) captures the
-pinned Python baseline and compares a Go candidate against it.
+The module implements generic JSON-LD, microdata, OpenGraph, plugin,
+normalization, grouping, and notes extraction, plus site-specific scrapers for
+the complete recipe-scrapers 15.14.0 host set. The eval harness in
+[`eval/`](eval/) captures the pinned Python baseline and compares a Go
+candidate against it.
 
 Site metadata lives in [`sites.d/`](sites.d/). Generated aggregates are
 `sites.json` and `internal/sites/registry.go`; regenerate them with
@@ -33,7 +34,7 @@ make vuln
 make cover-check       # root library statement coverage floor
 make eval-cover-check  # eval harness statement coverage floor
 make eval-check
-make eval-conformance  # red until the corresponding sites are ported
+make eval-conformance  # strict conformance across ported sites
 ```
 
 CI runs formatting, tidy, vet, staticcheck, golangci-lint, race tests, and
@@ -41,5 +42,12 @@ govulncheck for both modules.
 
 ## Status
 
-Phase 1 core extraction is implemented. Site-specific scrapers and the
-remaining schema/plugin quirks are next.
+The recipe-scrapers 15.14.0 migration is complete:
+
+- **647 site classes ported** across **749 hosts**
+- **1,132 fixture cases pass** strict comparison with zero critical, major, or
+  minor differences
+- `MobKitchen` is excluded because upstream has no fixture for it
+- 26 documented upstream bugs are preserved for parity
+
+Core library coverage is 75.4%; eval harness coverage is 37.9%.
