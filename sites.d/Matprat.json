@@ -16,5 +16,5 @@
     "nutrients",
     "site_name"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/matprat.go"
 }

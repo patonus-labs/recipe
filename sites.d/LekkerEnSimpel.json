@@ -18,5 +18,5 @@
     "instructions",
     "title"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/lekker_en_simpel.go"
 }

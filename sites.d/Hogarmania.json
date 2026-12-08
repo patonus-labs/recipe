@@ -19,5 +19,5 @@
     "site_name",
     "total_time"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/hogarmania.go"
 }

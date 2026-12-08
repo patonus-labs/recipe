@@ -15,5 +15,5 @@
     "ratings",
     "title"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/nutrition_by_nathalie.go"
 }

@@ -16,5 +16,5 @@
     "ingredients",
     "total_time"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/goldn_plump.go"
 }

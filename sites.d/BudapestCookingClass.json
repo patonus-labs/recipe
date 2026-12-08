@@ -15,5 +15,5 @@
     "ingredient_groups",
     "ingredients"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/budapest_cooking_class.go"
 }

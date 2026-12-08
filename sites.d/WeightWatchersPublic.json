@@ -17,5 +17,5 @@
     "nutrients",
     "site_name"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/weight_watchers_public.go"
 }

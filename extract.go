@@ -79,13 +79,25 @@ func extract(htmlBytes []byte, sourceURL string, cfg config) (*Recipe, error) {
 		}
 	case hasSite && siteInfo.Scraper != nil:
 		// A supported site scraper may return fields even when the page has no
-		// schema.org recipe data.
+		// schema.org recipe data. Initialize string fields as unavailable so
+		// site overrides and OpenGraph fallbacks control what is reported.
+		for _, field := range []Field{
+			FieldTitle, FieldDescription, FieldAuthor, FieldSiteName, FieldImage,
+			FieldCategories, FieldCuisine, FieldYields, FieldCookingMethod,
+		} {
+			missing[field] = true
+		}
+		if out.Language == "" {
+			missing[FieldLanguage] = true
+		}
 		if og != nil {
 			if value, err := og.SiteName(); err == nil {
 				out.SiteName = value
+				delete(missing, FieldSiteName)
 			}
-			if value, err := og.Image(); err == nil {
-				out.Image = value
+			out.Image = chooseBestImage("", nil, og, cfg.bestImage, sourceURL)
+			if out.Image != "" {
+				delete(missing, FieldImage)
 			}
 		}
 	case cfg.simpleOpenGraph:
@@ -253,7 +265,9 @@ func setSiteField(out *Recipe, field string, value any) bool {
 			out.RatingCount = &number
 		}
 	case "nutrients":
-		if nutrients, ok := value.(map[string]string); ok {
+		if value == nil {
+			out.Nutrients = nil
+		} else if nutrients, ok := value.(map[string]string); ok {
 			out.Nutrients = nutrients
 		} else if nutrients, ok := value.(map[string]any); ok {
 			out.Nutrients = map[string]string{}
@@ -559,7 +573,7 @@ func sortedMissing(set map[Field]bool) []Field {
 		FieldTitle, FieldDescription, FieldAuthor, FieldSiteName, FieldLanguage,
 		FieldCanonicalURL, FieldImage, FieldIngredients, FieldInstructions,
 		FieldCategories, FieldCuisine, FieldYields, FieldPrepTime, FieldCookTime,
-		FieldTotalTime, FieldRatings, FieldNutrients, FieldEquipment, FieldKeywords,
+		FieldTotalTime, FieldRatings, FieldRatingsCount, FieldNutrients, FieldEquipment, FieldKeywords,
 		FieldDiets, FieldCookingMethod, FieldNotes, FieldIngredientGroups,
 	} {
 		if set[field] {

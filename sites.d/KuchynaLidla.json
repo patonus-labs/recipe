@@ -16,5 +16,5 @@
     "language",
     "yields"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/kuchyna_lidla.go"
 }

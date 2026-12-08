@@ -15,5 +15,6 @@
     "instructions",
     "ratings"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/paula_deen.go",
+  "schema_mode": "pauladeen"
 }

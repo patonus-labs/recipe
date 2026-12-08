@@ -17,5 +17,5 @@
     "site_name",
     "title"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/sabores_ajinomoto.go"
 }

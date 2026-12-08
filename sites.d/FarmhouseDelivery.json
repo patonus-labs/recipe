@@ -16,5 +16,5 @@
     "title",
     "total_time"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/farmhouse_delivery.go"
 }

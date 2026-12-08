@@ -14,5 +14,5 @@
     "instructions",
     "title"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/dr.go"
 }

@@ -20,6 +20,7 @@ type fragment struct {
 	Hosts             []string `json:"hosts"`
 	Fixtures          []string `json:"fixtures"`
 	ImplementedFields []string `json:"implemented_fields"`
+	Overrides         []string `json:"overrides"`
 	SchemaMode        string   `json:"schema_mode"`
 	CanonicalHost     string   `json:"canonical_host"`
 	GoFile            string   `json:"go_file"`
@@ -180,12 +181,14 @@ func load(dir string) ([]aggregateSite, error) {
 			}
 			hosts[host] = f.PythonClass
 		}
+		implemented := append([]string(nil), f.ImplementedFields...)
+		implemented = append(implemented, f.Overrides...)
 		sites = append(sites, aggregateSite{
 			PythonClass:       f.PythonClass,
 			PythonModule:      f.PythonModule,
 			Hosts:             append([]string(nil), f.Hosts...),
 			Fixtures:          append([]string(nil), f.Fixtures...),
-			ImplementedFields: append([]string(nil), f.ImplementedFields...),
+			ImplementedFields: implemented,
 			SchemaMode:        f.SchemaMode,
 			CanonicalHost:     f.CanonicalHost,
 			GoFile:            f.GoFile,

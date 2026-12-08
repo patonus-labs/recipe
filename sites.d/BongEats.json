@@ -15,5 +15,5 @@
     "instructions",
     "site_name"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/bong_eats.go"
 }
