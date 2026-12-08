@@ -19,5 +19,5 @@
     "prep_time",
     "total_time"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/alittle_bit_yummy.go"
 }

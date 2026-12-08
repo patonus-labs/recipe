@@ -19,5 +19,5 @@
     "total_time",
     "yields"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/grim_grains.go"
 }

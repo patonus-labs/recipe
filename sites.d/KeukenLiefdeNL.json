@@ -20,5 +20,5 @@
     "total_time",
     "yields"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/keuken_liefde_nl.go"
 }

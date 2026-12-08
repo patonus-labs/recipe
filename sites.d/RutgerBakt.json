@@ -19,5 +19,5 @@
     "title",
     "yields"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/rutger_bakt.go"
 }
