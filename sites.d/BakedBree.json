@@ -11,5 +11,5 @@
     "host",
     "instructions"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/baked_bree.go"
 }

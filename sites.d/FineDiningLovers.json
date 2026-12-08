@@ -11,5 +11,5 @@
     "host",
     "site_name"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/fine_dining_lovers.go"
 }

@@ -13,5 +13,5 @@
     "host",
     "ingredients"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/americas_test_kitchen.go"
 }

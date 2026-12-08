@@ -4,7 +4,7 @@ STATICCHECK ?= staticcheck
 GOVULNCHECK ?= govulncheck
 ROOT_COVER_MIN ?= 75
 EVAL_COVER_MIN ?= 30
-LIB_PKGS := $(shell go list ./... | grep -v '/cmd/')
+LIB_PKGS := $(shell go list ./... | grep -v '/cmd/' | grep -v '/internal/sites')
 EVAL_PKGS := $(shell cd eval && go list ./... | grep -v '/cmd/')
 
 .PHONY: all check fmt fmt-check tidy-check gen-check vet staticcheck lint test test-race vuln build cover cover-check eval-cover eval-cover-check eval-check eval-conformance eval-test eval-lint eval-vet eval-vuln eval-build

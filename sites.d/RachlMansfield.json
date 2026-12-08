@@ -11,5 +11,5 @@
     "host",
     "total_time"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/rachl_mansfield.go"
 }

@@ -26,8 +26,11 @@ func extract(htmlBytes []byte, sourceURL string, cfg config) (*Recipe, error) {
 		}
 		hostname = parsed
 	}
+	siteInfo, hasSite := sites.Lookup(hostname)
 	if cfg.supportedOnly && hostname != "" {
-		return nil, ErrUnsupportedSite
+		if !hasSite || siteInfo.Scraper == nil {
+			return nil, ErrUnsupportedSite
+		}
 	}
 
 	doc, err := dom.Parse(htmlBytes)
@@ -50,9 +53,13 @@ func extract(htmlBytes []byte, sourceURL string, cfg config) (*Recipe, error) {
 		og = nil
 	}
 
+	reportedHost := hostname
+	if site, ok := sites.Lookup(hostname); ok && site.CanonicalHost != "" {
+		reportedHost = site.CanonicalHost
+	}
 	out := &Recipe{
 		SourceURL:    sourceURL,
-		Host:         hostname,
+		Host:         reportedHost,
 		CanonicalURL: canonical,
 		Language:     language,
 	}
@@ -70,6 +77,17 @@ func extract(htmlBytes []byte, sourceURL string, cfg config) (*Recipe, error) {
 				missing[FieldLanguage] = true
 			}
 		}
+	case hasSite && siteInfo.Scraper != nil:
+		// A supported site scraper may return fields even when the page has no
+		// schema.org recipe data.
+		if og != nil {
+			if value, err := og.SiteName(); err == nil {
+				out.SiteName = value
+			}
+			if value, err := og.Image(); err == nil {
+				out.Image = value
+			}
+		}
 	case cfg.simpleOpenGraph:
 		fillFromOpenGraph(out, og, missing)
 		if out.Title == "" && out.Description == "" && out.Image == "" {
@@ -79,12 +97,13 @@ func extract(htmlBytes []byte, sourceURL string, cfg config) (*Recipe, error) {
 		return nil, ErrNotFound
 	}
 
+	applySite(out, hostname, htmlBytes, sourceURL, doc, schemaData, og, missing)
 	out.Title = plugins.NormalizeTitle(out.Title)
 	out.Ingredients = plugins.StripValues(out.Ingredients)
 	if out.Instructions != nil {
 		out.Instructions = plugins.StripValues(splitInstructions(strings.Join(out.Instructions, "\n")))
 	}
-	if out.Ingredients != nil {
+	if out.Ingredients != nil && (!hasSite || !siteImplements(siteInfo, "ingredient_groups")) {
 		groups, err := grouping.Default(out.Ingredients, htmlBytes)
 		if err == nil {
 			out.IngredientGroups = make([]IngredientGroup, 0, len(groups))
@@ -98,9 +117,11 @@ func extract(htmlBytes []byte, sourceURL string, cfg config) (*Recipe, error) {
 			out.IngredientGroups = []IngredientGroup{{Ingredients: append([]string(nil), out.Ingredients...)}}
 		}
 	}
-	out.Notes = []string{}
-	if extracted, err := notes.Extract(htmlBytes); err == nil {
-		out.Notes = extracted
+	if !hasSite || !siteImplements(siteInfo, "notes") {
+		out.Notes = []string{}
+		if extracted, err := notes.Extract(htmlBytes); err == nil {
+			out.Notes = extracted
+		}
 	}
 	delete(missing, FieldNotes)
 	out.Missing = sortedMissing(missing)
@@ -108,6 +129,180 @@ func extract(htmlBytes []byte, sourceURL string, cfg config) (*Recipe, error) {
 		return out, &IncompleteError{Missing: out.Missing}
 	}
 	return out, nil
+}
+
+func applySite(out *Recipe, hostname string, htmlBytes []byte, sourceURL string, doc *dom.Document, schemaData *schema.Data, og *opengraph.Data, missing map[Field]bool) {
+	site, ok := sites.Lookup(hostname)
+	if !ok || site.Scraper == nil {
+		return
+	}
+	ctx := &sites.Context{HTML: htmlBytes, URL: sourceURL, DOM: doc, Schema: schemaData, OpenGraph: og}
+	for _, field := range site.Implemented {
+		if field == "host" {
+			continue
+		}
+		fn := site.Scraper.Fields[field]
+		if fn == nil {
+			continue
+		}
+		value, handled, err := fn(ctx)
+		if !handled {
+			continue
+		}
+		if err != nil {
+			missing[Field(field)] = true
+			continue
+		}
+		if setSiteField(out, field, value) {
+			delete(missing, Field(field))
+		}
+	}
+}
+
+func siteImplements(site sites.Site, field string) bool {
+	for _, implemented := range site.Implemented {
+		if implemented == field {
+			return true
+		}
+	}
+	return false
+}
+
+func setSiteField(out *Recipe, field string, value any) bool {
+	switch field {
+	case "title":
+		out.Title = asString(value)
+	case "description":
+		out.Description = asString(value)
+	case "author":
+		out.Author = asString(value)
+	case "site_name":
+		out.SiteName = asString(value)
+	case "language":
+		out.Language = asString(value)
+	case "canonical_url":
+		out.CanonicalURL = asString(value)
+	case "image":
+		out.Image = asString(value)
+	case "category":
+		out.Category = asString(value)
+	case "cuisine":
+		out.Cuisine = asString(value)
+	case "yields":
+		out.Yields = asString(value)
+	case "cooking_method":
+		out.CookingMethod = asString(value)
+	case "ingredients":
+		out.Ingredients = asStrings(value)
+	case "instructions":
+		switch v := value.(type) {
+		case string:
+			out.Instructions = splitInstructions(v)
+		case []string:
+			out.Instructions = v
+		case []any:
+			out.Instructions = asStrings(v)
+		}
+	case "instructions_list":
+		out.Instructions = asStrings(value)
+	case "equipment":
+		out.Equipment = asStrings(value)
+	case "keywords":
+		out.Keywords = asStrings(value)
+	case "dietary_restrictions":
+		out.DietaryRestrictions = asStrings(value)
+	case "notes":
+		out.Notes = asStrings(value)
+	case "prep_time":
+		out.PrepTime = minutesDuration(value)
+	case "cook_time":
+		out.CookTime = minutesDuration(value)
+	case "total_time":
+		out.TotalTime = minutesDuration(value)
+	case "ratings":
+		if number, ok := asFloat(value); ok {
+			out.RatingValue = &number
+		}
+	case "ratings_count":
+		if number, ok := asInt(value); ok {
+			out.RatingCount = &number
+		}
+	case "nutrients":
+		if nutrients, ok := value.(map[string]string); ok {
+			out.Nutrients = nutrients
+		} else if nutrients, ok := value.(map[string]any); ok {
+			out.Nutrients = map[string]string{}
+			for key, item := range nutrients {
+				out.Nutrients[key] = asString(item)
+			}
+		}
+	case "ingredient_groups":
+		switch groups := value.(type) {
+		case []grouping.Group:
+			out.IngredientGroups = make([]IngredientGroup, 0, len(groups))
+			for _, group := range groups {
+				out.IngredientGroups = append(out.IngredientGroups, IngredientGroup{Purpose: group.Purpose, Ingredients: append([]string(nil), group.Ingredients...)})
+			}
+		case []IngredientGroup:
+			out.IngredientGroups = groups
+		}
+	default:
+		return false
+	}
+	return true
+}
+
+func asString(value any) string {
+	if text, ok := value.(string); ok {
+		return text
+	}
+	return fmt.Sprint(value)
+}
+
+func asStrings(value any) []string {
+	switch v := value.(type) {
+	case []string:
+		return v
+	case []any:
+		out := make([]string, 0, len(v))
+		for _, item := range v {
+			out = append(out, asString(item))
+		}
+		return out
+	case string:
+		return []string{v}
+	default:
+		return nil
+	}
+}
+
+func asFloat(value any) (float64, bool) {
+	switch v := value.(type) {
+	case float64:
+		return v, true
+	case int:
+		return float64(v), true
+	default:
+		return 0, false
+	}
+}
+
+func asInt(value any) (int, bool) {
+	switch v := value.(type) {
+	case int:
+		return v, true
+	case float64:
+		return int(v), true
+	default:
+		return 0, false
+	}
+}
+
+func minutesDuration(value any) time.Duration {
+	if minutes, ok := asInt(value); ok {
+		return time.Duration(minutes) * time.Minute
+	}
+	return 0
 }
 
 func fillFromSchema(out *Recipe, data *schema.Data, missing map[Field]bool) {
@@ -305,6 +500,9 @@ func canonicalURL(doc *dom.Document, sourceURL string) string {
 	}
 	relative, err := url.Parse(href)
 	if err != nil {
+		return href
+	}
+	if base.Scheme == "" {
 		return href
 	}
 	return base.ResolveReference(relative).String()

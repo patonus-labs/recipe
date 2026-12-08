@@ -11,5 +11,5 @@
     "host",
     "yields"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/atelier_des_chefs.go"
 }

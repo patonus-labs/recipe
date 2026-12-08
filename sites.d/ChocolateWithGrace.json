@@ -12,5 +12,5 @@
     "host",
     "site_name"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/chocolate_with_grace.go"
 }

@@ -12,5 +12,5 @@
     "equipment",
     "host"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/fit_healthy_macros.go"
 }

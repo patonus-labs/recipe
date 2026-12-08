@@ -11,5 +11,5 @@
     "host",
     "title"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/vegolosi.go"
 }

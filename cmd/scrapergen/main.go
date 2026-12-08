@@ -21,6 +21,7 @@ type fragment struct {
 	Fixtures          []string `json:"fixtures"`
 	ImplementedFields []string `json:"implemented_fields"`
 	SchemaMode        string   `json:"schema_mode"`
+	CanonicalHost     string   `json:"canonical_host"`
 	GoFile            string   `json:"go_file"`
 }
 
@@ -31,6 +32,7 @@ type aggregateSite struct {
 	Fixtures          []string `json:"fixtures"`
 	ImplementedFields []string `json:"implemented_fields"`
 	SchemaMode        string   `json:"schema_mode,omitempty"`
+	CanonicalHost     string   `json:"canonical_host,omitempty"`
 	GoFile            string   `json:"go_file,omitempty"`
 }
 
@@ -128,7 +130,19 @@ func runScaffold(args []string) error {
 	fmt.Fprintf(&b, "// %s ports recipe_scrapers.%s.\n", found.PythonClass, found.PythonClass)
 	fmt.Fprintf(&b, "// Hosts: %s\n", strings.Join(found.Hosts, ", "))
 	fmt.Fprintf(&b, "// Implemented fields: %s\n", strings.Join(found.ImplementedFields, ", "))
-	fmt.Fprintf(&b, "// TODO: implement the site scraper and attach it to the registry.\n")
+	fmt.Fprintf(&b, "var %s = &Scraper{\n", scraperVar(found.PythonClass))
+	fmt.Fprintf(&b, "\tFields: map[string]FieldFunc{\n")
+	for _, field := range found.ImplementedFields {
+		if field == "host" {
+			continue
+		}
+		fmt.Fprintf(&b, "\t\t%q: func(ctx *Context) (any, bool, error) {\n", field)
+		fmt.Fprintf(&b, "\t\t\t_ = ctx\n")
+		fmt.Fprintf(&b, "\t\t\treturn nil, false, nil\n")
+		fmt.Fprintf(&b, "\t\t},\n")
+	}
+	fmt.Fprintf(&b, "\t},\n")
+	fmt.Fprintf(&b, "}\n")
 	return os.WriteFile(path, []byte(b.String()), 0o600)
 }
 
@@ -173,6 +187,7 @@ func load(dir string) ([]aggregateSite, error) {
 			Fixtures:          append([]string(nil), f.Fixtures...),
 			ImplementedFields: append([]string(nil), f.ImplementedFields...),
 			SchemaMode:        f.SchemaMode,
+			CanonicalHost:     f.CanonicalHost,
 			GoFile:            f.GoFile,
 		})
 	}
@@ -197,7 +212,11 @@ func writeRegistry(path string, sites []aggregateSite) error {
 			fmt.Fprintf(&b, "\t\tFixtures: %s,\n", goStrings(site.Fixtures))
 			fmt.Fprintf(&b, "\t\tImplemented: %s,\n", goStrings(site.ImplementedFields))
 			fmt.Fprintf(&b, "\t\tSchemaMode: %q,\n", site.SchemaMode)
+			fmt.Fprintf(&b, "\t\tCanonicalHost: %q,\n", site.CanonicalHost)
 			fmt.Fprintf(&b, "\t\tGoFile: %q,\n", site.GoFile)
+			if site.GoFile != "" {
+				fmt.Fprintf(&b, "\t\tScraper: %s,\n", scraperVar(site.PythonClass))
+			}
 			b.WriteString("\t},\n")
 		}
 	}
@@ -235,6 +254,13 @@ func goStrings(values []string) string {
 	}
 	b.WriteString("}")
 	return b.String()
+}
+
+func scraperVar(class string) string {
+	if class == "" {
+		return "siteScraper"
+	}
+	return strings.ToLower(class[:1]) + class[1:] + "Scraper"
 }
 
 var nonSnake = regexp.MustCompile(`([a-z0-9])([A-Z])`)

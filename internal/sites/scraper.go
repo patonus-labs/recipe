@@ -1,0 +1,26 @@
+package sites
+
+import (
+	"github.com/patonus-labs/recipe/internal/dom"
+	"github.com/patonus-labs/recipe/internal/opengraph"
+	"github.com/patonus-labs/recipe/internal/schema"
+)
+
+// Context is the parsed input available to a site-specific field function.
+type Context struct {
+	HTML      []byte
+	URL       string
+	DOM       *dom.Document
+	Schema    *schema.Data
+	OpenGraph *opengraph.Data
+}
+
+// FieldFunc returns a site-specific field value. handled is false when the
+// site method does not apply to this page and schema fallback should run.
+type FieldFunc func(*Context) (value any, handled bool, err error)
+
+// Scraper is the implementation side of a ported site class. The metadata side
+// lives in Site.
+type Scraper struct {
+	Fields map[string]FieldFunc
+}

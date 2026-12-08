@@ -12,5 +12,5 @@
     "host",
     "ingredient_groups"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/journal_des_femmes.go"
 }

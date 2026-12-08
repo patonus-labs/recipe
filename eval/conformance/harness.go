@@ -137,3 +137,41 @@ func FilterHosts(cases []Case, hosts map[string]bool) []Case {
 	}
 	return out
 }
+
+// OneFieldHosts returns unported hosts whose upstream class implements exactly
+// one field beyond host.
+func OneFieldHosts(manifestPath string) (map[string]bool, error) {
+	data, err := os.ReadFile(manifestPath)
+	if err != nil {
+		return nil, err
+	}
+	var manifest struct {
+		Sites []struct {
+			Hosts             []string `json:"hosts"`
+			Status            string   `json:"status"`
+			ImplementedFields []string `json:"implemented_fields"`
+		} `json:"sites"`
+	}
+	if err := json.Unmarshal(data, &manifest); err != nil {
+		return nil, err
+	}
+	out := map[string]bool{}
+	for _, site := range manifest.Sites {
+		if site.Status == "ported" || site.Status == "verified" {
+			continue
+		}
+		count := 0
+		for _, field := range site.ImplementedFields {
+			if field != "host" {
+				count++
+			}
+		}
+		if count != 1 {
+			continue
+		}
+		for _, host := range site.Hosts {
+			out[host] = true
+		}
+	}
+	return out, nil
+}

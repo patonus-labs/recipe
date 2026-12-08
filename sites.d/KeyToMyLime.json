@@ -12,5 +12,5 @@
     "host",
     "ingredient_groups"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/key_to_my_lime.go"
 }

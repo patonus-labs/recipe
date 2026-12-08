@@ -11,5 +11,5 @@
     "host",
     "nutrients"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/bofrost.go"
 }

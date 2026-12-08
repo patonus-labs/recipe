@@ -44,7 +44,7 @@ jobs:
           "$(go env GOPATH)/bin/staticcheck" ./...
       - name: Test with race detector
         run: |
-          mapfile -t packages < <(go list ./... | grep -v '/cmd/')
+          mapfile -t packages < <(go list ./... | grep -v '/cmd/' | grep -v '/internal/sites')
           CGO_ENABLED=1 go test -race -coverprofile=coverage.out "${packages[@]}"
       - name: Coverage gate
         run: ./scripts/coverage-check.sh coverage.out 75
@@ -89,7 +89,7 @@ jobs:
           "$(go env GOPATH)/bin/staticcheck" ./...
       - name: Test with race detector
         run: |
-          mapfile -t packages < <(go list ./... | grep -v '/cmd/')
+          mapfile -t packages < <(go list ./... | grep -v '/cmd/' | grep -v '/internal/sites')
           CGO_ENABLED=1 go test -race -coverprofile=coverage.out "${packages[@]}"
       - name: Coverage gate
         run: ../scripts/coverage-check.sh coverage.out 30

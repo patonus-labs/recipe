@@ -12,5 +12,5 @@
     "equipment",
     "host"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/the_kitchen_mag_pie.go"
 }

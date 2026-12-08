@@ -6,6 +6,7 @@ import (
 	"errors"
 	"fmt"
 	"math"
+	"regexp"
 	"strconv"
 	"strings"
 
@@ -91,9 +92,15 @@ func ParseMode(htmlBytes []byte, mode Mode) (*Data, error) {
 	if out.recipe == nil {
 		if micro, err := extractMicrodata(htmlBytes); err == nil && micro.Available() {
 			out.recipe = micro.recipe
-			out.websiteName = micro.websiteName
-			out.people = micro.people
-			out.ratings = micro.ratings
+			if micro.websiteName != "" {
+				out.websiteName = micro.websiteName
+			}
+			for key, value := range micro.people {
+				out.people[key] = value
+			}
+			for key, value := range micro.ratings {
+				out.ratings[key] = value
+			}
 			out.format = "microdata"
 		}
 	}
@@ -121,11 +128,9 @@ func (d *Data) Raw() map[string]any {
 
 func (d *Data) collectReferences(item any) {
 	for _, node := range flattenEntity(item) {
-		if d.websiteName == "" {
-			if site := findType(node, "WebSite"); site != nil {
-				if name, ok := site["name"].(string); ok {
-					d.websiteName = name
-				}
+		if site := findType(node, "WebSite"); site != nil {
+			if name, ok := site["name"].(string); ok {
+				d.websiteName = name
 			}
 		}
 		if person := findType(node, "Person"); person != nil {
@@ -181,7 +186,18 @@ func flattenEntity(item any) []map[string]any {
 	case map[string]any:
 		out := []map[string]any{value}
 		if graph, ok := value["@graph"]; ok {
-			out = append(out, flattenEntity(graph)...)
+			switch nodes := graph.(type) {
+			case map[string]any:
+				if _, isEntity := nodes["@type"]; isEntity {
+					out = append(out, nodes)
+				} else {
+					for _, node := range nodes {
+						out = append(out, flattenEntity(node)...)
+					}
+				}
+			default:
+				out = append(out, flattenEntity(graph)...)
+			}
 		}
 		return out
 	default:
@@ -398,7 +414,7 @@ func (d *Data) Nutrients() map[string]string {
 	}
 	out := map[string]string{}
 	for key, value := range object {
-		if key == "" || value == nil || strings.HasPrefix(key, "@") || key == "type" {
+		if key == "" || emptyNutrient(value) || strings.HasPrefix(key, "@") || key == "type" {
 			continue
 		}
 		valueText := normalizeString(fmt.Sprint(value))
@@ -515,10 +531,33 @@ func (d *Data) CookingMethod() (string, error) {
 	if !ok || value == nil {
 		return "", ErrNotAvailable
 	}
-	if list, isList := value.([]any); isList && len(list) > 0 {
+	if list, isList := value.([]any); isList {
+		if len(list) == 0 {
+			return "", ErrNotAvailable
+		}
 		value = list[0]
 	}
+	if _, isString := value.(string); !isString {
+		return "", ErrNotAvailable
+	}
 	return normalizeString(fmt.Sprint(value)), nil
+}
+
+func emptyNutrient(value any) bool {
+	switch v := value.(type) {
+	case nil:
+		return true
+	case string:
+		return v == ""
+	case float64:
+		return v == 0
+	case int:
+		return v == 0
+	case bool:
+		return !v
+	default:
+		return false
+	}
 }
 
 // Keywords returns keywords as a tag list.
@@ -696,8 +735,12 @@ func instructionText(item any, mode Mode) []string {
 		var out []string
 		if strings.Contains(typ, "HowToSection") {
 			if mode != ChefkochMode {
-				if name, ok := value["name"]; ok && name != nil {
-					out = append(out, fmt.Sprint(name))
+				nameValue := value["name"]
+				if nameValue == nil {
+					nameValue = value["Name"]
+				}
+				if nameValue != nil {
+					out = append(out, fmt.Sprint(nameValue))
 				}
 			}
 			elements := value["itemListElement"]
@@ -788,8 +831,12 @@ func sanitizeJSON(input string) string {
 			builder.WriteRune(r)
 		}
 	}
-	return builder.String()
+	cleaned := builder.String()
+	cleaned = trailingCommaPattern.ReplaceAllString(cleaned, "$1")
+	return cleaned
 }
+
+var trailingCommaPattern = regexp.MustCompile(`,\s*([}\]])`)
 
 // Image is one schema image candidate.
 type Image struct {

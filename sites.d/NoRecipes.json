@@ -12,5 +12,5 @@
     "host",
     "ingredients"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/no_recipes.go"
 }

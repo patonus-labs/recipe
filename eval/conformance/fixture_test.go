@@ -76,3 +76,22 @@ func runCase(t *testing.T, c Case) {
 		}
 	}
 }
+
+func TestOneField(t *testing.T) {
+	if os.Getenv("RECIPE_CONFORMANCE_ONE_FIELD") != "1" {
+		t.Skip("set RECIPE_CONFORMANCE_ONE_FIELD=1 to run one-field sites")
+	}
+	cases, err := Load(Root())
+	if err != nil {
+		t.Fatal(err)
+	}
+	hosts, err := OneFieldHosts("../manifest/sites.json")
+	if err != nil {
+		t.Fatal(err)
+	}
+	cases = FilterHosts(cases, hosts)
+	for _, c := range cases {
+		c := c
+		t.Run(c.ID, func(t *testing.T) { runCase(t, c) })
+	}
+}

@@ -12,5 +12,5 @@
     "host",
     "ingredient_groups"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/one_hundred_one_cook_books.go"
 }

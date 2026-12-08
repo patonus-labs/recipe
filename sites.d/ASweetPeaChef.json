@@ -12,5 +12,5 @@
     "equipment",
     "host"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/asweet_pea_chef.go"
 }

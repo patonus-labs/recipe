@@ -11,5 +11,5 @@
     "host",
     "language"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/best_recipes.go"
 }

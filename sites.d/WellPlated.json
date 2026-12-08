@@ -12,5 +12,5 @@
     "cuisine",
     "host"
   ],
-  "go_file": ""
+  "go_file": "internal/sites/well_plated.go"
 }
