@@ -4,6 +4,6 @@
 // and an optional source URL; the package does not fetch pages, render
 // JavaScript, or manage cookies.
 //
-// This revision contains the public contract only. Scrape and ScrapeReader
-// return ErrNotFound until the extraction pipeline is implemented.
+// Scrape and ScrapeReader perform generic schema.org extraction. Site-specific
+// scrapers are added incrementally.
 package recipe

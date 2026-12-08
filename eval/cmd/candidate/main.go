@@ -10,6 +10,7 @@ import (
 	"os"
 
 	"github.com/patonus-labs/recipe"
+	"github.com/patonus-labs/recipe/eval/conformance"
 	"github.com/patonus-labs/recipe/eval/internal/model"
 )
 
@@ -42,7 +43,7 @@ func run() error {
 		if err != nil {
 			pred.Error = &model.Error{Type: "ReadError", Message: err.Error()}
 		} else {
-			_, scrapeErr := recipe.Scrape(
+			scraped, scrapeErr := recipe.Scrape(
 				html,
 				c.URL,
 				recipe.WithSupportedOnly(false),
@@ -50,6 +51,8 @@ func run() error {
 			)
 			if scrapeErr != nil {
 				pred.Error = &model.Error{Type: errorType(scrapeErr), Message: scrapeErr.Error()}
+			} else {
+				pred.Fields = conformance.Prediction(scraped).Fields
 			}
 		}
 		if err := enc.Encode(pred); err != nil {

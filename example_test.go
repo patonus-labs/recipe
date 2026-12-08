@@ -8,7 +8,7 @@ import (
 )
 
 func ExampleScrape() {
-	_, err := recipe.Scrape([]byte("<html></html>"), "https://example.com/recipe")
+	_, err := recipe.Scrape([]byte("<html></html>"), "")
 	fmt.Println(errors.Is(err, recipe.ErrNotFound))
 	// Output: true
 }

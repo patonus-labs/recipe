@@ -3,9 +3,9 @@
 `github.com/patonus-labs/recipe` is a parse-only Go port of
 [recipe-scrapers](https://github.com/hhursev/recipe-scrapers).
 
-The module currently contains the public contract only. `Scrape` and
-`ScrapeReader` return `ErrNotFound` until the extraction pipeline and site
-scrapers are implemented. The eval harness in [`eval/`](eval/) captures the
+The module currently implements generic JSON-LD, microdata, OpenGraph,
+plugin, normalization, grouping, and notes extraction. Site-specific scrapers
+are being ported in phases. The eval harness in [`eval/`](eval/) captures the
 pinned Python baseline and compares a Go candidate against it.
 
 Site metadata lives in [`sites.d/`](sites.d/). Generated aggregates are
@@ -41,5 +41,5 @@ govulncheck for both modules.
 
 ## Status
 
-Skeleton. No extraction logic, site scrapers, registry, or plugin pipeline is
-implemented yet.
+Phase 1 core extraction is implemented. Site-specific scrapers and the
+remaining schema/plugin quirks are next.

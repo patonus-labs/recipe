@@ -86,5 +86,5 @@ jobs:
         run: |
           go run ./cmd/eval gate \
             --status ported \
-            --since snapshots/phase-0.json \
+            --since snapshots/phase-1.json \
             --candidate-command /tmp/recipe-candidate

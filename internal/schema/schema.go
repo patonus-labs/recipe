@@ -1,0 +1,803 @@
+// Package schema extracts schema.org Recipe data from JSON-LD and microdata.
+package schema
+
+import (
+	"encoding/json"
+	"errors"
+	"fmt"
+	"math"
+	"strconv"
+	"strings"
+
+	"github.com/PuerkitoBio/goquery"
+	"github.com/patonus-labs/recipe/internal/dom"
+)
+
+// ErrNotAvailable means the schema layer does not provide the requested field.
+var ErrNotAvailable = errors.New("schema: field not available")
+
+// Data is the extracted schema.org recipe data and the reference maps needed
+// by the upstream schema plugin.
+type Data struct {
+	recipe      map[string]any
+	websiteName string
+	people      map[string]map[string]any
+	ratings     map[string]map[string]any
+	format      string
+}
+
+// Parse extracts JSON-LD schema.org data. Microdata extraction is a follow-up
+// in the same package.
+func Parse(htmlBytes []byte) (*Data, error) {
+	doc, err := dom.Parse(htmlBytes)
+	if err != nil {
+		return nil, err
+	}
+	items := make([]any, 0)
+	scripts := doc.Selections("script")
+	if scripts != nil {
+		scripts.Each(func(_ int, script *goquery.Selection) {
+			typ, _ := script.Attr("type")
+			if !strings.EqualFold(strings.TrimSpace(typ), "application/ld+json") {
+				return
+			}
+			var item any
+			if err := json.Unmarshal([]byte(sanitizeJSON(script.Text())), &item); err != nil {
+				return
+			}
+			items = append(items, item)
+		})
+	}
+	out := &Data{people: map[string]map[string]any{}, ratings: map[string]map[string]any{}}
+	for _, item := range items {
+		out.collectReferences(item)
+	}
+	for _, item := range items {
+		for _, node := range flattenEntity(item) {
+			recipe := out.findRecipe(node)
+			if recipe == nil {
+				continue
+			}
+			if out.recipe == nil {
+				out.recipe = recipe
+				out.format = "json-ld"
+				continue
+			}
+			if sameRecipe(out.recipe, recipe) {
+				for key, value := range recipe {
+					if _, exists := out.recipe[key]; !exists {
+						out.recipe[key] = value
+					}
+				}
+			}
+		}
+	}
+	if out.recipe == nil {
+		if micro, err := extractMicrodata(htmlBytes); err == nil && micro.Available() {
+			out.recipe = micro.recipe
+			out.websiteName = micro.websiteName
+			out.people = micro.people
+			out.ratings = micro.ratings
+			out.format = "microdata"
+		}
+	}
+	return out, nil
+}
+
+// Available reports whether a Recipe entity was found.
+func (d *Data) Available() bool { return d != nil && d.recipe != nil }
+
+// Format returns "json-ld", "microdata", or "".
+func (d *Data) Format() string {
+	if d == nil {
+		return ""
+	}
+	return d.format
+}
+
+// Raw returns the underlying Recipe map.
+func (d *Data) Raw() map[string]any {
+	if d == nil {
+		return nil
+	}
+	return d.recipe
+}
+
+func (d *Data) collectReferences(item any) {
+	for _, node := range flattenEntity(item) {
+		if d.websiteName == "" {
+			if site := findType(node, "WebSite"); site != nil {
+				if name, ok := site["name"].(string); ok {
+					d.websiteName = name
+				}
+			}
+		}
+		if person := findType(node, "Person"); person != nil {
+			key := stringValue(person["@id"])
+			if key == "" {
+				key = stringValue(person["url"])
+			}
+			if key != "" {
+				d.people[key] = person
+			}
+		}
+		if rating := findType(node, "AggregateRating"); rating != nil {
+			if id := stringValue(rating["@id"]); id != "" {
+				d.ratings[id] = rating
+			}
+		}
+	}
+}
+
+func sameRecipe(first, second map[string]any) bool {
+	for _, key := range []string{"@id", "name"} {
+		a := stringValue(first[key])
+		b := stringValue(second[key])
+		if a != "" && a == b {
+			return true
+		}
+	}
+	return false
+}
+
+func (d *Data) findRecipe(item any) map[string]any {
+	for _, node := range flattenEntity(item) {
+		if containsType(node, "Recipe") {
+			return node
+		}
+		if containsType(node, "WebPage") {
+			if main, ok := node["mainEntity"].(map[string]any); ok && containsType(main, "Recipe") {
+				return main
+			}
+		}
+	}
+	return nil
+}
+
+func flattenEntity(item any) []map[string]any {
+	switch value := item.(type) {
+	case []any:
+		out := make([]map[string]any, 0, len(value))
+		for _, entry := range value {
+			out = append(out, flattenEntity(entry)...)
+		}
+		return out
+	case map[string]any:
+		out := []map[string]any{value}
+		if graph, ok := value["@graph"]; ok {
+			out = append(out, flattenEntity(graph)...)
+		}
+		return out
+	default:
+		return nil
+	}
+}
+
+func findType(item any, typ string) map[string]any {
+	for _, node := range flattenEntity(item) {
+		if containsType(node, typ) {
+			return node
+		}
+	}
+	return nil
+}
+
+func containsType(item map[string]any, typ string) bool {
+	raw, ok := item["@type"]
+	if !ok {
+		return false
+	}
+	switch value := raw.(type) {
+	case string:
+		return strings.Contains(strings.ToLower(value), strings.ToLower(typ))
+	case []any:
+		for _, entry := range value {
+			if strings.Contains(strings.ToLower(fmt.Sprint(entry)), strings.ToLower(typ)) {
+				return true
+			}
+		}
+	}
+	return false
+}
+
+// SiteName returns the WebSite name from schema.
+func (d *Data) SiteName() (string, error) {
+	if d == nil || d.websiteName == "" {
+		return "", ErrNotAvailable
+	}
+	return normalizeString(d.websiteName), nil
+}
+
+// Language returns inLanguage or language.
+func (d *Data) Language() (string, error) {
+	value, ok := d.first("inLanguage", "language")
+	if !ok {
+		return "", ErrNotAvailable
+	}
+	return fmt.Sprint(value), nil
+}
+
+// Title returns the Recipe name.
+func (d *Data) Title() (string, error) {
+	value, ok := d.field("name")
+	if !ok {
+		return "", ErrNotAvailable
+	}
+	return normalizeString(fmt.Sprint(value)), nil
+}
+
+// Category returns recipeCategory, joining lists with commas.
+func (d *Data) Category() (string, error) {
+	value, ok := d.field("recipeCategory")
+	if !ok || value == nil {
+		return "", ErrNotAvailable
+	}
+	text := normalizeString(joinValue(value, ","))
+	if text == "" {
+		return "", ErrNotAvailable
+	}
+	return text, nil
+}
+
+// Author returns the recipe author, following Person references.
+func (d *Data) Author() (string, error) {
+	value, ok := d.first("author", "Author")
+	if !ok {
+		return "", ErrNotAvailable
+	}
+	if list, isList := value.([]any); isList && len(list) > 0 {
+		value = list[0]
+	}
+	if object, isObject := value.(map[string]any); isObject {
+		key := stringValue(object["@id"])
+		if key == "" {
+			key = stringValue(object["url"])
+		}
+		if person, found := d.people[key]; found {
+			object = person
+		}
+		if name, hasName := object["name"]; hasName {
+			value = name
+		}
+	}
+	if text, isString := value.(string); isString && text != "" {
+		return strings.TrimSpace(text), nil
+	}
+	return "", ErrNotAvailable
+}
+
+// TotalTime returns total time in minutes, falling back to prep + cook.
+func (d *Data) TotalTime() (int, error) {
+	_, hasTotal := d.field("totalTime")
+	_, hasPrep := d.field("prepTime")
+	_, hasCook := d.field("cookTime")
+	if !hasTotal && !hasPrep && !hasCook {
+		return 0, ErrNotAvailable
+	}
+	if total, ok := d.duration("totalTime"); ok && total != 0 {
+		return total, nil
+	}
+	prep, _ := d.duration("prepTime")
+	cook, _ := d.duration("cookTime")
+	if prep != 0 || cook != 0 {
+		return prep + cook, nil
+	}
+	return 0, ErrNotAvailable
+}
+
+// CookTime returns cooking time in minutes.
+func (d *Data) CookTime() (int, error) {
+	if _, ok := d.field("cookTime"); !ok {
+		return 0, ErrNotAvailable
+	}
+	if value, ok := d.duration("cookTime"); ok {
+		return value, nil
+	}
+	return 0, ErrNotAvailable
+}
+
+// PrepTime returns preparation time in minutes.
+func (d *Data) PrepTime() (int, error) {
+	if _, ok := d.field("prepTime"); !ok {
+		return 0, ErrNotAvailable
+	}
+	if value, ok := d.duration("prepTime"); ok {
+		return value, nil
+	}
+	return 0, ErrNotAvailable
+}
+
+// Yields returns the recipe yield.
+func (d *Data) Yields() (string, error) {
+	value, ok := d.first("recipeYield", "yield")
+	if !ok || value == nil {
+		return "", ErrNotAvailable
+	}
+	return getYields(value)
+}
+
+// Image returns the first image URL. Relative images are returned as "" to
+// match upstream.
+func (d *Data) Image() (string, error) {
+	value, ok := d.field("image")
+	if !ok || value == nil {
+		return "", ErrNotAvailable
+	}
+	if list, isList := value.([]any); isList {
+		if len(list) == 0 {
+			return "", ErrNotAvailable
+		}
+		value = list[0]
+	}
+	if object, isObject := value.(map[string]any); isObject {
+		value = object["url"]
+	}
+	image := fmt.Sprint(value)
+	if !strings.Contains(image, "http://") && !strings.Contains(image, "https://") {
+		return "", nil
+	}
+	return image, nil
+}
+
+// Ingredients returns normalized recipe ingredients.
+func (d *Data) Ingredients() []string {
+	value, _ := d.first("recipeIngredient", "ingredients")
+	items, ok := value.([]any)
+	if !ok {
+		if text, isString := value.(string); isString {
+			items = []any{text}
+		}
+	}
+	if len(items) > 0 {
+		if nested, isList := items[0].([]any); isList {
+			items = flattenAnyList(items)
+			_ = nested
+		}
+	}
+	var out []string
+	for _, item := range items {
+		text := ingredientString(item)
+		text = normalizeString(text)
+		if text != "" {
+			out = append(out, text)
+		}
+	}
+	return out
+}
+
+// Nutrients returns the nutrition map normalized like upstream.
+func (d *Data) Nutrients() map[string]string {
+	nutrition, ok := d.field("nutrition")
+	if !ok {
+		return map[string]string{}
+	}
+	object, ok := nutrition.(map[string]any)
+	if !ok {
+		return map[string]string{}
+	}
+	out := map[string]string{}
+	for key, value := range object {
+		if key == "" || value == nil || strings.HasPrefix(key, "@") || key == "type" {
+			continue
+		}
+		valueText := normalizeString(fmt.Sprint(value))
+		if valueText == "" {
+			continue
+		}
+		out[normalizeString(key)] = valueText
+	}
+	return out
+}
+
+// Instructions returns the flattened instruction text.
+func (d *Data) Instructions() string {
+	value, _ := d.first("recipeInstructions", "RecipeInstructions")
+	if value == nil {
+		return ""
+	}
+	if object, ok := value.(map[string]any); ok {
+		value = object["itemListElement"]
+	}
+	if list, ok := value.([]any); ok && len(list) > 0 {
+		allLists := true
+		for _, item := range list {
+			if _, ok := item.([]any); !ok {
+				allLists = false
+				break
+			}
+		}
+		if allLists {
+			value = flattenAnyList(list)
+		}
+	}
+	var parts []string
+	if list, ok := value.([]any); ok {
+		for _, item := range list {
+			parts = append(parts, instructionText(item)...)
+		}
+	} else {
+		parts = instructionText(value)
+	}
+	for i, part := range parts {
+		parts[i] = normalizeString(part)
+	}
+	return strings.Join(parts, "\n")
+}
+
+// Ratings returns the rating value, including upstream's zero-string quirk.
+func (d *Data) Ratings() (float64, error) {
+	value, ok := d.ratingField("ratingValue")
+	if !ok || value == nil {
+		return 0, ErrNotAvailable
+	}
+	text := strings.TrimSpace(fmt.Sprint(value))
+	if text == "" {
+		return 0, ErrNotAvailable
+	}
+	number, err := strconv.ParseFloat(text, 64)
+	if err != nil {
+		return 0, ErrNotAvailable
+	}
+	return math.Round(number*100) / 100, nil
+}
+
+// RatingsCount returns ratingCount or reviewCount.
+func (d *Data) RatingsCount() (int, error) {
+	value, ok := d.ratingField("ratingCount")
+	if !ok || value == nil {
+		value, ok = d.ratingField("reviewCount")
+	}
+	if !ok || value == nil {
+		return 0, ErrNotAvailable
+	}
+	number, err := strconv.ParseFloat(fmt.Sprint(value), 64)
+	if err != nil || number == 0 {
+		return 0, ErrNotAvailable
+	}
+	return int(number), nil
+}
+
+// Cuisine returns recipeCuisine, joining lists with commas.
+func (d *Data) Cuisine() (string, error) {
+	value, ok := d.field("recipeCuisine")
+	if !ok || value == nil {
+		return "", ErrNotAvailable
+	}
+	if list, isList := value.([]any); isList {
+		parts := make([]string, 0, len(list))
+		for _, item := range list {
+			parts = append(parts, fmt.Sprint(item))
+		}
+		return strings.Join(parts, ","), nil
+	}
+	return fmt.Sprint(value), nil
+}
+
+// Description returns the recipe description.
+func (d *Data) Description() (string, error) {
+	value, ok := d.field("description")
+	if !ok || value == nil {
+		return "", ErrNotAvailable
+	}
+	if list, isList := value.([]any); isList && len(list) > 0 {
+		value = list[0]
+	}
+	return normalizeString(fmt.Sprint(value)), nil
+}
+
+// CookingMethod returns cookingMethod.
+func (d *Data) CookingMethod() (string, error) {
+	value, ok := d.field("cookingMethod")
+	if !ok || value == nil {
+		return "", ErrNotAvailable
+	}
+	if list, isList := value.([]any); isList && len(list) > 0 {
+		value = list[0]
+	}
+	return normalizeString(fmt.Sprint(value)), nil
+}
+
+// Keywords returns keywords as a tag list.
+func (d *Data) Keywords() ([]string, error) {
+	value, ok := d.field("keywords")
+	if !ok || value == nil {
+		return nil, ErrNotAvailable
+	}
+	var text string
+	if list, isList := value.([]any); isList {
+		parts := make([]string, 0, len(list))
+		for _, item := range list {
+			parts = append(parts, normalizeString(fmt.Sprint(item)))
+		}
+		text = strings.Join(parts, ", ")
+	} else {
+		text = normalizeString(fmt.Sprint(value))
+	}
+	return csvToTags(text), nil
+}
+
+// DietaryRestrictions returns suitableForDiet names.
+func (d *Data) DietaryRestrictions() ([]string, error) {
+	value, ok := d.field("suitableForDiet")
+	if !ok || value == nil {
+		return nil, ErrNotAvailable
+	}
+	list, isList := value.([]any)
+	if !isList {
+		list = []any{value}
+	}
+	var formatted []string
+	for _, item := range list {
+		if name := formatDietName(item); name != "" {
+			formatted = append(formatted, name)
+		}
+	}
+	return csvToTags(strings.Join(formatted, ", ")), nil
+}
+
+func (d *Data) first(keys ...string) (any, bool) {
+	for _, key := range keys {
+		if value, ok := d.field(key); ok {
+			return value, true
+		}
+	}
+	return nil, false
+}
+
+func (d *Data) field(key string) (any, bool) {
+	if d == nil || d.recipe == nil {
+		return nil, false
+	}
+	value, ok := d.recipe[key]
+	return value, ok
+}
+
+func (d *Data) duration(key string) (int, bool) {
+	value, ok := d.field(key)
+	if !ok || value == nil {
+		return 0, false
+	}
+	if text, isString := value.(string); isString {
+		minutes, ok := getMinutes(text)
+		return minutes, ok
+	}
+	if object, isObject := value.(map[string]any); isObject {
+		if maximum := object["maxValue"]; maximum != nil {
+			minutes, ok := getMinutes(fmt.Sprint(maximum))
+			return minutes, ok
+		}
+	}
+	return 0, false
+}
+
+func (d *Data) ratingField(key string) (any, bool) {
+	value, ok := d.field("aggregateRating")
+	if !ok || value == nil {
+		if rating := findType(d.recipe, "AggregateRating"); rating != nil {
+			value = rating
+		}
+	}
+	object, isObject := value.(map[string]any)
+	if !isObject {
+		return nil, false
+	}
+	if id := stringValue(object["@id"]); id != "" {
+		if referenced, found := d.ratings[id]; found {
+			object = referenced
+		}
+	}
+	result, found := object[key]
+	return result, found
+}
+
+func joinValue(value any, separator string) string {
+	if list, ok := value.([]any); ok {
+		parts := make([]string, 0, len(list))
+		for _, item := range list {
+			parts = append(parts, fmt.Sprint(item))
+		}
+		return strings.Join(parts, separator)
+	}
+	return fmt.Sprint(value)
+}
+
+func stringValue(value any) string {
+	if text, ok := value.(string); ok {
+		return text
+	}
+	return ""
+}
+
+func flattenAnyList(items []any) []any {
+	var out []any
+	for _, item := range items {
+		if list, ok := item.([]any); ok {
+			out = append(out, list...)
+		} else {
+			out = append(out, item)
+		}
+	}
+	return out
+}
+
+func ingredientString(item any) string {
+	if text, ok := item.(string); ok {
+		return text
+	}
+	if object, ok := item.(map[string]any); ok {
+		types := fmt.Sprint(object["@type"])
+		if strings.Contains(types, "PropertyValue") {
+			value := fmt.Sprint(object["value"])
+			name := fmt.Sprint(object["name"])
+			unit := stringValue(object["unitText"])
+			if unit == "" {
+				unit = stringValue(object["unitCode"])
+			}
+			parts := []string{value}
+			if unit != "" {
+				parts = append(parts, unit)
+			}
+			parts = append(parts, name)
+			var filtered []string
+			for _, part := range parts {
+				if part != "" && part != "<nil>" {
+					filtered = append(filtered, part)
+				}
+			}
+			return strings.TrimSpace(strings.Join(filtered, " "))
+		}
+	}
+	return fmt.Sprint(item)
+}
+
+func instructionText(item any) []string {
+	switch value := item.(type) {
+	case string:
+		return []string{value}
+	case []any:
+		var out []string
+		for _, entry := range value {
+			out = append(out, instructionText(entry)...)
+		}
+		return out
+	case map[string]any:
+		var out []string
+		typ := fmt.Sprint(value["@type"])
+		if strings.Contains(typ, "HowToSection") {
+			if name, ok := value["name"]; ok && name != nil {
+				out = append(out, fmt.Sprint(name))
+			}
+			elements := value["itemListElement"]
+			if elements != nil {
+				out = append(out, instructionText(elements)...)
+			}
+			return out
+		}
+		if strings.Contains(typ, "HowToStep") {
+			name, nameOK := value["name"].(string)
+			text := fmt.Sprint(value["text"])
+			if text == "<nil>" {
+				text = ""
+			}
+			if nameOK && text != "" && !strings.HasPrefix(text, strings.TrimRight(name, ".")) {
+				out = append(out, name)
+			}
+			if elements, ok := value["itemListElement"].(map[string]any); ok {
+				value = elements
+				text = fmt.Sprint(value["text"])
+				if text == "<nil>" {
+					text = ""
+				}
+			}
+			if text != "" {
+				out = append(out, text)
+			}
+			return out
+		}
+	}
+	return nil
+}
+
+func sanitizeJSON(input string) string {
+	var builder strings.Builder
+	builder.Grow(len(input))
+	inString := false
+	escaped := false
+	for _, r := range input {
+		if !inString {
+			if r == '"' {
+				inString = true
+			}
+			if r < 0x20 && r != '\n' && r != '\r' && r != '\t' {
+				continue
+			}
+			builder.WriteRune(r)
+			continue
+		}
+		if escaped {
+			builder.WriteRune(r)
+			escaped = false
+			continue
+		}
+		if r == '\\' {
+			builder.WriteRune(r)
+			escaped = true
+			continue
+		}
+		if r == '"' {
+			inString = false
+			builder.WriteRune(r)
+			continue
+		}
+		switch r {
+		case '\n':
+			builder.WriteString(`\n`)
+		case '\r':
+			builder.WriteString(`\r`)
+		case '\t':
+			builder.WriteString(`\t`)
+		default:
+			if r < 0x20 {
+				continue
+			}
+			builder.WriteRune(r)
+		}
+	}
+	return builder.String()
+}
+
+// Image is one schema image candidate.
+type Image struct {
+	URL    string
+	Width  int
+	Height int
+}
+
+// Images returns all image candidates with dimensions when present.
+func (d *Data) Images() []Image {
+	value, ok := d.field("image")
+	if !ok || value == nil {
+		return nil
+	}
+	items, isList := value.([]any)
+	if !isList {
+		items = []any{value}
+	}
+	var out []Image
+	for _, item := range items {
+		image := Image{}
+		switch entry := item.(type) {
+		case string:
+			image.URL = entry
+		case map[string]any:
+			image.URL = stringValue(entry["url"])
+			image.Width = dimension(entry["width"])
+			if image.Width == 0 {
+				image.Width = dimension(entry["pixelWidth"])
+			}
+			image.Height = dimension(entry["height"])
+			if image.Height == 0 {
+				image.Height = dimension(entry["pixelHeight"])
+			}
+		}
+		if image.URL != "" {
+			out = append(out, image)
+		}
+	}
+	return out
+}
+
+func dimension(value any) int {
+	switch v := value.(type) {
+	case float64:
+		return int(v)
+	case int:
+		return v
+	case string:
+		var out int
+		if _, err := fmt.Sscanf(v, "%d", &out); err == nil {
+			return out
+		}
+	}
+	return 0
+}

@@ -88,3 +88,52 @@ func ExpectedFields(expected map[string]any) []string {
 func IsFixturePath(path string) bool {
 	return strings.HasSuffix(path, ".testhtml")
 }
+
+// SchemaOnlyHosts returns hosts whose upstream class implements no fields
+// beyond host. The manifest path defaults to ../manifest/sites.json.
+func SchemaOnlyHosts(manifestPath string) (map[string]bool, error) {
+	data, err := os.ReadFile(manifestPath)
+	if err != nil {
+		return nil, err
+	}
+	var manifest struct {
+		Sites []struct {
+			Hosts             []string `json:"hosts"`
+			ImplementedFields []string `json:"implemented_fields"`
+		} `json:"sites"`
+	}
+	if err := json.Unmarshal(data, &manifest); err != nil {
+		return nil, err
+	}
+	out := map[string]bool{}
+	for _, site := range manifest.Sites {
+		schemaOnly := true
+		for _, field := range site.ImplementedFields {
+			if field != "host" {
+				schemaOnly = false
+				break
+			}
+		}
+		if !schemaOnly {
+			continue
+		}
+		for _, host := range site.Hosts {
+			out[host] = true
+		}
+	}
+	return out, nil
+}
+
+// FilterHosts returns cases on the given hosts.
+func FilterHosts(cases []Case, hosts map[string]bool) []Case {
+	if len(hosts) == 0 {
+		return cases
+	}
+	var out []Case
+	for _, c := range cases {
+		if hosts[c.Host] {
+			out = append(out, c)
+		}
+	}
+	return out
+}

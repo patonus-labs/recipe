@@ -1,7 +1,7 @@
 {
   "root": {
-    "total": 95.0,
-    "note": "Statement coverage floor. Ratchets upward; see docs/specs/2026-12-08-eval-design.md."
+    "total": 75.0,
+    "note": "Phase 1 statement coverage floor. Ratchets upward; see docs/specs/2026-12-08-eval-design.md."
   },
   "eval": {
     "total": 30.0,

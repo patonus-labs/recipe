@@ -94,7 +94,7 @@ null value.
 ## Current status
 
 The Python baseline is captured for recipe-scrapers 15.14.0. The root library
-contains the public contract only; extraction and site ports are the next
-phase. `cmd/candidate` wires the skeleton into the eval protocol and currently
-returns `ErrNotFound` for every case, so the skeleton run is a useful
-"all-missing" harness check rather than a parity result.
+now has the generic extraction pipeline; site-specific scrapers are being
+ported wave by wave. `cmd/candidate` wires the library into the eval protocol.
+`make eval-conformance` runs the ported fixture suite against the cached
+corpus.
