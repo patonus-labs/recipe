@@ -1,0 +1,21 @@
+{
+  "python_class": "Zajadam",
+  "python_module": "rcpr",
+  "hosts": [
+    "zajadam.pl",
+    "www.zajadam.pl"
+  ],
+  "fixtures": [
+    "testdata/sites/zajadam.pl/zurek-przepis.html"
+  ],
+  "implemented_fields": [
+    "title",
+    "description",
+    "image",
+    "ingredients",
+    "instructions",
+    "category"
+  ],
+  "skip_best_image": true,
+  "go_file": "internal/sites/zajadam.go"
+}

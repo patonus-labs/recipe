@@ -23,6 +23,7 @@ type fragment struct {
 	Overrides         []string `json:"overrides"`
 	SchemaMode        string   `json:"schema_mode"`
 	CanonicalHost     string   `json:"canonical_host"`
+	SkipBestImage     bool     `json:"skip_best_image"`
 	GoFile            string   `json:"go_file"`
 }
 
@@ -34,6 +35,7 @@ type aggregateSite struct {
 	ImplementedFields []string `json:"implemented_fields"`
 	SchemaMode        string   `json:"schema_mode,omitempty"`
 	CanonicalHost     string   `json:"canonical_host,omitempty"`
+	SkipBestImage     bool     `json:"skip_best_image,omitempty"`
 	GoFile            string   `json:"go_file,omitempty"`
 }
 
@@ -191,6 +193,7 @@ func load(dir string) ([]aggregateSite, error) {
 			ImplementedFields: implemented,
 			SchemaMode:        f.SchemaMode,
 			CanonicalHost:     f.CanonicalHost,
+			SkipBestImage:     f.SkipBestImage,
 			GoFile:            f.GoFile,
 		})
 	}
@@ -216,6 +219,9 @@ func writeRegistry(path string, sites []aggregateSite) error {
 			fmt.Fprintf(&b, "\t\tImplemented: %s,\n", goStrings(site.ImplementedFields))
 			fmt.Fprintf(&b, "\t\tSchemaMode: %q,\n", site.SchemaMode)
 			fmt.Fprintf(&b, "\t\tCanonicalHost: %q,\n", site.CanonicalHost)
+			if site.SkipBestImage {
+				fmt.Fprintf(&b, "\t\tSkipBestImage: true,\n")
+			}
 			fmt.Fprintf(&b, "\t\tGoFile: %q,\n", site.GoFile)
 			if site.GoFile != "" {
 				fmt.Fprintf(&b, "\t\tScraper: %s,\n", scraperVar(site.PythonClass))

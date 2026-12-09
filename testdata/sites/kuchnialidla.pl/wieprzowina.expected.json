@@ -1,0 +1,52 @@
+{
+	"name": "Wieprzowina sauté w sosie pomidorowym z chorizo i oliwkami",
+	"description": "Plastry schabu podsmażone z wyrazistymi dodatkami, podane z aromatycznym ryżem. Smaki inspirowane klasycznym hiszpańskim daniem!",
+	"imageUrl": "https://kuchnialidla.pl/img/PL/960x540/a9f6737b7570-68b37ddaaf-Kw35_Pascal_wieprzowina_w_sosie_pomidorowym_2015.webp",
+	"ingredients": [
+		"oliwki czarne - 30 g",
+		"cebula - 1 szt.",
+		"natka pietruszki - 20 g",
+		"ryż długoziarnisty - 100 g",
+		"ryż brązowy - 100 g",
+		"chorizo plastry - 60 g",
+		"ząbek czosnku - 0,5 szt.",
+		"masło - 40 g",
+		"pieprz cayenne - 1 szczypta",
+		"wino czerwone - 300 ml",
+		"przecier pomidorowy - 200 ml",
+		"mięso wieprzowe schab - 700 g",
+		"sól - 1 szczypta",
+		"kolendra suszona - 1 łyżka",
+		"kolendra świeża - 5 g"
+	],
+	"instructions": [
+		{
+			"name": "Przygotuj",
+			"text": "naczynie żeliwne",
+			"kind": "step"
+		},
+		{
+			"name": "Schab w sosie",
+			"text": "Plastry schabu oczyszczamy z błon, doprawiamy solą i pieprzem. W naczyniu żeliwnym podgrzewamy masło z łyżką oliwy i smażymy schab 1-2 minuty z każdej strony. Wyjmujemy z naczynia, a na pozostałym tłuszczu smażymy krótko cebulę pokrojoną w piórka. Dodajemy drobno posiekany czosnek, pokrojone w kostkę chorizo i smażymy 3 minuty, cały czas mieszając. Dodajemy 3/4 szklanki porto oraz 1/2 szklanki wody, przecier pomidorowy i pokrojone w talarki oliwki. Doprawiamy pieprzem cayenne oraz solą. Gotujemy około 15 minut i redukujemy ilość płynów.",
+			"kind": "step"
+		},
+		{
+			"text": "Schab kroimy na mniejsze kawałki i dodajemy do sosu pod koniec gotowania. Podgrzewamy mięso w sosie około 5 minut. Na koniec dodajemy posiekaną natkę pietruszki.",
+			"kind": "step"
+		},
+		{
+			"name": "Ryż",
+			"text": "Roztarte w moździerzu nasiona kolendry prażymy chwilę w garnku z rozgrzanym masłem. Dodajemy ugotowany ryż biały i brązowy, doprawiamy solą oraz pieprzem, całość podgrzewamy. Na koniec dodajemy świeżą, posiekaną kolendrę.",
+			"kind": "step"
+		},
+		{
+			"text": "Schab w sosie przekładamy do miski, dekorujemy natką pietruszki. Podajemy z ryżem.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Wieprzowina"
+	],
+	"ingredientCount": 15,
+	"instructionCount": 5
+}

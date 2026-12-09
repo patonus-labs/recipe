@@ -4,6 +4,6 @@
 // and an optional source URL; the package does not fetch pages, render
 // JavaScript, or manage cookies.
 //
-// Scrape and ScrapeReader perform generic schema.org extraction. Site-specific
-// scrapers are added incrementally.
+// Scrape and ScrapeReader perform generic schema.org extraction and route known
+// hosts to site-specific scrapers.
 package recipe

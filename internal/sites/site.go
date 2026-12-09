@@ -10,6 +10,7 @@ type Site struct {
 	Implemented   []string
 	SchemaMode    string
 	CanonicalHost string
+	SkipBestImage bool
 	GoFile        string
 	Scraper       *Scraper
 }

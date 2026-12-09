@@ -1,8 +1,10 @@
 # Site fragments
 
-One JSON fragment per upstream scraper class. `cmd/scrapergen` aggregates them
-into `sites.json` and `internal/sites/registry.go`. Site agents add one fragment
-and one site file; they never edit the generated aggregate or registry.
+One JSON fragment per scraper class. Upstream fragments use a
+`recipe_scrapers.*` module; rcpr extension fragments use
+`"python_module": "rcpr"`. `cmd/scrapergen` aggregates them into `sites.json`
+and `internal/sites/registry.go`. Site agents add one fragment and one site
+file; they never edit the generated aggregate or registry.
 
 Generate and verify:
 

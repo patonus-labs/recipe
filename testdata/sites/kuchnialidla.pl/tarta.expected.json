@@ -1,0 +1,68 @@
+{
+	"name": "Tarta ziemniaczana",
+	"description": "Szybka tarta ziemniaczana z boczkiem i twarogiem to doskonały pomysł na obiad dla całej rodziny.",
+	"imageUrl": "https://kuchnialidla.pl/img/PL/960x540/ef921b167dd2-4ae10e291a81-KW10_Karol_tarta_ziemniaczana_1250x700.webp",
+	"ingredients": [
+		"ziemniak - 200 g",
+		"ser twaróg tłusty - 100 g",
+		"boczek wędzony - 100 g",
+		"cebula - 1 szt.",
+		"jajko - 1 szt.",
+		"grana padano - 100 g",
+		"pomidory suszone w oleju - 70 g",
+		"Szpinak Baby - 200 g",
+		"masło - 1 łyżka",
+		"bułka tarta",
+		"śmietana 12%",
+		"sól",
+		"pieprz biały",
+		"cytryna - 0,5 szt.",
+		"miód - 2 łyżeczki"
+	],
+	"instructions": [
+		{
+			"name": "Przygotuj:",
+			"text": "piekarnik rozgrzany do temperatury 185°C; praskę do ziemniaków; formę do pieczenia tarty o średnicy 26 cm lub 32 cm",
+			"kind": "step"
+		},
+		{
+			"name": "Krok 1: Smażymy boczek i cebulę",
+			"text": "Cebulę i boczek kroimy w drobną kostkę. Na patelnię wlewamy odrobinę oleju i dodajemy boczek. Po chwili dodajemy również cebulę. Podsmażony boczek z cebulą zdejmujemy z ognia i odstawiamy do wystudzenia.",
+			"kind": "step"
+		},
+		{
+			"name": "Krok 2: Łączymy składniki masy ziemniaczanej",
+			"text": "Ziemniaki gotujemy i przeciskamy przez praskę do miski. Twaróg rozdrabniamy do miski. Doprawiamy solą i białym pieprzem. Następnie wbijamy jajko. Suszone pomidory siekamy w drobną kostkę i dodajemy do masy ziemniaczanej. Na koniec do masy dodajemy cebulę z boczkiem, odsączając część tłuszczu. Wszystko dokładnie mieszamy. Po wymieszaniu dodajemy do masy połowę startego sera grana padano.",
+			"kind": "step"
+		},
+		{
+			"name": "Krok 3: Przygotowujemy tartę do pieczenia",
+			"text": "Naczynie do tarty smarujemy masłem i wysypujemy bułkę tartą, tak by pokryła powierzchnię naczynia. Masę ziemniaczaną wykładamy do naczynia, rozkładamy równomiernie i dociskamy. Całość oprószamy drugą połową sera grana padano.",
+			"kind": "step"
+		},
+		{
+			"text": "Wskazówka: Jeśli chcesz, by tarta była bardziej chrupiąca i płaska, użyj naczynia o większej średnicy.",
+			"kind": "tip"
+		},
+		{
+			"name": "Krok 4: Pieczemy tartę",
+			"text": "Tartę wstawiamy do rozgrzanego piekarnika i pieczemy przez około 25-30 minut.",
+			"kind": "step"
+		},
+		{
+			"name": "Krok 5: Przygotowujemy sałatkę",
+			"text": "Do miski ścieramy skórkę z połowy cytryny i wyciskamy sok. Wlewamy 3 łyżki oleju z suszonych pomidorów i dodajemy miód. Energicznie mieszamy. Dodajemy szpinak i mieszamy z sosem.",
+			"kind": "step"
+		},
+		{
+			"name": "Krok 6: Podajemy danie",
+			"text": "Tartę wyjmujemy z piekarnika, dekorujemy kilkoma kleksami śmietany i liśćmi szpinaku z sałatki. Podajemy na ciepło lub czekamy, aż wystygnie, kroimy na kawałki i odsmażamy na patelni.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Zapiekanki ziemniaczane"
+	],
+	"ingredientCount": 15,
+	"instructionCount": 8
+}

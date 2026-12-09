@@ -2,6 +2,7 @@ package recipe
 
 import (
 	"errors"
+	"sort"
 	"strings"
 	"testing"
 )
@@ -30,15 +31,31 @@ func TestScrapeReaderContract(t *testing.T) {
 	}
 }
 
-func TestSupportedHostsEmpty(t *testing.T) {
+func TestSupportedHosts(t *testing.T) {
 	t.Parallel()
 
 	hosts := SupportedHosts()
-	if hosts == nil {
-		t.Fatal("SupportedHosts returned nil, want an empty slice")
+	if len(hosts) < 700 {
+		t.Fatalf("SupportedHosts returned %d hosts, want the generated registry", len(hosts))
 	}
-	if len(hosts) != 0 {
-		t.Fatalf("SupportedHosts = %v, want empty", hosts)
+	if !sort.StringsAreSorted(hosts) {
+		t.Fatal("SupportedHosts is not sorted")
+	}
+	for _, want := range []string{"kwestiasmaku.com", "aniagotuje.pl", "kuchnialidla.pl", "zajadam.pl", "gotujmy.pl"} {
+		found := false
+		for _, host := range hosts {
+			if host == want {
+				found = true
+				break
+			}
+		}
+		if !found {
+			t.Fatalf("SupportedHosts does not contain %s", want)
+		}
+	}
+	hosts[0] = "mutated.example"
+	if again := SupportedHosts(); again[0] == "mutated.example" {
+		t.Fatal("SupportedHosts did not return a copy")
 	}
 }
 
@@ -112,6 +129,49 @@ func TestRecipeZeroValue(t *testing.T) {
 	}
 	if r.IngredientGroups != nil {
 		t.Error("zero Recipe has non-nil IngredientGroups")
+	}
+}
+
+func TestScrapeStructuredFields(t *testing.T) {
+	t.Parallel()
+
+	html := []byte(`<!doctype html><html><head>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Recipe","name":"Cake",
+"recipeCategory":["Dessert","Baking"],
+"recipeInstructions":[
+ {"@type":"HowToSection","name":"Batter","itemListElement":[
+   {"@type":"HowToStep","name":"Mix","text":"Stir the batter.","image":"https://example.com/mix.jpg"},
+   {"@type":"HowToTip","text":"Tip: do not overmix."}
+ ]},
+ {"@type":"HowToStep","text":"Bake for 30 minutes."}
+]}
+</script></head><body></body></html>`)
+
+	got, err := Scrape(html, "https://example.com/recipe", WithSupportedOnly(false))
+	if err != nil {
+		t.Fatal(err)
+	}
+	if got.Title != "Cake" {
+		t.Fatalf("title = %q", got.Title)
+	}
+	if len(got.Categories) != 2 || got.Categories[0] != "Dessert" || got.Categories[1] != "Baking" {
+		t.Fatalf("categories = %#v", got.Categories)
+	}
+	if len(got.InstructionsStructured) != 3 {
+		t.Fatalf("structured instructions = %#v", got.InstructionsStructured)
+	}
+	first := got.InstructionsStructured[0]
+	if first.Section != "Batter" || first.Name != "Mix" || first.Text != "Stir the batter." || first.ImageURL != "https://example.com/mix.jpg" || first.Kind != InstructionKindStep {
+		t.Fatalf("first instruction = %#v", first)
+	}
+	if got.InstructionsStructured[1].Kind != InstructionKindTip {
+		t.Fatalf("tip kind = %q", got.InstructionsStructured[1].Kind)
+	}
+	// The flat upstream representation keeps section and step names as lines;
+	// the structured view separates them.
+	if len(got.Instructions) != 4 || got.Instructions[0] != "Batter" || got.Instructions[1] != "Mix" {
+		t.Fatalf("flat instructions = %#v", got.Instructions)
 	}
 }
 

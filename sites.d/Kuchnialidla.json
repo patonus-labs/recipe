@@ -1,0 +1,22 @@
+{
+  "python_class": "Kuchnialidla",
+  "python_module": "rcpr",
+  "hosts": [
+    "kuchnialidla.pl",
+    "www.kuchnialidla.pl"
+  ],
+  "fixtures": [
+    "testdata/sites/kuchnialidla.pl/hummus.html",
+    "testdata/sites/kuchnialidla.pl/losos.html",
+    "testdata/sites/kuchnialidla.pl/tarta.html",
+    "testdata/sites/kuchnialidla.pl/tortilla.html",
+    "testdata/sites/kuchnialidla.pl/vichyssoise.html",
+    "testdata/sites/kuchnialidla.pl/wieprzowina.html"
+  ],
+  "implemented_fields": [
+    "description",
+    "ingredients",
+    "instructions"
+  ],
+  "go_file": "internal/sites/kuchnialidla.go"
+}

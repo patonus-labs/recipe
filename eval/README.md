@@ -20,7 +20,8 @@ The design is in [`docs/specs/2026-12-08-eval-design.md`](../docs/specs/2026-12-
 - `datasets/` — cached corpus and captured baselines (gitignored)
 - `reports/` — generated reports (gitignored)
 - `snapshots/` — committed phase regression baselines
-- `conformance/` — ported fixture tests (enabled with the conformance tag)
+- `conformance/` — ported upstream fixture tests (enabled with the conformance tag)
+- `extensions/` — committed rcpr parser-port fixtures and expectations
 
 ## Setup
 
@@ -59,7 +60,7 @@ go run ./cmd/eval portcard --class KwestiaSmaku
 # Inspect one case
 go run ./cmd/eval diff --case kwestiasmaku.com/kwestiasmaku_1
 
-# Compare the Go skeleton (JSONL stdin/stdout protocol)
+# Compare the Go library (JSONL stdin/stdout protocol)
 go run ./cmd/eval run --candidate-command 'go run ./cmd/candidate'
 
 # Gate ported sites only and reject regressions against the previous phase
@@ -67,6 +68,9 @@ go run ./cmd/eval gate --status ported --since snapshots/phase-0.json   --candid
 
 # Run the ported fixture conformance suite after tests are activated
 RECIPE_CONFORMANCE=1 go test -tags=conformance ./conformance -run TestFixtures
+
+# Run the rcpr extension fixtures (committed, no corpus required)
+go test ./extensions -count=1
 ```
 
 The CLI binary is `recipe-eval`; `go run ./cmd/eval` also works. The examples use
@@ -96,5 +100,6 @@ null value.
 The Python baseline is captured for recipe-scrapers 15.14.0. The root library
 now has the generic extraction pipeline; site-specific scrapers are being
 ported wave by wave. `cmd/candidate` wires the library into the eval protocol.
-`make eval-conformance` runs the ported fixture suite against the cached
-corpus.
+`make eval-conformance` runs the ported upstream fixture suite against the
+cached corpus. `make eval-extensions` runs the committed rcpr parser-port
+fixtures without the corpus or Python.
