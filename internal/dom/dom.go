@@ -5,19 +5,31 @@ package dom
 import (
 	"bytes"
 	"fmt"
+	"io"
 	"strings"
 
 	"github.com/PuerkitoBio/goquery"
+	"golang.org/x/net/html"
 )
 
 // Document is a parsed HTML document.
 type Document struct {
 	doc *goquery.Document
+	raw []byte
 }
 
 // Parse parses UTF-8 HTML.
 func Parse(html []byte) (*Document, error) {
-	doc, err := goquery.NewDocumentFromReader(bytes.NewReader(html))
+	doc, err := newDocument(bytes.NewReader(html))
+	if err != nil {
+		return nil, err
+	}
+	doc.raw = html
+	return doc, nil
+}
+
+func newDocument(reader io.Reader) (*Document, error) {
+	doc, err := goquery.NewDocumentFromReader(reader)
 	if err != nil {
 		return nil, fmt.Errorf("parse html: %w", err)
 	}
@@ -135,6 +147,101 @@ func (d *Document) TextNodes(selection *goquery.Selection) []string {
 	}
 	walk(selection)
 	return out
+}
+
+// Contains reports whether raw reports the given byte sequence. It is a cheap
+// pre-check before running selectors that are usually absent.
+func (d *Document) Contains(marker string) bool {
+	return d != nil && bytes.Contains(d.raw, []byte(marker))
+}
+
+// RootElement returns the document's html element.
+func (d *Document) RootElement() *html.Node {
+	if d == nil || d.doc == nil || len(d.doc.Nodes) == 0 {
+		return nil
+	}
+	var find func(*html.Node) *html.Node
+	find = func(node *html.Node) *html.Node {
+		for child := node.FirstChild; child != nil; child = child.NextSibling {
+			if child.Type == html.ElementNode && child.Data == "html" {
+				return child
+			}
+			if found := find(child); found != nil {
+				return found
+			}
+		}
+		return nil
+	}
+	return find(d.doc.Nodes[0])
+}
+
+// CanonicalHref returns the href of the first link[rel="canonical"].
+func (d *Document) CanonicalHref() string {
+	if d == nil {
+		return ""
+	}
+	var href string
+	d.WalkTags("link", func(node *html.Node) {
+		if href != "" {
+			return
+		}
+		if NodeAttr(node, "rel") == "canonical" {
+			href = NodeAttr(node, "href")
+		}
+	})
+	return href
+}
+
+// WalkTags visits every element with the given tag in document order.
+func (d *Document) WalkTags(tag string, fn func(*html.Node)) {
+	if d == nil || d.doc == nil || len(d.doc.Nodes) == 0 {
+		return
+	}
+	var walk func(*html.Node)
+	walk = func(node *html.Node) {
+		for child := node.FirstChild; child != nil; child = child.NextSibling {
+			if child.Type == html.ElementNode && child.Data == tag {
+				fn(child)
+			}
+			walk(child)
+		}
+	}
+	walk(d.doc.Nodes[0])
+}
+
+// NodeAttr returns an attribute from a raw DOM node, or "".
+func NodeAttr(node *html.Node, name string) string {
+	if node == nil {
+		return ""
+	}
+	for _, attr := range node.Attr {
+		if attr.Key == name {
+			return attr.Val
+		}
+	}
+	return ""
+}
+
+// NodeText returns the concatenated text beneath a raw DOM node.
+func NodeText(node *html.Node) string {
+	if node == nil {
+		return ""
+	}
+	if node.FirstChild != nil && node.FirstChild == node.LastChild && node.FirstChild.Type == html.TextNode {
+		return node.FirstChild.Data
+	}
+	var builder strings.Builder
+	var walk func(*html.Node)
+	walk = func(current *html.Node) {
+		if current.Type == html.TextNode {
+			builder.WriteString(current.Data)
+		}
+		for child := current.FirstChild; child != nil; child = child.NextSibling {
+			walk(child)
+		}
+	}
+	walk(node)
+	return builder.String()
 }
 
 // JoinText mirrors BeautifulSoup text concatenation for a selection.

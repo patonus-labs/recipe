@@ -7,8 +7,8 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/PuerkitoBio/goquery"
 	"github.com/patonus-labs/recipe/internal/dom"
+	"golang.org/x/net/html"
 )
 
 // ErrNotAvailable means the requested OpenGraph property is absent.
@@ -39,42 +39,83 @@ func Parse(html []byte, sourceURL string) (*Data, error) {
 	if err != nil {
 		return nil, err
 	}
-	data := &Data{
-		title:       metaContent(doc, "og:title"),
-		description: metaContent(doc, "og:description"),
-		siteName:    metaContent(doc, "og:site_name"),
-		image:       metaContent(doc, "og:image"),
-		imageWidth:  metaInt(doc, "og:image:width"),
-		imageHeight: metaInt(doc, "og:image:height"),
-	}
-	data.images = collectImages(doc)
-	if len(data.images) > 0 {
-		data.image = data.images[0].URL
-		data.imageWidth = data.images[0].Width
-		data.imageHeight = data.images[0].Height
+	return ParseDocument(doc, sourceURL)
+}
+
+// ParseDocument extracts OpenGraph metadata from an already parsed DOM.
+func ParseDocument(doc *dom.Document, sourceURL string) (*Data, error) {
+	data := &Data{}
+	images := make([]ImageCandidate, 0)
+	index := map[string]int{}
+	current := ""
+	var seenTitle, seenDescription, seenSiteName, seenWidth, seenHeight bool
+	doc.WalkTags("meta", func(meta *html.Node) {
+		property := dom.NodeAttr(meta, "property")
+		if property == "" {
+			property = dom.NodeAttr(meta, "name")
+		}
+		property = strings.ToLower(property)
+		content := dom.NodeAttr(meta, "content")
+		switch property {
+		case "og:title":
+			if !seenTitle {
+				data.title = content
+				seenTitle = true
+			}
+		case "og:description":
+			if !seenDescription {
+				data.description = content
+				seenDescription = true
+			}
+		case "og:site_name":
+			if !seenSiteName {
+				data.siteName = content
+				seenSiteName = true
+			}
+		case "og:image:width":
+			if !seenWidth {
+				_, _ = fmt.Sscanf(content, "%d", &data.imageWidth)
+				seenWidth = true
+			}
+			if current != "" && content != "" {
+				if position, exists := index[current]; exists {
+					_, _ = fmt.Sscanf(content, "%d", &images[position].Width)
+				}
+			}
+		case "og:image:height":
+			if !seenHeight {
+				_, _ = fmt.Sscanf(content, "%d", &data.imageHeight)
+				seenHeight = true
+			}
+			if current != "" && content != "" {
+				if position, exists := index[current]; exists {
+					_, _ = fmt.Sscanf(content, "%d", &images[position].Height)
+				}
+			}
+		case "og:image", "og:image:url", "og:image:secure_url", "twitter:image", "twitter:image:src":
+			if content == "" {
+				return
+			}
+			current = content
+			if _, exists := index[content]; exists {
+				return
+			}
+			source := "opengraph"
+			if strings.HasPrefix(property, "twitter:") {
+				source = "twitter"
+			}
+			index[content] = len(images)
+			images = append(images, ImageCandidate{URL: content, Source: source})
+		}
+	})
+	data.images = images
+	if len(images) > 0 {
+		data.image = images[0].URL
+		data.imageWidth = images[0].Width
+		data.imageHeight = images[0].Height
 	}
 	_ = sourceURL
 	return data, nil
-}
-
-func metaContent(doc *dom.Document, property string) string {
-	sel := doc.Selections("meta")
-	if sel == nil {
-		return ""
-	}
-	var out string
-	sel.EachWithBreak(func(_ int, item *goquery.Selection) bool {
-		prop, _ := item.Attr("property")
-		if prop == "" {
-			prop, _ = item.Attr("name")
-		}
-		if strings.EqualFold(prop, property) {
-			out, _ = item.Attr("content")
-			return false
-		}
-		return true
-	})
-	return out
 }
 
 // Title returns the og:title value.
@@ -123,66 +164,6 @@ func (d *Data) ImageDimensions() (int, int) {
 		return 0, 0
 	}
 	return d.imageWidth, d.imageHeight
-}
-
-func collectImages(doc *dom.Document) []ImageCandidate {
-	sel := doc.Selections("meta")
-	if sel == nil {
-		return nil
-	}
-	var images []ImageCandidate
-	index := map[string]int{}
-	current := ""
-	sel.Each(func(_ int, item *goquery.Selection) {
-		property, _ := item.Attr("property")
-		if property == "" {
-			property, _ = item.Attr("name")
-		}
-		property = strings.ToLower(property)
-		content, _ := item.Attr("content")
-		switch property {
-		case "og:image", "og:image:url", "og:image:secure_url", "twitter:image", "twitter:image:src":
-			if content == "" {
-				return
-			}
-			current = content
-			if _, exists := index[content]; exists {
-				return
-			}
-			source := "opengraph"
-			if strings.HasPrefix(property, "twitter:") {
-				source = "twitter"
-			}
-			index[content] = len(images)
-			images = append(images, ImageCandidate{URL: content, Source: source})
-		case "og:image:width", "og:image:height":
-			if current == "" || content == "" {
-				return
-			}
-			position, exists := index[current]
-			if !exists {
-				return
-			}
-			value := 0
-			_, _ = fmt.Sscanf(content, "%d", &value)
-			if property == "og:image:width" {
-				images[position].Width = value
-			} else {
-				images[position].Height = value
-			}
-		}
-	})
-	return images
-}
-
-func metaInt(doc *dom.Document, property string) int {
-	value := metaContent(doc, property)
-	if value == "" {
-		return 0
-	}
-	var parsed int
-	_, _ = fmt.Sscanf(value, "%d", &parsed)
-	return parsed
 }
 
 // Present reports whether any OpenGraph metadata exists.

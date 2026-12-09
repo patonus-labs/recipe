@@ -33,7 +33,7 @@ func extract(htmlBytes []byte, sourceURL string, cfg config) (*Recipe, error) {
 		}
 	}
 
-	doc, err := dom.Parse(htmlBytes)
+	doc, err := dom.ParseFiltered(htmlBytes)
 	if err != nil {
 		return nil, fmt.Errorf("%w: %w", ErrNotFound, err)
 	}
@@ -44,11 +44,11 @@ func extract(htmlBytes []byte, sourceURL string, cfg config) (*Recipe, error) {
 	if site, ok := sites.Lookup(hostname); ok {
 		schemaMode = schema.Mode(site.SchemaMode)
 	}
-	schemaData, err := schema.ParseMode(htmlBytes, schemaMode)
+	schemaData, err := schema.ParseModeDocument(htmlBytes, doc, schemaMode)
 	if err != nil {
 		return nil, fmt.Errorf("%w: %w", ErrNotFound, err)
 	}
-	og, err := opengraph.Parse(htmlBytes, sourceURL)
+	og, err := opengraph.ParseDocument(doc, sourceURL)
 	if err != nil {
 		og = nil
 	}
@@ -125,7 +125,7 @@ func extract(htmlBytes []byte, sourceURL string, cfg config) (*Recipe, error) {
 		out.Instructions = plugins.StripValues(splitInstructions(strings.Join(out.Instructions, "\n")))
 	}
 	if out.Ingredients != nil && (!hasSite || !siteImplements(siteInfo, "ingredient_groups")) {
-		groups, err := grouping.Default(out.Ingredients, htmlBytes)
+		groups, err := grouping.DefaultDocument(out.Ingredients, doc)
 		if err == nil {
 			out.IngredientGroups = make([]IngredientGroup, 0, len(groups))
 			for _, group := range groups {
@@ -140,7 +140,7 @@ func extract(htmlBytes []byte, sourceURL string, cfg config) (*Recipe, error) {
 	}
 	if !hasSite || !siteImplements(siteInfo, "notes") {
 		out.Notes = []string{}
-		if extracted, err := notes.Extract(htmlBytes); err == nil {
+		if extracted, err := notes.ExtractDocument(doc); err == nil {
 			out.Notes = extracted
 		}
 	}
@@ -539,7 +539,7 @@ func splitInstructions(value string) []string {
 }
 
 func canonicalURL(doc *dom.Document, sourceURL string) string {
-	href := doc.Attr("link[rel='canonical']", "href")
+	href := doc.CanonicalHref()
 	if href == "" {
 		return sourceURL
 	}
@@ -558,8 +558,8 @@ func canonicalURL(doc *dom.Document, sourceURL string) string {
 }
 
 func htmlLanguage(doc *dom.Document) string {
-	if value := doc.Attr("html", "lang"); value != "" {
-		return value
+	if root := doc.RootElement(); root != nil {
+		return dom.NodeAttr(root, "lang")
 	}
 	return ""
 }

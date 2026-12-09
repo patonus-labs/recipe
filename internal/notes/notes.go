@@ -21,12 +21,25 @@ func Extract(html []byte) ([]string, error) {
 	if err != nil {
 		return nil, err
 	}
+	return ExtractDocument(doc)
+}
 
-	if wprm := doc.Selection(".wprm-recipe-notes"); wprm != nil {
-		return extractWPRM(wprm), nil
+// ExtractDocument returns recipe notes from an already parsed DOM.
+func ExtractDocument(doc *dom.Document) ([]string, error) {
+	hasWPRM := doc.Contains("wprm-recipe-notes")
+	hasTasty := doc.Contains("tasty-recipes-notes")
+	if !hasWPRM && !hasTasty {
+		return []string{}, nil
 	}
-	if tasty := doc.Selection(".tasty-recipes-notes"); tasty != nil {
-		return extractTasty(tasty), nil
+	if hasWPRM {
+		if wprm := doc.Selection(".wprm-recipe-notes"); wprm != nil {
+			return extractWPRM(wprm), nil
+		}
+	}
+	if hasTasty {
+		if tasty := doc.Selection(".tasty-recipes-notes"); tasty != nil {
+			return extractTasty(tasty), nil
+		}
 	}
 	return []string{}, nil
 }

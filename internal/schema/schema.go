@@ -10,7 +10,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/PuerkitoBio/goquery"
+	"golang.org/x/net/html"
+
 	"github.com/patonus-labs/recipe/internal/dom"
 )
 
@@ -55,21 +56,41 @@ func ParseMode(htmlBytes []byte, mode Mode) (*Data, error) {
 	if err != nil {
 		return nil, err
 	}
-	items := make([]any, 0)
-	scripts := doc.Selections("script")
-	if scripts != nil {
-		scripts.Each(func(_ int, script *goquery.Selection) {
-			typ, _ := script.Attr("type")
-			if !strings.EqualFold(strings.TrimSpace(typ), "application/ld+json") {
-				return
-			}
-			var item any
-			if err := json.Unmarshal([]byte(sanitizeJSON(script.Text())), &item); err != nil {
-				return
-			}
-			items = append(items, item)
-		})
+	return parseModeWithDocument(doc, mode)
+}
+
+// ParseModeDocument extracts schema.org data using an already parsed DOM.
+// Plain modes can reuse doc; PaulaDeenMode re-parses because it rewrites the
+// script payload before HTML parsing.
+func ParseModeDocument(htmlBytes []byte, doc *dom.Document, mode Mode) (*Data, error) {
+	if mode == PaulaDeenMode {
+		htmlBytes = paulaDeenTrailingSemicolon.ReplaceAll(htmlBytes, []byte("}</script>"))
+		repaired, err := dom.Parse(htmlBytes)
+		if err != nil {
+			return nil, err
+		}
+		doc = repaired
 	}
+	return parseModeWithDocument(doc, mode)
+}
+
+func parseModeWithDocument(doc *dom.Document, mode Mode) (*Data, error) {
+	items := make([]any, 0)
+	doc.WalkTags("script", func(script *html.Node) {
+		typ := dom.NodeAttr(script, "type")
+		if !strings.EqualFold(strings.TrimSpace(typ), "application/ld+json") {
+			return
+		}
+		text := dom.NodeText(script)
+		if !schemaScriptRelevant(text) {
+			return
+		}
+		var item any
+		if err := json.Unmarshal([]byte(sanitizeJSON(text)), &item); err != nil {
+			return
+		}
+		items = append(items, item)
+	})
 	out := &Data{people: map[string]map[string]any{}, ratings: map[string]map[string]any{}, mode: mode}
 	for _, item := range items {
 		out.collectReferences(item)
@@ -106,7 +127,7 @@ func ParseMode(htmlBytes []byte, mode Mode) (*Data, error) {
 		}
 	}
 	if out.recipe == nil {
-		if micro, err := extractMicrodata(htmlBytes); err == nil && micro.Available() {
+		if micro, err := extractMicrodataDocument(doc); err == nil && micro.Available() {
 			out.recipe = micro.recipe
 			if micro.websiteName != "" {
 				out.websiteName = micro.websiteName
@@ -836,6 +857,20 @@ func instructionText(item any, mode Mode) []string {
 	return nil
 }
 
+func schemaScriptRelevant(text string) bool {
+	for _, marker := range []string{
+		"Recipe", "recipe",
+		"WebSite", "website",
+		"Person", "person",
+		"AggregateRating", "aggregaterating",
+	} {
+		if strings.Contains(text, marker) {
+			return true
+		}
+	}
+	return false
+}
+
 func stripCDATA(input string) string {
 	input = strings.TrimSpace(input)
 	input = strings.TrimPrefix(input, "//")
@@ -849,6 +884,9 @@ func stripCDATA(input string) string {
 
 func sanitizeJSON(input string) string {
 	input = stripCDATA(input)
+	if !jsonNeedsSanitize(input) {
+		return input
+	}
 	var builder strings.Builder
 	builder.Grow(len(input))
 	inString := false
@@ -896,6 +934,47 @@ func sanitizeJSON(input string) string {
 	cleaned := builder.String()
 	cleaned = trailingCommaPattern.ReplaceAllString(cleaned, "$1")
 	return cleaned
+}
+
+func jsonNeedsSanitize(input string) bool {
+	inString := false
+	escaped := false
+	for i := 0; i < len(input); i++ {
+		c := input[i]
+		if !inString {
+			switch {
+			case c == '"':
+				inString = true
+			case c == ',':
+				j := i + 1
+				for j < len(input) && (input[j] == ' ' || input[j] == '\t' || input[j] == '\n' || input[j] == '\r') {
+					j++
+				}
+				if j < len(input) && (input[j] == '}' || input[j] == ']') {
+					return true
+				}
+			case c < 0x20 && c != '\n' && c != '\r' && c != '\t':
+				return true
+			}
+			continue
+		}
+		if escaped {
+			escaped = false
+			continue
+		}
+		if c == '\\' {
+			escaped = true
+			continue
+		}
+		if c == '"' {
+			inString = false
+			continue
+		}
+		if c < 0x20 {
+			return true
+		}
+	}
+	return false
 }
 
 var trailingCommaPattern = regexp.MustCompile(`,\s*([}\]])`)

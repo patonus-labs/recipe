@@ -16,6 +16,10 @@ func extractMicrodata(htmlBytes []byte) (*Data, error) {
 	if err != nil {
 		return nil, err
 	}
+	return extractMicrodataDocument(doc)
+}
+
+func extractMicrodataDocument(doc *dom.Document) (*Data, error) {
 	empty := &Data{people: map[string]map[string]any{}, ratings: map[string]map[string]any{}}
 	scopes := doc.Selections("[itemscope]")
 	if scopes == nil {
