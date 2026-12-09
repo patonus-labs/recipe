@@ -17,3 +17,20 @@ func TestStripValues(t *testing.T) {
 		t.Fatalf("StripValues = %v", got)
 	}
 }
+
+func TestNormalizeTitleAndStripHTMLFastPaths(t *testing.T) {
+	if got := NormalizeTitle("  A   <b>Title</b>  "); got != "A Title" {
+		t.Fatalf("NormalizeTitle = %q", got)
+	}
+	if got := StripHTML("plain text"); got != "plain text" {
+		t.Fatalf("StripHTML = %q", got)
+	}
+	if got := StripHTML("<p>A &amp; B</p>"); got != "A & B" {
+		t.Fatalf("StripHTML tagged = %q", got)
+	}
+	values := []string{"one", "<p>two</p>"}
+	got := StripValues(values)
+	if got[0] != "one" || got[1] != "two" {
+		t.Fatalf("StripValues = %#v", got)
+	}
+}

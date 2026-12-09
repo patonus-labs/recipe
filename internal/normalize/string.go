@@ -12,6 +12,9 @@ var htmlTagRegex = regexp.MustCompile(`<[^>]*>`)
 // entities, strips tags, replaces entity-adjacent whitespace, applies the
 // upstream "((" and "))" rule, and collapses whitespace.
 func String(s string) string {
+	if !strings.ContainsAny(s, "&<\r\n\t\u00a0\u200b") && !strings.Contains(s, "u0026#039;") && (!strings.Contains(s, "((") || !strings.Contains(s, "))")) {
+		return finishNormalization(s)
+	}
 	unescaped := s
 	for prev := ""; prev != unescaped; {
 		prev = unescaped
@@ -35,7 +38,15 @@ func String(s string) string {
 		cleaned = strings.ReplaceAll(cleaned, "))", ")")
 	}
 
-	return pythonTrim(collapseWhitespace(cleaned))
+	return finishNormalization(cleaned)
+}
+
+func finishNormalization(s string) string {
+	s = pythonTrim(s)
+	if collapsed(s) {
+		return s
+	}
+	return pythonTrim(collapseWhitespace(s))
 }
 
 // CSVTags ports upstream csv_to_tags. Tags are trimmed, empty tags are

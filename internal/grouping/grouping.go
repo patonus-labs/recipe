@@ -52,6 +52,11 @@ func Default(ingredients []string, htmlBytes []byte) ([]Group, error) {
 	return WithSelectors(ingredients, htmlBytes, "", "")
 }
 
+// DefaultDocument groups ingredients using an already parsed DOM.
+func DefaultDocument(ingredients []string, doc *dom.Document) ([]Group, error) {
+	return WithSelectorsDocument(ingredients, doc, "", "")
+}
+
 // WithSelectors groups ingredients using the provided CSS selectors. If either
 // selector is empty, both are auto-detected like upstream's group_ingredients.
 // A count mismatch between selected elements and ingredients is an error.
@@ -60,7 +65,11 @@ func WithSelectors(ingredients []string, htmlBytes []byte, headingSelector, elem
 	if err != nil {
 		return nil, err
 	}
+	return WithSelectorsDocument(ingredients, doc, headingSelector, elementSelector)
+}
 
+// WithSelectorsDocument groups ingredients using an already parsed DOM.
+func WithSelectorsDocument(ingredients []string, doc *dom.Document, headingSelector, elementSelector string) ([]Group, error) {
 	if headingSelector == "" || elementSelector == "" {
 		headingSelector, elementSelector = detectSelectors(doc)
 	}
@@ -72,7 +81,18 @@ func WithSelectors(ingredients []string, htmlBytes []byte, headingSelector, elem
 }
 
 func detectSelectors(doc *dom.Document) (string, string) {
+	if !doc.Contains("wprm-recipe-ingredient") && !doc.Contains("wprm-recipe-group-name") && !doc.Contains("wprm-recipe-ingredients") && !doc.Contains("tasty-recipes-ingredients") {
+		return "", ""
+	}
 	for _, grouping := range defaultGroupings {
+		if grouping.headings[0] == ".wprm-recipe-ingredient-group h4" {
+			if !doc.Contains("wprm-recipe-ingredient") && !doc.Contains("wprm-recipe-group-name") && !doc.Contains("wprm-recipe-ingredients") {
+				continue
+			}
+		}
+		if grouping.headings[0] == ".tasty-recipes-ingredients-body p strong" && !doc.Contains("tasty-recipes-ingredients") {
+			continue
+		}
 		for _, headingSelector := range grouping.headings {
 			for _, elementSelector := range grouping.elements {
 				if hasMatches(doc, headingSelector) && hasMatches(doc, elementSelector) {
@@ -149,15 +169,15 @@ func groupIngredients(ingredients []string, doc *dom.Document, headingSelector, 
 	assignment := make([]int, len(items))
 	if len(items) > 0 {
 		scores := make([][]float64, len(items))
-		normalizedIngredients := make([]string, len(ingredients))
+		ingredientSets := make([]bigramSet, len(ingredients))
 		for j, ingredient := range ingredients {
-			normalizedIngredients[j] = normalizeFractions(ingredient)
+			ingredientSets[j] = newBigramSet(normalizeFractions(ingredient))
 		}
 		for i, ingredientItem := range items {
 			scores[i] = make([]float64, len(ingredients))
-			text := normalizeFractions(ingredientItem.text)
+			itemSet := newBigramSet(normalizeFractions(ingredientItem.text))
 			for j := range ingredients {
-				scores[i][j] = ScoreSentenceSimilarity(text, normalizedIngredients[j])
+				scores[i][j] = scoreBigramSets(itemSet, ingredientSets[j])
 			}
 		}
 		assignment = optimalAssignment(scores)

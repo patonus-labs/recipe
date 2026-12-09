@@ -7,26 +7,30 @@ import (
 	"strings"
 )
 
-var tagPattern = regexp.MustCompile(`<[^>]*>`)
+var (
+	tagPattern        = regexp.MustCompile(`<[^>]*>`)
+	whitespacePattern = regexp.MustCompile(`\s+`)
+)
 
 // StripHTML mirrors the upstream HTMLTagStripperPlugin stripper.
 func StripHTML(value string) string {
+	if !strings.ContainsAny(value, "&<") {
+		return value
+	}
 	value = html.UnescapeString(value)
-	value = tagPattern.ReplaceAllString(value, "")
+	if strings.Contains(value, "<") {
+		value = tagPattern.ReplaceAllString(value, "")
+	}
 	value = html.UnescapeString(value)
 	return value
 }
 
 // StripValues applies StripHTML to each value.
 func StripValues(values []string) []string {
-	if values == nil {
-		return nil
-	}
-	out := make([]string, len(values))
 	for i, value := range values {
-		out[i] = StripHTML(value)
+		values[i] = StripHTML(value)
 	}
-	return out
+	return values
 }
 
 // NormalizeTitle applies the title normalization plugin behavior.
@@ -43,6 +47,6 @@ func NormalizeTitle(value string) string {
 		value = strings.ReplaceAll(value, "((", "(")
 		value = strings.ReplaceAll(value, "))", ")")
 	}
-	value = regexp.MustCompile(`\s+`).ReplaceAllString(value, " ")
+	value = whitespacePattern.ReplaceAllString(value, " ")
 	return strings.TrimSpace(value)
 }

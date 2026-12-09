@@ -72,31 +72,34 @@ func ScoreSentenceSimilarity(first, second string) float64 {
 	if first == second {
 		return 1
 	}
+	return scoreBigramSets(newBigramSet(first), newBigramSet(second))
+}
 
-	firstRunes := []rune(first)
-	secondRunes := []rune(second)
-	if len(firstRunes) < 2 || len(secondRunes) < 2 {
+type bigramSet map[[2]rune]struct{}
+
+func newBigramSet(value string) bigramSet {
+	runes := []rune(value)
+	if len(runes) < 2 {
+		return nil
+	}
+	out := make(bigramSet, len(runes)-1)
+	for i := 0; i < len(runes)-1; i++ {
+		out[[2]rune{runes[i], runes[i+1]}] = struct{}{}
+	}
+	return out
+}
+
+func scoreBigramSets(first, second bigramSet) float64 {
+	if len(first) == 0 || len(second) == 0 {
 		return 0
 	}
-
-	firstBigrams := make(map[[2]rune]struct{}, len(firstRunes)-1)
-	for i := 0; i < len(firstRunes)-1; i++ {
-		firstBigrams[[2]rune{firstRunes[i], firstRunes[i+1]}] = struct{}{}
-	}
-
-	secondBigrams := make(map[[2]rune]struct{}, len(secondRunes)-1)
-	for i := 0; i < len(secondRunes)-1; i++ {
-		secondBigrams[[2]rune{secondRunes[i], secondRunes[i+1]}] = struct{}{}
-	}
-
 	intersection := 0
-	for bigram := range firstBigrams {
-		if _, ok := secondBigrams[bigram]; ok {
+	for bigram := range first {
+		if _, ok := second[bigram]; ok {
 			intersection++
 		}
 	}
-
-	return 2 * float64(intersection) / float64(len(firstBigrams)+len(secondBigrams))
+	return 2 * float64(intersection) / float64(len(first)+len(second))
 }
 
 // BestMatch returns the target string most similar to test. Fractions are

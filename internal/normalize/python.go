@@ -21,6 +21,23 @@ func pythonTrim(s string) string {
 	return strings.TrimFunc(s, isPythonSpace)
 }
 
+// collapsed reports whether s already has no leading/trailing whitespace and
+// no whitespace runs other than single ASCII spaces.
+func collapsed(s string) bool {
+	previousSpace := false
+	for i, r := range s {
+		if !isPythonSpace(r) {
+			previousSpace = false
+			continue
+		}
+		if r != ' ' || i == 0 || previousSpace {
+			return false
+		}
+		previousSpace = true
+	}
+	return true
+}
+
 // collapseWhitespace mirrors re.sub(r"\s+", " ", s) in Unicode mode.
 func collapseWhitespace(s string) string {
 	var b strings.Builder
