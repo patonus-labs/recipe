@@ -2,6 +2,7 @@ package normalize
 
 import (
 	"reflect"
+	"strings"
 	"testing"
 )
 
@@ -59,6 +60,19 @@ func TestString(t *testing.T) {
 		if got := String(test.input); got != test.want {
 			t.Errorf("String(%q) = %q, want %q", test.input, got, test.want)
 		}
+	}
+}
+
+func TestDecodeHTMLEntities(t *testing.T) {
+	if got := DecodeHTMLEntities("&amp;lt;p&amp;gt;x&amp;lt;/p&amp;gt;"); got != "<p>x</p>" {
+		t.Fatalf("DecodeHTMLEntities = %q, want %q", got, "<p>x</p>")
+	}
+
+	const layers = 1000
+	input := "&" + strings.Repeat("amp;", layers)
+	want := "&" + strings.Repeat("amp;", layers-maxHTMLEntityPasses)
+	if got := DecodeHTMLEntities(input); got != want {
+		t.Fatalf("DecodeHTMLEntities decoded %d layers, want %d", strings.Count(input, "amp;")-strings.Count(got, "amp;"), maxHTMLEntityPasses)
 	}
 }
 

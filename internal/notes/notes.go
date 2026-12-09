@@ -1,13 +1,13 @@
 package notes
 
 import (
-	"html"
 	"regexp"
 	"strings"
 
 	"github.com/PuerkitoBio/goquery"
 
 	"github.com/patonus-labs/recipe/internal/dom"
+	"github.com/patonus-labs/recipe/internal/normalize"
 )
 
 // Extract returns the recipe notes found in html.
@@ -159,14 +159,9 @@ var (
 )
 
 // normalizeString reproduces upstream's normalize_string, including its
-// repeated HTML unescaping and the conditional "((" / "))" cleanup.
+// bounded repeated HTML unescaping and the conditional "((" / "))" cleanup.
 func normalizeString(value string) string {
-	previous := ""
-	unescaped := value
-	for previous != unescaped {
-		previous = unescaped
-		unescaped = html.UnescapeString(unescaped)
-	}
+	unescaped := normalize.DecodeHTMLEntities(value)
 
 	cleaned := htmlTagPattern.ReplaceAllString(unescaped, "")
 	cleaned = strings.ReplaceAll(cleaned, "\u00c2\u00a0", " ")

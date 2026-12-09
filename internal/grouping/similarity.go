@@ -2,9 +2,10 @@ package grouping
 
 import (
 	"errors"
-	"html"
 	"regexp"
 	"strings"
+
+	"github.com/patonus-labs/recipe/internal/normalize"
 )
 
 // ErrNoTargets is returned by BestMatch when no target strings are provided.
@@ -39,15 +40,10 @@ func normalizeFractions(text string) string {
 }
 
 // normalizeString mirrors upstream's normalize_string for text extracted from
-// the DOM: unescape entities, strip tags, remove zero-width spaces, and
-// collapse whitespace.
+// the DOM: bounded entity decoding, tag stripping, zero-width space removal,
+// and whitespace collapsing.
 func normalizeString(value string) string {
-	previous := ""
-	unescaped := value
-	for previous != unescaped {
-		previous = unescaped
-		unescaped = html.UnescapeString(unescaped)
-	}
+	unescaped := normalize.DecodeHTMLEntities(value)
 
 	cleaned := tagPattern.ReplaceAllString(unescaped, "")
 	cleaned = strings.ReplaceAll(cleaned, "\u00a0", " ")
