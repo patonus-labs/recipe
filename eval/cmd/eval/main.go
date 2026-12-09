@@ -217,7 +217,7 @@ func cmdSnapshot(ctx context.Context, args []string) error {
 	if !ok {
 		return fmt.Errorf("unknown mode %q", *mode)
 	}
-	if err := applyCorrectnessFixesForMode(*mode, *bugsDir, cases); err != nil {
+	if err = applyCorrectnessFixesForMode(*mode, *bugsDir, cases); err != nil {
 		return err
 	}
 	results, err := executeComparison(ctx, cases, *candidate, modeThreshold)
@@ -316,7 +316,7 @@ func cmdRun(ctx context.Context, args []string, gate bool) error {
 	if !ok {
 		return fmt.Errorf("unknown mode %q", *mode)
 	}
-	if err := applyCorrectnessFixesForMode(*mode, *bugsDir, cases); err != nil {
+	if err = applyCorrectnessFixesForMode(*mode, *bugsDir, cases); err != nil {
 		return err
 	}
 	started := time.Now()
