@@ -111,7 +111,7 @@ func TestP4S8CookingLightFields(t *testing.T) {
 <div class="step">Bake.</div>
 </div>`
 	ctx := p4s8Context(t, body, "")
-	p4s8Check(t, p4s8Field(t, cookingLightScraper, "ingredients", ctx), "1/2 cup beans\n2 eggs")
+	p4s8Check(t, p4s8Field(t, cookingLightScraper, "ingredients", ctx), []string{"1/2 cup beans", "2 eggs"})
 	p4s8Check(t, p4s8Field(t, cookingLightScraper, "instructions", ctx), "Step 1 Mix well.\nBake.")
 	p4s8Check(t, p4s8Field(t, cookingLightScraper, "ratings", ctx), nil)
 }
@@ -240,7 +240,7 @@ func TestP4S8ReceitasNestleBRRatings(t *testing.T) {
 
 	body = `<div class="rating"><div class="stars stars--0"></div></div>`
 	got = p4s8Field(t, receitasNestleBRScraper, "ratings", p4s8Context(t, body, ""))
-	p4s8Check(t, got, 0)
+	p4s8Check(t, got, nil)
 
 	got = p4s8Field(t, receitasNestleBRScraper, "ratings", p4s8Context(t, `<div class="rating"></div>`, ""))
 	p4s8Check(t, got, nil)

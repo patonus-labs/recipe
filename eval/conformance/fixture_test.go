@@ -27,9 +27,10 @@ func TestFixtures(t *testing.T) {
 	if len(cases) == 0 {
 		t.Fatal("no conformance cases selected")
 	}
+	fixes := loadFixes(t)
 	for _, c := range cases {
 		c := c
-		t.Run(c.ID, func(t *testing.T) { runCase(t, c) })
+		t.Run(c.ID, func(t *testing.T) { runCase(t, c, fixes) })
 	}
 }
 
@@ -46,15 +47,16 @@ func TestSchemaOnly(t *testing.T) {
 		t.Fatal(err)
 	}
 	cases = FilterHosts(cases, hosts)
+	fixes := loadFixes(t)
 	for _, c := range cases {
 		c := c
 		t.Run(c.ID, func(t *testing.T) {
-			runCase(t, c)
+			runCase(t, c, fixes)
 		})
 	}
 }
 
-func runCase(t *testing.T, c Case) {
+func runCase(t *testing.T, c Case, fixes Fixes) {
 	t.Helper()
 	html, err := os.ReadFile(c.HTMLPath)
 	if err != nil {
@@ -67,7 +69,7 @@ func runCase(t *testing.T, c Case) {
 	if got == nil {
 		t.Fatal("Scrape returned nil recipe")
 	}
-	result := Check(c, got, compare.Options{FuzzyThreshold: 0.90, TimeTolerance: 1})
+	result := CheckWithFixes(c, got, fixes, compare.Options{FuzzyThreshold: 0.90, TimeTolerance: 1})
 	if result.Error != "" {
 		t.Fatalf("candidate error: %s", result.Error)
 	}
@@ -91,9 +93,10 @@ func TestOneField(t *testing.T) {
 		t.Fatal(err)
 	}
 	cases = FilterHosts(cases, hosts)
+	fixes := loadFixes(t)
 	for _, c := range cases {
 		c := c
-		t.Run(c.ID, func(t *testing.T) { runCase(t, c) })
+		t.Run(c.ID, func(t *testing.T) { runCase(t, c, fixes) })
 	}
 }
 
@@ -110,9 +113,10 @@ func TestMultiField(t *testing.T) {
 		t.Fatal(err)
 	}
 	cases = FilterHosts(cases, hosts)
+	fixes := loadFixes(t)
 	for _, c := range cases {
 		c := c
-		t.Run(c.ID, func(t *testing.T) { runCase(t, c) })
+		t.Run(c.ID, func(t *testing.T) { runCase(t, c, fixes) })
 	}
 }
 
@@ -134,8 +138,18 @@ func TestFieldRange(t *testing.T) {
 		t.Fatal(err)
 	}
 	cases = FilterHosts(cases, hosts)
+	fixes := loadFixes(t)
 	for _, c := range cases {
 		c := c
-		t.Run(c.ID, func(t *testing.T) { runCase(t, c) })
+		t.Run(c.ID, func(t *testing.T) { runCase(t, c, fixes) })
 	}
+}
+
+func loadFixes(t *testing.T) Fixes {
+	t.Helper()
+	fixes, err := LoadFixes("../bugs")
+	if err != nil {
+		t.Fatal(err)
+	}
+	return fixes
 }

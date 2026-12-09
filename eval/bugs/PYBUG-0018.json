@@ -16,10 +16,17 @@
   "discovered_at": "2026-12-08",
   "upstream_issue": "",
   "baseline_commit": "1146a5788f5ee0419569f129ca64f116edce49af",
-  "port_status": "pending_site",
+  "port_status": "fixed",
   "post_port_action": "fix_in_go",
   "cases": [
     "projectgezond.nl/projectgezond"
   ],
-  "review": "Confirmed against plugins/static_values.py."
+  "review": "Confirmed against plugins/static_values.py. Fixed in the correctness phase.",
+  "fixes": [
+    {
+      "case_id": "projectgezond.nl/projectgezond",
+      "field": "ratings",
+      "expected_value": null
+    }
+  ]
 }

@@ -208,6 +208,12 @@ type Site struct {
 	Review            string   `json:"review,omitempty"`
 }
 
+type BugFix struct {
+	CaseID        string `json:"case_id"`
+	Field         string `json:"field"`
+	ExpectedValue any    `json:"expected_value"`
+}
+
 type Bug struct {
 	ID             string   `json:"id"`
 	Site           string   `json:"site"`
@@ -228,4 +234,5 @@ type Bug struct {
 	PostPortAction string   `json:"post_port_action"`
 	Cases          []string `json:"cases,omitempty"`
 	Review         string   `json:"review,omitempty"`
+	Fixes          []BugFix `json:"fixes,omitempty"`
 }

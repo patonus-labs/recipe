@@ -29,24 +29,26 @@ var cookingLightScraper = &Scraper{
 	},
 }
 
-func cookingLightIngredients(ctx *Context) string {
+func cookingLightIngredients(ctx *Context) []string {
 	if ctx == nil || ctx.DOM == nil {
-		return ""
+		return nil
 	}
 	container := ctx.DOM.Selection("div.ingredients")
 	if container == nil {
-		return ""
+		return nil
 	}
 	list := container.Find("ul").First()
 	if list.Length() == 0 {
-		return ""
+		return nil
 	}
 	items := list.Find("li")
 	parts := make([]string, 0, items.Length())
 	items.Each(func(_ int, item *goquery.Selection) {
-		parts = append(parts, normalize.String(item.Text()))
+		if text := normalize.String(item.Text()); text != "" {
+			parts = append(parts, text)
+		}
 	})
-	return strings.Join(parts, "\n")
+	return parts
 }
 
 func cookingLightInstructions(ctx *Context) string {

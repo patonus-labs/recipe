@@ -1,7 +1,7 @@
 # Go recipe-scrapers port — Library design
 
 Date: 2026-12-08
-Status: Reviewed
+Status: Correctness phase (post-migration)
 Companion: `2026-12-08-eval-design.md`
 Baseline: recipe-scrapers 15.14.0, commit
 `1146a5788f5ee0419569f129ca64f116edce49af`
@@ -12,9 +12,10 @@ Build a standalone Go library, `github.com/patonus-labs/recipe`, that extracts
 recipe data from HTML with behavior faithful to the pinned Python
 [recipe-scrapers](https://github.com/hhursev/recipe-scrapers) library.
 
-The migration is bug-for-bug. The Go library reproduces the pinned Python
-baseline's behavior, including known bugs. The eval harness records Python bugs
-in a registry; fixes happen after the site-porting phase.
+The migration phase completed bug-for-bug against the pinned Python baseline.
+The library is now in the correctness phase: the eval harness's bug registry is
+the oracle for registered fixes, and Python remains a diagnostic reference for
+fields without a registered bug.
 
 The library is parse-only. Callers supply HTML and the source URL. It does not
 fetch, render JavaScript, manage cookies, or bypass bot protection.
@@ -35,8 +36,8 @@ fetch, render JavaScript, manage cookies, or bypass bot protection.
 | Fallback semantics | Runtime exception semantics, not static class membership |
 | Presence | Explicit `Missing`; zero values do not imply absence |
 | Validation | Opt-in `WithRequireComplete()`; partial results by default |
-| Migration behavior | Bug-for-bug parity with the pinned Python baseline |
-| Bug fixes | Post-port only, driven by the eval bug registry |
+| Migration behavior | Correctness with the bug registry as the oracle |
+| Bug fixes | Active, driven by the eval bug registry |
 | Versioning | v0.x during migration and correctness work; v1 when stable |
 | License | MIT, with upstream attribution |
 
@@ -195,9 +196,9 @@ fields whose value happens to be zero, empty, or false.
 
 - A present empty string is not in `Missing`.
 - A present empty ingredient list is not in `Missing`.
-- A present rating of `0` is represented by a non-nil `RatingValue`.
+- A zero rating is treated as absent.
 - Durations are zero when absent; `Missing` distinguishes them from a
-  present zero, which upstream normalizes to `None` anyway.
+  present zero, which the correctness contract treats as absent.
 
 ### Errors
 
@@ -489,29 +490,35 @@ through the plugin rules above. Validation for completeness is opt-in.
 `cmd/scrape` uses it for debugging; the public `Recipe` exposes only `Missing`
 and `Warnings`.
 
-## Bug-for-bug policy
+## Correctness policy
 
-The pinned Python baseline is the oracle during migration. The baseline is
-defined by the commit in the header and the lock files in the eval module.
+The pinned Python baseline defined the migration. The bug registry now defines
+the expected value for every registered fix; Python remains a diagnostic
+reference for fields without a registered bug.
 
 Rules:
 
-- Every discovered Python bug gets a registry entry with a fixture, field,
+- Every discovered Python bug has a registry entry with a fixture, field,
   Python value, expected value, severity, and review.
-- The Go port reproduces the Python value. If Go diverges, the eval reports a
-  failure.
-- Bug fixes happen after site porting. The registry is the post-port backlog.
-- Go code comments reference the bug ID when reproducing a known bug.
-- Only three deviations are allowed during migration:
-  1. representation normalization, such as minutes vs duration
-  2. parser differences between BeautifulSoup and `x/net/html`
-  3. environment-specific behavior that cannot be reproduced
+- A fixed entry has one `fixes` entry per case and field. `expected_value`
+  replaces the Python value in correctness mode; `null` means the field is
+  absent.
+- Go implementations no longer reproduce a registered bug once its status is
+  `fixed`.
+- Non-bug fields continue to use the Python baseline as the regression
+  reference. `--mode parity` reports the raw Python comparison for diagnostics.
+- Go improvements are expected in the correctness phase and are captured in
+  the registry rather than treated as failures.
+- The bug registry lives in the eval module; the library spec treats it as an
+  external input.
 
-  Each requires review and a registry entry.
-- A Go improvement is a divergence, not a success, until the correctness phase.
+### rcpr integration contract
 
-The bug registry lives in the eval module; the library spec treats it as an
-external input.
+`Recipe` is the integration boundary. `InstructionsStructured` preserves step
+names, sections, tips, and step images; `Categories` preserves the tag list;
+`SourceURL`, `Host`, `Image`, `Ingredients`, `Warnings`, and `Missing` cover
+the import metadata. The typed result is the integration boundary; callers own
+their own cache/serialization format.
 
 ## Folder structure
 
@@ -593,7 +600,7 @@ eval baseline. For sites without a baseline, the set is derived from the Python
 class and marked for manual review.
 
 `cmd/corpus` runs the eval corpus against the ported library for development
-checks. The eval module owns the full baseline and parity report.
+checks. The eval module owns the full baseline and correctness report.
 
 ## Testing
 
@@ -647,10 +654,9 @@ The library is a separate module. `rcpr` consumes it through a `replace`
 directive during development and a tagged version later.
 
 The integration adapter maps `recipe.Recipe` to the backend's schema JSON or
-models. The backend keeps its LLM fallback and validation gate. The library
-supplies deterministic extraction only. `InstructionsStructured` preserves the
-step names, tips, and step images rcpr's UI needs; `Categories` preserves the
-tag list without splitting the comma-joined upstream string.
+models. `InstructionsStructured` and `Categories` provide the structured model
+path. The backend keeps its LLM fallback, cache format, and validation gate. The
+library supplies deterministic extraction only.
 
 Four rcpr-only hosts are registered as extension sites:
 aniagotuje.pl, kuchnialidla.pl, zajadam.pl, and gotujmy.pl. kwestiasmaku.com
@@ -664,7 +670,7 @@ remains an upstream site. The extension gate is `make eval-extensions`.
    normalization, registry, golden harness.
 3. **First sites**: four `rcpr` domains plus upstream `kwestiasmaku.com` for
    parity.
-4. **Site ports**: bug-for-bug, driven by the eval gate.
+4. **Site ports**: completed; correctness fixes are driven by the bug registry.
 5. **Post-port correctness**: fix registry bugs, switch the eval to correctness
    mode.
 6. **Stable release**: v1 after the API and behavior stabilize.

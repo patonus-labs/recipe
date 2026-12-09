@@ -69,8 +69,7 @@ func argiroTitle(ctx *Context) string {
 	return argiroStrippedText(ctx, title)
 }
 
-// argiroCategory reproduces PYBUG-0007: upstream returns a list of every tag
-// link, including duplicates, and the migration preserves that value.
+// argiroCategory returns each visible tag once, preserving page order.
 func argiroCategory(ctx *Context) []string {
 	out := []string{}
 	if ctx == nil || ctx.DOM == nil {
@@ -80,8 +79,14 @@ func argiroCategory(ctx *Context) []string {
 	if links == nil {
 		return out
 	}
+	seen := map[string]bool{}
 	links.Each(func(_ int, link *goquery.Selection) {
-		out = append(out, argiroStrippedText(ctx, link))
+		text := argiroStrippedText(ctx, link)
+		if text == "" || seen[text] {
+			return
+		}
+		seen[text] = true
+		out = append(out, text)
 	})
 	return out
 }

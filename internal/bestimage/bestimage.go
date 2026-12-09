@@ -40,6 +40,9 @@ func Select(primary string, schemaImages []Candidate, meta []Candidate, enabled 
 		return primary
 	}
 	if best := selectBest(candidates); best != "" {
+		if isJunkURL(best) {
+			return ""
+		}
 		return best
 	}
 	return primary
@@ -193,7 +196,7 @@ var (
 	dimensionPattern   = regexp.MustCompile(`(?:^|[^0-9])([0-9]{3,5})[xX]([0-9]{3,5})(?:[^0-9]|$)`)
 	queryWidthPattern  = regexp.MustCompile(`(?i)[?&](?:w|width)=([0-9]{3,5})`)
 	queryHeightPattern = regexp.MustCompile(`(?i)[?&](?:h|height)=([0-9]{3,5})`)
-	junkURLPattern     = regexp.MustCompile(`(?i)(?:^|[/.-])(?:favicon|apple-touch-icon|icon(?:[.-][\w-]+)?|logo)(?:[/.?-]|$)`)
+	junkURLPattern     = regexp.MustCompile(`(?i)(?:^|[/._-])(?:favicon[\w-]*|apple-touch-icon|icon(?:[.-][\w-]+)?|logo(?:[._-][\w-]+)?|placeholder[\w-]*|default(?:[._-][\w-]+)?\.(?:jpe?g|png|webp|gif|avif))(?:[/._-]|$)`)
 )
 
 func dimensionsFromURL(raw string) (int, int, bool) {

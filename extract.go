@@ -229,7 +229,7 @@ func setSiteField(out *Recipe, field string, value any) bool {
 		switch v := value.(type) {
 		case []string:
 			out.Categories = append([]string(nil), v...)
-			out.Category = strings.Join(v, ",")
+			out.Category = strings.Join(v, ", ")
 		default:
 			out.Category = asString(value)
 			if out.Category == "" {

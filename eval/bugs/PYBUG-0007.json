@@ -23,7 +23,10 @@
     "ΣΥΝΤΑΓΕΣ ΓΙΑ ΠΑΙΔΙΑ",
     "VEGETARIAN"
   ],
-  "expected_value": "ΑΥΓΑ, 30 ΛΕΠΤΑ ΓΕΥΜΑΤΑ, BRUNCH, ΠΡΩΙΝΟ, ΣΝΑΚ, ΣΥΝΤΑΓΕΣ ΓΙΑ ΠΑΙΔΙΑ, VEGETARIAN",
+  "expected_value": {
+    "argiro.gr/argiro_1": "ΑΥΓΑ, 30 ΛΕΠΤΑ ΓΕΥΜΑΤΑ, BRUNCH, ΠΡΩΙΝΟ, ΣΝΑΚ, ΣΥΝΤΑΓΕΣ ΓΙΑ ΠΑΙΔΙΑ, VEGETARIAN",
+    "argiro.gr/argiro_2": "ΛΑΔΕΡΑ, ΛΑΧΑΝΙΚΑ, ΚΥΡΙΩΣ ΓΕΥΜΑΤΑ, VEGAN, VEGETARIAN, ΝΗΣΤΙΣΙΜΑ, ΧΩΡΙΣ ΓΛΟΥΤΕΝΗ, ΕΛΛΗΝΙΚΗ, ΚΑΛΟΚΑΙΡΙΝΑ ΦΑΓΗΤΑ, ΠΑΡΑΔΟΣΙΑΚΑ ΦΑΓΗΤΑ, ΠΑΡΟΣ"
+  },
   "kind": "wrong_type",
   "severity": "major",
   "evidence": "Argiro.category() returns a list and duplicates every tag (16 entries, 7 unique). The documented type is str. Both Argiro fixtures exhibit the duplication.",
@@ -31,11 +34,23 @@
   "discovered_at": "2026-12-08",
   "upstream_issue": "",
   "baseline_commit": "1146a5788f5ee0419569f129ca64f116edce49af",
-  "port_status": "pending_site",
+  "port_status": "fixed",
   "post_port_action": "fix_in_go",
   "cases": [
     "argiro.gr/argiro_1",
     "argiro.gr/argiro_2"
   ],
-  "review": "Confirmed against the docs type and argiro.py. Comma-joined unique values proposed as the simple string contract."
+  "review": "Confirmed against the docs type and argiro.py. Comma-joined unique values proposed as the simple string contract. Fixed in the correctness phase.",
+  "fixes": [
+    {
+      "case_id": "argiro.gr/argiro_1",
+      "field": "category",
+      "expected_value": "ΑΥΓΑ, 30 ΛΕΠΤΑ ΓΕΥΜΑΤΑ, BRUNCH, ΠΡΩΙΝΟ, ΣΝΑΚ, ΣΥΝΤΑΓΕΣ ΓΙΑ ΠΑΙΔΙΑ, VEGETARIAN"
+    },
+    {
+      "case_id": "argiro.gr/argiro_2",
+      "field": "category",
+      "expected_value": "ΛΑΔΕΡΑ, ΛΑΧΑΝΙΚΑ, ΚΥΡΙΩΣ ΓΕΥΜΑΤΑ, VEGAN, VEGETARIAN, ΝΗΣΤΙΣΙΜΑ, ΧΩΡΙΣ ΓΛΟΥΤΕΝΗ, ΕΛΛΗΝΙΚΗ, ΚΑΛΟΚΑΙΡΙΝΑ ΦΑΓΗΤΑ, ΠΑΡΑΔΟΣΙΑΚΑ ΦΑΓΗΤΑ, ΠΑΡΟΣ"
+    }
+  ]
 }

@@ -26,6 +26,20 @@ func TestTwentyFourKitchenInstructionsMergeFormats(t *testing.T) {
 	}
 }
 
+func TestTwentyFourKitchenDeduplicatesFormats(t *testing.T) {
+	ctx := testContext(t, `<html><body>
+	<div class="preparation-step"><div class="field--name-field-text">Mix.</div></div>
+	<div class="preparation-text"><p>Mix.</p><p>Bake.</p></div>
+	</body></html>`)
+	value, handled, err := twentyFourKitchenInstructions(ctx)
+	if err != nil || !handled {
+		t.Fatalf("instructions: handled=%v err=%v", handled, err)
+	}
+	if value != "Mix.\nBake." {
+		t.Fatalf("instructions = %#v", value)
+	}
+}
+
 func TestTwentyFourKitchenDropsTitlePurpose(t *testing.T) {
 	ctx := testContext(t, `<html><head><script type="application/ld+json">
 	{"@context":"https://schema.org","@type":"Recipe","name":"Pizza",

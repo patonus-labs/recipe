@@ -14,10 +14,17 @@
   "discovered_at": "2026-12-08",
   "upstream_issue": "",
   "baseline_commit": "1146a5788f5ee0419569f129ca64f116edce49af",
-  "port_status": "pending_site",
+  "port_status": "fixed",
   "post_port_action": "fix_in_go",
   "cases": [
     "aberlehome.com/aberlehome_2"
   ],
-  "review": "Confirmed against the public method docs and the scraper fallback implementation."
+  "review": "Confirmed against the public method docs and the scraper fallback implementation. Fixed in the correctness phase.",
+  "fixes": [
+    {
+      "case_id": "aberlehome.com/aberlehome_2",
+      "field": "ratings",
+      "expected_value": 4.9
+    }
+  ]
 }

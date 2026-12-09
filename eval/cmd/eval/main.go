@@ -190,9 +190,10 @@ func cmdSnapshot(ctx context.Context, args []string) error {
 	out := fs.String("out", "snapshots/phase.json", "snapshot output")
 	phase := fs.String("phase", "", "phase name")
 	candidate := fs.String("candidate-command", "", "candidate JSONL command")
-	mode := fs.String("mode", "parity", "parity or correctness")
+	mode := fs.String("mode", "correctness", "parity or correctness")
 	manifestPath := fs.String("manifest", "manifest/sites.json", "site manifest")
 	thresholdPath := fs.String("thresholds", "configs/thresholds.yaml", "thresholds")
+	bugsDir := fs.String("bugs", "bugs", "bug registry directory")
 	coveragePath := fs.String("coverage", "", "coverage JSON map")
 	if err := fs.Parse(args); err != nil {
 		return err
@@ -215,6 +216,9 @@ func cmdSnapshot(ctx context.Context, args []string) error {
 	modeThreshold, ok := thresholds.Modes[*mode]
 	if !ok {
 		return fmt.Errorf("unknown mode %q", *mode)
+	}
+	if err := applyCorrectnessFixesForMode(*mode, *bugsDir, cases); err != nil {
+		return err
 	}
 	results, err := executeComparison(ctx, cases, *candidate, modeThreshold)
 	if err != nil {
@@ -247,10 +251,11 @@ func cmdRun(ctx context.Context, args []string, gate bool) error {
 	candidate := fs.String("candidate-command", "", "candidate JSONL command; omit for baseline-only")
 	site := fs.String("site", "", "only this host")
 	status := fs.String("status", "all", "all, ported, verified, not_started, in_progress")
-	mode := fs.String("mode", "parity", "parity or correctness")
+	mode := fs.String("mode", "correctness", "parity or correctness")
 	limit := fs.Int("limit", 0, "limit cases")
 	manifestPath := fs.String("manifest", "manifest/sites.json", "site manifest")
 	thresholdPath := fs.String("thresholds", "configs/thresholds.yaml", "thresholds")
+	bugsDir := fs.String("bugs", "bugs", "bug registry directory")
 	since := fs.String("since", "", "previous phase snapshot")
 	coveragePath := fs.String("coverage", "", "coverage JSON map for regression checks")
 	if err := fs.Parse(args); err != nil {
@@ -311,6 +316,9 @@ func cmdRun(ctx context.Context, args []string, gate bool) error {
 	if !ok {
 		return fmt.Errorf("unknown mode %q", *mode)
 	}
+	if err := applyCorrectnessFixesForMode(*mode, *bugsDir, cases); err != nil {
+		return err
+	}
 	started := time.Now()
 	results, err := executeComparison(ctx, cases, *candidate, modeThreshold)
 	if err != nil {
@@ -365,6 +373,43 @@ func gateFailures(results []compare.CaseResult, thresholds *config.Thresholds) i
 		}
 	}
 	return failed
+}
+
+func applyCorrectnessFixesForMode(mode, bugsDir string, cases []model.BaselineCase) error {
+	if mode != "correctness" {
+		return nil
+	}
+	bugs, err := manifest.LoadBugs(bugsDir)
+	if err != nil {
+		return fmt.Errorf("load bugs: %w", err)
+	}
+	applyBugFixes(cases, bugs)
+	return nil
+}
+
+func applyBugFixes(cases []model.BaselineCase, bugs []model.Bug) {
+	index := make(map[string]int, len(cases))
+	for i := range cases {
+		index[cases[i].CaseID] = i
+	}
+	for _, bug := range bugs {
+		if bug.PortStatus != "fixed" {
+			continue
+		}
+		for _, fix := range bug.Fixes {
+			position, ok := index[fix.CaseID]
+			if !ok {
+				continue
+			}
+			field, ok := cases[position].Fields[fix.Field]
+			if !ok {
+				continue
+			}
+			field.Value = fix.ExpectedValue
+			field.Error = nil
+			cases[position].Fields[fix.Field] = field
+		}
+	}
 }
 
 func executeComparison(ctx context.Context, cases []model.BaselineCase, candidate string, modeThreshold config.ModeThreshold) ([]compare.CaseResult, error) {

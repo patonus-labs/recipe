@@ -77,6 +77,14 @@ func Validate(m *model.SiteManifest, bugs []model.Bug, baselineCommit string) []
 		if baselineCommit != "" && b.BaselineCommit != "" && b.BaselineCommit != baselineCommit {
 			problems = append(problems, fmt.Sprintf("bug %s baseline_commit does not match lock", b.ID))
 		}
+		if b.PortStatus == "fixed" && len(b.Fixes) == 0 {
+			problems = append(problems, fmt.Sprintf("bug %s is fixed without fixes", b.ID))
+		}
+		for _, fix := range b.Fixes {
+			if fix.CaseID == "" || fix.Field == "" {
+				problems = append(problems, fmt.Sprintf("bug %s has an incomplete fix", b.ID))
+			}
+		}
 	}
 	for i, site := range m.Sites {
 		if len(site.Hosts) == 0 {

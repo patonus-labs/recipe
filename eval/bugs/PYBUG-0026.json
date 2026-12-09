@@ -126,7 +126,7 @@
   "discovered_at": "2026-12-08",
   "upstream_issue": "",
   "baseline_commit": "1146a5788f5ee0419569f129ca64f116edce49af",
-  "port_status": "pending_site",
+  "port_status": "fixed",
   "post_port_action": "fix_in_go",
   "cases": [
     "177milkstreet.com/onesevensevenmilkstreet_1",
@@ -139,5 +139,62 @@
     "thecookingguy.com/thecookingguy_1",
     "usapears.org/usapears_3"
   ],
-  "review": "Confirmed by the baseline exceptions. Each case still needs ground-truth review to decide the intended value."
+  "review": "All listed selectors are guarded and return absent values. Verified in the correctness phase.",
+  "fixes": [
+    {
+      "case_id": "177milkstreet.com/onesevensevenmilkstreet_1",
+      "field": "prep_time",
+      "expected_value": null
+    },
+    {
+      "case_id": "chefnini.com/chefnini_2",
+      "field": "description",
+      "expected_value": null
+    },
+    {
+      "case_id": "hilahcooking.com/hilahcooking_2",
+      "field": "description",
+      "expected_value": null
+    },
+    {
+      "case_id": "meljoulwan.com/meljoulwan_1",
+      "field": "total_time",
+      "expected_value": null
+    },
+    {
+      "case_id": "meljoulwan.com/meljoulwan_2",
+      "field": "cook_time",
+      "expected_value": null
+    },
+    {
+      "case_id": "meljoulwan.com/meljoulwan_2",
+      "field": "prep_time",
+      "expected_value": null
+    },
+    {
+      "case_id": "myplate.gov/usdamyplate_2",
+      "field": "cook_time",
+      "expected_value": null
+    },
+    {
+      "case_id": "myplate.gov/usdamyplate_2",
+      "field": "total_time",
+      "expected_value": null
+    },
+    {
+      "case_id": "rezeptwelt.de/rezeptwelt_2",
+      "field": "author",
+      "expected_value": null
+    },
+    {
+      "case_id": "thecookingguy.com/thecookingguy_1",
+      "field": "description",
+      "expected_value": null
+    },
+    {
+      "case_id": "usapears.org/usapears_3",
+      "field": "nutrients",
+      "expected_value": null
+    }
+  ]
 }

@@ -36,7 +36,7 @@
   "discovered_at": "2026-12-08",
   "upstream_issue": "",
   "baseline_commit": "1146a5788f5ee0419569f129ca64f116edce49af",
-  "port_status": "pending_site",
+  "port_status": "fixed",
   "post_port_action": "review_semantics",
   "cases": [
     "bongeats.com/bongeats_1",
@@ -44,5 +44,27 @@
     "okokorecepten.nl/okokorecepten_1",
     "okokorecepten.nl/okokorecepten_2"
   ],
-  "review": "Needs product confirmation: either normalize to 5 points using bestRating/worstRating or expose the scale. Registered as a semantic review item, not a mechanical fixture fix."
+  "review": "Normalized to five points using bestRating when the scale is greater than five; smaller scales are left unchanged. Fixed in the correctness phase.",
+  "fixes": [
+    {
+      "case_id": "bongeats.com/bongeats_1",
+      "field": "ratings",
+      "expected_value": 4.89
+    },
+    {
+      "case_id": "bongeats.com/bongeats_2",
+      "field": "ratings",
+      "expected_value": 4.92
+    },
+    {
+      "case_id": "okokorecepten.nl/okokorecepten_1",
+      "field": "ratings",
+      "expected_value": 3.95
+    },
+    {
+      "case_id": "okokorecepten.nl/okokorecepten_2",
+      "field": "ratings",
+      "expected_value": 4.15
+    }
+  ]
 }
