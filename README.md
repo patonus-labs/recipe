@@ -30,12 +30,16 @@ for the full design and the public `Recipe` contract.
 make check             # format, tidy, generation, vet, staticcheck, lint,
                         # tests, build, vuln, coverage, eval checks
 make test-race         # requires a C toolchain (CI runs this)
+make fuzz              # coverage-guided fuzzing, 30s per target
 make vuln
 make cover-check       # root library statement coverage floor
 make eval-cover-check  # eval harness statement coverage floor
 make eval-check
 make eval-conformance  # strict conformance across ported sites
 ```
+
+Fuzzing targets and corpus conventions are described in
+[`docs/fuzzing.md`](docs/fuzzing.md).
 
 CI runs formatting, tidy, vet, staticcheck, golangci-lint, race tests, and
 govulncheck for both modules.

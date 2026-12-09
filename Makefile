@@ -4,10 +4,12 @@ STATICCHECK ?= staticcheck
 GOVULNCHECK ?= govulncheck
 ROOT_COVER_MIN ?= 75
 EVAL_COVER_MIN ?= 30
+FUZZTIME ?= 30s
 LIB_PKGS := $(shell go list ./... | grep -v '/cmd/' | grep -v '/internal/sites')
+FUZZ_PKGS := $(shell $(GO) list ./... | grep -v '/cmd/' | grep -v '/internal/sites')
 EVAL_PKGS := $(shell cd eval && go list ./... | grep -v '/cmd/')
 
-.PHONY: all check fmt fmt-check tidy-check gen-check vet staticcheck lint test test-race vuln build cover cover-check eval-cover eval-cover-check eval-check eval-conformance eval-test eval-lint eval-vet eval-vuln eval-build
+.PHONY: all check fmt fmt-check tidy-check gen-check vet staticcheck lint test test-race fuzz vuln build cover cover-check eval-cover eval-cover-check eval-check eval-conformance eval-test eval-lint eval-vet eval-vuln eval-build
 
 all: check
 
@@ -44,6 +46,18 @@ test:
 
 test-race:
 	CGO_ENABLED=1 $(GO) test -race ./...
+
+# Run every fuzz target once, sequentially. The normal test target already runs
+# each committed seed corpus entry; this target runs the coverage-guided engine.
+fuzz:
+	@set -eu; \
+	for pkg in $(FUZZ_PKGS); do \
+		targets=$$($(GO) test -list '^Fuzz' $$pkg | awk '/^Fuzz/'); \
+		for target in $$targets; do \
+			echo "fuzzing $$pkg $$target for $(FUZZTIME)"; \
+			$(GO) test -run '^$$' -fuzz "^$$target$$" -fuzztime=$(FUZZTIME) $$pkg; \
+		done; \
+	done
 
 vuln:
 	$(GOVULNCHECK) ./...

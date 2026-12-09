@@ -575,7 +575,8 @@ checks. The eval module owns the full baseline and parity report.
 - Eval integration: the migration gate runs in the `eval` module; the library
   repo does not commit the full upstream corpus.
 - Fuzz targets for JSON-LD, microdata, durations, fractions, yields, and
-  malformed HTML.
+  malformed HTML. See `docs/fuzzing.md` for the implemented targets and corpus
+  workflow.
 - `go test -race ./...`.
 - Example tests for pkg.go.dev.
 
