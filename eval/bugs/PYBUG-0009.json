@@ -20,11 +20,23 @@
   "discovered_at": "2026-12-08",
   "upstream_issue": "",
   "baseline_commit": "1146a5788f5ee0419569f129ca64f116edce49af",
-  "port_status": "pending_site",
+  "port_status": "fixed",
   "post_port_action": "fix_in_go",
   "cases": [
     "tofoo.co.uk/tofoo_1",
     "tofoo.co.uk/tofoo_2"
   ],
-  "review": "Confirmed against the docs type and tofoo.py."
+  "review": "Confirmed against the docs type and tofoo.py. Fixed in the correctness phase.",
+  "fixes": [
+    {
+      "case_id": "tofoo.co.uk/tofoo_1",
+      "field": "yields",
+      "expected_value": "1 serving"
+    },
+    {
+      "case_id": "tofoo.co.uk/tofoo_2",
+      "field": "yields",
+      "expected_value": "2 servings"
+    }
+  ]
 }

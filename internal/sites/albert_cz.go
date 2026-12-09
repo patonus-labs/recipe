@@ -30,12 +30,13 @@ var albertCzScraper = &Scraper{
 
 func albertCzCategory(ctx *Context) (any, bool, error) {
 	if ctx == nil || ctx.Schema == nil {
-		return "", true, nil
+		return nil, false, nil
 	}
 	value, err := ctx.Schema.Category()
 	if err != nil {
-		// SchemaOrg.category() returns None when recipeCategory is absent.
-		return "", true, nil
+		// Absent category stays absent so schema fallback and Missing remain
+		// accurate.
+		return nil, false, nil
 	}
 	return value, true, nil
 }

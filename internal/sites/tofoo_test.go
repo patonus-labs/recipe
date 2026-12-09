@@ -48,7 +48,7 @@ func TestTofooFields(t *testing.T) {
 		"author":       "The Tofoo co.",
 		"title":        "Banh Mi",
 		"keywords":     []string{"Naked", "Lunch"},
-		"yields":       2,
+		"yields":       "2 servings",
 		"prep_time":    5,
 		"cook_time":    15,
 		"total_time":   20,

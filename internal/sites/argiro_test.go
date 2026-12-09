@@ -133,6 +133,17 @@ func TestArgiroYieldsAndCategory(t *testing.T) {
 	if got := argiroTestField(t, ctx, "category"); !reflect.DeepEqual(got, wantCategory) {
 		t.Fatalf("category = %#v, want %#v", got, wantCategory)
 	}
+
+	duplicateCtx := testContext(t, `<html><body>
+	<div class="article__tags"><ul>
+	<li class="tag_item"><a>Eggs</a></li>
+	<li class="tag_item"><a>Brunch</a></li>
+	<li class="tag_item"><a>Eggs</a></li>
+	</ul></div>
+	</body></html>`)
+	if got := argiroTestField(t, duplicateCtx, "category"); !reflect.DeepEqual(got, wantCategory) {
+		t.Fatalf("deduplicated category = %#v, want %#v", got, wantCategory)
+	}
 	if got := argiroTestField(t, ctx, "description"); got != "A description" {
 		t.Fatalf("description = %v", got)
 	}

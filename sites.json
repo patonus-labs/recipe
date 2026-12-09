@@ -3657,6 +3657,7 @@
       "implemented_fields": [
         "author",
         "host",
+        "instructions",
         "site_name"
       ],
       "go_file": "internal/sites/food_network.go"

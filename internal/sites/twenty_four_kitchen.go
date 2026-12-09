@@ -49,12 +49,21 @@ func twentyFourKitchenInstructions(ctx *Context) (any, bool, error) {
 		return nil, false, nil
 	}
 	instructions := []string{}
+	seen := map[string]bool{}
+	add := func(text string) {
+		text = strings.TrimSpace(text)
+		if text == "" || seen[text] {
+			return
+		}
+		seen[text] = true
+		instructions = append(instructions, text)
+	}
 	steps := ctx.DOM.Selections(".preparation-step .field--name-field-text")
 	if steps != nil {
 		steps.Each(func(_ int, step *goquery.Selection) {
 			text := twentyFourKitchenStrippedText(ctx, step)
 			if !strings.HasPrefix(strings.ToLower(text), "stap:") {
-				instructions = append(instructions, text)
+				add(text)
 			}
 		})
 	}
@@ -63,9 +72,7 @@ func twentyFourKitchenInstructions(ctx *Context) (any, bool, error) {
 		paragraphs.Each(func(_ int, paragraph *goquery.Selection) {
 			text := twentyFourKitchenStrippedText(ctx, paragraph)
 			cleaned := strings.TrimSpace(twentyFourKitchenStepRegex.ReplaceAllString(text, ""))
-			if cleaned != "" {
-				instructions = append(instructions, cleaned)
-			}
+			add(cleaned)
 		})
 	}
 	return strings.Join(instructions, "\n"), true, nil

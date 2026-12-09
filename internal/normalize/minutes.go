@@ -36,6 +36,9 @@ func Minutes(value any) (minutes int, ok bool, err error) {
 	switch v := value.(type) {
 	case string:
 		if n, parsed := parsePythonInt(v); parsed {
+			if n < 0 {
+				return 0, false, nil
+			}
 			return n, true, nil
 		}
 		return minutesFromText(v)
@@ -45,15 +48,15 @@ func Minutes(value any) (minutes int, ok bool, err error) {
 		}
 		return 0, true, nil
 	case int:
-		return v, true, nil
+		return nonNegativeMinutes(v)
 	case int8:
-		return int(v), true, nil
+		return nonNegativeMinutes(int(v))
 	case int16:
-		return int(v), true, nil
+		return nonNegativeMinutes(int(v))
 	case int32:
-		return int(v), true, nil
+		return nonNegativeMinutes(int(v))
 	case int64:
-		return int(v), true, nil
+		return nonNegativeMinutes(int(v))
 	case uint:
 		return int(v), true, nil
 	case uint8:
@@ -89,11 +92,29 @@ func minutesFromFloat(f float64) (int, bool, error) {
 	if math.IsNaN(f) || math.IsInf(f, 0) {
 		return 0, false, fmt.Errorf("%w: %v", ErrInvalidTime, f)
 	}
+	if f < 0 {
+		return 0, false, nil
+	}
 	return int(f), true, nil
+}
+
+func nonNegativeMinutes(value int) (int, bool, error) {
+	if value < 0 {
+		return 0, false, nil
+	}
+	return value, true, nil
 }
 
 func minutesFromText(text string) (int, bool, error) {
 	timeText := text
+	trimmed := strings.TrimSpace(text)
+	upper := strings.ToUpper(trimmed)
+	// Negative durations are not valid recipe times. Reject both leading-sign
+	// forms and malformed ISO durations with the sign inside the period
+	// (for example PT-475323H41M52S).
+	if strings.HasPrefix(trimmed, "-") || (strings.HasPrefix(upper, "P") && strings.Contains(trimmed, "-")) {
+		return 0, false, nil
+	}
 
 	// Upstream partitions at the first hyphen and then at the first " to "
 	// before attempting ISO parsing. This is why malformed negative ISO

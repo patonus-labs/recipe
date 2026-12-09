@@ -175,14 +175,14 @@ func TestSelect(t *testing.T) {
 			want:    "https://img.test/recipe.jpg",
 		},
 		{
-			name:    "all junk returns last junk",
+			name:    "all junk returns no image",
 			primary: "https://img.test/favicon.ico",
 			schema: []Candidate{
 				{URL: "https://img.test/logo.png", Width: 1, Height: 1},
 			},
 			enabled: true,
 			baseURL: "https://img.test/recipe",
-			want:    "https://img.test/logo.png",
+			want:    "",
 		},
 		{
 			name:    "data primary is discarded",
@@ -371,6 +371,10 @@ func TestIsJunkURL(t *testing.T) {
 		{"nested icon", "https://img.test/assets/icons/icon.png", true},
 		{"iconic is not junk", "https://img.test/images/iconic.jpg", false},
 		{"logotype is not junk", "https://img.test/logotype.png", false},
+		{"logo suffix", "https://img.test/cropped-New-Dad_s-Kitchen-LOGO_F3.jpg", true},
+		{"favicon suffix", "https://img.test/Favicon2020-copy-1024x1024.jpg", true},
+		{"recipe placeholder", "https://img.test/default_images/recipe_placeholder_1.jpg", true},
+		{"default image", "https://img.test/foodnetwork-image-default.webp", true},
 		{"query is not checked", "https://img.test/recipe.jpg?ref=logo", false},
 		{"ordinary image", "https://img.test/recipe.jpg", false},
 	}

@@ -14,7 +14,7 @@
   "discovered_at": "2026-12-08",
   "upstream_issue": "",
   "baseline_commit": "1146a5788f5ee0419569f129ca64f116edce49af",
-  "port_status": "pending_site",
+  "port_status": "fixed",
   "post_port_action": "fix_in_go",
   "cases": [
     "aldi-sued.de/aldisued_legacy_aem",
@@ -25,5 +25,42 @@
     "receitasnestle.com.br/receitasnestlebr_1",
     "spisbedre.dk/spisbedre_1"
   ],
-  "review": "Confirmed against _schemaorg.py: the string '0' is truthy, unlike numeric 0."
+  "review": "Confirmed against _schemaorg.py: the string '0' is truthy, unlike numeric 0. Fixed in the correctness phase.",
+  "fixes": [
+    {
+      "case_id": "aldi-sued.de/aldisued_legacy_aem",
+      "field": "ratings",
+      "expected_value": null
+    },
+    {
+      "case_id": "fitmencook.com/fitmencook_1",
+      "field": "ratings",
+      "expected_value": null
+    },
+    {
+      "case_id": "fitmencook.com/fitmencook_2",
+      "field": "ratings",
+      "expected_value": null
+    },
+    {
+      "case_id": "fitmencook.com/fitmencook_3",
+      "field": "ratings",
+      "expected_value": null
+    },
+    {
+      "case_id": "magimix.com/magimix_1",
+      "field": "ratings",
+      "expected_value": null
+    },
+    {
+      "case_id": "receitasnestle.com.br/receitasnestlebr_1",
+      "field": "ratings",
+      "expected_value": null
+    },
+    {
+      "case_id": "spisbedre.dk/spisbedre_1",
+      "field": "ratings",
+      "expected_value": null
+    }
+  ]
 }

@@ -20,7 +20,7 @@ The design is in [`docs/specs/2026-12-08-eval-design.md`](../docs/specs/2026-12-
 - `datasets/` — cached corpus and captured baselines (gitignored)
 - `reports/` — generated reports (gitignored)
 - `snapshots/` — committed phase regression baselines
-- `conformance/` — ported upstream fixture tests (enabled with the conformance tag)
+- `conformance/` — bug-aware upstream fixture tests (enabled with the conformance tag)
 - `extensions/` — committed rcpr parser-port fixtures and expectations
 
 ## Setup
@@ -60,13 +60,17 @@ go run ./cmd/eval portcard --class KwestiaSmaku
 # Inspect one case
 go run ./cmd/eval diff --case kwestiasmaku.com/kwestiasmaku_1
 
-# Compare the Go library (JSONL stdin/stdout protocol)
+# Compare the Go library in correctness mode (the default)
 go run ./cmd/eval run --candidate-command 'go run ./cmd/candidate'
 
-# Gate ported sites only and reject regressions against the previous phase
-go run ./cmd/eval gate --status ported --since snapshots/phase-0.json   --candidate-command 'go run ./cmd/candidate'
+# Diagnostic Python parity comparison
+go run ./cmd/eval run --mode parity --candidate-command 'go run ./cmd/candidate'
 
-# Run the ported fixture conformance suite after tests are activated
+# Correctness gate for ported sites
+go run ./cmd/eval gate --mode correctness --status ported \
+  --since snapshots/correctness.json --candidate-command 'go run ./cmd/candidate'
+
+# Run the bug-aware fixture conformance suite
 RECIPE_CONFORMANCE=1 go test -tags=conformance ./conformance -run TestFixtures
 
 # Run the rcpr extension fixtures (committed, no corpus required)
@@ -97,9 +101,10 @@ null value.
 
 ## Current status
 
-The Python baseline is captured for recipe-scrapers 15.14.0. The root library
-now has the generic extraction pipeline; site-specific scrapers are being
-ported wave by wave. `cmd/candidate` wires the library into the eval protocol.
-`make eval-conformance` runs the ported upstream fixture suite against the
-cached corpus. `make eval-extensions` runs the committed rcpr parser-port
+The Python baseline is captured for recipe-scrapers 15.14.0. The library is in
+the correctness phase: `cmd/eval` applies the registered bug fixes by default,
+so fixed behavior is the oracle. Python parity remains available with
+`--mode parity` as a diagnostic. `make eval-correctness` runs the correctness
+gate, `make eval-conformance` runs the bug-aware upstream fixture suite
+against the cached corpus, and `make eval-extensions` runs the committed rcpr parser-port
 fixtures without the corpus or Python.

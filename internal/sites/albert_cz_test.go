@@ -40,7 +40,10 @@ func TestAlbertCzMetaDescriptionWins(t *testing.T) {
 	<script type="application/ld+json">{"@context":"https://schema.org","@type":"Recipe","name":"Soup","description":"Schema description","recipeCategory":"","recipeIngredient":["1 carrot"],"recipeInstructions":[]}</script>
 	</head><body></body></html>`)
 	expectP7Shard7Field(t, albertCzScraper, ctx, "description", "Meta description")
-	expectP7Shard7Field(t, albertCzScraper, ctx, "category", "")
+	value, handled, err := albertCzScraper.Fields["category"](ctx)
+	if err != nil || handled || value != nil {
+		t.Fatalf("category = %#v handled=%v err=%v, want absent", value, handled, err)
+	}
 	expectP7Shard7Field(t, albertCzScraper, ctx, "author", "Albert")
 	expectP7Shard7Field(t, albertCzScraper, ctx, "site_name", "Albert")
 }

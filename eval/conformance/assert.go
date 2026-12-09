@@ -6,17 +6,56 @@ import (
 
 	"github.com/patonus-labs/recipe"
 	"github.com/patonus-labs/recipe/eval/internal/compare"
+	"github.com/patonus-labs/recipe/eval/internal/manifest"
 	"github.com/patonus-labs/recipe/eval/internal/model"
 )
 
+// Fixes maps a case ID and field to the correctness-phase expected value.
+type Fixes map[string]map[string]any
+
+// LoadFixes reads fixed bug-registry entries from dir.
+func LoadFixes(dir string) (Fixes, error) {
+	bugs, err := manifest.LoadBugs(dir)
+	if err != nil {
+		return nil, err
+	}
+	fixes := Fixes{}
+	for _, bug := range bugs {
+		if bug.PortStatus != "fixed" {
+			continue
+		}
+		for _, fix := range bug.Fixes {
+			fields := fixes[fix.CaseID]
+			if fields == nil {
+				fields = map[string]any{}
+				fixes[fix.CaseID] = fields
+			}
+			fields[fix.Field] = fix.ExpectedValue
+		}
+	}
+	return fixes, nil
+}
+
 // Check compares a Go recipe against one fixture's expected JSON.
 func Check(c Case, got *recipe.Recipe, opts compare.Options) compare.CaseResult {
+	return CheckWithFixes(c, got, nil, opts)
+}
+
+// CheckWithFixes compares against the Python expectations after applying the
+// registered correctness fixes for the case.
+func CheckWithFixes(c Case, got *recipe.Recipe, fixes Fixes, opts compare.Options) compare.CaseResult {
 	py := model.BaselineCase{
 		CaseID: c.ID,
 		Host:   c.Host,
 		Fields: make(map[string]model.FieldResult, len(c.Expected)),
 	}
 	for field, value := range c.Expected {
+		if !knownField(field) {
+			continue
+		}
+		py.Fields[field] = model.FieldResult{Value: value}
+	}
+	for field, value := range fixes[c.ID] {
 		if !knownField(field) {
 			continue
 		}

@@ -79,7 +79,11 @@ func tofooYields(ctx *Context) (any, bool, error) {
 	if err != nil {
 		return nil, true, err
 	}
-	return value, true, nil
+	yield, err := normalize.Yields(strconv.Itoa(value))
+	if err != nil {
+		return nil, true, err
+	}
+	return yield, true, nil
 }
 
 func tofooMinutes(ctx *Context, label string) (int, error) {

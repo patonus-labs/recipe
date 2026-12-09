@@ -110,7 +110,7 @@ func receitasNestleBRRatings(ctx *Context) any {
 			continue
 		}
 		number, err := strconv.Atoi(value)
-		if err == nil {
+		if err == nil && number > 0 {
 			return number
 		}
 	}

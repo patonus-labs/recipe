@@ -24,10 +24,27 @@
   "discovered_at": "2026-12-08",
   "upstream_issue": "",
   "baseline_commit": "1146a5788f5ee0419569f129ca64f116edce49af",
-  "port_status": "pending_site",
+  "port_status": "fixed",
   "post_port_action": "fix_in_go",
   "cases": [
     "cookinglight.com/cookinglight"
   ],
-  "review": "Confirmed against docs/contributing/in-depth-guide-scraper-functions.md and cookinglight.py."
+  "review": "Confirmed against docs/contributing/in-depth-guide-scraper-functions.md and cookinglight.py. Fixed in the correctness phase.",
+  "fixes": [
+    {
+      "case_id": "cookinglight.com/cookinglight",
+      "field": "ingredients",
+      "expected_value": [
+        "1/2 cup Savory Stewed Black Beans, warmed",
+        "1 teaspoon olive oil",
+        "1/2 cup grape tomatoes",
+        "1/4 cup fresh corn kernels (from 1 ear)",
+        "1/2 medium-sized ripe avocado, thinly sliced",
+        "1 medium radish, very thinly sliced",
+        "2 tablespoons fresh cilantro leaves",
+        "1/4 teaspoon kosher salt",
+        "1/8 teaspoon black pepper"
+      ]
+    }
+  ]
 }

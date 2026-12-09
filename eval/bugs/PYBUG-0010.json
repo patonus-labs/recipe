@@ -14,7 +14,7 @@
   "discovered_at": "2026-12-08",
   "upstream_issue": "",
   "baseline_commit": "1146a5788f5ee0419569f129ca64f116edce49af",
-  "port_status": "pending_site",
+  "port_status": "fixed",
   "post_port_action": "fix_in_go",
   "cases": [
     "drinkoteket.se/drinkoteket_1",
@@ -32,5 +32,77 @@
     "usapears.org/usapears_3",
     "weightwatchers.com/weightwatcherspublic_1"
   ],
-  "review": "Confirmed against the docs type and _schemaorg.py. The field should be absent or an empty list."
+  "review": "Confirmed against the docs type and _schemaorg.py. The field should be absent or an empty list. Fixed in the correctness phase.",
+  "fixes": [
+    {
+      "case_id": "drinkoteket.se/drinkoteket_1",
+      "field": "keywords",
+      "expected_value": []
+    },
+    {
+      "case_id": "drinkoteket.se/drinkoteket_2",
+      "field": "keywords",
+      "expected_value": []
+    },
+    {
+      "case_id": "erinscozykitchen.com/erinscozykitchen_2",
+      "field": "keywords",
+      "expected_value": []
+    },
+    {
+      "case_id": "forksoverknives.com/forksoverknives",
+      "field": "keywords",
+      "expected_value": []
+    },
+    {
+      "case_id": "lacucinaitaliana.com/lacucinaitaliana",
+      "field": "keywords",
+      "expected_value": []
+    },
+    {
+      "case_id": "leukerecepten.nl/leukerecepten",
+      "field": "keywords",
+      "expected_value": []
+    },
+    {
+      "case_id": "ndr.de/ndr_1",
+      "field": "keywords",
+      "expected_value": []
+    },
+    {
+      "case_id": "realfood.tesco.com/realfoodtesco_2",
+      "field": "keywords",
+      "expected_value": []
+    },
+    {
+      "case_id": "receitas.ig.com.br/ig",
+      "field": "keywords",
+      "expected_value": []
+    },
+    {
+      "case_id": "sunset.com/sunset_1",
+      "field": "keywords",
+      "expected_value": []
+    },
+    {
+      "case_id": "usapears.org/usapears_1",
+      "field": "keywords",
+      "expected_value": []
+    },
+    {
+      "case_id": "usapears.org/usapears_2",
+      "field": "keywords",
+      "expected_value": []
+    },
+    {
+      "case_id": "usapears.org/usapears_3",
+      "field": "keywords",
+      "expected_value": []
+    },
+    {
+      "case_id": "weightwatchers.com/weightwatcherspublic_1",
+      "field": "keywords",
+      "expected_value": []
+    }
+  ]
 }

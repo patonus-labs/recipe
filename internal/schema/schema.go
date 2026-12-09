@@ -379,7 +379,9 @@ func (d *Data) Author() (string, error) {
 		}
 	}
 	if text, isString := value.(string); isString && text != "" {
-		return strings.TrimSpace(text), nil
+		if normalized := normalizeString(text); normalized != "" {
+			return normalized, nil
+		}
 	}
 	return "", ErrNotAvailable
 }
@@ -727,10 +729,20 @@ func (d *Data) Ratings() (float64, error) {
 	if err != nil {
 		return 0, ErrNotAvailable
 	}
-	// Upstream checks truthiness after reading ratingValue: numeric zero is
-	// falsy and raises, while the strings "0" and "0.0" are truthy.
-	if _, isString := value.(string); !isString && number == 0 {
+	// A zero rating carries no information, regardless of whether the source
+	// encoded it as a number or a string.
+	if number <= 0 {
 		return 0, ErrNotAvailable
+	}
+	// Some sites publish a 10- or 100-point scale. Normalize to five points
+	// when bestRating is present so consumers see a consistent scale.
+	if best, ok := d.ratingField("bestRating"); ok && best != nil {
+		if bestValue, err := strconv.ParseFloat(strings.TrimSpace(fmt.Sprint(best)), 64); err == nil && bestValue > 5 {
+			number = number / bestValue * 5
+		}
+	}
+	if number > 5 {
+		number = 5
 	}
 	return math.Round(number*100) / 100, nil
 }

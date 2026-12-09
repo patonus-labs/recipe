@@ -87,6 +87,7 @@ jobs:
       - name: Regression gate
         run: |
           go run ./cmd/eval gate \
+            --mode correctness \
             --status ported \
-            --since snapshots/phase-7.json \
+            --since snapshots/correctness.json \
             --candidate-command /tmp/recipe-candidate

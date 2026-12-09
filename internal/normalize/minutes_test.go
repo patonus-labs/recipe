@@ -51,7 +51,7 @@ func TestMinutesFixtures(t *testing.T) {
 
 		// A successful int() conversion bypasses the zero=>None rule.
 		{"0", 0, true},
-		{"-90", -90, true},
+		{"-90", 0, false}, // negative durations are invalid
 		{"+90", 90, true},
 		{" 90 ", 90, true},
 		{"1_000", 1000, true},
@@ -94,18 +94,18 @@ func TestMinutesFixtures(t *testing.T) {
 		{"P1W", 0, false},
 		{"P1Y", 0, false},
 		{"+PT1H", 60, true},
-		{"-PT1H", 60, true}, // partition at "-" yields "PT1H"
+		{"-PT1H", 0, false}, // negative durations are invalid
 		{"P1DT", 1440, true},
 		{"PT", 0, false},
 		{"P", 0, false},
 		{"P T", 0, false},
 		{"12–15 minutes", 0, false}, // en dash is not a recognized separator
 
-		// Malformed/negative ISO durations fall through to the regex and
-		// preserve the upstream values.
-		{"P-1DT2H", 1560, true},
-		{"PT-1H30M", 90, true},
-		{"P1DT-2H", 120, true},
+		// Malformed/negative ISO durations are rejected.
+		{"P-1DT2H", 0, false},
+		{"PT-1H30M", 0, false},
+		{"PT-475323H41M52S", 0, false},
+		{"P1DT-2H", 0, false},
 		{"P1DT2H-", 0, false},
 
 		// isodate's alternative date-time parser. Only the date's

@@ -36,7 +36,8 @@ make vuln
 make cover-check       # root library statement coverage floor
 make eval-cover-check  # eval harness statement coverage floor
 make eval-check
-make eval-conformance  # strict conformance across ported upstream sites
+make eval-correctness  # correctness gate with registered bug fixes
+make eval-conformance  # bug-aware upstream fixture suite
 make eval-extensions   # committed rcpr parser-port fixtures
 ```
 
@@ -67,14 +68,23 @@ cd eval && go test ./extensions -run '^$' -bench . -benchmem
 
 ## Status
 
-The recipe-scrapers 15.14.0 migration is complete:
+The recipe-scrapers 15.14.0 migration is complete and the gate has moved from
+Python parity to correctness:
 
 - **647 upstream site classes ported** across **749 hosts**
-- **1,132 upstream fixture cases pass** strict comparison with zero critical,
-  major, or minor differences
+- **1,132 upstream fixture cases pass** correctness with the registered bug
+  fixes applied
+- **26 documented upstream bugs fixed** and gated by `make eval-correctness`
+  (see [`docs/correctness-fixes.md`](docs/correctness-fixes.md))
 - **4 rcpr extension sites** (aniagotuje.pl, kuchnialidla.pl, zajadam.pl,
   gotujmy.pl) pass **12 committed extension fixtures**
 - `MobKitchen` is excluded because upstream has no fixture for it
-- 26 documented upstream bugs are preserved for parity
+- `--mode parity` remains available as a diagnostic comparison, but it is no
+  longer the merge gate
 
-Core library coverage is 82.5%; eval harness coverage is 37.9%.
+The rcpr integration boundary is documented in
+[`docs/integration-rcpr.md`](docs/integration-rcpr.md). The typed `Recipe`,
+`InstructionsStructured`, and `Categories` are the contract; callers map them
+directly to their own models or cache DTO.
+
+Core library coverage is 82.6%; eval harness coverage is 37.1%.

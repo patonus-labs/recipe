@@ -1,7 +1,7 @@
 # Go recipe-scrapers port — Migration eval design
 
 Date: 2026-12-08
-Status: Reviewed
+Status: Correctness phase active (post-migration)
 Companion: `2026-12-08-library-design.md`
 Baseline: recipe-scrapers 15.14.0, commit
 `1146a5788f5ee0419569f129ca64f116edce49af`
@@ -13,8 +13,8 @@ recipe-scrapers baseline. The harness supports partial ports: only sites marked
 `ported` are gated on strict parity. Unported sites are measured through generic
 fallback and tracked as migration backlog.
 
-The harness also records Python bugs. The port is bug-for-bug: known Python bugs
-are reproduced during migration and fixed only after site porting ends.
+The harness records Python bugs. The migration phase reproduced them bug-for-bug;
+the correctness phase now uses the registry expected values as the oracle.
 
 ## Non-goals
 
@@ -30,8 +30,8 @@ are reproduced during migration and fixed only after site porting ends.
 |---|---|
 | Baseline | recipe-scrapers 15.14.0, pinned environment and commit |
 | Candidate | Go library, same fixtures |
-| Default mode | `parity` during migration |
-| Post-port mode | `correctness`, with non-bug parity as regression |
+| Default mode | `correctness` after migration; `parity` remains diagnostic |
+| Correctness mode | Bug registry expected values, with non-bug parity as regression |
 | Unit of progress | Site, not page |
 | Partial-port support | Port manifest states |
 | Bug tracking | Machine-readable registry with reproduction fixtures |
@@ -57,7 +57,9 @@ change.
 
 ## Two-phase model
 
-### Phase A: parity (migration)
+### Phase A: parity (completed migration)
+
+The migration phase is complete. Its rules are retained for historical context.
 
 - Oracle: pinned Python baseline.
 - Gate: Go output matches Python at the canonical comparison tier, including
@@ -67,13 +69,14 @@ change.
 - Allowed deviations: representation normalization, parser differences, and
   environment-specific behavior, all reviewed and recorded.
 
-### Phase B: correctness (post-port)
+### Phase B: correctness (active)
 
-- Oracle: human gold and the bug registry's expected values.
+- Oracle: the bug registry's expected values, with human review.
 - Gate: fixed bugs stay fixed; non-bug parity remains a regression check.
 - Bug fixes: expected. Each fix updates the registry and adds a correctness
   test.
 - Python remains a reference for fields not affected by a fix.
+- The default mode is `correctness`. `--mode parity` is a diagnostic view.
 
 ## Inputs
 
@@ -266,24 +269,28 @@ the host-to-Go-file mapping. A generator keeps them in sync; R14/R15 validate.
 
 Statuses:
 
-- `must_reproduce`: Go must match Python's buggy output.
-- `reproduced`: verified.
-- `diverged`: Go differs; parity failure unless explicitly deferred.
+- `must_reproduce`: legacy migration status; Go must match Python's buggy output.
+- `reproduced`: legacy migration status; verified.
+- `diverged`: Go differs; requires review.
 - `pending_site`: site not yet ported.
 - `env_specific`: parser or environment difference; reviewed.
-- `fixed`: post-port correctness phase.
+- `fixed`: correctness phase fix; requires a `fixes` array.
 - `wontfix`: reviewed, intentional.
+
+A `fixes` entry is `{case_id, field, expected_value}`. In correctness mode the
+expected value replaces the Python value for that case and field; `null`
+means the field is absent.
 
 Rules:
 
 - Every discovered bug gets an entry and a fixture.
-- Go reproduces the Python value during migration.
+- During migration Go reproduced the Python value; after a `fixed` entry the
+  expected value is authoritative.
 - No silent exceptions. A divergence is a failure unless it is a reviewed
   allowed deviation.
 - Code comments reference the bug ID.
-- Post-port fixes update the entry and add a correctness test.
-- A bug may affect multiple fixtures; use one entry per fixture/field or an
-  explicit `cases` list.
+- Correctness fixes update the entry with `fixes` and add a correctness test.
+- A bug may affect multiple fixtures; use an explicit `fixes` list.
 
 Discovery sources:
 

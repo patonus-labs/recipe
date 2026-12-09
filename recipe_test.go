@@ -175,6 +175,20 @@ func TestScrapeStructuredFields(t *testing.T) {
 	}
 }
 
+func TestSetSiteFieldCategoryList(t *testing.T) {
+	t.Parallel()
+	var got Recipe
+	if !setSiteField(&got, "category", []string{"altijd-lekker", "diner", "kerst"}) {
+		t.Fatal("category field was not handled")
+	}
+	if got.Category != "altijd-lekker, diner, kerst" {
+		t.Fatalf("category = %q", got.Category)
+	}
+	if len(got.Categories) != 3 || got.Categories[0] != "altijd-lekker" {
+		t.Fatalf("categories = %#v", got.Categories)
+	}
+}
+
 func TestRecipeFieldConstants(t *testing.T) {
 	t.Parallel()
 

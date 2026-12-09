@@ -14,7 +14,7 @@
   "discovered_at": "2026-12-08",
   "upstream_issue": "",
   "baseline_commit": "1146a5788f5ee0419569f129ca64f116edce49af",
-  "port_status": "pending_site",
+  "port_status": "fixed",
   "post_port_action": "fix_in_go",
   "cases": [
     "albert.cz/albertcz",
@@ -31,5 +31,72 @@
     "usapears.org/usapears_3",
     "weightwatchers.com/weightwatcherspublic_1"
   ],
-  "review": "Confirmed by comparing expected fixtures (field omitted) with the live value."
+  "review": "Confirmed by comparing expected fixtures (field omitted) with the live value. Fixed in the correctness phase.",
+  "fixes": [
+    {
+      "case_id": "albert.cz/albertcz",
+      "field": "category",
+      "expected_value": null
+    },
+    {
+      "case_id": "cookinglight.com/cookinglight",
+      "field": "category",
+      "expected_value": null
+    },
+    {
+      "case_id": "culy.nl/culy_1",
+      "field": "category",
+      "expected_value": null
+    },
+    {
+      "case_id": "culy.nl/culy_2",
+      "field": "category",
+      "expected_value": null
+    },
+    {
+      "case_id": "erinscozykitchen.com/erinscozykitchen_1",
+      "field": "category",
+      "expected_value": null
+    },
+    {
+      "case_id": "erinscozykitchen.com/erinscozykitchen_2",
+      "field": "category",
+      "expected_value": null
+    },
+    {
+      "case_id": "myrecipes.com/myrecipes",
+      "field": "category",
+      "expected_value": null
+    },
+    {
+      "case_id": "ninjatestkitchen.eu/ninjatestkitchen_1",
+      "field": "category",
+      "expected_value": null
+    },
+    {
+      "case_id": "receitas.ig.com.br/ig",
+      "field": "category",
+      "expected_value": null
+    },
+    {
+      "case_id": "sunset.com/sunset_1",
+      "field": "category",
+      "expected_value": null
+    },
+    {
+      "case_id": "sunset.com/sunset_2",
+      "field": "category",
+      "expected_value": null
+    },
+    {
+      "case_id": "usapears.org/usapears_3",
+      "field": "category",
+      "expected_value": null
+    },
+    {
+      "case_id": "weightwatchers.com/weightwatcherspublic_1",
+      "field": "category",
+      "expected_value": null
+    }
+  ]
 }

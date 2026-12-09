@@ -177,8 +177,35 @@ func TestRatingsZeroSemantics(t *testing.T) {
 
 	body = `{"@context":"https://schema.org","@type":"Recipe","name":"x","aggregateRating":{"@type":"AggregateRating","ratingValue":"0.0"}}`
 	data = parseJSONLD(t, body)
-	if got, err := data.Ratings(); err != nil || got != 0 {
-		t.Fatalf("string zero rating = %v, %v", got, err)
+	if _, err := data.Ratings(); err == nil {
+		t.Fatal("string zero rating should be unavailable")
+	}
+}
+
+func TestAuthorStripsMarkup(t *testing.T) {
+	t.Parallel()
+	body := `{"@context":"https://schema.org","@type":"Recipe","name":"x","author":"<a href=\"/people/uno\">Uno Cookbook</a>"}`
+	data := parseJSONLD(t, body)
+	got, err := data.Author()
+	if err != nil || got != "Uno Cookbook" {
+		t.Fatalf("Author = %q, %v", got, err)
+	}
+}
+
+func TestRatingsNormalizesScale(t *testing.T) {
+	t.Parallel()
+	body := `{"@context":"https://schema.org","@type":"Recipe","name":"x","aggregateRating":{"@type":"AggregateRating","ratingValue":"97.7","bestRating":"100"}}`
+	data := parseJSONLD(t, body)
+	got, err := data.Ratings()
+	if err != nil || got != 4.89 {
+		t.Fatalf("Ratings = %v, %v, want 4.89", got, err)
+	}
+
+	body = `{"@context":"https://schema.org","@type":"Recipe","name":"x","aggregateRating":{"@type":"AggregateRating","ratingValue":"7.9","bestRating":"10"}}`
+	data = parseJSONLD(t, body)
+	got, err = data.Ratings()
+	if err != nil || got != 3.95 {
+		t.Fatalf("Ratings = %v, %v, want 3.95", got, err)
 	}
 }
 
