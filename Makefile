@@ -9,7 +9,7 @@ LIB_PKGS := $(shell go list ./... | grep -v '/cmd/' | grep -v '/internal/sites')
 FUZZ_PKGS := $(shell $(GO) list ./... | grep -v '/cmd/' | grep -v '/internal/sites')
 EVAL_PKGS := $(shell cd eval && go list ./... | grep -v '/cmd/')
 
-.PHONY: all check fmt fmt-check tidy-check gen-check vet staticcheck lint test test-race fuzz vuln build cover cover-check eval-cover eval-cover-check eval-check eval-conformance eval-test eval-lint eval-vet eval-vuln eval-build
+.PHONY: all check fmt fmt-check tidy-check gen-check vet staticcheck lint test test-race fuzz vuln build cover cover-check eval-cover eval-cover-check eval-check eval-conformance eval-extensions eval-test eval-lint eval-vet eval-vuln eval-build
 
 all: check
 
@@ -85,6 +85,9 @@ eval-check: eval-tidy-check eval-vet eval-test eval-lint eval-build eval-vuln
 
 eval-conformance:
 	cd eval && RECIPE_CONFORMANCE=1 $(GO) test -tags=conformance ./conformance -run TestFixtures -count=1
+
+eval-extensions:
+	cd eval && $(GO) test ./extensions -count=1
 
 eval-tidy-check:
 	cd eval && $(GO) mod tidy

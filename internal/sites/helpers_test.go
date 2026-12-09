@@ -5,6 +5,7 @@ import (
 
 	"github.com/patonus-labs/recipe/internal/dom"
 	"github.com/patonus-labs/recipe/internal/grouping"
+	"github.com/patonus-labs/recipe/internal/opengraph"
 	"github.com/patonus-labs/recipe/internal/schema"
 )
 
@@ -18,7 +19,11 @@ func testContext(t *testing.T, html string) *Context {
 	if err != nil {
 		t.Fatal(err)
 	}
-	return &Context{HTML: []byte(html), DOM: doc, Schema: data}
+	og, err := opengraph.ParseDocument(doc, "")
+	if err != nil {
+		t.Fatal(err)
+	}
+	return &Context{HTML: []byte(html), DOM: doc, Schema: data, OpenGraph: og}
 }
 
 func TestEquipment(t *testing.T) {

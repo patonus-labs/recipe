@@ -1,0 +1,56 @@
+{
+	"name": "Żurek – mój ulubiony przepis",
+	"description": "Przepis na żurek w klasycznym, tradycyjnym wydaniu z białą kiełbasą i jajkiem. Żurek na zakwasie to jedna z najpopularniejszych polskich zup.",
+	"imageUrl": "https://www.zajadam.pl/wp-content/uploads/2014/07/zurek-przepis.jpg",
+	"ingredients": [
+		"2 litry bulionu",
+		"500 ml zakwasu żytniego",
+		"cztery białe kiełbasy (surowe)",
+		"200 g boczku",
+		"1 duża cebula",
+		"2 łyżeczki chrzanu",
+		"1 ząbek czosnku",
+		"3 łyżki śmietany 30% lub 36%",
+		"suszony, starty majeranek",
+		"sól i pieprz do smaku",
+		"do podania ugotowane na twardo jajka"
+	],
+	"instructions": [
+		{
+			"text": "Zaczynam od pogrzania bulionu.",
+			"kind": "step"
+		},
+		{
+			"text": "Na patelni podsmażam pokrojony w kosteczkę boczek, a kiedy zacznie się z niego wytapiać tłuszcz, dodaję posiekaną w kostkę cebulę i smażę na średnim ogniu, aż boczek i cebula ładnie się zrumienią.",
+			"kind": "step"
+		},
+		{
+			"text": "Do gorącego bulionu dodaję zawartość patelni, a także białą kiełbasę w całości i gotuję wywar na małym ogniu przez ok. 30-40 minut do czasu, aż zyska wyraźny mięsny smak i aromat.",
+			"kind": "step"
+		},
+		{
+			"text": "Do tak przygotowanej bazy dodaję zakwas (dobrze rozmieszany). Na początek jedynie połowę, żeby żurek nie wyszedł zbyt kwaśny. W razie potrzeby dolewaj zakwas do uzyskania pożądanego smaku.",
+			"kind": "step"
+		},
+		{
+			"text": "Następnie do garnka dodaję rozgnieciony lekko ząbek czosnku, dwie małe łyżeczki chrzanu i przede wszystkim majeranek. Majeranek w ilości mniej więcej jednej łyżki stołowej w trakcie dodawania do zupy mocno rozcieram w dłoniach, dzięki czemu uwalnia się bardzo dużo aromatów. Majeranku w żurku nigdy za wiele :)",
+			"kind": "step"
+		},
+		{
+			"text": "Zupę gotuję w ten sposób jeszcze przez kilka minut na niewielkim ogniu, a na sam koniec, już po zdjęciu garnka z ognia, dodaję śmietanę. Pamiętaj o tym, że trzeba ją koniecznie zahartować kilkoma łyżkami gorącego żuru, a dopiero potem wlewać do garnka.",
+			"kind": "step"
+		},
+		{
+			"text": "Przed podaniem kroję kiełbasę w plasterki, a zupę doprawiam solą i pieprzem do smaku.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Wielkanoc",
+		"zakwas",
+		"zakwas na żurek",
+		"zupa"
+	],
+	"ingredientCount": 11,
+	"instructionCount": 7
+}

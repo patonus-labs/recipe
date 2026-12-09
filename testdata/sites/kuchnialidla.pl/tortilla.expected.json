@@ -1,0 +1,69 @@
+{
+	"name": "Proteinowe rożki z tortilli z farszem drobiowo-grzybowym",
+	"description": "Proteinowe danie idealne po dobrym treningu, które przypomina najlepszy comfort food? Sprawdź przepis na rożki z tortilli z kremowym farszem. Proste, a pyszne.",
+	"imageUrl": "https://kuchnialidla.pl/img/PL/960x540/aabba717c315-678785277c2b-KW08_KINGA_fit_rozki_tortilla_1250x700px.webp",
+	"ingredients": [
+		"cebula - 1 szt.",
+		"masło klarowane - 1,5 łyżki",
+		"pieczarki brązowe - 350 g",
+		"szpinak świeży - 80 g",
+		"filet z piersi kurczaka o smaku maślanym - 180 g",
+		"sos sojowy - 1 łyżka",
+		"woda",
+		"serek śmietankowy - 1 łyżka",
+		"natka pietruszki",
+		"mozzarella, tarta - 20 g",
+		"sól morska",
+		"pieprz czarny",
+		"tortilla high protein - 3 szt.",
+		"ser high protein - 7 plastrów",
+		"mozzarella, tarta - 100 g",
+		"sos pomidorowy - 3 łyżki"
+	],
+	"instructions": [
+		{
+			"name": "Przygotuj:",
+			"text": "airfryer",
+			"kind": "step"
+		},
+		{
+			"name": "Krok 1: Szklimy cebulę",
+			"text": "Cebulę siekamy w kostkę. Na patelni rozpuszczamy masło klarowane, dodajemy cebulę i smażymy, aż się zeszkli.",
+			"kind": "step"
+		},
+		{
+			"name": "Krok 2: Przygotowujemy pieczarki",
+			"text": "Pieczarki oczyszczamy, kroimy w ćwiartki i wrzucamy na patelnię. Smażymy, aż zmniejszą objętość.",
+			"kind": "step"
+		},
+		{
+			"name": "Krok 3: Dodajemy szpinak",
+			"text": "Na patelnię dodajemy świeży szpinak i smażymy, aż zwiędnie. Doprawiamy sosem sojowym oraz solą.",
+			"kind": "step"
+		},
+		{
+			"name": "Krok 4: Zagęszczamy sos",
+			"text": "Kurczaka kroimy w drobną kosteczkę. Na patelnię wlewamy odrobinę wody i dodajemy łyżkę serka śmietankowego. Mieszamy. Następnie dodajemy kurczaka i smażymy. Gotowy farsz odstawiamy do ostygnięcia.",
+			"kind": "step"
+		},
+		{
+			"text": "Gdy farsz ostygnie, doprawiamy go odrobiną pieprzu.",
+			"kind": "step"
+		},
+		{
+			"name": "Krok 5: Zwijamy rożki",
+			"text": "Tortille przekrawamy na pół, kładziemy plaster sera i składamy w rożek, zawijając kolejno rogi z obu stron. Wypełniamy rożki farszem.",
+			"kind": "step"
+		},
+		{
+			"name": "Krok 6: Pieczemy rożki",
+			"text": "Układamy rożki w airfryerze w kształcie koła. Z wierzchu smarujemy sosem do pizzy i obsypujemy serem. Pieczemy w temperaturze 180°C przez 10 minut.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Filet z piersi kurczaka"
+	],
+	"ingredientCount": 16,
+	"instructionCount": 8
+}

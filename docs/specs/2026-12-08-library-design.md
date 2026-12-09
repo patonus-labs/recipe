@@ -96,11 +96,13 @@ type Recipe struct {
     CanonicalURL string
     Image        string
 
-    Ingredients      []string
-    Instructions     []string
-    IngredientGroups []IngredientGroup
+    Ingredients            []string
+    Instructions           []string
+    InstructionsStructured []Instruction
+    IngredientGroups       []IngredientGroup
 
     Category            string
+    Categories          []string
     Cuisine             string
     Yields              string
     PrepTime            time.Duration
@@ -123,6 +125,21 @@ type IngredientGroup struct {
     Purpose     string
     Ingredients []string
 }
+
+type Instruction struct {
+    Section  string
+    Name     string
+    Text     string
+    ImageURL string
+    Kind     InstructionKind
+}
+
+type InstructionKind string
+
+const (
+    InstructionKindStep InstructionKind = "step"
+    InstructionKindTip  InstructionKind = "tip"
+)
 
 type Field string
 
@@ -154,13 +171,15 @@ const (
 ```
 
 `Instructions` mirrors upstream `instructions_list()`: a flat list of lines.
-Upstream loses section and tip structure when it joins and splits the text. The
-Go API does not invent structure the baseline does not expose. A future
-structured view can be additive after the correctness phase.
+`InstructionsStructured` is the additive view: it preserves section names, step
+names, tips, and step images that the flat upstream representation loses.
+`Instructions` remains the parity surface; structured parsing never changes it.
 
 `Category` mirrors upstream `category()`, including its comma-joined string
-form. `RatingValue` and `RatingCount` are separate because upstream exposes
-`ratings()` and `ratings_count()` separately and either may be absent.
+form. `Categories` exposes the underlying list where a source provides one;
+a single site-specific string is returned as one element. `RatingValue` and
+`RatingCount` are separate because upstream exposes `ratings()` and
+`ratings_count()` separately and either may be absent.
 
 `Ingredients` is the flat list. `IngredientGroups` mirrors the public
 `ingredient_groups()` method, including its default WPRM/Tasty grouping logic
@@ -355,6 +374,15 @@ var kwestiaSmaku = &siteScraper{
 The eval manifest and `cmd/scrapergen` derive this set from the baseline; they
 do not hand-maintain it.
 
+### Extension sites
+
+Hosts outside the pinned upstream host set can be registered as extension
+sites. Their fragments set `"python_module": "rcpr"` and may set
+`"skip_best_image": true` when the upstream best-image plugin would select a
+different image than the site's own parser. Extension fixtures live under
+`testdata/sites/` and are gated by `eval/extensions/`; they do not affect the
+upstream parity gate.
+
 ### Best image
 
 When enabled (default), image selection matches upstream:
@@ -517,7 +545,7 @@ external input.
 │   ├── corpus/
 │   └── scrape/
 ├── testdata/
-│   └── sites/           # small, synthetic or reviewed fixtures only
+│   └── sites/           # committed reviewed extension fixtures
 ├── sites.json
 ├── eval/                # nested Go module
 │   ├── go.mod
@@ -526,6 +554,7 @@ external input.
 │   ├── baseline/
 │   ├── manifest/
 │   ├── bugs/
+│   ├── extensions/      # rcpr parser-port fixtures and manifest
 │   └── datasets/        # cached, gitignored
 └── .github/workflows/
 ```
@@ -571,7 +600,8 @@ checks. The eval module owns the full baseline and parity report.
 - Unit tests for `internal/dom`, `internal/plugins`, `internal/schema`,
   `internal/normalize`, and `internal/host`.
 - Plugin-order conformance tests for every default plugin.
-- Golden tests for curated site fixtures under `testdata/sites`.
+- Golden tests for curated site fixtures under `testdata/sites`; the rcpr
+  parser ports run through `eval/extensions`.
 - Eval integration: the migration gate runs in the `eval` module; the library
   repo does not commit the full upstream corpus.
 - Fuzz targets for JSON-LD, microdata, durations, fractions, yields, and
@@ -618,7 +648,13 @@ directive during development and a tagged version later.
 
 The integration adapter maps `recipe.Recipe` to the backend's schema JSON or
 models. The backend keeps its LLM fallback and validation gate. The library
-supplies deterministic extraction only.
+supplies deterministic extraction only. `InstructionsStructured` preserves the
+step names, tips, and step images rcpr's UI needs; `Categories` preserves the
+tag list without splitting the comma-joined upstream string.
+
+Four rcpr-only hosts are registered as extension sites:
+aniagotuje.pl, kuchnialidla.pl, zajadam.pl, and gotujmy.pl. kwestiasmaku.com
+remains an upstream site. The extension gate is `make eval-extensions`.
 
 ## Phasing
 

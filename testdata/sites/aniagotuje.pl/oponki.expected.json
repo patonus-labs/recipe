@@ -1,0 +1,84 @@
+{
+	"name": "Oponki serowe",
+	"description": "Prosty przepis na oponki z serem, które robiła kiedyś moja babcia. To tradycyjny i sprawdzony przepis na oponki, który znam jeszcze z dzieciństwa. Oponki robi się bardzo szybko. Są przepyszne!",
+	"imageUrl": "https://cdn.aniagotuje.com/pictures/articles/2023/02/38811741-v-1500x1500.jpg",
+	"ingredients": [
+		"600 g twarogu mielonego z wiaderka",
+		"500 g mąki pszennej tortowej",
+		"4 żółtka średnich jajek - około 75-80 g łącznie",
+		"1/3 szklanki drobnego cukru - około 100 g",
+		"3 łyżki kwaśnej śmietany 18% - około 90 g łącznie",
+		"po łyżeczce sody i proszku do pieczenia",
+		"łyżka spirytusu, wódki lub octu",
+		"dodatkowo: 500-700 ml oleju do smażenia; cukier puder do oprószenia oponek"
+	],
+	"instructions": [
+		{
+			"name": "Oponki serowe",
+			"text": "Szklanka ma u mnie pojemność 250 ml. Jajka, twaróg i śmietanę wyjmij wcześniej z lodówki. Powinny osiągnąć temperaturę pomieszczenia.",
+			"kind": "step"
+		},
+		{
+			"text": "Kalorie policzone zostały na podstawie użytych przeze mnie składników. Jest to więc orientacyjna liczba kalorii, ponieważ Twoje składniki mogą mieć inną ilość kalorii niż te, których użyłam ja (oponki mogą też chłonąć mniej lub więcej tłuszczu). Podczas liczenia kaloryczności oponek serowych nie uwzględniłam posypki w postaci cukru pudru. Z podanej ilości składników otrzymałam 56 oponek serowych o średnicy około 7 cm po usmażeniu.",
+			"kind": "step"
+		},
+		{
+			"text": "Do zrobienia oponek potrzebujesz jeszcze: duża drewniana deska lub stolnica, kilka łyżek mąki do podsypywania ciasta, wałek, wykrawaczki o średnicy około 5-6 cm i 2 cm; dobrej jakości szerszy garnek z grubym dnem lub głębszą patelnię; około 500-700 ml oleju roślinnego do smażenia; metalowy cedzak lub szczypce do łowienia oponek; ręcznik papierowy do odcedzania ewentualnego nadmiaru tłuszczu; cukier puder do oprószenia oponek.",
+			"kind": "step"
+		},
+		{
+			"name": "Oponki przepis",
+			"text": "W misce umieść 600 gramów twarogu mielonego (najlepiej półtłusty, gęsty) oraz trzy łyżki śmietany kwaśnej 18 %, czyli około 90 gramów śmietany. Sprawdzi się też śmietana 12 %.",
+			"kind": "step"
+		},
+		{
+			"text": "W mniejszej misce umieść cztery żółtka średnich jajek, czyli do 80 gramów żółtek oraz 100 gramów cukru drobnego lub też cukru pudru. Białka warto wykorzystać do zrobienia blatów pod tort bezowy . Żółtka z cukrem ucieraj przez kilka minut na jasny puch. Najlepszy będzie do tego mikser. Do twarogu ze śmietaną wlej słodki puch z żółtek i cukru.",
+			"kind": "step"
+		},
+		{
+			"text": "Porada: Część zwykłego cukru można zamienić na cukier wanilinowy lub domowy cukier waniliowy. Sprawdzi się też erytrol.",
+			"kind": "tip"
+		},
+		{
+			"text": "Możesz wymieszać lub zmiksować razem twaróg, śmietanę i żółtka z cukrem. Na koniec do miski wsyp też całe 500 gramów mąki pszennej tortowej oraz po łyżeczce sody oczyszczonej i proszku do pieczenia. Całość mieszaj, aż wszystkie składniki się połączą. Ciasto będzie gęste i klejące. Ja mieszam je dłonią. Na koniec dodaj jeszcze łyżkę spirytusu (ewentualnie wódki, octu lub soku z cytryny) i raz jeszcze zamieszaj ciasto.",
+			"kind": "step"
+		},
+		{
+			"text": "Porada: Mąkę z proszkiem i sodą można wymieszać wcześniej razem w osobnym naczyniu, np. przy pomocy rózgi kuchennej.",
+			"kind": "tip"
+		},
+		{
+			"text": "Przygotuj sobie średniej wielości garnek lub szerszą i głębszą patelnię. Wlej do niego około 500-700 ml świeżego oleju roślinnego o wysokiej temperaturze dymienia. Zacznij nagrzewać olej. Ustaw średnią moc palnika i cierpliwie czekaj, aż garnek z olejem nagrzeje się do temperatury nie wyższej niż 175 stopni. Jeśli masz termometr cukierniczy, to gorąco polecam go użyć. Jeśli nie masz termometru, to koniecznie uzbrój się w cierpliwość i podgrzewaj olej na średniej mocy palnika przez kilka lub nawet kilkanaście minut. Olej będzie idealnie gorący, jeśli kawałek ciasta \"rzucony\" do oleju od razu wypłynie i zacznie się mocno smażyć. Ciasto może już ładnie skwierczeć przy temperaturze 140 stopni, wiec nie tak łatwo jest zorientować się w temperaturze. Warto więc poczekać trochę dłużej lub zaopatrzyć się w termometr, który może się w przyszłości przydać przy smażeniu pączków lub faworków.",
+			"kind": "step"
+		},
+		{
+			"text": "Stolnicę lub dużą drewnianą deskę oprósz mąką. Ciasto na oponki umieść na desce i podziel na kilka części. Jeden kawałek rozwałkuj na grubość około 1-1,5 cm. Wykrawaczką do ciastek o średnicy około 6 cm wycinaj koła (możesz też użyć szklanki) Mniejszą wykrawaczką wycinaj środek (można użyć małego kieliszka).",
+			"kind": "step"
+		},
+		{
+			"text": "Gotową serię oponek kładź na dobrze nagrzany olej. Po około 40 sekundach oponki powinny być już rumiane od spodu. Powinny też sporo urosnąć. Przy pomocy szczypiec przewróć je na drugą stronę i smaż około 30 sekund. Jeśli oponki za szybko się rumienią zmniejsz moc palnika.",
+			"kind": "step"
+		},
+		{
+			"text": "Smażenie oponek serowych",
+			"kind": "step"
+		},
+		{
+			"text": "Smażąc kolejne serie szykuj ciasto pod następne oponki. Na początek warto przygotować sobie kilka serii oponek, ponieważ smaży się je błyskawicznie. Pamiętaj o podsypywaniu mąką ciasta przed wałkowaniem. Ciasto jest bowiem lepiące. Swoje oponki po wyjęciu z garnka układałam na ręczniku papierowym. Możesz też smażyć jednocześnie oponki wraz z kółeczkami, które wycinasz ze środka. Polecam też wycinać same krążki i smażyć okrągłe pączki. Tym razem wyszło mi łącznie równo 56 oponek serowych.",
+			"kind": "step"
+		},
+		{
+			"text": "Przestudzone oponki oprósz cukrem pudrem lub oblej domowym lukrem.",
+			"kind": "step"
+		},
+		{
+			"text": "Gorąco polecam również mój tradycyjny przepis na pączki - rewelacja!",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"pączki i oponki"
+	],
+	"ingredientCount": 8,
+	"instructionCount": 15
+}

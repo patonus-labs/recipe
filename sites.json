@@ -717,6 +717,25 @@
       "go_file": "internal/sites/andy_cooks.go"
     },
     {
+      "python_class": "Aniagotuje",
+      "python_module": "rcpr",
+      "hosts": [
+        "aniagotuje.pl",
+        "www.aniagotuje.pl"
+      ],
+      "fixtures": [
+        "testdata/sites/aniagotuje.pl/mus_jablkowy.html",
+        "testdata/sites/aniagotuje.pl/oponki.html",
+        "testdata/sites/aniagotuje.pl/sernik-z-biala-czekolada.html",
+        "testdata/sites/aniagotuje.pl/szynka.html"
+      ],
+      "implemented_fields": [
+        "ingredients",
+        "instructions"
+      ],
+      "go_file": "internal/sites/aniagotuje.go"
+    },
+    {
       "python_class": "ArchanasKitchen",
       "python_module": "recipe_scrapers.archanaskitchen",
       "hosts": [
@@ -4011,6 +4030,21 @@
       "go_file": "internal/sites/good_stuff_recipes.go"
     },
     {
+      "python_class": "Gotujmy",
+      "python_module": "rcpr",
+      "hosts": [
+        "gotujmy.pl",
+        "www.gotujmy.pl"
+      ],
+      "fixtures": [
+        "testdata/sites/gotujmy.pl/gotujmy.html"
+      ],
+      "implemented_fields": [
+        "host"
+      ],
+      "go_file": "internal/sites/gotujmy.go"
+    },
+    {
       "python_class": "Gourmandize",
       "python_module": "recipe_scrapers.gourmandize",
       "hosts": [
@@ -5455,6 +5489,28 @@
         "title"
       ],
       "go_file": "internal/sites/kuchnia_domowa.go"
+    },
+    {
+      "python_class": "Kuchnialidla",
+      "python_module": "rcpr",
+      "hosts": [
+        "kuchnialidla.pl",
+        "www.kuchnialidla.pl"
+      ],
+      "fixtures": [
+        "testdata/sites/kuchnialidla.pl/hummus.html",
+        "testdata/sites/kuchnialidla.pl/losos.html",
+        "testdata/sites/kuchnialidla.pl/tarta.html",
+        "testdata/sites/kuchnialidla.pl/tortilla.html",
+        "testdata/sites/kuchnialidla.pl/vichyssoise.html",
+        "testdata/sites/kuchnialidla.pl/wieprzowina.html"
+      ],
+      "implemented_fields": [
+        "description",
+        "ingredients",
+        "instructions"
+      ],
+      "go_file": "internal/sites/kuchnialidla.go"
     },
     {
       "python_class": "KuchynaLidla",
@@ -10732,6 +10788,27 @@
         "site_name"
       ],
       "go_file": "internal/sites/yummly.go"
+    },
+    {
+      "python_class": "Zajadam",
+      "python_module": "rcpr",
+      "hosts": [
+        "zajadam.pl",
+        "www.zajadam.pl"
+      ],
+      "fixtures": [
+        "testdata/sites/zajadam.pl/zurek-przepis.html"
+      ],
+      "implemented_fields": [
+        "title",
+        "description",
+        "image",
+        "ingredients",
+        "instructions",
+        "category"
+      ],
+      "skip_best_image": true,
+      "go_file": "internal/sites/zajadam.go"
     },
     {
       "python_class": "ZauberTopf",

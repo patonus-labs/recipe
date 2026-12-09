@@ -1,0 +1,61 @@
+{
+  "upstream": {
+    "repo": "rcpr",
+    "commit": "local",
+    "version": "rcpr-parser-port"
+  },
+  "sites": [
+    {
+      "hosts": ["aniagotuje.pl"],
+      "python_class": "Aniagotuje",
+      "python_module": "rcpr",
+      "fixtures": [
+        "testdata/sites/aniagotuje.pl/mus_jablkowy.html",
+        "testdata/sites/aniagotuje.pl/oponki.html",
+        "testdata/sites/aniagotuje.pl/sernik-z-biala-czekolada.html",
+        "testdata/sites/aniagotuje.pl/szynka.html"
+      ],
+      "go_file": "internal/sites/aniagotuje.go",
+      "status": "ported",
+      "implemented_fields": ["ingredients", "instructions"]
+    },
+    {
+      "hosts": ["kuchnialidla.pl"],
+      "python_class": "Kuchnialidla",
+      "python_module": "rcpr",
+      "fixtures": [
+        "testdata/sites/kuchnialidla.pl/hummus.html",
+        "testdata/sites/kuchnialidla.pl/losos.html",
+        "testdata/sites/kuchnialidla.pl/tarta.html",
+        "testdata/sites/kuchnialidla.pl/tortilla.html",
+        "testdata/sites/kuchnialidla.pl/vichyssoise.html",
+        "testdata/sites/kuchnialidla.pl/wieprzowina.html"
+      ],
+      "go_file": "internal/sites/kuchnialidla.go",
+      "status": "ported",
+      "implemented_fields": ["description", "ingredients", "instructions"]
+    },
+    {
+      "hosts": ["zajadam.pl"],
+      "python_class": "Zajadam",
+      "python_module": "rcpr",
+      "fixtures": [
+        "testdata/sites/zajadam.pl/zurek-przepis.html"
+      ],
+      "go_file": "internal/sites/zajadam.go",
+      "status": "ported",
+      "implemented_fields": ["title", "description", "image", "ingredients", "instructions", "category"]
+    },
+    {
+      "hosts": ["gotujmy.pl"],
+      "python_class": "Gotujmy",
+      "python_module": "rcpr",
+      "fixtures": [
+        "testdata/sites/gotujmy.pl/gotujmy.html"
+      ],
+      "go_file": "internal/sites/gotujmy.go",
+      "status": "ported",
+      "implemented_fields": ["host"]
+    }
+  ]
+}

@@ -10,6 +10,7 @@ import (
 	"github.com/patonus-labs/recipe/internal/dom"
 	"github.com/patonus-labs/recipe/internal/grouping"
 	"github.com/patonus-labs/recipe/internal/host"
+	"github.com/patonus-labs/recipe/internal/instruction"
 	"github.com/patonus-labs/recipe/internal/notes"
 	"github.com/patonus-labs/recipe/internal/opengraph"
 	"github.com/patonus-labs/recipe/internal/plugins"
@@ -110,7 +111,7 @@ func extract(htmlBytes []byte, sourceURL string, cfg config) (*Recipe, error) {
 	}
 
 	applySite(out, hostname, htmlBytes, sourceURL, doc, schemaData, og, missing)
-	if cfg.bestImage && hasSite && siteImplements(siteInfo, "image") && !missing[FieldImage] {
+	if cfg.bestImage && hasSite && !siteInfo.SkipBestImage && siteImplements(siteInfo, "image") && !missing[FieldImage] {
 		// Upstream decorates the site image method with BestImagePlugin, so the
 		// site value competes with schema and OpenGraph candidates rather than
 		// replacing the selected image.
@@ -123,6 +124,9 @@ func extract(htmlBytes []byte, sourceURL string, cfg config) (*Recipe, error) {
 	out.Ingredients = plugins.StripValues(out.Ingredients)
 	if out.Instructions != nil {
 		out.Instructions = plugins.StripValues(splitInstructions(strings.Join(out.Instructions, "\n")))
+	}
+	if len(out.InstructionsStructured) == 0 {
+		out.InstructionsStructured = structuredInstructionsFromFlat(out.Instructions)
 	}
 	if out.Ingredients != nil && (!hasSite || !siteImplements(siteInfo, "ingredient_groups")) {
 		groups, err := grouping.DefaultDocument(out.Ingredients, doc)
@@ -222,7 +226,18 @@ func setSiteField(out *Recipe, field string, value any) bool {
 	case "image":
 		out.Image = asString(value)
 	case "category":
-		out.Category = asString(value)
+		switch v := value.(type) {
+		case []string:
+			out.Categories = append([]string(nil), v...)
+			out.Category = strings.Join(v, ",")
+		default:
+			out.Category = asString(value)
+			if out.Category == "" {
+				out.Categories = nil
+			} else {
+				out.Categories = []string{out.Category}
+			}
+		}
 	case "cuisine":
 		out.Cuisine = asString(value)
 	case "yields":
@@ -233,15 +248,22 @@ func setSiteField(out *Recipe, field string, value any) bool {
 		out.Ingredients = asStrings(value)
 	case "instructions":
 		switch v := value.(type) {
+		case []schema.Instruction:
+			out.InstructionsStructured = structuredFromSchema(v)
+			out.Instructions = structuredTexts(out.InstructionsStructured)
 		case string:
 			out.Instructions = splitInstructions(v)
+			out.InstructionsStructured = nil
 		case []string:
 			out.Instructions = v
+			out.InstructionsStructured = nil
 		case []any:
 			out.Instructions = asStrings(v)
+			out.InstructionsStructured = nil
 		}
 	case "instructions_list":
 		out.Instructions = asStrings(value)
+		out.InstructionsStructured = nil
 	case "equipment":
 		out.Equipment = asStrings(value)
 	case "keywords":
@@ -352,6 +374,7 @@ func fillFromSchema(out *Recipe, data *schema.Data, missing map[Field]bool) {
 	setStringResult(FieldDescription, out, missing, data.Description)
 	setStringResult(FieldAuthor, out, missing, data.Author)
 	setStringResult(FieldCategories, out, missing, data.Category)
+	out.Categories = data.Categories()
 	setStringResult(FieldCuisine, out, missing, data.Cuisine)
 	setStringResult(FieldYields, out, missing, data.Yields)
 	setStringResult(FieldCookingMethod, out, missing, data.CookingMethod)
@@ -362,6 +385,9 @@ func fillFromSchema(out *Recipe, data *schema.Data, missing map[Field]bool) {
 	}
 	instructions := data.Instructions()
 	out.Instructions = splitInstructions(instructions)
+	if data.NeedsStructuredInstructions() {
+		out.InstructionsStructured = structuredFromSchema(data.StructuredInstructions())
+	}
 	if len(out.Instructions) == 0 {
 		missing[FieldInstructions] = true
 	}
@@ -562,6 +588,64 @@ func htmlLanguage(doc *dom.Document) string {
 		return dom.NodeAttr(root, "lang")
 	}
 	return ""
+}
+
+func structuredFromSchema(values []schema.Instruction) []Instruction {
+	if len(values) == 0 {
+		return nil
+	}
+	out := make([]Instruction, 0, len(values))
+	for _, value := range values {
+		kind := InstructionKind(value.Kind)
+		if kind == "" {
+			kind = InstructionKindStep
+		}
+		out = append(out, Instruction{
+			Section:  value.Section,
+			Name:     value.Name,
+			Text:     value.Text,
+			ImageURL: value.ImageURL,
+			Kind:     kind,
+		})
+	}
+	return out
+}
+
+func structuredTexts(values []Instruction) []string {
+	if len(values) == 0 {
+		return nil
+	}
+	out := make([]string, 0, len(values))
+	for _, value := range values {
+		if value.Text != "" {
+			out = append(out, value.Text)
+		}
+	}
+	return out
+}
+
+func structuredInstructionsFromFlat(values []string) []Instruction {
+	if len(values) == 0 {
+		return nil
+	}
+	out := make([]Instruction, 0, len(values))
+	kinds := make([]instruction.Kind, 0, len(values))
+	for _, value := range values {
+		if value == "" {
+			continue
+		}
+		kind := instruction.Classify(value)
+		out = append(out, Instruction{Text: value, Kind: InstructionKind(kind)})
+		kinds = append(kinds, kind)
+	}
+	if len(out) == 0 {
+		return nil
+	}
+	instruction.EnsureStep(kinds)
+	for i := range out {
+		out[i].Kind = InstructionKind(kinds[i])
+	}
+	return out
 }
 
 func sortedMissing(set map[Field]bool) []Field {
