@@ -40,6 +40,20 @@ make eval-conformance  # strict conformance across ported sites
 CI runs formatting, tidy, vet, staticcheck, golangci-lint, race tests, and
 govulncheck for both modules.
 
+## Performance benchmark
+
+With the eval corpus present, the full-corpus benchmark is opt-in:
+
+```sh
+go run ./cmd/perfbench
+go run ./cmd/perfbench --rounds 5 --json
+```
+
+It benchmarks all 1,132 fixture cases with warmup, reports mean/median/p95/p99
+latency, throughput, and per-case allocations. Useful flags include
+`--baseline`, `--html-root`, `--host`, `--limit`, `--rounds`, and `--warmup`.
+The benchmark measures extraction only; run the eval gate for correctness.
+
 ## Status
 
 The recipe-scrapers 15.14.0 migration is complete:
