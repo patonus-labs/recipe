@@ -22,10 +22,10 @@ func BenchmarkRCPRFixtures(b *testing.B) {
 		}
 		host := site.Hosts[0]
 		urls := fixtureURLs(b, root, site.Fixtures)
-		var cases []struct {
+		cases := make([]struct {
 			html []byte
 			url  string
-		}
+		}, 0, len(site.Fixtures))
 		var total int64
 		for _, fixture := range site.Fixtures {
 			html, err := os.ReadFile(filepath.Join(root, fixture))

@@ -45,7 +45,10 @@ func zajadamDescription(ctx *Context) (any, bool, error) {
 		return nil, false, nil
 	}
 	description, err := ctx.OpenGraph.Description()
-	if err != nil || description == "" {
+	if err != nil {
+		return nil, false, nil //nolint:nilerr // absent OG description falls back to schema
+	}
+	if description == "" {
 		return nil, false, nil
 	}
 	return normalize.String(description), true, nil

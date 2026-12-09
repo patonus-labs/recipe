@@ -75,8 +75,8 @@ func TestRCPRFixtures(t *testing.T) {
 				if err != nil {
 					t.Fatal(err)
 				}
-				if err := json.Unmarshal(data, &want); err != nil {
-					t.Fatal(err)
+				if unmarshalErr := json.Unmarshal(data, &want); unmarshalErr != nil {
+					t.Fatal(unmarshalErr)
 				}
 				got, err := recipe.Scrape(html, urls[fixture])
 				if err != nil {
@@ -169,7 +169,7 @@ func fixtureURLs(t testing.TB, root string, fixtures []string) map[string]string
 	return out
 }
 
-type aggregate struct {
+type sitesAggregate struct {
 	Sites []struct {
 		Hosts  []string `json:"hosts"`
 		GoFile string   `json:"go_file"`
@@ -182,7 +182,7 @@ func registeredSites(t testing.TB, root string) map[string]string {
 	if err != nil {
 		t.Fatal(err)
 	}
-	var aggregate aggregate
+	var aggregate sitesAggregate
 	if err := json.Unmarshal(data, &aggregate); err != nil {
 		t.Fatal(err)
 	}
