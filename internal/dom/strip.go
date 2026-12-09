@@ -72,20 +72,27 @@ func inertRanges(input []byte) []inertSpan {
 		}
 		if tagNameEquals(name, "style") && input[i+1] != '/' {
 			closeStart, _ := findCloseTag(input, tagEnd+1, name)
-			if closeStart >= 0 {
-				if closeStart > tagEnd+1 {
-					ranges = append(ranges, inertSpan{start: tagEnd + 1, end: closeStart})
-				}
-				i = closeStart
-				continue
+			if closeStart < 0 {
+				// An unclosed raw-text element consumes the rest of the
+				// document. Stop instead of interpreting its contents as
+				// markup; this also keeps the scan linear when adversarial
+				// input repeats unclosed style tags.
+				break
 			}
+			if closeStart > tagEnd+1 {
+				ranges = append(ranges, inertSpan{start: tagEnd + 1, end: closeStart})
+			}
+			i = closeStart
+			continue
 		}
 		if isRawTextTag(name) && input[i+1] != '/' {
 			_, closeEnd := findCloseTag(input, tagEnd+1, name)
-			if closeEnd >= 0 {
-				i = closeEnd
-				continue
+			if closeEnd < 0 {
+				// See the unclosed style case above.
+				break
 			}
+			i = closeEnd
+			continue
 		}
 		i = tagEnd + 1
 	}

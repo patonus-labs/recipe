@@ -8,6 +8,26 @@ import (
 
 var htmlTagRegex = regexp.MustCompile(`<[^>]*>`)
 
+// maxHTMLEntityPasses bounds repeated entity unescaping. Upstream loops until
+// the value stops changing, which is quadratic for deeply nested entities such
+// as "&amp;amp;amp;...". Real documents rarely need more than two or three
+// passes, so a fixed budget preserves realistic behavior while keeping
+// adversarial input bounded.
+const maxHTMLEntityPasses = 16
+
+// DecodeHTMLEntities repeatedly applies html.UnescapeString until the value is
+// stable or the pass budget is exhausted.
+func DecodeHTMLEntities(value string) string {
+	for pass := 0; pass < maxHTMLEntityPasses; pass++ {
+		unescaped := html.UnescapeString(value)
+		if unescaped == value {
+			break
+		}
+		value = unescaped
+	}
+	return value
+}
+
 // String ports upstream normalize_string. It repeatedly unescapes HTML
 // entities, strips tags, replaces entity-adjacent whitespace, applies the
 // upstream "((" and "))" rule, and collapses whitespace.
@@ -15,11 +35,7 @@ func String(s string) string {
 	if !strings.ContainsAny(s, "&<\r\n\t\u00a0\u200b") && !strings.Contains(s, "u0026#039;") && (!strings.Contains(s, "((") || !strings.Contains(s, "))")) {
 		return finishNormalization(s)
 	}
-	unescaped := s
-	for prev := ""; prev != unescaped; {
-		prev = unescaped
-		unescaped = html.UnescapeString(unescaped)
-	}
+	unescaped := DecodeHTMLEntities(s)
 
 	noHTML := htmlTagRegex.ReplaceAllString(unescaped, "")
 
