@@ -600,7 +600,9 @@ func (d *Data) StructuredInstructions() []Instruction {
 	var out []Instruction
 	appendStructuredInstructions(value, "", &out)
 	for i := range out {
-		out[i].Kind = string(instruction.Classify(out[i].Text))
+		if out[i].Kind == "" {
+			out[i].Kind = string(instruction.Classify(out[i].Text))
+		}
 		if out[i].Kind == "" {
 			out[i].Kind = string(instruction.Step)
 		}

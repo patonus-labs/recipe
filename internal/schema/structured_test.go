@@ -88,6 +88,22 @@ func TestNeedsStructuredInstructions(t *testing.T) {
 	}
 }
 
+func TestStructuredInstructionsPreservesExplicitTip(t *testing.T) {
+	t.Parallel()
+	html := `<html><head><script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Recipe","name":"X",
+"recipeInstructions":[{"@type":"HowToStep","text":"Mix."},{"@type":"HowToTip","text":"Use a large bowl."}]}
+</script></head><body></body></html>`
+	data, err := Parse([]byte(html))
+	if err != nil {
+		t.Fatal(err)
+	}
+	got := data.StructuredInstructions()
+	if len(got) != 2 || got[1].Kind != "tip" {
+		t.Fatalf("StructuredInstructions = %#v", got)
+	}
+}
+
 func TestStructuredInstructionsAllTipsBecomeSteps(t *testing.T) {
 	t.Parallel()
 	html := `<html><head>
