@@ -13,6 +13,7 @@ import (
 	"golang.org/x/net/html"
 
 	"github.com/patonus-labs/recipe/internal/dom"
+	"github.com/patonus-labs/recipe/internal/instruction"
 )
 
 // ErrNotAvailable means the schema layer does not provide the requested field.
@@ -335,6 +336,27 @@ func (d *Data) Category() (string, error) {
 	return text, nil
 }
 
+// Categories returns recipeCategory as a normalized list. A single string is
+// returned as one element; it is not split on commas.
+func (d *Data) Categories() []string {
+	value, ok := d.field("recipeCategory")
+	if !ok || value == nil {
+		return nil
+	}
+	list, isList := value.([]any)
+	if !isList {
+		list = []any{value}
+	}
+	out := make([]string, 0, len(list))
+	for _, item := range list {
+		text := normalizeString(fmt.Sprint(item))
+		if text != "" {
+			out = append(out, text)
+		}
+	}
+	return out
+}
+
 // Author returns the recipe author, following Person references.
 func (d *Data) Author() (string, error) {
 	value, ok := d.first("author", "Author")
@@ -521,6 +543,174 @@ func (d *Data) Instructions() string {
 		parts[i] = normalizeString(part)
 	}
 	return strings.Join(parts, "\n")
+}
+
+// Instruction is the structured view of one recipe step. Kind is "step" or
+// "tip". Section is the enclosing HowToSection name, when present.
+type Instruction struct {
+	Section  string
+	Name     string
+	Text     string
+	ImageURL string
+	Kind     string
+}
+
+// NeedsStructuredInstructions reports whether the raw instruction value
+// carries names, sections, tips, images, or nested steps. Simple string or
+// text-only step lists are fully represented by the flat instruction list, so
+// callers can skip the structured traversal for them.
+func (d *Data) NeedsStructuredInstructions() bool {
+	value, _ := d.first("recipeInstructions", "RecipeInstructions")
+	return instructionValueNeedsStructure(value)
+}
+
+func instructionValueNeedsStructure(value any) bool {
+	switch v := value.(type) {
+	case []any:
+		for _, item := range v {
+			if instructionValueNeedsStructure(item) {
+				return true
+			}
+		}
+	case map[string]any:
+		typ := fmt.Sprint(v["@type"])
+		if strings.Contains(typ, "HowToSection") || strings.Contains(typ, "HowToTip") {
+			return true
+		}
+		if instructionString(v["name"]) != "" || v["image"] != nil {
+			return true
+		}
+		if _, ok := v["itemListElement"]; ok {
+			return true
+		}
+	}
+	return false
+}
+
+// StructuredInstructions returns recipeInstructions preserving sections, step
+// names, tips, and step images. Instructions remains the flat string used by
+// the upstream parity contract.
+func (d *Data) StructuredInstructions() []Instruction {
+	value, _ := d.first("recipeInstructions", "RecipeInstructions")
+	if value == nil {
+		return nil
+	}
+	var out []Instruction
+	appendStructuredInstructions(value, "", &out)
+	for i := range out {
+		out[i].Kind = string(instruction.Classify(out[i].Text))
+		if out[i].Kind == "" {
+			out[i].Kind = string(instruction.Step)
+		}
+	}
+	if len(out) > 0 {
+		kinds := make([]instruction.Kind, len(out))
+		for i := range out {
+			kinds[i] = instruction.Kind(out[i].Kind)
+		}
+		instruction.EnsureStep(kinds)
+		for i := range out {
+			out[i].Kind = string(kinds[i])
+		}
+	}
+	return out
+}
+
+func appendStructuredInstructions(value any, section string, out *[]Instruction) {
+	switch v := value.(type) {
+	case string:
+		for _, line := range strings.Split(v, "\n") {
+			if text := normalizeString(line); text != "" {
+				*out = append(*out, Instruction{Section: section, Text: text})
+			}
+		}
+	case []any:
+		for _, item := range v {
+			appendStructuredInstructions(item, section, out)
+		}
+	case map[string]any:
+		typ := fmt.Sprint(v["@type"])
+		if strings.Contains(typ, "HowToSection") {
+			nextSection := section
+			if name := normalizeString(instructionString(v["name"])); name != "" {
+				nextSection = name
+			}
+			if elements, ok := v["itemListElement"]; ok {
+				appendStructuredInstructions(elements, nextSection, out)
+				return
+			}
+		}
+		if elements, ok := v["itemListElement"]; ok && !strings.Contains(typ, "HowToStep") && !strings.Contains(typ, "HowToTip") {
+			nextSection := section
+			if name := normalizeString(instructionString(v["name"])); name != "" {
+				nextSection = name
+			}
+			appendStructuredInstructions(elements, nextSection, out)
+			return
+		}
+		name := normalizeString(instructionString(v["name"]))
+		text := normalizeString(instructionString(v["text"]))
+		if text == "" {
+			text = name
+			name = ""
+		}
+		if text == "" {
+			return
+		}
+		if name != "" && strings.HasPrefix(text, strings.TrimRight(name, ".…")) {
+			name = ""
+		}
+		kind := string(instruction.Step)
+		if strings.Contains(typ, "HowToTip") {
+			kind = string(instruction.Tip)
+		}
+		*out = append(*out, Instruction{
+			Section:  section,
+			Name:     name,
+			Text:     text,
+			ImageURL: instructionImage(v["image"]),
+			Kind:     kind,
+		})
+	}
+}
+
+func instructionString(value any) string {
+	switch v := value.(type) {
+	case nil:
+		return ""
+	case string:
+		return v
+	case []any:
+		parts := make([]string, 0, len(v))
+		for _, item := range v {
+			if text := instructionString(item); text != "" {
+				parts = append(parts, text)
+			}
+		}
+		return strings.Join(parts, " ")
+	default:
+		return fmt.Sprint(v)
+	}
+}
+
+func instructionImage(value any) string {
+	switch v := value.(type) {
+	case string:
+		return normalizeString(v)
+	case map[string]any:
+		for _, key := range []string{"url", "contentUrl", "@id"} {
+			if image := stringValue(v[key]); image != "" {
+				return normalizeString(image)
+			}
+		}
+	case []any:
+		for _, item := range v {
+			if image := instructionImage(item); image != "" {
+				return image
+			}
+		}
+	}
+	return ""
 }
 
 // Ratings returns the rating value, including upstream's zero-string quirk.

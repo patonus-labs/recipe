@@ -20,6 +20,10 @@ type Context struct {
 
 // FieldFunc returns a site-specific field value. handled is false when the
 // site method does not apply to this page and schema fallback should run.
+//
+// The "instructions" field may return a string, []string, or
+// []schema.Instruction. Structured values must be normalized by the site
+// function; the extraction layer preserves them without a second HTML pass.
 type FieldFunc func(*Context) (value any, handled bool, err error)
 
 // Scraper is the implementation side of a ported site class. The metadata side

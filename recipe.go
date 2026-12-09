@@ -15,11 +15,13 @@ type Recipe struct {
 	CanonicalURL string
 	Image        string
 
-	Ingredients      []string
-	Instructions     []string
-	IngredientGroups []IngredientGroup
+	Ingredients            []string
+	Instructions           []string
+	InstructionsStructured []Instruction
+	IngredientGroups       []IngredientGroup
 
 	Category            string
+	Categories          []string
 	Cuisine             string
 	Yields              string
 	PrepTime            time.Duration
@@ -43,6 +45,27 @@ type Recipe struct {
 type IngredientGroup struct {
 	Purpose     string
 	Ingredients []string
+}
+
+// InstructionKind classifies one structured instruction.
+type InstructionKind string
+
+const (
+	// InstructionKindStep is a normal recipe step.
+	InstructionKindStep InstructionKind = "step"
+	// InstructionKindTip is an advisory note or tip.
+	InstructionKindTip InstructionKind = "tip"
+)
+
+// Instruction is the structured view of one recipe step. Instructions remains
+// the flat upstream-compatible list; InstructionsStructured preserves the
+// names, sections, tips, and step images that the flat list loses.
+type Instruction struct {
+	Section  string
+	Name     string
+	Text     string
+	ImageURL string
+	Kind     InstructionKind
 }
 
 // Field identifies a recipe field in Missing diagnostics.

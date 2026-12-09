@@ -1,0 +1,87 @@
+{
+	"name": "Sernik z białą czekoladą",
+	"description": "Sernik z białą czekoladą to przepyszny i wyjątkowo piękny wypiek. Przepis sprawdzi się na wiele okazji, ponieważ sernik ten można piec przez cały rok. Dekoracja sernika może pasować i na Wielkanoc i na Wigilię.",
+	"imageUrl": "https://cdn.aniagotuje.com/pictures/articles/2023/01/37884848-v-1500x1500.jpg",
+	"ingredients": [
+		"200 g ciasteczek typu Digestive (owsiane, pełnoziarniste)",
+		"50 g masła - 1/4 kostki o wadze 200 g",
+		"1 kg mielonego twarogu np. gęsty z kubełka",
+		"5 małych jajek (lub 4 duże) - około 250 g po rozbiciu",
+		"200 g śmietanki słodkiej 30 % - 200 ml",
+		"100 g dobrej jakości białej czekolady - 1 tabliczka",
+		"1 budyń waniliowy lub śmietankowy bez cukru - do 40 g",
+		"100 g drobnego cukru - około 10 płaskich łyżek",
+		"1 saszetka cukru wanilinowego - 16 g",
+		"150 g dobrej jakości białej czekolady",
+		"70 g śmietanki słodkiej 30 % - około 7 łyżek"
+	],
+	"instructions": [
+		{
+			"name": "Sernik z białą czekoladą",
+			"text": "Szklanka ma u mnie pojemność 250 ml. Do upieczenia sernika użyłam tortownicy o średnicy 24 cm.",
+			"kind": "step"
+		},
+		{
+			"text": "Twaróg tłusty lub półtłusty należy przynajmniej dwukrotnie zmielić. Możesz też użyć dobrej jakości twarogu mielonego z kubełka. Polecam twaróg marki Piątnica, Mlekovita czy też nawet Pilos z Lidla. Jajka, twaróg i masło pod masę serową wyjmij wcześniej z lodówki.",
+			"kind": "step"
+		},
+		{
+			"text": "Kalorie policzone zostały na podstawie użytych przeze mnie składników. Jest to więc orientacyjna liczba kalorii, ponieważ Twoje składniki mogą mieć inną liczbę kalorii niż te, których użyłam ja. Podczas liczenia kaloryczności sernika nie uwzględniłam dekoracji z rurek i bezików. Z podanej ilości składników otrzymasz sernik pieczony z białą czekoladą o wadze około 2000 gramów. Zanim zaczniesz szykować sernik, zalecam najpierw przeczytać cały przepis, by przygotować się odpowiednio wcześniej do kolejnych etapów wykonania.",
+			"kind": "step"
+		},
+		{
+			"name": "Sernik z białą czekoladą przepis",
+			"text": "Przygotuj sobie formę do pieczenia. Ja użyłam tortownicy o średnicy 24 cm. Dno oraz boki formy wyłóż papierem/pergaminem do wypieków i zapnij obręcz. Aby papier dobrze się trzymał, boki wysmaruj od wewnątrz miękkim masłem. Do natłuszczonych boków przyłóż wyższe paski papieru do pieczenia (trzeba je sobie samodzielnie wyciąć z arkusza papieru do pieczenia).",
+			"kind": "step"
+		},
+		{
+			"text": "Do miski malaksera włóż ciasteczka (200 gramów). Zmiksuj je na piasek. Jeśli masz małą komorę oraz sprzęt o małej mocy, to polecam kruszyć po kilka ciastek na raz i zmielone przekładać do miski. Jeśli nie masz malaksera, to ciastka możesz umieścić w misce i rozgnieść przy pomocy tłuczka drewnianego z okrągłą końcówkową lub umieścić je w woreczku strunowym i pokruszyć wałkiem. Do zmielonych ciasteczek wlej 1/4 kostki, czyli 50 gramów roztopionego i całkowicie przestudzonego masła (może to być też bardzo miękkie masło). Całość bardzo dokładnie wymieszaj. Nie daję więcej masła, ponieważ z masy serowej i tak przejdzie sporo wilgoci.",
+			"kind": "step"
+		},
+		{
+			"text": "Masę ciasteczkową przełóż do formy i uklep ją wyrównując powierzchnię. Możesz do tego użyć szpatułki do tortów lub łyżki stołowej. Zależało mi tym razem na tym, by spód lekko zachodził na ranty, wiec uklepałam go przy pomocy małego słoika. Formę z przygotowanym spodem możesz odłożyć do lodówki lub zostawić na blacie kuchennym, na czas szykowania masy serowej.",
+			"kind": "step"
+		},
+		{
+			"text": "Porada: Do sernika polecam użyć dobrej jakości ciasteczek zbożowych (najlepiej owsiane, pełnoziarniste) typu Digestive. Sama użyłam tym razem ciasteczek zbożowych Krakuski.",
+			"kind": "tip"
+		},
+		{
+			"text": "Do dużej miski wbij pięć małych jajek (u mnie łącznie 250 gramów po rozbiciu) i wsyp około 100 gramów cukru drobnego lub cukru pudru oraz saszetkę cukru wanilinowego. Sięgam po cukier drobny, ponieważ szybko się rozpuszcza. Cukier z jajkami ubijaj mikserem na wysokich obrotach tak długo, aż cukier całkowicie rozpuści się w jajkach. Pod koniec ubijania ma powstać puszysta i jasna masa. Ubijanie może trwać nawet 10 minut (z dobrym mikserem do 5 minut).",
+			"kind": "step"
+		},
+		{
+			"text": "Do słodkiego puchu jajecznego dodaj kilogram mielonego twarogu (nie polecam rzadkich i kwaśnych twarogów sernikowych z wiaderek). Wsyp też opakowanie/saszetkę budyniu waniliowego lub śmietankowego bez cukru o wadze 35-40 gramów. Całość zmiksuj krótko i na wolnych obrotach miksera. Masa nie musi być idealnie gładka.",
+			"kind": "step"
+		},
+		{
+			"text": "Porady: Cukier wanilinowy możesz zamienić na domowy cukier waniliowy, trochę nasion z laski wanilii albo też pół łyżeczki esencji lub pasty waniliowej.",
+			"kind": "tip"
+		},
+		{
+			"text": "Osobno połącz białą czekoladę ze śmietanką. Do rondelka wlej 200 ml śmietanki kremówki 30 %. Po zagotowaniu śmietanki wyłącz płytę. Do jeszcze wrzącej śmietanki dodaj 100 gramów połamanej na małe kawałki białej czekolady. Całość mieszaj tak długo, aż czekolada całkowicie rozpuści się w śmietance. Garnuszek odstaw do całkowitego przestudzenia, a następnie jego zawartość przelej do misy masą serową. Całość wymieszaj szpatułką.",
+			"kind": "step"
+		},
+		{
+			"text": "Całą masę ostrożnie wylej/wyłóż do formy ze spodem z ciasteczek i masła.",
+			"kind": "step"
+		},
+		{
+			"text": "Tego sernika nie piekę z funkcją pary. Nie stosuję też kąpieli wodnej, ponieważ nie przeszkadza mi to, że lekko popęka w tracie pieczenia. Wystarczy wówczas ustawić 160 stopni i piec sernik przez maksymalnie 90 minut z funkcją pieczenia góra/dół. Tak więc formę z sernikiem umieść umieść w piekarniku nagrzanym do 160 stopni. Opcja pieczenia: góra/dół. Wybierz środkową lub nieco niższą półkę. Sernik piecz do 90 minut. Po wyłączeniu piekarnika nie uchylaj drzwiczek pieca przynajmniej przez 30 minut. Potem uchyl je nieznacznie na 10 minut. Po tym czasie otwórz piekarnik i wyjmij sernik. Aby można było dekorować sernik z białą czekoladą, musi on całkowicie przestygnąć.",
+			"kind": "step"
+		},
+		{
+			"text": "Aby zrobić polewę, do rondelka wlej około 70 gramów śmietanki kremówki 30 %. Od razu dodaj też 150 gramów połamanej na kawałki lub posiekanej, czy też startej na tarce białej czekolady. Ustaw minimalną moc palnika. Całość mieszaj (najlepiej przy pomocy drewnianej łyżki) tak długo, aż czekolada całkowicie rozpuści się w śmietance. Garnuszek z polewą odstaw na kilka minut, by polewa lekko przestygła. Sernik oblewam nią, gdy jest jeszcze ciepła, ponieważ idealnie rozprowadza się po powierzchni sernika.",
+			"kind": "step"
+		},
+		{
+			"text": "Sernik z białą czekoladą zaczynam dekorować jeszcze zanim polewa zastygnie. Tym razem użyłam rurek z masą kokosową. Wyłożyłam też mini beziki, a kilka sztuk pokruszyłam. Sprawdzi się też popcorn oraz precelki, czy kawałki batona Lion. Wszelkie białe wafle oraz pralinki w białej czekoladzie również tu pasują.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"serniki"
+	],
+	"ingredientCount": 11,
+	"instructionCount": 15
+}

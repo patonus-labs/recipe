@@ -1,0 +1,1262 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<!-- clear edi-cmp cookies, remove after 2024-09-15 -->
+<script>!function(o){var e,c,n;o.cookie.includes("euconsent-v2=accepted")&&(e="euconsent-v2",c="; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;",n="; domain="+window.location.hostname,o.cookie=e+"="+c,o.cookie=e+"-cs="+n+c,o.cookie="customvendor-"+e+"="+n+c)}(document);</script>
+<!-- InMobi Choice. Consent Manager Tag v3.0 (for TCF 2.2) -->
+<script type="text/javascript" async=true>
+(function() {
+  var host = window.location.hostname;
+  var element = document.createElement('script');
+  var firstScript = document.getElementsByTagName('script')[0];
+  var url = 'https://cmp.inmobi.com'
+    .concat('/choice/', 'SZhDAJv8V3Jxp', '/', host, '/choice.js?tag_version=V3');
+  var uspTries = 0;
+  var uspTriesLimit = 3;
+  element.async = true;
+  element.type = 'text/javascript';
+  element.src = url;
+
+  firstScript.parentNode.insertBefore(element, firstScript);
+
+  function makeStub() {
+    var TCF_LOCATOR_NAME = '__tcfapiLocator';
+    var queue = [];
+    var win = window;
+    var cmpFrame;
+
+    function addFrame() {
+      var doc = win.document;
+      var otherCMP = !!(win.frames[TCF_LOCATOR_NAME]);
+
+      if (!otherCMP) {
+        if (doc.body) {
+          var iframe = doc.createElement('iframe');
+
+          iframe.style.cssText = 'display:none';
+          iframe.name = TCF_LOCATOR_NAME;
+          doc.body.appendChild(iframe);
+        } else {
+          setTimeout(addFrame, 5);
+        }
+      }
+      return !otherCMP;
+    }
+
+    function tcfAPIHandler() {
+      var gdprApplies;
+      var args = arguments;
+
+      if (!args.length) {
+        return queue;
+      } else if (args[0] === 'setGdprApplies') {
+        if (
+          args.length > 3 &&
+          args[2] === 2 &&
+          typeof args[3] === 'boolean'
+        ) {
+          gdprApplies = args[3];
+          if (typeof args[2] === 'function') {
+            args[2]('set', true);
+          }
+        }
+      } else if (args[0] === 'ping') {
+        var retr = {
+          gdprApplies: gdprApplies,
+          cmpLoaded: false,
+          cmpStatus: 'stub'
+        };
+
+        if (typeof args[2] === 'function') {
+          args[2](retr);
+        }
+      } else {
+        if(args[0] === 'init' && typeof args[3] === 'object') {
+          args[3] = Object.assign(args[3], { tag_version: 'V3' });
+        }
+        queue.push(args);
+      }
+    }
+
+    function postMessageEventHandler(event) {
+      var msgIsString = typeof event.data === 'string';
+      var json = {};
+
+      try {
+        if (msgIsString) {
+          json = JSON.parse(event.data);
+        } else {
+          json = event.data;
+        }
+      } catch (ignore) {}
+
+      var payload = json.__tcfapiCall;
+
+      if (payload) {
+        window.__tcfapi(
+          payload.command,
+          payload.version,
+          function(retValue, success) {
+            var returnMsg = {
+              __tcfapiReturn: {
+                returnValue: retValue,
+                success: success,
+                callId: payload.callId
+              }
+            };
+            if (msgIsString) {
+              returnMsg = JSON.stringify(returnMsg);
+            }
+            if (event && event.source && event.source.postMessage) {
+              event.source.postMessage(returnMsg, '*');
+            }
+          },
+          payload.parameter
+        );
+      }
+    }
+
+    while (win) {
+      try {
+        if (win.frames[TCF_LOCATOR_NAME]) {
+          cmpFrame = win;
+          break;
+        }
+      } catch (ignore) {}
+
+      if (win === window.top) {
+        break;
+      }
+      win = win.parent;
+    }
+    if (!cmpFrame) {
+      addFrame();
+      win.__tcfapi = tcfAPIHandler;
+      win.addEventListener('message', postMessageEventHandler, false);
+    }
+  };
+
+  makeStub();
+
+  var uspStubFunction = function() {
+    var arg = arguments;
+    if (typeof window.__uspapi !== uspStubFunction) {
+      setTimeout(function() {
+        if (typeof window.__uspapi !== 'undefined') {
+          window.__uspapi.apply(window.__uspapi, arg);
+        }
+      }, 500);
+    }
+  };
+
+  var checkIfUspIsReady = function() {
+    uspTries++;
+    if (window.__uspapi === uspStubFunction && uspTries < uspTriesLimit) {
+      console.warn('USP is not accessible');
+    } else {
+      clearInterval(uspInterval);
+    }
+  };
+
+  if (typeof window.__uspapi === 'undefined') {
+    window.__uspapi = uspStubFunction;
+    var uspInterval = setInterval(checkIfUspIsReady, 6000);
+  }
+})();
+</script>
+<!-- End InMobi Choice. Consent Manager Tag v3.0 (for TCF 2.2) -->
+<link rel="dns-prefetch" href="https://cdn.12341234.pl"/>
+<link rel="dns-prefetch" href="https://edipresse.adocean.pl"/>
+<link rel="dns-prefetch" href="https://ghmpl.hit.gemius.pl"/>
+<link rel="dns-prefetch" href="https://www.googletagservices.com"/>
+<link rel="dns-prefetch" href="https://www.google-analytics.com"/>
+<link rel="dns-prefetch" href="https://link.batuu.pl"/>
+<link rel="dns-prefetch" href="https://edipresse.hit.gemius.pl"/>
+<link rel="dns-prefetch" href="https://ads.12341234.pl"/>
+<link rel="dns-prefetch" href="https://alt.adocean.pl"/>
+<link rel="dns-prefetch" href="https://ls.hit.gemius.pl"/>
+<link rel="dns-prefetch" href="https://partner.googleadservices.com"/>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"/>
+<title>Przepis - coś pomysłowego przepis - Gotujmy.pl</title>
+<meta name="description" content="coś pomysłowego. Piersi kurczaka myjemy i kroimy na mniejsze kawałki lub paseczki, według uznania. Nastepnie posypujemy je przyprawa... Sprawdź!"/>
+<meta name="keywords" content="coś pomysłowego, przepis, pomysłowego, kurczak, kurczaka, przyprawy, kasza, kasze, kasza gryczana, kurczaki, dania"/>
+<script type="text/javascript">
+
+if (typeof document.referrer !== "undefined" && document.referrer.indexOf("facebook.com") != -1) {
+    var contentType = '';
+    var contentId = 0;
+
+    var matches = null;
+    if (matches = window.location.href.match(/.*,przepisy-.*-przepis,(\d+)\.html.*/)) {
+        contentType = 'recipe';
+    }
+    else if (matches = window.location.href.match(/.*,przepisy-.*-ksiazka,(\d+)\.html.*/)) {
+        contentType = 'recipeBook';
+    }
+    else if (matches = window.location.href.match(/.*,artykuly-.*-artykul,(\d+)\.html.*/)) {
+        contentType = 'news';
+    }
+    else if (matches = window.location.href.match(/.*,video-player,(\d+)\.html.*/)) {
+        contentType = 'video';
+    }
+    else if (matches = window.location.href.match(/.*,konkursy-konkurs,(\d+)\.html.*/)) {
+        contentType = 'contest';
+    }
+
+    if (matches) {
+        contentId = matches[1];
+    }
+
+    if (contentType != '' && contentId > 0) {
+        var cookieDate = new Date();
+        cookieDate.setTime(cookieDate.getTime() + (1*60*1000));
+        var cookieName = 'content_fb';
+        var cookieValue = contentType + ',' + contentId;
+        var cookieExpires = "expires="+cookieDate.toUTCString();
+        document.cookie = cookieName + "=" + cookieValue + ";" + cookieExpires + ";path=/";
+
+        window.location.replace("/?utm_source=Facebook&utm_medium=Post&utm_campaign="+encodeURIComponent(window.location.href));
+    }
+}
+
+</script>
+<meta property="og:title" content="Przepis - coś pomysłowego przepis - Gotujmy.pl"/> <meta property="og:description" content="coś pomysłowego. Piersi kurczaka myjemy i kroimy na mniejsze kawałki lub paseczki, według uznania. Nastepnie posypujemy je przyprawa... Sprawdź!"/> <meta property="og:type" content="article"/> <meta property="og:image" content="https://static.gotujmy.pl/VIDEO_BIG/cos-pomyslowego-66668.jpg"/> <meta property="article:published_time" content="2011-09-15 08:31"/>
+<meta property="og:site_name" content="Portal Kulinarny Gotujmy.pl - Przepisy kulinarne, Książki kucharskie, Przepisy ze zdjęciami, Porady, Forum, Video"/>
+<meta property="fb:admins" content="823188927"/>
+<meta property="fb:app_id" content="998140293599715"/>
+<link href="/opensearch.xml" rel="search" title="Gotujmy.pl" type="application/opensearchdescription+xml"/>
+<link rel="canonical" href="https://gotujmy.pl/cos-pomyslowego,przepisy-dania-przepis,106829.html"/>
+<meta property="og:url" content="https://gotujmy.pl/cos-pomyslowego,przepisy-dania-przepis,106829.html"/>
+<meta name="msvalidate.01" content="561B516096C5E20AA6E752DD8C715B82"/>
+<!-- TradeDoubler site verification 2866748 -->
+<meta name="robots" content="index, follow"/>
+<link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Kalam:300,400,700%7CLato:400,700&amp;subset=latin-ext"/>
+<link href="/html/generated/libs_7ffe0b8c8ad97093fa946b98405e9c6a.css?v=153" rel="stylesheet" type="text/css"/>
+<link href="/html/generated/gotujmy_892b0ce29134c5d77857ef74c66e2df1.css?v=153" rel="stylesheet" type="text/css"/>
+<link rel="apple-touch-icon" sizes="57x57" href="/html/gfx/favicons/green2/apple-touch-icon-57x57.png"/>
+<link rel="apple-touch-icon" sizes="60x60" href="/html/gfx/favicons/green2/apple-touch-icon-60x60.png"/>
+<link rel="apple-touch-icon" sizes="72x72" href="/html/gfx/favicons/green2/apple-touch-icon-72x72.png"/>
+<link rel="apple-touch-icon" sizes="76x76" href="/html/gfx/favicons/green2/apple-touch-icon-76x76.png"/>
+<link rel="apple-touch-icon" sizes="114x114" href="/html/gfx/favicons/green2/apple-touch-icon-114x114.png"/>
+<link rel="apple-touch-icon" sizes="120x120" href="/html/gfx/favicons/green2/apple-touch-icon-120x120.png"/>
+<link rel="apple-touch-icon" sizes="144x144" href="/html/gfx/favicons/green2/apple-touch-icon-144x144.png"/>
+<link rel="apple-touch-icon" sizes="152x152" href="/html/gfx/favicons/green2/apple-touch-icon-152x152.png"/>
+<link rel="apple-touch-icon" sizes="180x180" href="/html/gfx/favicons/green2/apple-touch-icon-180x180.png"/>
+<link rel="shortcut icon" href="/html/gfx/favicons/green2/favicon.ico"/>
+<link rel="icon" type="image/png" href="/html/gfx/favicons/green2/favicon-16x16.png" sizes="16x16"/>
+<link rel="icon" type="image/png" href="/html/gfx/favicons/green2/favicon-32x32.png" sizes="32x32"/>
+<link rel="icon" type="image/png" href="/html/gfx/favicons/green2/favicon-96x96.png" sizes="96x96"/>
+<meta name="msapplication-TileColor" content="#6fb61b"/>
+<meta name="msapplication-config" content="/html/gfx/favicons/green2/browserconfig.xml"/>
+<!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+<!--[if lt IE 9]>
+    <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+    <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+<![endif]-->
+<script type="text/javascript">
+    var BASE_URL = 'https://gotujmy.pl/';
+    var BASE_DOMAIN = 'gotujmy.pl';
+    var EDI_SERVICE_ID =  '1024';
+</script>
+<script>var dataLayer = [{"pageSubCategory":"Dania","pageType":"Przepis","pageSubType":"(not set)","pageMainValue":"co\u015b pomys\u0142owego","pageCategory":"Przepisy","pageId":7519,"site":"gotujmy.pl","pageDatePublished":"2011-09-15","pageDateModified":"2015-04-09","pageTagList":"pomys\u0142owego,kurczak,kurczaka,przyprawy,kasza,kasze,kasza gryczana,kurczaki","pagePhotos":0,"pageVideos":0,"pageAuthor":"aginaa"}];</script>
+<script type="text/javascript">
+
+var pageDimensions = {
+        container : {
+            element : null,
+            width : 0,
+            height : 0,
+            top : 0
+        },
+        contentBody : {
+            element : null,
+            width : 0,
+            height : 0,
+            top : 0
+        },
+        columnRight : {
+            element : null,
+            width : 0,
+            height : 0,
+            top : 0
+        },
+        columnLeft : {
+            element : null,
+            width : 0,
+            height : 0,
+            top : 0
+        },
+        navTop : {
+            element : null,
+            width : 0,
+            height : 0,
+            top : 0
+        },
+        videoRelated : {
+            element : null,
+            width : 0,
+            height : 0,
+            top : 0
+        },
+
+        init : function(codeId) {
+            this.container.element = document.getElementById('ad_spec_content');
+            this.contentBody.element = document.getElementById('content_body');
+            this.columnRight.element = document.getElementById('column_right');
+            this.columnLeft.element = document.getElementById('column_left');
+            this.navTop.element = document.getElementById('navTop');
+            this.videoRelated.element = document.getElementById('video_related');
+        },
+
+        update : function(codeId) {
+            //console.group(codeId);
+            if (!this.container.element) {
+                this.init(codeId);
+            }
+
+            if (this.container.element) {
+                this.container.width = this.container.element.clientWidth;
+                this.container.height = this.container.element.clientHeight;
+                this.container.top = this.container.element.offsetTop;
+            }
+
+            if (this.contentBody.element) {
+                this.contentBody.width = this.contentBody.element.clientWidth;
+                this.contentBody.height = this.contentBody.element.clientHeight;
+                this.contentBody.top = this.contentBody.element.offsetTop;
+            }
+
+            if (this.columnRight.element) {
+                this.columnRight.width = this.columnRight.element.clientWidth;
+                this.columnRight.height = this.columnRight.element.clientHeight;
+                this.columnRight.top = this.columnRight.element.offsetTop;
+            }
+
+            if (this.columnLeft.element) {
+                this.columnLeft.width = this.columnLeft.element.clientWidth;
+                this.columnLeft.height = this.columnLeft.element.clientHeight;
+                this.columnLeft.top = this.columnLeft.element.offsetTop;
+            }
+
+            if (this.navTop.element) {
+                this.navTop.width = this.navTop.element.clientWidth;
+                this.navTop.height = this.navTop.element.clientHeight;
+                this.navTop.top = this.navTop.element.offsetTop;
+            }
+
+            if (this.videoRelated.element) {
+                this.videoRelated.width = this.videoRelated.element.clientWidth;
+                this.videoRelated.height = this.videoRelated.element.clientHeight;
+                this.videoRelated.top = this.videoRelated.element.offsetTop;
+            }
+
+            //console.log('pageDimensions: ', this);
+            //console.groupEnd();
+        },
+
+
+        isColumnRightHigherThanContentBody : function(additionalHeight) {
+            if (this.columnRight.element && this.contentBody.element) {
+                if (typeof additionalHeight == 'undefined') {
+                    additionalHeight = 0;
+                }
+                return ((this.columnRight.height + additionalHeight) > this.contentBody.height);
+            }
+            else {
+                return false;
+            }
+        },
+
+        isColumnRightAtBottom : function() {
+            if (this.columnRight.element && this.contentBody.element) {
+                return ((this.contentBody.element.offsetTop + (this.contentBody.element.clientHeight / 2)) < this.columnRight.element.offsetTop);
+            }
+            else {
+                return false;
+            }
+        },
+
+        isColumnLeftAtTop : function() {
+            if (this.columnLeft.element && this.contentBody.element) {
+                return ((this.columnLeft.element.offsetTop + (this.columnLeft.element.clientHeight / 2)) < this.contentBody.element.offsetTop);
+            }
+            else {
+                return false;
+            }
+        }
+};
+
+function listonicReportClick(name, url)
+{
+    dataLayer.push({
+        'event': 'LISTONIC',
+        'KLIK': location.href
+    });
+}
+
+if (top && top.location != self.location && (self.location.href.indexOf('/moderacja') < 0 && self.location.href.indexOf('/preview') < 0)) {
+    top.location = self.location.href;
+}
+
+
+if (!ediVars) {
+    var ediVars = {};
+}
+if (!ediVars.is_recipe) {
+    ediVars.is_recipe = 0;
+}
+if (!ediVars.is_news) {
+    ediVars.is_news = 0;
+}
+if (!ediVars.is_video) {
+    ediVars.is_video = 0;
+}
+if (!ediVars.is_contest) {
+    ediVars.is_contest = 0;
+}
+if (!ediVars.category_id) {
+    ediVars.category_id = 0;
+}
+
+
+ediVars.is_recipe = 1; ediVars.recipe_id = 106829; ediVars.category_id = 696; ediVars.rcat_id = [696];
+    ediVars.is_mobile = false;
+
+
+    var containsVideo = true;
+</script>
+<script type="text/javascript">
+    var gemius_extraparameters = gemius_extraparameters || new Array();
+    
+        gemius_extraparameters.push('tags=pomysłowego, kurczak, kurczaka, przyprawy, kasza, kasze, kasza gryczana, kurczaki', 'content_type=przepis', 'content_identifier=106829', 'content_title=coś pomysłowego', 'publication_date=2011-09-15 10:31:31', 'category=Przepisy,Dania');
+        gemius_extraparameters.push('player='+(containsVideo?1:0));
+</script>
+<script type="text/javascript">
+    window.c2cVars=window.c2cVars||[];
+    window.c2cVars.SiteCategoryId = 7519;
+    window.c2cVars.SiteCategoryName = 'Przepis';
+    window.c2cVars.SiteCategory = 'Strona główna/Przepisy/Dania';
+    c2cVars.ContentId = 106829;
+ c2cVars.ContentType = 'ContentRecipe';
+ c2cVars.PageType = 'Content';
+ c2cVars.ContentName = 'coś pomysłowego';
+ c2cVars.ContentPublished = '2011-09-15 10:31:31';
+</script>
+<meta name="facebook-domain-verification" content="0osys19kksp3xt0ij7qmwgz54j4j4d"/>
+<script>
+var vd_placement = 'L8P1zIlHjSWyjSnoeog4PjJsvV..IIcQ8R2FcUn1gxf.M7';
+var vd_placement_in = 'duv8eQMgjPTa2R7mGOa_lbK9nsK.eXsgVKZR__IzQmf.C7';
+var vd_placement_bars = '9bRKGPBw80MUAcLasCJE5ovN3B7_dbA3leOskI_FjsP.c7';
+
+var vd_placement_related = 'r.VAdcAAh53FEw2Xbd23U4w6Eg3_Ib6YPpxdaZI6lTD.o7';
+var vd_placement_related_in = 'C3I2D6djgslkycCOweg9kslXcF2QTAO2n5_TMQpo10X.G7';
+var vd_placement_related_bars = 'WzHnZ5d3dx9qGax_MkCAw3.YvVC.PocQybWSZg6vJPL.J7';
+
+var vd_placement_embed = 'LzsGhomzkiND6oU1BbuOc_DWcAx3kwMgtlWTdGU01x7.b7';
+var vd_placement_embed_in = 'cN_q01w0A8d_ZV15aYnGp44aj2ahRQ7Iab3k4gvHehr.17';
+var vd_placement_embed_bars = 'Ukbs65d7LbFqaElX5ETR6s3TL4cRWk_DZkVnJJQZaOv.g7';
+</script>
+<script type="text/javascript">
+<!--
+/* (c)AdOcean 2003-2017, MASTER: EDIPRESSE.Gotujmy.Przepisy.Publikacja */
+var placements = {
+    "ad_billboard": "adoceanedipresselidomxpopr",
+    "ad_box_01": "adoceanedipresseyikequjtzm",
+    "ad_box_02": "adoceanedipressevjrkdsdiel",
+    "ad_box_03": "adoceanedipresseskirgpnmog",
+    "ad_footer": "adoceanedipresseplphkmhrjb",
+    "ad_belka": "adoceanedipressemmgonjrfda"
+};
+var master_id = 'Lbs8xKLT3RXLNCmaX1Y7ITsCfR3z0gexs_3yga0Ld_f.J7';
+var ediKeys = "";
+-->
+</script>
+<script type="text/javascript">if (typeof ediKeys === "undefined") var ediKeys = "";ediKeys+="pomysłowego,kurczak,kurczaka,przyprawy,kasza,kasze,kasza gryczana,kurczaki,coś pomysłowego,przepis,dania";</script> <!-- Cookie PV 2017-03-31 -->
+<script>
+!function(){function c(a,b,c){document.cookie=a+"="+b+"; expires="+new Date(+new Date+36e5*c).toUTCString()+"; path=/"}function d(a){return document.cookie.replace(new RegExp("(?:(?:^|.*;)\\s*"+a+"\\s*\\=\\s*([^;]*).*$)|^.*$"),"$1")}var b,a="edipageview";b=parseInt(d(a),10)||0,c(a,++b,1),ediVars=window.ediVars||{},ediVars[a]=b}();
+</script>
+<!-- editag 1.2.0 -->
+<script>!function(d,e){d.editag={cmd:[],ready:!1,adblock:void 0,gdprCmd:[],onGdprReady:function(d){return d&&this.gdprCmd.push(d),!1}},d.wstaw_reklame=editag.display=function(d,e){editag.cmd.push({placementId:d,params:e})};var a=e.createElement("script");a.onerror=function(){editag.adblock=!0},a.charset="UTF-8",a.async=!0,a.src="//cdn.12341234.pl/editag/gotujmy/prod/editag.min.js",e.head.appendChild(a)}(window,document);</script>
+<link rel="preload" href="https://tools.gotujmy.pl/files/js/ado.js" as="script"/>
+<link rel="preload" href="https://www.googletagservices.com/tag/js/gpt.js" as="script"/>
+<style type="text/css">
+#content_body > article figure {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+
+    aspect-ratio: 3 / 2;
+    background-color: #f1f1f1;
+}
+#content_body > article figure figcaption {
+    color: #555;
+}
+</style>
+</head>
+<body lang="pl"><noscript><meta HTTP-EQUIV="refresh" content="0;url='https://gotujmy.pl/cos-pomyslowego,przepisy-dania-przepis,106829.html?PageSpeed=noscript'" /><style><!--table,div,span,font,p{display:none} --></style><div style="display:block">Please click <a href="https://gotujmy.pl/cos-pomyslowego,przepisy-dania-przepis,106829.html?PageSpeed=noscript">here</a> if you are not redirected within a few seconds.</div></noscript>
+<!-- 7519 : 7518 : /0000006596 /0000008953 /0000006715 /0000006704 /0000007517 /0000007518 /0000007519 / -->
+<!-- Google Tag Manager -->
+<noscript><iframe src="//www.googletagmanager.com/ns.html?id=GTM-5B9NKK" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<script>
+window['gtag_enable_tcf_support'] = true;
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'//www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-5B9NKK');</script>
+<!-- End Google Tag Manager -->
+<header id="top" class="print-hidden">
+<div id="navTop" class="top cf sticky">
+<nav class="cf">
+<div class="nav-item nav-marked">
+<label for="nav-trigger" class="nav-marked"><i class="icon-menu"></i></label>
+</div>
+<div class="logo" itemscope itemtype="https://schema.org/Organization">
+<a href="https://gotujmy.pl/" title="Przepisy Kulinarne - Gotujmy.pl" itemprop="url"><script data-pagespeed-no-defer>//<![CDATA[
+(function(){for(var g="function"==typeof Object.defineProperties?Object.defineProperty:function(b,c,a){if(a.get||a.set)throw new TypeError("ES3 does not support getters and setters.");b!=Array.prototype&&b!=Object.prototype&&(b[c]=a.value)},h="undefined"!=typeof window&&window===this?this:"undefined"!=typeof global&&null!=global?global:this,k=["String","prototype","repeat"],l=0;l<k.length-1;l++){var m=k[l];m in h||(h[m]={});h=h[m]}
+var n=k[k.length-1],p=h[n],q=p?p:function(b){var c;if(null==this)throw new TypeError("The 'this' value for String.prototype.repeat must not be null or undefined");c=this+"";if(0>b||1342177279<b)throw new RangeError("Invalid count value");b|=0;for(var a="";b;)if(b&1&&(a+=c),b>>>=1)c+=c;return a};q!=p&&null!=q&&g(h,n,{configurable:!0,writable:!0,value:q});var t=this;
+function u(b,c){var a=b.split("."),d=t;a[0]in d||!d.execScript||d.execScript("var "+a[0]);for(var e;a.length&&(e=a.shift());)a.length||void 0===c?d[e]?d=d[e]:d=d[e]={}:d[e]=c};function v(b){var c=b.length;if(0<c){for(var a=Array(c),d=0;d<c;d++)a[d]=b[d];return a}return[]};function w(b){var c=window;if(c.addEventListener)c.addEventListener("load",b,!1);else if(c.attachEvent)c.attachEvent("onload",b);else{var a=c.onload;c.onload=function(){b.call(this);a&&a.call(this)}}};var x;function y(b,c,a,d,e){this.h=b;this.j=c;this.l=a;this.f=e;this.g={height:window.innerHeight||document.documentElement.clientHeight||document.body.clientHeight,width:window.innerWidth||document.documentElement.clientWidth||document.body.clientWidth};this.i=d;this.b={};this.a=[];this.c={}}
+function z(b,c){var a,d,e=c.getAttribute("data-pagespeed-url-hash");if(a=e&&!(e in b.c))if(0>=c.offsetWidth&&0>=c.offsetHeight)a=!1;else{d=c.getBoundingClientRect();var f=document.body;a=d.top+("pageYOffset"in window?window.pageYOffset:(document.documentElement||f.parentNode||f).scrollTop);d=d.left+("pageXOffset"in window?window.pageXOffset:(document.documentElement||f.parentNode||f).scrollLeft);f=a.toString()+","+d;b.b.hasOwnProperty(f)?a=!1:(b.b[f]=!0,a=a<=b.g.height&&d<=b.g.width)}a&&(b.a.push(e),
+b.c[e]=!0)}y.prototype.checkImageForCriticality=function(b){b.getBoundingClientRect&&z(this,b)};u("pagespeed.CriticalImages.checkImageForCriticality",function(b){x.checkImageForCriticality(b)});u("pagespeed.CriticalImages.checkCriticalImages",function(){A(x)});
+function A(b){b.b={};for(var c=["IMG","INPUT"],a=[],d=0;d<c.length;++d)a=a.concat(v(document.getElementsByTagName(c[d])));if(a.length&&a[0].getBoundingClientRect){for(d=0;c=a[d];++d)z(b,c);a="oh="+b.l;b.f&&(a+="&n="+b.f);if(c=!!b.a.length)for(a+="&ci="+encodeURIComponent(b.a[0]),d=1;d<b.a.length;++d){var e=","+encodeURIComponent(b.a[d]);131072>=a.length+e.length&&(a+=e)}b.i&&(e="&rd="+encodeURIComponent(JSON.stringify(B())),131072>=a.length+e.length&&(a+=e),c=!0);C=a;if(c){d=b.h;b=b.j;var f;if(window.XMLHttpRequest)f=
+new XMLHttpRequest;else if(window.ActiveXObject)try{f=new ActiveXObject("Msxml2.XMLHTTP")}catch(r){try{f=new ActiveXObject("Microsoft.XMLHTTP")}catch(D){}}f&&(f.open("POST",d+(-1==d.indexOf("?")?"?":"&")+"url="+encodeURIComponent(b)),f.setRequestHeader("Content-Type","application/x-www-form-urlencoded"),f.send(a))}}}
+function B(){var b={},c;c=document.getElementsByTagName("IMG");if(!c.length)return{};var a=c[0];if(!("naturalWidth"in a&&"naturalHeight"in a))return{};for(var d=0;a=c[d];++d){var e=a.getAttribute("data-pagespeed-url-hash");e&&(!(e in b)&&0<a.width&&0<a.height&&0<a.naturalWidth&&0<a.naturalHeight||e in b&&a.width>=b[e].o&&a.height>=b[e].m)&&(b[e]={rw:a.width,rh:a.height,ow:a.naturalWidth,oh:a.naturalHeight})}return b}var C="";u("pagespeed.CriticalImages.getBeaconData",function(){return C});
+u("pagespeed.CriticalImages.Run",function(b,c,a,d,e,f){var r=new y(b,c,a,e,f);x=r;d&&w(function(){window.setTimeout(function(){A(r)},0)})});})();
+
+pagespeed.CriticalImages.Run('/mod_pagespeed_beacon','https://gotujmy.pl/cos-pomyslowego,przepisy-dania-przepis,106829.html','gPHSGR2HKc',true,false,'zjRm_YA3188');
+//]]></script><img src="/html/gfx/logo_gotujmy_white.png" alt="Przepisy Kulinarne - Gotujmy.pl" height="30" itemprop="logo" data-pagespeed-url-hash="1437124157" onload="pagespeed.CriticalImages.checkImageForCriticality(this);"/></a>
+</div>
+<ul class="nav nav-right">
+<li class="nav-item sm-hidden"><a data-popup="#login" href="https://gotujmy.pl/logowanie.html" rel="nofollow">Zaloguj się</a></li>
+<li class="nav-item sm-hidden"><a href="https://gotujmy.pl/rejestracja.html" rel="nofollow">Zarejestruj się</a></li>
+<li class="nav-item hidden sm-visible"><a data-popup="#login" href="https://gotujmy.pl/logowanie.html" rel="nofollow"><i class="icon-user"></i></a></li>
+</ul>
+<section id="login" class="inner cf" style="display:none;">
+<form action="https://gotujmy.pl/cos-pomyslowego,przepisy-dania-przepis,106829.html" method="post" name="login_form" id="header_login_form" class="row cf">
+<input type="hidden" name="ph_user_login_box_start" value="submit"/>
+<input type="hidden" name="__formFingerprint" value="5=e253e5782b4b7107e6b3dac26c1794d4bda7cd72"/>
+<input type="hidden" name="returnUrl" value="https://gotujmy.pl/cos-pomyslowego,przepisy-dania-przepis,106829.html"/>
+<fieldset class="modal-content col-20 col-alone col-lg-30 col-md-40 col-sm-60">
+<h2>Logowanie <a class="pull-right" href="#modal-close" rel="nofollow"><i class="icon-close"></i></a></h2>
+<input type="text" name="email" value="" title="" placeholder="E-mail"/>
+<input type="password" name="password" value="" title="" placeholder="Hasło"/>
+<label class="pull-left">
+<input type="checkbox" name="rememberMe" value="1"/> Zapamiętaj mnie
+</label>
+<a class="pull-right" href="https://gotujmy.pl/przypomnienie-hasla.html" rel="nofollow">Nie pamiętasz Hasła?</a>
+<div class="footer-button">
+<button class="button action-user-login" type="submit">Zaloguj się</button>
+<br/><br/>
+<a href="https://gotujmy.pl/rejestracja.html" rel="nofollow" title="Zarejestruj się"><strong>Nie masz jeszcze konta? Zarejestruj się</strong></a>
+</div>
+</fieldset>
+</form>
+</section>
+<form action="https://gotujmy.pl/cos-pomyslowego,przepisy-dania-przepis,106829.html" method="get" id="search_recipes_form" class="topSearch sm-hidden">
+<input type="hidden" name="order" value="date"/>
+<input type="hidden" name="order_type" value="desc"/>
+<input type="hidden" name="type" value="przepisy"/>
+<label>
+<i class="icon-magnifier"></i>
+<input type="search" name="query" value="" placeholder="Szukaj przepisów" title="Szukaj przepisów"/>
+</label>
+</form>
+<input id="nav-trigger" type="checkbox"/>
+<ul class="nav nav-left">
+<li class="nav-item przepisy active"><a href="https://gotujmy.pl/przepisy.html" title="Przepisy kulinarne. Przepisy na ciasta i sałatki. Przepisy świąteczne">Przepisy</a></li>
+<li class="nav-item artykuly "><a href="https://gotujmy.pl/artykuly.html" title="Porady kulinarne. Kulinarne ABC. Poradnik gospodyni">Porady</a></li>
+<li class="nav-item video "><a href="https://gotujmy.pl/video.html" title="Video przepisy. Przepisy kulinarne video. Porady video">Video</a></li>
+<li class="nav-item konkursy "><a href="https://gotujmy.pl/konkursy.html" title="Najlepsze konkursy kulinarne. Konkursy z nagrodami - Gotujmy.pl">Konkursy</a></li>
+<li class="nav-item forum "><a href="https://gotujmy.pl/forum/" title="Forum Kulinarne: porady, dieta, przepisy - Gotujmy.pl">Forum</a></li>
+<li class="nav-item studio-kulinarne"><a href="https://newsy.gotujmy.pl/" title="Na czasie - Newsy Gotujmy.pl">Na czasie</a></li>
+<li class="nav-trigger nav-item">
+<span>Więcej ▾</span>
+<ul></ul>
+</li>
+<li class="nav-item nav-marked "><a href="https://gotujmy.pl/panel-dodaj-przepis.html#form" rel="nofollow"><i class="icon-add"></i> Dodaj przepis</a></li>
+</ul>
+</nav>
+</div>
+<form action="https://gotujmy.pl/cos-pomyslowego,przepisy-dania-przepis,106829.html" method="get" class="hidden sm-visible" id="search_small_recipes_form">
+<input type="hidden" name="order" value="date"/>
+<input type="hidden" name="order_type" value="desc"/>
+<input type="hidden" name="type" value="przepisy"/>
+<fieldset class="search">
+<div class="inner cf">
+<div class="row cf">
+<div class="col-60">
+<div class="search-box">
+<button class="button" type="submit"><i class="icon-magnifier"></i>Szukaj</button>
+<div class="sizer">
+<input type="search" name="query" value="" placeholder="Szukaj przepisów" title="Szukaj przepisów"/>
+</div>
+</div>
+</div>
+</div>
+</div>
+</fieldset>
+</form>
+<aside class="social-icons">
+<a href="https://www.facebook.com/Gotujmy.pl.portal.kulinarny" title="Facebook" class="badge icon-social-facebook" target="_blank" rel="nofollow"></a>
+<a href="https://www.pinterest.com/gotujmypl/" title="Pinterest" class="badge icon-social-pinterest" target="_blank" rel="nofollow"></a>
+<a href="https://www.instagram.com/gotujmy.pl/" title="Instagram" class="badge icon-social-instagram" target="_blank" rel="nofollow"></a> </aside>
+</header>
+<!-- Na skróty -->
+<!-- Ścieżka -->
+<div id="path" class="path white-background inner sm-hidden cf">
+<div class="list list-horizontal">
+<ul itemscope itemtype="https://schema.org/BreadcrumbList">
+<li><a href="https://gotujmy.pl/" title="Strona główna">Strona główna</a></li>
+<li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+<a itemprop="item" href="https://gotujmy.pl/przepisy.html" title="Przepisy">
+<span itemprop="name">Przepisy</span>
+<meta itemprop="position" content="1"/>
+</a>
+</li>
+<li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+<a itemprop="item" href="https://gotujmy.pl/przepisy-dania.html" title="Dania">
+<span itemprop="name">Dania</span>
+<meta itemprop="position" content="2"/>
+</a>
+</li>
+<li><span>coś pomysłowego</span></li>
+</ul>
+</div>
+</div>
+<!-- .path.inner -->
+<div id="ad_spec_content">
+<div id="main" class="przepisy-dania-przepis ">
+<div class="inner separated center no-padding ad_billboard print-hidden">
+<div class="abill-d" id="ad_billboard"></div><script>wstaw_reklame('ad_billboard')</script>
+</div>
+<div id="main_content" class="white-background">
+<script type="text/javascript">var plistaItem = {"objectid": "10682905","title": "coś pomysłowego","text": "Fajna propozycja podania obiadu czy kolacji.","url": "https://gotujmy.pl/cos-pomyslowego,przepisy-dania-przepis,106829.html","img": "https://static.gotujmy.pl/ZDJECIE_FB_S/cos-pomyslowego-66668.jpg","category": "Dania","published_at": 1316075491,"updated_at": 1428583824};</script>
+<div class="inner cf" itemscope itemtype="https://schema.org/Recipe">
+<div class="row head cf">
+<a href="https://gotujmy.pl/ludzie-profil-przepisy,aginaa.html" class="col-12 lg-hidden">
+<span class="badge badge-large">
+<img src="https://static.gotujmy.pl/ZDJECIE_KWADRAT_S/avatar-damski-1001.jpg" alt="aginaa" data-pagespeed-url-hash="3227456994" onload="pagespeed.CriticalImages.checkImageForCriticality(this);"/>
+</span>
+<h3 class="">aginaa</h3>
+<h4>
+Złoty Ekspert<br/>
+[Przepisów: 1085]
+</h4>
+</a>
+<div class="col-auto col-lg-45 col-md-60">
+<h1 itemprop="name">coś pomysłowego</h1>
+<div class="list list-horizontal">
+<ul>
+<li><time datetime="2011-09-15 10:31">15 wrz 2011 10:31</time></li>
+</ul>
+</div>
+<a href="https://gotujmy.pl/ludzie-profil-przepisy,aginaa.html" class="hidden lg-visible">
+<h3 class="">
+<span class="badge"><img src="https://static.gotujmy.pl/ZDJECIE_KWADRAT_S/avatar-damski-1001.jpg" alt="aginaa" data-pagespeed-url-hash="3227456994" onload="pagespeed.CriticalImages.checkImageForCriticality(this);"/></span>
+<span itemprop="author">aginaa</span>
+</h3>
+</a>
+<div class="list list-horizontal">
+<ul>
+<li><span>TRUDNOŚĆ: łatwe</span></li>
+<li>
+<meta itemprop="totalTime" content="PT30M"/>
+<span>CZAS: <time itemprop="prepTime" datetime="PT30M">1-30 min</time></span>
+</li>
+</ul>
+</div>
+<div class="gallery hidden md-visible cf">
+<div class="slider">
+<img src="https://static.gotujmy.pl/ZDJECIE_PRZEPISU_ETAP/cos-pomyslowego-66668.jpg" alt="coś pomysłowego" title="coś pomysłowego" class="gallery-picture-no" data-src="https://static.gotujmy.pl/ZDJECIE_GALERIA_B/cos-pomyslowego-66668.jpg" data-thumb="https://static.gotujmy.pl/ZDJECIE_KAFELEK_S/cos-pomyslowego-66668.jpg" data-sub-html="Kasz podana z kurczaczkiem, papryka i cebulka i oliwkami." data-pagespeed-url-hash="1347462269" onload="pagespeed.CriticalImages.checkImageForCriticality(this);"/>
+</div>
+</div>
+<span class="rate" title="4/5">
+<span class="vote-percent-106829" style="width:80%;"></span>
+<a class="actionVote" href="#" title="Rewelacja" data-id="106829" data-type="5" data-rate="5">&nbsp;</a>
+<a class="actionVote" href="#" title="Bardzo dobry" data-id="106829" data-type="5" data-rate="4">&nbsp;</a>
+<a class="actionVote" href="#" title="Dobry" data-id="106829" data-type="5" data-rate="3">&nbsp;</a>
+<a class="actionVote" href="#" title="Średni" data-id="106829" data-type="5" data-rate="2">&nbsp;</a>
+<a class="actionVote" href="#" title="Kiepski" data-id="106829" data-type="5" data-rate="1">&nbsp;</a>
+</span><br/>
+<span class="vote-summary-106829" itemprop="aggregateRating" itemscope itemtype="https://schema.org/AggregateRating">ocena: <span class="vote-averge-106829" itemprop="ratingValue">4</span>/5 głosów: <span class="vote-count-106829" itemprop="reviewCount">3</span></span>
+<p itemprop="description" class="break-word">
+Fajna propozycja podania obiadu czy kolacji.
+</p>
+<div class="bottom">
+<div class="dropdown">
+<label for="dropdown-like" class="badge marked actionShowFavoritesList" data-id="106829" data-type="5">
+<em><strong><i class="icon-heart"></i></strong></em>
+</label>
+<input type="checkbox" id="dropdown-like" class="checkbox-favorites-list-106829"/>
+<div class="dropdown-content tile tile-alone">
+<div class="tile-inner tile-back bg-orange">
+<div class="tile-content">
+<h3>Dodaj do ulubionych <label for="dropdown-like" class="closeFavoritesList"><i class="icon-close"></i></label></h3>
+<hr/>
+<h4>Wybierz listę:</h4>
+<form action="https://gotujmy.pl/cos-pomyslowego,przepisy-dania-przepis,106829.html" method="post" class="formFavoritesListAdd">
+<input type="hidden" name="id" value="106829">
+<input type="hidden" name="type" value="5">
+<ul>
+</ul>
+<footer>
+<a class="button actionSaveFavoritesList" href="#tile-flip">Zapisz</a>
+</footer>
+</form>
+</div>
+</div>
+</div>
+</div>
+<a href="#" title="Poleć znajomemu" class="badge icon-email" data-popup="#recommend_form"></a>
+<a href="javascript:window.print()" title="Drukuj przepis" class="badge icon-printer"></a>
+</div>
+</div>
+<a href="https://static.gotujmy.pl/ZDJECIE_KAFELEK_B/cos-pomyslowego-66668.jpg" class="gallery gallery-zoom col-15 md-hidden">
+<img class="gallery-main-picture mainPicture" data-pagespeed-no-defer itemprop="image" src="https://static.gotujmy.pl/ZDJECIE_PRZEPISU_ETAP/cos-pomyslowego-66668.jpg" alt="coś pomysłowego" title="coś pomysłowego" data-src="https://static.gotujmy.pl/ZDJECIE_GALERIA_B/cos-pomyslowego-66668.jpg" data-thumb="https://static.gotujmy.pl/ZDJECIE_KAFELEK_S/cos-pomyslowego-66668.jpg" data-sub-html="Kasz podana z kurczaczkiem, papryka i cebulka i oliwkami." data-thumb_120_92="https://static.gotujmy.pl/ZDJECIE_PORADY_S/cos-pomyslowego-66668.jpg" data-thumb_220_165="https://static.gotujmy.pl/ZDJECIE_KAFELEK_S/cos-pomyslowego-66668.jpg" data-pagespeed-url-hash="1347462269" onload="pagespeed.CriticalImages.checkImageForCriticality(this);"/>
+</a>
+</div> <div class="arect-m" id="m_billboard"></div><script>wstaw_reklame('m_billboard')</script>
+<div class="row cf">
+<div id="column_left" class="column aside-list break-word col-12 col-lg-15 col-md-20 col-sm-60">
+<header>
+<h2>Składniki:</h2>
+coś pomysłowego
+</header>
+<h4>&nbsp;</h4>
+<ul>
+<li itemprop="recipeIngredient">2 filety z kurczaka,</li>
+<li itemprop="recipeIngredient">1 woreczek <a href="https://gotujmy.pl/kasza-gryczana,skladnik-kulinarny,1817.html">kasza</a> <a href="https://gotujmy.pl/kasza-gryczana,skladnik-kulinarny,1817.html">gryczana</a>,</li>
+<li itemprop="recipeIngredient">przyprawa węgierska,</li>
+<li itemprop="recipeIngredient">1 cebula,</li>
+<li itemprop="recipeIngredient">1 <a href="https://gotujmy.pl/papryka,skladnik-kulinarny,1436.html">papryka</a> czerwona</li>
+</ul>
+<div class="placement skyScrapperFly">
+<div id="ad_sky"></div>
+<script>wstaw_reklame("ad_sky")</script>
+</div>
+</div>
+<div id="content_right" class="col-outer col-48 col-lg-45 col-md-40 col-sm-60">
+<div id="content_body" class="col-40 col-lg-60">
+<div data-widget="plista_widget_topArticle"></div>
+<article>
+<header>
+<h2>Sposób przygotowania:</h2>
+coś pomysłowego
+</header>
+<div class="p" itemprop="recipeInstructions">
+Piersi kurczaka myjemy i kroimy na mniejsze kawałki lub paseczki, według uznania. Nastepnie posypujemy je przyprawa wegierska i smazymy na rozgranym oleju ciągle meiszajac. Smazymy, az zaczna przyberac ladny zlocisty kolor. Nastepnie dodajemy pokrojona cebule i papryke. Smazymy. Osobno gotujemy kasze gryczane w osolonej wodzie. Kasze wsypujemy do miski i na okolo miski kladzimy naszego kurczaka z warzywami. Przyozdabiamy 3 oliwkami.
+</div>
+</article>
+<div id="ga4_video_related">
+<div id="video_related" class="print-hidden">
+<header>
+<h4>Zobacz film: <strong>Sałatka z kurczaka</strong></h4>
+</header>
+<div class="p">
+<script type="text/javascript" src="https://cdn.12341234.pl/player/prod/player-loader.min.js?5" async></script>
+<div id="player-l8ofjeig5iyjy5ka-container" class="player-container"><div id="player-l8ofjeig5iyjy5ka" class=" controls-over"></div></div>
+<script>
+(function() {
+    var playerId = 'player-l8ofjeig5iyjy5ka',
+        playerConfig = {"version":5,"controls":true,"autoplayWhenVisible":true,"autoplay":false,"preload":"none","loop":false,"playerType":"related","responsive":true,"defaultVolume":1,"defaultQuality":"auto","plugins":{"gemiusStream":{"IDENTIFIER":"","HITCOLLECTOR":"","libraryUrl":""},"vast":{"url":"\"https://edipresse.adocean.pl/ad.xml?id=\"+( typeof(vd_placement_related) !== \"undefined\" ? vd_placement_related : \"tAL1vl1TjSyMAG9AHzTpH_QDTrvC11rd8m3hQGqMEg7.f7\" )+\"/service=\"+( typeof(vd_service) !== \"undefined\" ? vd_service : \"\" )+\"/edi_service_id=\"+( typeof(EDI_SERVICE_ID) !== \"undefined\" ? EDI_SERVICE_ID : \"\" )+\"/key=\"+( typeof(vd_keywords) !== \"undefined\" ? vd_keywords : \"\" )+\"/ecv_id=\"+( typeof(1388) !== \"undefined\" ? 1388 : \"\" )+\"/aocodetype=\"+( typeof(1) !== \"undefined\" ? 1 : \"\" )+\"\""}},"playlist":[{"title":"Sa\u0142atka z kurczaka","id":23611,"duration":163,"poster":"https://static.gotujmy.pl/VIDEO_BIG/salatka-z-kurczakiem-459122.jpg","gemiusStream":{"materialIdentifier":"23611","treeId":[0],"totalTime":163,"additionalPackage":[],"customPackage":[{"name":"Nazwa","value":"Kasia gotuje z Polki.pl: sa\u0142atka z w\u0119dzonym kurczakiem"},{"name":"Serwis","value":"gotujmy.pl"}]},"homepageUrl":"https://gotujmy.pl/salatka-z-kurczaka,video-player,1388.html","sources":[{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/salatka-z-kurczaka-23611.mp4","type":"video/mp4","quality":"576p","width":"1024","height":"576","bitrate":"1024"},{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/src/salatka-z-kurczaka-23611.mp4","type":"video/mp4","quality":"576p","width":"1024","height":"576","bitrate":"4192"},{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/720p/salatka-z-kurczaka-23611.mp4","type":"video/mp4","quality":"576p","width":"1024","height":"576","bitrate":"2048"},{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/480p/salatka-z-kurczaka-23611.mp4","type":"video/mp4","quality":"480p","width":"854","height":"480","bitrate":"512"},{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/360p/salatka-z-kurczaka-23611.mp4","type":"video/mp4","quality":"360p","width":"640","height":"360","bitrate":"256"}]},{"title":"Sos grzybowy","id":21690,"duration":188,"poster":"https://static.gotujmy.pl/VIDEO_SMALL/432547.jpg","homepageUrl":"https://gotujmy.pl/sos-grzybowy,video-player,1106.html","sources":[{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/kasia-gotuje-sos-grzybowy-21690.mp4","type":"video/mp4","quality":"576p","width":"1024","height":"576","bitrate":"1024"},{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/src/kasia-gotuje-sos-grzybowy-21690.mp4","type":"video/mp4","quality":"1080p","width":"1920","height":"1080","bitrate":"4192"},{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/720p/kasia-gotuje-sos-grzybowy-21690.mp4","type":"video/mp4","quality":"720p","width":"1280","height":"720","bitrate":"2048"},{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/480p/kasia-gotuje-sos-grzybowy-21690.mp4","type":"video/mp4","quality":"480p","width":"854","height":"480","bitrate":"512"},{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/360p/kasia-gotuje-sos-grzybowy-21690.mp4","type":"video/mp4","quality":"360p","width":"640","height":"360","bitrate":"256"}]},{"title":"Ciasto z kajmakiem i jab\u0142kami","id":21685,"duration":185,"poster":"https://static.gotujmy.pl/VIDEO_SMALL/432548.jpg","homepageUrl":"https://gotujmy.pl/ciasto-z-kajmakiem-i-jablkami,video-player,1107.html","sources":[{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/kasia-gotuje-ciasto-kajmakowe-z-jablkami-21685.mp4","type":"video/mp4","quality":"576p","width":"1024","height":"576","bitrate":"1024"},{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/src/kasia-gotuje-ciasto-kajmakowe-z-jablkami-21685.mp4","type":"video/mp4","quality":"1080p","width":"1920","height":"1080","bitrate":"4192"},{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/720p/kasia-gotuje-ciasto-kajmakowe-z-jablkami-21685.mp4","type":"video/mp4","quality":"720p","width":"1280","height":"720","bitrate":"2048"},{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/480p/kasia-gotuje-ciasto-kajmakowe-z-jablkami-21685.mp4","type":"video/mp4","quality":"480p","width":"854","height":"480","bitrate":"512"},{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/360p/kasia-gotuje-ciasto-kajmakowe-z-jablkami-21685.mp4","type":"video/mp4","quality":"360p","width":"640","height":"360","bitrate":"256"}]},{"title":"Keks \u015bwi\u0105teczny","id":21682,"duration":186,"poster":"https://static.gotujmy.pl/VIDEO_SMALL/zblizenie-na-przekrojony-keks-swiateczny-z-bakaliami-i-lukrem-na-ozdobnym-obrusie-485659.jpg","homepageUrl":"https://gotujmy.pl/keks-swiateczny,video-player,1108.html","sources":[{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/kasia-gotuje-keks-21682.mp4","type":"video/mp4","quality":"576p","width":"1024","height":"576","bitrate":"1024"},{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/src/kasia-gotuje-keks-21682.mp4","type":"video/mp4","quality":"1080p","width":"1920","height":"1080","bitrate":"4192"},{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/720p/kasia-gotuje-keks-21682.mp4","type":"video/mp4","quality":"720p","width":"1280","height":"720","bitrate":"2048"},{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/480p/kasia-gotuje-keks-21682.mp4","type":"video/mp4","quality":"480p","width":"854","height":"480","bitrate":"512"},{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/360p/kasia-gotuje-keks-21682.mp4","type":"video/mp4","quality":"360p","width":"640","height":"360","bitrate":"256"}]},{"title":"Par\u00f3wki w cie\u015bcie nale\u015bnikowym z warzywami","id":21284,"duration":151,"poster":"https://static.gotujmy.pl/VIDEO_SMALL/432561.jpg","homepageUrl":"https://gotujmy.pl/parowki-w-ciescie-nalesnikowym-z-warzywami,video-player,1113.html","sources":[{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/kasia-gotuje-parowki-w-ciescie-nalesnikowym-z-warzywami-21284.mp4","type":"video/mp4","quality":"576p","width":"1024","height":"576","bitrate":"1024"},{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/src/kasia-gotuje-parowki-w-ciescie-nalesnikowym-z-warzywami-21284.mp4","type":"video/mp4","quality":"1080p","width":"1920","height":"1080","bitrate":"4192"},{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/720p/kasia-gotuje-parowki-w-ciescie-nalesnikowym-z-warzywami-21284.mp4","type":"video/mp4","quality":"720p","width":"1280","height":"720","bitrate":"2048"},{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/480p/kasia-gotuje-parowki-w-ciescie-nalesnikowym-z-warzywami-21284.mp4","type":"video/mp4","quality":"480p","width":"854","height":"480","bitrate":"512"},{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/360p/kasia-gotuje-parowki-w-ciescie-nalesnikowym-z-warzywami-21284.mp4","type":"video/mp4","quality":"360p","width":"640","height":"360","bitrate":"256"}]},{"title":"Zupa gulaszowa","id":21182,"duration":173,"poster":"https://static.gotujmy.pl/VIDEO_SMALL/432574.jpg","homepageUrl":"https://gotujmy.pl/zupa-gulaszowa,video-player,1120.html","sources":[{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/kasia-gotuje-zupa-gulaszowa-21182.mp4","type":"video/mp4","quality":"576p","width":"1024","height":"576","bitrate":"1024"},{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/src/kasia-gotuje-zupa-gulaszowa-21182.mp4","type":"video/mp4","quality":"1080p","width":"1920","height":"1080","bitrate":"4192"},{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/720p/kasia-gotuje-zupa-gulaszowa-21182.mp4","type":"video/mp4","quality":"720p","width":"1280","height":"720","bitrate":"2048"},{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/480p/kasia-gotuje-zupa-gulaszowa-21182.mp4","type":"video/mp4","quality":"480p","width":"854","height":"480","bitrate":"512"},{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/360p/kasia-gotuje-zupa-gulaszowa-21182.mp4","type":"video/mp4","quality":"360p","width":"640","height":"360","bitrate":"256"}]},{"title":"Zupa szczawiowa","id":21181,"duration":169,"poster":"https://static.gotujmy.pl/VIDEO_SMALL/432581.jpg","homepageUrl":"https://gotujmy.pl/zupa-szczawiowa,video-player,1121.html","sources":[{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/kasia-gotuje-zupa-szczawiowa-21181.mp4","type":"video/mp4","quality":"576p","width":"1024","height":"576","bitrate":"1024"},{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/src/kasia-gotuje-zupa-szczawiowa-21181.mp4","type":"video/mp4","quality":"1080p","width":"1920","height":"1080","bitrate":"4192"},{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/720p/kasia-gotuje-zupa-szczawiowa-21181.mp4","type":"video/mp4","quality":"720p","width":"1280","height":"720","bitrate":"2048"},{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/480p/kasia-gotuje-zupa-szczawiowa-21181.mp4","type":"video/mp4","quality":"480p","width":"854","height":"480","bitrate":"512"},{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/360p/kasia-gotuje-zupa-szczawiowa-21181.mp4","type":"video/mp4","quality":"360p","width":"640","height":"360","bitrate":"256"}]},{"title":"Zupa rybna","id":21180,"duration":279,"poster":"https://static.gotujmy.pl/VIDEO_SMALL/432582.jpg","homepageUrl":"https://gotujmy.pl/zupa-rybna,video-player,1122.html","sources":[{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/kasia-gotuje-zupa-rybna-21180.mp4","type":"video/mp4","quality":"576p","width":"1024","height":"576","bitrate":"1024"},{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/src/kasia-gotuje-zupa-rybna-21180.mp4","type":"video/mp4","quality":"1080p","width":"1920","height":"1080","bitrate":"4192"},{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/720p/kasia-gotuje-zupa-rybna-21180.mp4","type":"video/mp4","quality":"720p","width":"1280","height":"720","bitrate":"2048"},{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/480p/kasia-gotuje-zupa-rybna-21180.mp4","type":"video/mp4","quality":"480p","width":"854","height":"480","bitrate":"512"},{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/360p/kasia-gotuje-zupa-rybna-21180.mp4","type":"video/mp4","quality":"360p","width":"640","height":"360","bitrate":"256"}]},{"title":"\u015amietanowiec z galaretk\u0105","id":20922,"duration":181,"poster":"https://static.gotujmy.pl/VIDEO_SMALL/432765.jpg","homepageUrl":"https://gotujmy.pl/smietanowiec-z-galaretka,video-player,1130.html","sources":[{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/kasia-gotuje-smietanowiec-20922.mp4","type":"video/mp4","quality":"576p","width":"1024","height":"576","bitrate":"1024"},{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/src/kasia-gotuje-smietanowiec-20922.mp4","type":"video/mp4","quality":"1080p","width":"1920","height":"1080","bitrate":"4192"},{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/720p/kasia-gotuje-smietanowiec-20922.mp4","type":"video/mp4","quality":"720p","width":"1280","height":"720","bitrate":"2048"},{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/480p/kasia-gotuje-smietanowiec-20922.mp4","type":"video/mp4","quality":"480p","width":"854","height":"480","bitrate":"512"},{"src":"https://ocs-pl.oktawave.com/v1/AUTH_9efaebf07b914375b2ca19eca2447757/edicloud/video/polkipl/360p/kasia-gotuje-smietanowiec-20922.mp4","type":"video/mp4","quality":"360p","width":"640","height":"360","bitrate":"256"}]}]};
+
+    
+    if (window.EdiPlayerLoader) {
+        window.EdiPlayerLoader.init(playerId, playerConfig);
+    } else {
+        (window.EdiPlayerQueue = window.EdiPlayerQueue || []).push([playerId, playerConfig]);
+    }
+})();
+</script>
+</div>
+</div>
+</div>
+<div id="ga4_burdaffi">
+<div id="c2c-products-container"></div>
+</div>
+<br/>
+<!-- Podobne przepisy -->
+<div class="inner cf js-riddle print-hidden slider-inside-content">
+<header class="row cf padding-bottom">
+<h2>Podobne przepisy</h2>
+</header>
+<div class="row slider cf slider-inside-recipe">
+<div class="object-291735 col-20 col-lg-20 col-md-30 col-sm-30 col-xs-30" data-category="">
+<div class="tile tile-flip ">
+<a class="tile-inner" href="https://gotujmy.pl/sycacy-gulasz-z-indyka-z-fasola-i-ziemniakami,przepisy-dania-przepis,291735.html">
+<img src="https://static.gotujmy.pl/ZDJECIE_KAFELEK_S/sycacy-gulasz-z-indyka-z-fasola-i-ziemniakami-596973.jpg" alt="Sycący gulasz z indyka z fasolą i ziemniakami" title="Sycący gulasz z indyka z fasolą i ziemniakami" data-pagespeed-url-hash="3804737498" onload="pagespeed.CriticalImages.checkImageForCriticality(this);"/>
+<div class="tile-content">
+<h3>Sycący gulasz z indyka z fasolą i ziemniakami</h3>
+<time datetime="2026-05-18 14:00">18 maj 2026 14:00</time>
+<div>
+<span class="rate" title="0.00/5"><span style="width:0%;"></span></span>
+</div>
+</div>
+</a>
+<a href="https://gotujmy.pl/ludzie-profil-przepisy,zgobisz.html" title="Zgobisz">
+<footer>
+<span class="badge badge-small">
+<img src="https://static.gotujmy.pl/ZDJECIE_KWADRAT_SX/avatar-uzytkownika-zgobisz-596767.jpg" alt="Zgobisz" data-pagespeed-url-hash="336262940" onload="pagespeed.CriticalImages.checkImageForCriticality(this);"/>
+</span>
+Zgobisz
+</footer>
+</a>
+<a class="badge actionShowFavoritesList" href="#tile-flip" data-id="291735" data-type="5" title="Ulubione"><i class="icon-heart"></i></a>
+<div class="tile-inner bg-orange tile-back">
+<div class="tile-content">
+<h3>Dodaj do ulubionych <a href="#tile-flip"><i class="icon-close"></i></a></h3>
+<hr/>
+<h4>Wybierz listę:</h4>
+<form action="https://gotujmy.pl/cos-pomyslowego,przepisy-dania-przepis,106829.html" method="post" class="formFavoritesListAdd">
+<input type="hidden" name="id" value="291735">
+<input type="hidden" name="type" value="5">
+<ul>
+</ul>
+<footer>
+<a class="button actionSaveFavoritesList" href="#tile-flip">Zapisz</a>
+</footer>
+</form>
+</div>
+</div>
+</div>
+</div>
+<div class="object-291723 col-20 col-lg-20 col-md-30 col-sm-30 col-xs-30" data-category="">
+<div class="tile tile-flip ">
+<a class="tile-inner" href="https://gotujmy.pl/losos-z-warzywami-w-sosie-musztardowo-cytrynowym,przepisy-dania-przepis,291723.html">
+<img src="https://static.gotujmy.pl/ZDJECIE_KAFELEK_S/losos-z-warzywami-w-sosie-musztardowo-cytrynowym-596911.jpg" alt="Łosoś z warzywami w sosie musztardowo - cytrynowym" title="Łosoś z warzywami w sosie musztardowo - cytrynowym" data-pagespeed-url-hash="3034674238" onload="pagespeed.CriticalImages.checkImageForCriticality(this);"/>
+<div class="tile-content">
+<h3>Łosoś z warzywami w sosie musztardowo - cytrynowym</h3>
+<time datetime="2026-03-21 20:38">21 mar 2026 20:38</time>
+<div>
+<span class="rate" title="0.00/5"><span style="width:0%;"></span></span>
+</div>
+</div>
+</a>
+<a href="https://gotujmy.pl/ludzie-profil-przepisy,zgobisz.html" title="Zgobisz">
+<footer>
+<span class="badge badge-small">
+<img src="https://static.gotujmy.pl/ZDJECIE_KWADRAT_SX/avatar-uzytkownika-zgobisz-596767.jpg" alt="Zgobisz" data-pagespeed-url-hash="336262940" onload="pagespeed.CriticalImages.checkImageForCriticality(this);"/>
+</span>
+Zgobisz
+</footer>
+</a>
+<a class="badge actionShowFavoritesList" href="#tile-flip" data-id="291723" data-type="5" title="Ulubione"><i class="icon-heart"></i></a>
+<div class="tile-inner bg-orange tile-back">
+<div class="tile-content">
+<h3>Dodaj do ulubionych <a href="#tile-flip"><i class="icon-close"></i></a></h3>
+<hr/>
+<h4>Wybierz listę:</h4>
+<form action="https://gotujmy.pl/cos-pomyslowego,przepisy-dania-przepis,106829.html" method="post" class="formFavoritesListAdd">
+<input type="hidden" name="id" value="291723">
+<input type="hidden" name="type" value="5">
+<ul>
+</ul>
+<footer>
+<a class="button actionSaveFavoritesList" href="#tile-flip">Zapisz</a>
+</footer>
+</form>
+</div>
+</div>
+</div>
+</div>
+<div class="object-291710 col-20 col-lg-20 col-md-30 col-sm-30 col-xs-30" data-category="">
+<div class="tile tile-flip ">
+<a class="tile-inner" href="https://gotujmy.pl/wolowe-kotlety-mielone-z-ziemniakiem-i-marchewka,przepisy-dania-przepis,291710.html">
+<img src="https://static.gotujmy.pl/ZDJECIE_KAFELEK_S/wolowe-kotlety-mielone-z-ziemniakiem-i-marchewka-596839.jpg" alt="Wołowe kotlety mielone z ziemniakiem i marchewką" title="Wołowe kotlety mielone z ziemniakiem i marchewką" data-pagespeed-url-hash="3543850325" onload="pagespeed.CriticalImages.checkImageForCriticality(this);"/>
+<div class="tile-content">
+<h3>Wołowe kotlety mielone z ziemniakiem i marchewką</h3>
+<time datetime="2026-01-12 18:37">12 sty 2026 18:37</time>
+<div>
+<span class="rate" title="0.00/5"><span style="width:0%;"></span></span>
+</div>
+</div>
+</a>
+<a href="https://gotujmy.pl/ludzie-profil-przepisy,zgobisz.html" title="Zgobisz">
+<footer>
+<span class="badge badge-small">
+<img src="https://static.gotujmy.pl/ZDJECIE_KWADRAT_SX/avatar-uzytkownika-zgobisz-596767.jpg" alt="Zgobisz" data-pagespeed-url-hash="336262940" onload="pagespeed.CriticalImages.checkImageForCriticality(this);"/>
+</span>
+Zgobisz
+</footer>
+</a>
+<a class="badge actionShowFavoritesList" href="#tile-flip" data-id="291710" data-type="5" title="Ulubione"><i class="icon-heart"></i></a>
+<div class="tile-inner bg-orange tile-back">
+<div class="tile-content">
+<h3>Dodaj do ulubionych <a href="#tile-flip"><i class="icon-close"></i></a></h3>
+<hr/>
+<h4>Wybierz listę:</h4>
+<form action="https://gotujmy.pl/cos-pomyslowego,przepisy-dania-przepis,106829.html" method="post" class="formFavoritesListAdd">
+<input type="hidden" name="id" value="291710">
+<input type="hidden" name="type" value="5">
+<ul>
+</ul>
+<footer>
+<a class="button actionSaveFavoritesList" href="#tile-flip">Zapisz</a>
+</footer>
+</form>
+</div>
+</div>
+</div>
+</div>
+<div class="object-291702 col-20 col-lg-20 col-md-30 col-sm-30 col-xs-30" data-category="">
+<div class="tile tile-flip ">
+<a class="tile-inner" href="https://gotujmy.pl/ekspresowa-fasolka-po-bretonsku-z-pieczarkami-i-cz,przepisy-szybkie-i-smaczne-przepis,291702.html">
+<img src="https://static.gotujmy.pl/ZDJECIE_KAFELEK_S/ekspresowa-fasolka-po-bretonsku-z-pieczarkami-i-cz-596809.jpg" alt="EKSPRESOWA FASOLKA PO BRETOŃSKU Z PIECZARKAMI I CZ" title="EKSPRESOWA FASOLKA PO BRETOŃSKU Z PIECZARKAMI I CZ" data-pagespeed-url-hash="305947553" onload="pagespeed.CriticalImages.checkImageForCriticality(this);"/>
+<div class="tile-content">
+<h3>EKSPRESOWA FASOLKA PO BRETOŃSKU Z PIECZARKAMI I CZ</h3>
+<time datetime="2025-10-26 05:58">26 paź 2025 05:58</time>
+<div>
+<span class="rate" title="0.00/5"><span style="width:0%;"></span></span>
+</div>
+</div>
+</a>
+<a href="https://gotujmy.pl/ludzie-profil-przepisy,magdalena_kb.html" title="Magdalena KB">
+<footer>
+<span class="badge badge-small">
+<img src="https://static.gotujmy.pl/ZDJECIE_KWADRAT_SX/avatar-damski-1001.jpg" alt="Magdalena KB" data-pagespeed-url-hash="4088240890" onload="pagespeed.CriticalImages.checkImageForCriticality(this);"/>
+</span>
+Magdalena KB
+</footer>
+</a>
+<a class="badge actionShowFavoritesList" href="#tile-flip" data-id="291702" data-type="5" title="Ulubione"><i class="icon-heart"></i></a>
+<div class="tile-inner bg-orange tile-back">
+<div class="tile-content">
+<h3>Dodaj do ulubionych <a href="#tile-flip"><i class="icon-close"></i></a></h3>
+<hr/>
+<h4>Wybierz listę:</h4>
+<form action="https://gotujmy.pl/cos-pomyslowego,przepisy-dania-przepis,106829.html" method="post" class="formFavoritesListAdd">
+<input type="hidden" name="id" value="291702">
+<input type="hidden" name="type" value="5">
+<ul>
+</ul>
+<footer>
+<a class="button actionSaveFavoritesList" href="#tile-flip">Zapisz</a>
+</footer>
+</form>
+</div>
+</div>
+</div>
+</div>
+<div class="object-291701 col-20 col-lg-20 col-md-30 col-sm-30 col-xs-30" data-category="">
+<div class="tile tile-flip ">
+<a class="tile-inner" href="https://gotujmy.pl/rumsztyk-wolowy-stek-w-ziolowej-marynacie,przepisy-dania-przepis,291701.html">
+<img src="https://static.gotujmy.pl/ZDJECIE_KAFELEK_S/rumsztyk-wolowy-stek-w-ziolowej-marynacie-596805.jpg" alt="Rumsztyk wołowy - stek w ziołowej marynacie" title="Rumsztyk wołowy - stek w ziołowej marynacie" data-pagespeed-url-hash="437510466" onload="pagespeed.CriticalImages.checkImageForCriticality(this);"/>
+<div class="tile-content">
+<h3>Rumsztyk wołowy - stek w ziołowej marynacie</h3>
+<time datetime="2025-10-20 13:05">20 paź 2025 13:05</time>
+<div>
+<span class="rate" title="0.00/5"><span style="width:0%;"></span></span>
+</div>
+</div>
+</a>
+<a href="https://gotujmy.pl/ludzie-profil-przepisy,zgobisz.html" title="Zgobisz">
+<footer>
+<span class="badge badge-small">
+<img src="https://static.gotujmy.pl/ZDJECIE_KWADRAT_SX/avatar-uzytkownika-zgobisz-596767.jpg" alt="Zgobisz" data-pagespeed-url-hash="336262940" onload="pagespeed.CriticalImages.checkImageForCriticality(this);"/>
+</span>
+Zgobisz
+</footer>
+</a>
+<a class="badge actionShowFavoritesList" href="#tile-flip" data-id="291701" data-type="5" title="Ulubione"><i class="icon-heart"></i></a>
+<div class="tile-inner bg-orange tile-back">
+<div class="tile-content">
+<h3>Dodaj do ulubionych <a href="#tile-flip"><i class="icon-close"></i></a></h3>
+<hr/>
+<h4>Wybierz listę:</h4>
+<form action="https://gotujmy.pl/cos-pomyslowego,przepisy-dania-przepis,106829.html" method="post" class="formFavoritesListAdd">
+<input type="hidden" name="id" value="291701">
+<input type="hidden" name="type" value="5">
+<ul>
+</ul>
+<footer>
+<a class="button actionSaveFavoritesList" href="#tile-flip">Zapisz</a>
+</footer>
+</form>
+</div>
+</div>
+</div>
+</div> </div>
+</div>
+<div data-widget="plista_widget_belowArticle"></div>
+</div>
+<div id="column_right" class="column col-right col-20 col-lg-60 print-hidden">
+<div class="row">
+<div class="col-60 col-lg-30 col-md-60 center ad_box">
+<div class="placement"><div id="ad_box_300xN1"></div><script>wstaw_reklame('ad_box_300xN1')</script></div>
+</div>
+<div class="col-60 col-lg-30 col-md-60 col-sm-60 col-xs-60">
+<h3>PRZEPISY</h3>
+<div class="tile tile-flat">
+<a href="https://gotujmy.pl/sznycel-z-jajkiem-sadzonym-na-puree-czosnkowym,przepisy-puree-przepis,249159.html" class="tile-inner">
+<img src="https://static.gotujmy.pl/ZDJECIE_PORADY_S/sznycel-z-jajkiem-sadzonym-na-puree-czosnkowym-400280.jpg" alt="Sznycel z jajkiem sadzonym na puree czosnkowym" title="Sznycel z jajkiem sadzonym na puree czosnkowym" data-pagespeed-url-hash="3465858032" onload="pagespeed.CriticalImages.checkImageForCriticality(this);"/>
+<div class="tile-content">
+<h3>Sznycel z jajkiem sadzonym na puree czosnkowym</h3>
+<div>
+<span class="rate" title="4.00/5"><span style="width:80%;"></span></span>
+</div>
+</div>
+</a>
+</div>
+<div class="tile tile-flat">
+<a href="https://gotujmy.pl/curry-z-kuskusem,przepisy-dania-przepis,249054.html" class="tile-inner">
+<img src="https://static.gotujmy.pl/ZDJECIE_PORADY_S/curry-z-kuskusem-399831.jpg" alt="Curry z kuskusem " title="Curry z kuskusem " data-pagespeed-url-hash="863605856" onload="pagespeed.CriticalImages.checkImageForCriticality(this);"/>
+<div class="tile-content">
+<h3>Curry z kuskusem </h3>
+<div>
+<span class="rate" title="4.00/5"><span style="width:80%;"></span></span>
+</div>
+</div>
+</a>
+</div> </div>
+<div class="col-60 col-lg-30 col-md-60 col-sm-60 col-xs-60">
+<div class="tile tile-double tile-figure tile-low tile-horizontal">
+<a class="tile-inner bg-green-dark" href="http://www.ilewazy.pl/przelicznik" rel="nofollow">
+<figure>
+<figcaption>
+<h2>Przelicznik kuchenny</h2> <p>Szybko i wygodnie przeliczysz gramy na łyżki, łyżeczki, szklanki, sztuki!</p>
+</figcaption>
+</figure>
+</a>
+</div> </div>
+<div class="col-60 col-lg-30 col-md-60 center ad_box">
+<div class="placement"><div id="ad_box_300xN2"></div><script>wstaw_reklame('ad_box_300xN2')</script></div>
+</div>
+<div class="col-60 col-lg-30 col-md-60 col-sm-60 col-xs-60">
+<h3>PRZEPISY</h3>
+<div class="tile tile-flat">
+<a href="https://gotujmy.pl/kotlety-z-karczku,przepisy-karkowka-przepis,248196.html" class="tile-inner">
+<img src="https://static.gotujmy.pl/ZDJECIE_PORADY_S/kotlety-z-karczku-396644.jpg" alt="Kotlety z karczku" title="Kotlety z karczku" data-pagespeed-url-hash="2288353957" onload="pagespeed.CriticalImages.checkImageForCriticality(this);"/>
+<div class="tile-content">
+<h3>Kotlety z karczku</h3>
+<div>
+<span class="rate" title="3.00/5"><span style="width:60%;"></span></span>
+</div>
+</div>
+</a>
+</div>
+<div class="tile tile-flat">
+<a href="https://gotujmy.pl/penne-w-sosie-miesno-pieczarkowym,przepisy-penne-przepis,248929.html" class="tile-inner">
+<img src="https://static.gotujmy.pl/ZDJECIE_PORADY_S/penne-w-sosie-miesno-pieczarkowym-399395.jpg" alt="Penne w sosie mięsno - pieczarkowym" title="Penne w sosie mięsno - pieczarkowym" data-pagespeed-url-hash="961894666" onload="pagespeed.CriticalImages.checkImageForCriticality(this);"/>
+<div class="tile-content">
+<h3>Penne w sosie mięsno - pieczarkowym</h3>
+<div>
+<span class="rate" title="4.00/5"><span style="width:80%;"></span></span>
+</div>
+</div>
+</a>
+</div> </div>
+<div class="col-60 col-lg-30 col-md-60 col-sm-60 col-xs-60">
+<h3>PRZEPISY</h3>
+<div class="tile tile-flat">
+<a href="https://gotujmy.pl/iranska-zupa-grochowa-ala-igraszki,przepisy-dania-przepis,248771.html" class="tile-inner">
+<img src="https://static.gotujmy.pl/ZDJECIE_PORADY_S/iranska-zupa-grochowa-ala-igraszki-398685.jpg" alt="Irańska zupa grochowa a`la Igraszki " title="Irańska zupa grochowa a`la Igraszki " data-pagespeed-url-hash="1176911012" onload="pagespeed.CriticalImages.checkImageForCriticality(this);"/>
+<div class="tile-content">
+<h3>Irańska zupa grochowa a`la Igraszki </h3>
+<div>
+<span class="rate" title="4.00/5"><span style="width:80%;"></span></span>
+</div>
+</div>
+</a>
+</div>
+<div class="tile tile-flat">
+<a href="https://gotujmy.pl/makaron-z-serem-i-lubczykiem,przepisy-makaron-z-serem-przepis,248547.html" class="tile-inner">
+<img src="https://static.gotujmy.pl/ZDJECIE_PORADY_S/makaron-z-serem-i-lubczykiem-397834.jpg" alt="Makaron z serem i lubczykiem" title="Makaron z serem i lubczykiem" data-pagespeed-url-hash="4209773657" onload="pagespeed.CriticalImages.checkImageForCriticality(this);"/>
+<div class="tile-content">
+<h3>Makaron z serem i lubczykiem</h3>
+<div>
+<span class="rate" title="4.00/5"><span style="width:80%;"></span></span>
+</div>
+</div>
+</a>
+</div> </div>
+<div class="col-60 col-lg-30 col-md-60 center ad_box skyScrapperFly">
+<div class="placement"><div id="ad_box_300xN3"></div><script>wstaw_reklame('ad_box_300xN3')</script></div>
+</div>
+</div>
+</div>
+</div>
+<div class="tags col-60">
+<h3>Tagi:</h3>
+<a class="button tag" href="https://gotujmy.pl/przepisy/kurczak" title="kurczak">kurczak</a>
+<a class="button tag" href="https://gotujmy.pl/przepisy/kurczaka" title="kurczaka">kurczaka</a>
+<a class="button tag" href="https://gotujmy.pl/przepisy/przyprawy" title="przyprawy">przyprawy</a>
+<a class="button tag" href="https://gotujmy.pl/przepisy/kasza" title="kasza">kasza</a>
+<a class="button tag" href="https://gotujmy.pl/przepisy/kasze" title="kasze">kasze</a>
+<a class="button tag" href="https://gotujmy.pl/przepisy/kasza-gryczana" title="kasza gryczana">kasza gryczana</a>
+<a class="button tag" href="https://gotujmy.pl/przepisy/kurczaki" title="kurczaki">kurczaki</a>
+</div>
+</div>
+</div>
+<script async data-id="bc31bc08fa43149bf7d3bb8fcd11d6ae" data-container="c2c-products-container" src="https://burdaffi.burdamedia.pl/script/init.js"></script>
+<a id="comments"></a>
+<div class="inner cf print-hidden" id="commentsForm">
+<div class="row cf">
+<div class="col-60">
+<h3>Komentarze </h3>
+<div class="callout callout-small tip" style="display:none;">
+<p></p>
+</div>
+<form action="/cos-pomyslowego,przepisy-dania-przepis,106829.html" method="post" id="commentForm" class="comment cf">
+<input type="hidden" name="ph" value="ph_content_after_300_"/>
+<input type="hidden" name="ph_content_after_300_start" value="submit"/>
+<input type="hidden" name="cbr_id" value="106829"/>
+<input type="hidden" name="action" value="CBRecipeComment"/>
+<input type="hidden" name="__formFingerprint" value="1=9e0e52a22d3ceedbdb4a0274ee44c4b61a1021b0"/>
+<span class="badge"></span>
+<fieldset>
+<textarea name="cmc_comment"></textarea>
+<footer class="cf">
+<p>
+Jesteś nie zalogowany! <a href="https://gotujmy.pl/logowanie.html" data-popup="#login" rel="nofollow">Zaloguj się</a>
+<span class="pull-right">Nie masz konta? <a href="https://gotujmy.pl/rejestracja.html" rel="nofollow">Zarejestruj się</a></span>
+</p>
+</footer>
+</fieldset>
+</form>
+<!-- /form.comment -->
+</div>
+</div>
+</div>
+<!-- Komentarze -->
+<div class="inner cf print-hidden" id="commentsList">
+<div class="row cf">
+<div class="col-60 commentsListContainer">
+</div>
+</div>
+</div>
+</div>
+<div class="inner separated center no-padding ad_footer print-hidden">
+<div id="ad_partner"></div><script>wstaw_reklame("ad_partner")</script>
+<div id="ad_outerstitial"></div><script>wstaw_reklame("ad_outerstitial")</script>
+<div id="ad_layer"></div><script>wstaw_reklame("ad_layer")</script>
+</div>
+</div>
+</div>
+<footer class="footer print-hidden" id="ga4_footer">
+<div class="inner cf">
+<div class="list list-horizontal">
+<a class="logo" href="https://gotujmy.pl/"><img src="https://gotujmy.pl/html/gfx/logo_gotujmy_white.png" alt="Gotujmy.pl" height="30" data-pagespeed-url-hash="1437124157" onload="pagespeed.CriticalImages.checkImageForCriticality(this);"/></a>
+<ul>
+<li>
+<a href="javascript:window.__tcfapi('displayConsentUi', 2, function() {} );" Title="Moje zgody">Moje zgody</a>
+</li>
+<li><a href="https://mojedane.burdamedia.pl/dokumenty/polityka_prywatnosci.pdf" title="Ochrona prywatności" rel="nofollow">Prywatność</a></li>
+<li><a href="https://gotujmy.pl/konkursy.html" title="Konkursy">Konkursy</a></li>
+<li><a href="https://gotujmy.pl/regulamin.html" title="Regulamin serwisu Gotujmy.pl">Regulamin</a></li>
+<li><a href="https://gotujmy.pl/mapa-serwisu.html" title="Mapa serwisu">Mapa serwisu</a></li>
+<li><a href="https://gotujmy.pl/kontakt.html" title="Kontakt">Kontakt</a></li>
+<li><a href="https://www.burdamedia.pl/reklama/zespol" title="Reklama" rel="nofollow">Reklama</a></li>
+<li><a href="https://gotujmy.pl/dsa.html" title="">DSA/Zgłoś treść</a></li>
+</ul>
+</div>
+<div class="list list-horizontal crossService">
+<ul>
+<li><a href="https://wizaz.pl" title="Wizaz.pl" target="_blank" rel="follow" aria-label="Wizaz.pl">Wizaz.pl</a></li>
+<li><a href="https://polki.pl" title="Polki.pl" target="_blank" rel="follow" aria-label="Polki.pl">Polki.pl</a></li>
+<li><a href="https://mamotoja.pl" title="Mamotoja.pl" target="_blank" rel="follow" aria-label="Mamotoja.pl">Mamotoja.pl</a></li>
+<li><a href="https://viva.pl/" title="Viva.pl" target="_blank" rel="follow" aria-label="Viva.pl">Viva.pl</a></li>
+<li><a href="https://party.pl" title="Party.pl" target="_blank" rel="follow" aria-label="Party.pl">Party.pl</a></li>
+<li><a href="https://modago.pl" title="Modago.pl" target="_blank" rel="follow" aria-label="Modago.pl">Modago.pl</a></li>
+<li><a href="http://www.ilewazy.pl" title="Ilewazy.pl" target="_blank" rel="follow" aria-label="Ilewazy.pl">Ilewazy.pl</a></li>
+<li><a href="https://www.elle.pl" title="Elle.pl" target="_blank" rel="follow" aria-label="Elle.pl">Elle.pl</a></li>
+<li><a href="https://www.national-geographic.pl" title="National-Geographic.pl" target="_blank" rel="follow" aria-label="National-Geographic.pl">National-Geographic.pl</a></li>
+<li><a href="https://www.glamour.pl" title="Glamour.pl" target="_blank" rel="follow" aria-label="Glamour.pl">Glamour.pl</a></li>
+<li><a href="https://www.kobieta.pl" title="Kobieta.pl" target="_blank" rel="follow" aria-label="Kobieta.pl">Kobieta.pl</a></li>
+<li><a href="https://www.mojegotowanie.pl" title="Mojegotowanie.pl" target="_blank" rel="follow" aria-label="Mojegotowanie.pl">Mojegotowanie.pl</a></li>
+<li><a href="https://www.przyslijprzepis.pl" title="Przyslijprzepis.pl" target="_blank" rel="follow" aria-label="Przyslijprzepis.pl">Przyslijprzepis.pl</a></li>
+<li><a href="https://www.mojpieknyogrod.pl" title="Mojpieknyogrod.pl" target="_blank" rel="follow" aria-label="Mojpieknyogrod.pl">Mojpieknyogrod.pl</a></li>
+<li><a href="https://www.burda.pl" title="Burda.pl" target="_blank" rel="follow" aria-label="Burda.pl">Burda.pl</a></li>
+<li><a href="https://www.cocolita.pl/" title="Cocolita.pl" target="_blank" rel="follow" aria-label="cocolita.pl">Cocolita.pl</a></li>
+</ul>
+</div>
+<div>
+<h3>Dołącz do nas</h3>
+<a href="https://www.facebook.com/Gotujmy.pl.portal.kulinarny" title="Facebook" class="icon-social-facebook huge" target="_blank" rel="nofollow"></a>
+<a href="https://www.pinterest.com/gotujmypl/" title="Pinterest" class="icon-social-pinterest huge" target="_blank" rel="nofollow"></a>
+<a href="https://www.instagram.com/gotujmy.pl/" title="Instagram" class="icon-social-instagram huge" target="_blank" rel="nofollow"></a>
+<a href="https://www.youtube.com/channel/UCeZBbhiN7FN2o7uy69G3MAA" title="YouTube" class="icon-social-youtube huge" target="_blank" rel="nofollow"></a>
+</div>
+<p>Copyright Burda Media Polska Sp. z o.o.</p>
+</div>
+</footer>
+<a href="#" class="scrollup" title="Przewiń do góry">top</a>
+<section id="abuse_form" class="inner cf modal-form" style="display:none;">
+<form action="https://gotujmy.pl/cos-pomyslowego,przepisy-dania-przepis,106829.html" method="post" name="recommend_form" class="row cf">
+<input type="hidden" name="ph_forms_100_start" value="submit"/>
+<input type="hidden" name="__formFingerprint" value="2=9860294b9db60548b1a1e7c2362682cbdd7075f9"/>
+<input type="hidden" name="abuse_report_url" id="url-first" value=""/>
+<input type="hidden" name="abuse_content_url" id="url-second" value=""/>
+<input type="hidden" name="action" value="CMAbuseForm"/>
+<input type="hidden" name="start" value="submit"/>
+<fieldset class="modal-content col-20 col-alone col-lg-30 col-md-40 col-sm-60">
+<h2>Wyślij zgłoszenie <a class="pull-right" href="#modal-close"><i class="icon-close"></i></a></h2>
+<p>W tym miejscu możesz zgłaszać sytuacje, w których może dochodzić do nadużyć lub błędów technicznych. W poniższej ramce wpisz problem, który zwrócił Twoją uwagę. Po zatwierdzeniu zgłoszenia Twój opis zostanie przekazany do Redakcji serwisu.</p>
+<br/>
+<p>Dziękujemy za wszelkie zgłoszenia. </p>
+<br/>
+<textarea name="abuse_message" id="abuse-form-message" maxlength="1024"></textarea>
+<footer>
+<button class="button save" type="submit">Wyślij</button>
+</footer>
+</fieldset>
+</form>
+<!-- /.row -->
+</section>
+<section id="invitation_form" class="inner cf modal-form" style="display:none;">
+<form action="https://gotujmy.pl/cos-pomyslowego,przepisy-dania-przepis,106829.html" method="post" name="invitation_form" class="row cf">
+<input type="hidden" name="ph_forms_200_start" value="submit"/>
+<input type="hidden" name="ph" value="ph_forms_200_"/>
+<input type="hidden" name="__formFingerprint" value="3=954cfb74fbcb75635e86c60adc37a3dcf7d8b94f"/>
+<input type="hidden" name="action" value="CMUserInvite"/>
+<input type="hidden" name="start" value="submit"/>
+<fieldset class="modal-content col-20 col-alone col-lg-30 col-md-40 col-sm-60">
+<h2>Wyślij powiadomienie <a class="pull-right" href="#modal-close"><i class="icon-close"></i></a></h2>
+<input type="text" name="inv_user_name" value="" placeholder="Imię osoby zapraszanej"/>
+<input type="text" name="inv_user_email" value="" placeholder="Adres e-mail osoby zapraszanej"/>
+<input type="text" name="inv_user_sign" value="" placeholder="Twój podpis"/>
+<footer>
+<button class="button save" type="submit">Zaproś</button>
+</footer>
+</fieldset>
+</form>
+<!-- /.row -->
+</section>
+<section id="recommend_form" class="inner cf modal-form" style="display:none;">
+<form action="https://gotujmy.pl/cos-pomyslowego,przepisy-dania-przepis,106829.html" method="post" name="recommend_form" class="row cf">
+<input type="hidden" name="url" value="https://gotujmy.pl/cos-pomyslowego,przepisy-dania-przepis,106829.html">
+<input type="hidden" name="__page" value="7519"/>
+<input type="hidden" name="__ph" value="forms_300"/>
+<input type="hidden" name="ph_forms_300_start" value="submit"/>
+<input type="hidden" name="__formFingerprint" value="4=6b588fc3d8597e7946c10b66e0631efdefbdf9ed"/>
+<input type="hidden" name="action" value="CMRecommendSite"/>
+<input type="hidden" name="start" value="submit"/>
+<fieldset class="modal-content col-20 col-alone col-lg-30 col-md-40 col-sm-60">
+<h2>Wyślij powiadomienie <a class="pull-right" href="#modal-close"><i class="icon-close"></i></a></h2>
+<input type="text" name="recipientName" value="" placeholder="Imię adresata"/>
+<input type="text" name="recipientEmail" value="" placeholder="E-mail adresata"/>
+<footer>
+<button class="button save" type="submit">Wyślij</button>
+</footer>
+</fieldset>
+</form>
+<!-- /.row -->
+</section>
+<div id="ad_wallpaper"></div>
+<script type="text/javascript" src="https://gotujmy.pl/html/generated/libs_722cb09e1140654130c8cc16c03cbc48.js?v=153"></script>
+<script type="text/javascript" src="https://gotujmy.pl/html/generated/gotujmy_9d36cd81905a181bc714e0ef416e0007.js?v=153"></script>
+<!-- (C)2000-2013 Gemius SA - gemiusTraffic / ver 11.1 / Prz_Dania_Lista -->
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+var gemius_extraparameters = gemius_extraparameters || new Array();
+gemius_extraparameters.push('gt1_name=Prz_Dania_Lista');
+var gemius_identifier = new String('.cdFzSe0ve1eMEPDrPYuwqSfLU7urht679OkotiXq8z.V7');
+
+function gemius_pending(i) { window[i] = window[i] || function() {var x = window[i+'_pdata'] = window[i+'_pdata'] || []; x[x.length]=arguments;};};
+gemius_pending('gemius_hit'); gemius_pending('gemius_event'); gemius_pending('pp_gemius_hit'); gemius_pending('pp_gemius_event');
+(function(d,t) {try {var gt=d.createElement(t),s=d.getElementsByTagName(t)[0],l='http'+((location.protocol=='https:')?'s':''); gt.setAttribute('async','async');
+gt.setAttribute('defer','defer'); gt.src=l+'://edipresse.hit.gemius.pl/xgemius.js'; s.parentNode.insertBefore(gt,s);} catch (e) {}})(document,'script');
+//--><!]]>
+</script>
+</body>
+</html>

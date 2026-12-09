@@ -1,0 +1,15 @@
+{
+  "python_class": "Gotujmy",
+  "python_module": "rcpr",
+  "hosts": [
+    "gotujmy.pl",
+    "www.gotujmy.pl"
+  ],
+  "fixtures": [
+    "testdata/sites/gotujmy.pl/gotujmy.html"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": "internal/sites/gotujmy.go"
+}

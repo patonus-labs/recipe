@@ -1,0 +1,21 @@
+{
+	"name": "coś pomysłowego",
+	"description": "Fajna propozycja podania obiadu czy kolacji.",
+	"imageUrl": "https://static.gotujmy.pl/ZDJECIE_PRZEPISU_ETAP/cos-pomyslowego-66668.jpg",
+	"ingredients": [
+		"2 filety z kurczaka,",
+		"1 woreczek kasza gryczana,",
+		"przyprawa węgierska,",
+		"1 cebula,",
+		"1 papryka czerwona"
+	],
+	"instructions": [
+		{
+			"text": "Piersi kurczaka myjemy i kroimy na mniejsze kawałki lub paseczki, według uznania. Nastepnie posypujemy je przyprawa wegierska i smazymy na rozgranym oleju ciągle meiszajac. Smazymy, az zaczna przyberac ladny zlocisty kolor. Nastepnie dodajemy pokrojona cebule i papryke. Smazymy. Osobno gotujemy kasze gryczane w osolonej wodzie. Kasze wsypujemy do miski i na okolo miski kladzimy naszego kurczaka z warzywami. Przyozdabiamy 3 oliwkami.",
+			"kind": "step"
+		}
+	],
+	"categories": null,
+	"ingredientCount": 5,
+	"instructionCount": 1
+}

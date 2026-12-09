@@ -12,6 +12,7 @@ on:
       - "errors.go"
       - "sites.d/**"
       - "sites.json"
+      - "testdata/**"
       - "go.mod"
       - "go.sum"
   pull_request:
@@ -24,6 +25,7 @@ on:
       - "errors.go"
       - "sites.d/**"
       - "sites.json"
+      - "testdata/**"
       - "go.mod"
       - "go.sum"
   workflow_dispatch:

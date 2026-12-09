@@ -1,0 +1,19 @@
+{
+  "python_class": "Aniagotuje",
+  "python_module": "rcpr",
+  "hosts": [
+    "aniagotuje.pl",
+    "www.aniagotuje.pl"
+  ],
+  "fixtures": [
+    "testdata/sites/aniagotuje.pl/mus_jablkowy.html",
+    "testdata/sites/aniagotuje.pl/oponki.html",
+    "testdata/sites/aniagotuje.pl/sernik-z-biala-czekolada.html",
+    "testdata/sites/aniagotuje.pl/szynka.html"
+  ],
+  "implemented_fields": [
+    "ingredients",
+    "instructions"
+  ],
+  "go_file": "internal/sites/aniagotuje.go"
+}

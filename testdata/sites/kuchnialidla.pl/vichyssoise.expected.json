@@ -1,0 +1,38 @@
+{
+	"name": "Vichyssoise (zimna zupa z ziemniaków i pora)",
+	"description": "Gęsty warzywny krem we francuskiej interpretacji! Sycąca zupa, która smakuje świetnie zarówno na ciepło, jak i na zimno.",
+	"imageUrl": "https://kuchnialidla.pl/img/PL/960x540/28606bdd06ce-1338b595e4-Vichyssoise.webp",
+	"ingredients": [
+		"pieprz czarny - 1 szczypta",
+		"masło - 3 łyżki",
+		"por - 700 g",
+		"sól - 1 szczypta",
+		"śmietana 30% - 100 g",
+		"tymianek suszony - 1 łyżeczka",
+		"ziemniak - 500 g",
+		"bulion warzywny - 700 ml"
+	],
+	"instructions": [
+		{
+			"text": "Pory oczyszczamy. Białą i zieloną część kroimy w grube krążki, a ciemnozieloną w bardzo cienkie krążki. Ziemniaki obieramy i kroimy w kostkę. Ziemniaki podsmażamy z grubymi krążkami porów na 2 łyżkach gorącego masła. Doprawiamy solą, pieprzem i tymiankiem. Dodajemy 700 ml bulionu z warzyw, zagotowujemy i gotujemy pod przykryciem ok. 20 minut, aż warzywa będą miękkie.",
+			"kind": "step"
+		},
+		{
+			"text": "Zupę miksujemy. Dodajemy śmietanę i trochę bulionu, jeśli to konieczne, i doprawiamy do smaku. Zupę pozostawiamy do ostygnięcia, a następnie wstawiamy do lodówki.",
+			"kind": "step"
+		},
+		{
+			"text": "Przed podaniem drobno posiekane krążki pora lekko podsmażamy na pozostałym, rozgrzanym maśle ok. 3 minut i doprawiamy odrobiną soli. Rozkładamy na zupie i posypujemy świeżo zmielonym pieprzem.",
+			"kind": "step"
+		},
+		{
+			"text": "Wskazówka: Gdy na zewnątrz jest zimno, zupa smakuje również na ciepło.",
+			"kind": "tip"
+		}
+	],
+	"categories": [
+		"Zupa krem z białych warzyw"
+	],
+	"ingredientCount": 8,
+	"instructionCount": 4
+}

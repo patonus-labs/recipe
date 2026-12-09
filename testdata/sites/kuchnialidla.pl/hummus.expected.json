@@ -1,0 +1,92 @@
+{
+	"name": "Hummus z pająkami z ciasta francuskiego",
+	"description": "Efektowna i pyszna przekąska na imprezę na halloween lub na inną okazję – dwa rodzaje hummusu z uroczymi pająkami z ciasta francuskiego. Prosty przepis, a rezultat zachwyca wyglądem i smakiem.",
+	"imageUrl": "https://kuchnialidla.pl/img/PL/960x540/dc5f06078095-9ed9a0318dae-_hummus1250x700.webp",
+	"ingredients": [
+		"ciecierzyca konserwowa - 400 g",
+		"pasta sezamowa tahini - 2 łyżki",
+		"sok z cytryny - 20 ml",
+		"ząbek czosnku - 2 szt.",
+		"oliwa z oliwek - 3 łyżki",
+		"sól",
+		"pieprz czarny",
+		"ciecierzyca konserwowa - 400 g",
+		"pasta sezamowa tahini - 2 łyżki",
+		"sok z cytryny - 20 ml",
+		"ząbek czosnku - 2 szt.",
+		"pomidory suszone w oleju - 7 szt.",
+		"olej po suszonych pomidorach - 3 łyżki",
+		"sól",
+		"pieprz czarny",
+		"ciasto francuskie - 1 płat",
+		"żółtka jaj - 1 szt.",
+		"mleko - 1 łyżka",
+		"pieprz czarny, ziarnisty",
+		"sezam czarny",
+		"sezam biały"
+	],
+	"instructions": [
+		{
+			"name": "Przygotuj:",
+			"text": "blender; piekarnik rozgrzany do 200°C (grzanie góra–dół); papier do pieczenia; kokilki lub małe naczynia żaroodporne",
+			"kind": "step"
+		},
+		{
+			"name": "Krok 1: Przygotowujemy hummusy",
+			"text": "Najpierw klasyczny. Do blendera przekładamy odsączoną ciecierzycę, tahini, sok z cytryny, czosnek, oliwę, sól i pieprz. Miksujemy na gładką, kremową pastę. W razie potrzeby dodajemy odrobinę wody, aby uzyskać aksamitną konsystencję.",
+			"kind": "step"
+		},
+		{
+			"text": "Analogicznie przygotowujemy hummus z suszonymi pomidorami, dodając do składników pomidory i olej z zalewy.",
+			"kind": "step"
+		},
+		{
+			"name": "Krok 2: Formujemy pająki z ciasta francuskiego",
+			"text": "Ciasto francuskie rozwijamy i kroimy na:",
+			"kind": "step"
+		},
+		{
+			"text": "- cienkie paski (nogi),",
+			"kind": "step"
+		},
+		{
+			"text": "- małe kółka i owalne kształty (głowa i tułów).",
+			"kind": "step"
+		},
+		{
+			"text": "Z przygotowanych elementów składamy pająki. Smarujemy je roztrzepanym żółtkiem z mlekiem.",
+			"kind": "step"
+		},
+		{
+			"text": "Ziarenka pieprzu wciskamy w głowy pająków jako oczy. Nogi posypujemy jasnym sezamem, a na tułowiu tworzymy krzyż z czarnego sezamu.",
+			"kind": "step"
+		},
+		{
+			"text": "Kokilki wykładamy papierem do pieczenia tak, aby jego brzegi wystawały. W środku każdej kokilki układamy pająka tak, by nogi zwisały swobodnie po brzegach.",
+			"kind": "step"
+		},
+		{
+			"name": "Krok 3: Pieczemy pająki",
+			"text": "Kokilki układamy na blasze wyłożonej papierem do pieczenia.",
+			"kind": "step"
+		},
+		{
+			"text": "Pieczemy w piekarniku rozgrzanym do 200°C przez 12–15 minut – aż pająki będą złociste i chrupiące.",
+			"kind": "step"
+		},
+		{
+			"name": "Krok 4: Podajemy przekąskę",
+			"text": "Gotowy hummus przekładamy do miski. Możemy skropić go oliwą i posypać papryką w proszku.",
+			"kind": "step"
+		},
+		{
+			"text": "Na wierzchu oraz wokół miski układamy upieczone pająki z ciasta francuskiego.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Ciasto francuskie"
+	],
+	"ingredientCount": 21,
+	"instructionCount": 13
+}

@@ -1,0 +1,87 @@
+{
+	"name": "Pieczony łosoś z komosą ryżową i świeżymi warzywami",
+	"description": "Kolorowo, pożywnie i smacznie – te wszystkie cechy łączy w sobie bowl przygotowany przez Kingę i jej gościnię. Zobacz, jak łatwo możesz go przygotować w swojej kuchni!",
+	"imageUrl": "https://kuchnialidla.pl/img/PL/960x540/ae93818d2e97-3a85109050a2-kw12-2023-kinga-paruzel-pieczony-losos-z-komosa-ryzowa-i-swiezymi-warzywami_1250x700.webp",
+	"ingredients": [
+		"cebula czerwona - 1 szt.",
+		"ocet winny - 100 ml",
+		"woda - 50 ml",
+		"syrop klonowy - 2 łyżki",
+		"filet z łososia ze skórą - 1 szt.",
+		"białko jaja kurzego - 1 szt.",
+		"sezam biały - 2 łyżki",
+		"sezam czarny - 6 łyżeczek",
+		"oliwa z oliwek - 3 łyżki",
+		"sos sojowy - 2 łyżki",
+		"syrop klonowy - 1 łyżka",
+		"sos sriracha - 1 łyżeczka",
+		"imbir świeży - 5 g",
+		"majonez - 2 łyżki",
+		"sos sriracha - 1 łyżka",
+		"szczypiorek - 3 łyżki",
+		"szpinak świeży - 100 g",
+		"pomidorki koktajlowe - 6 szt.",
+		"kiełki słonecznika - 50 g",
+		"kolendra świeża - 1 gałązka",
+		"oliwa z oliwek - 3 łyżki",
+		"chleb ze słonecznikiem - 2 kromki",
+		"sól - 1 szczypta",
+		"pieprz czarny - 1 szczypta",
+		"komosa ryżowa (quinoa) - 100 g",
+		"fasola edamame, świeża - 50 g",
+		"awokado - 0,5 szt.",
+		"kiełki rzodkiewki - 50 g"
+	],
+	"instructions": [
+		{
+			"name": "Przygotuj:",
+			"text": "piekarnik rozgrzany do temperatury 200°C; blachę do pieczenia; papier do pieczenia",
+			"kind": "step"
+		},
+		{
+			"name": "PRZYGOTUJ WCZEŚNIEJ:",
+			"text": "Ugotuj komosę ryżową według instrukcji na opakowaniu.",
+			"kind": "step"
+		},
+		{
+			"name": "KROK 1: MARYNUJEMY CZERWONĄ CEBULĘ",
+			"text": "Cebulę obieramy i kroimy w piórka. W garnku gotujemy ocet, syrop klonowy i wodę. Pokrojoną cebulę zalewamy gorącą zalewą i odstawiamy na czas przygotowywania pozostałych składników, czyli ok. 20‑30 minut.",
+			"kind": "step"
+		},
+		{
+			"name": "KROK 2: PRZYGOTOWUJEMY SEZAM I BIAŁKO",
+			"text": "W misce łączymy sezam biały z czarnym. W drugiej misce ubijamy delikatnie białko, aby było spienione. Na blasze układamy papier do pieczenia i wylewamy na niego 1 jedną łyżkę oliwy.",
+			"kind": "step"
+		},
+		{
+			"name": "KROK 3: PIECZEMY ŁOSOSIA",
+			"text": "Łososia kroimy w paski o szerokości ok. 2 cm. Każdy kawałek łososia (tylko stronę z mięsem) najpierw zanurzamy w białku, a następnie w sezamie. Tak przygotowaną rybę układamy na blasze skórą do dołu, solimy do smaku i skrapiamy oliwą. Łososia i skropione oliwą dwie kromki chleba pieczemy w temperaturze 200°C przez ok. 10-15 minut.",
+			"kind": "step"
+		},
+		{
+			"name": "KROK 4: PRZYGOTOWUJEMY SOS",
+			"text": "W miseczce mieszamy sos sojowy, syrop klonowy i sos sriracha. Imbir ścieramy na tarce o drobnych oczkach i także dodajemy do miseczki. Całość dokładnie mieszamy.",
+			"kind": "step"
+		},
+		{
+			"name": "KROK 5: PRZYGOTOWUJEMY OSTRY MAJONEZ",
+			"text": "W innej miseczce mieszamy majonez, sos sriracha i drobno posiekany szczypiorek.",
+			"kind": "step"
+		},
+		{
+			"name": "KROK 6: ŁĄCZYMY SKŁADNIKI SAŁATKI",
+			"text": "Do miski wkładamy szpinak, kiełki, posiekaną kolendrę i przekrojone na pół pomidorki. Całość skrapiamy oliwą, doprawiamy do smaku solą i dokładnie mieszamy.",
+			"kind": "step"
+		},
+		{
+			"name": "KROK 7: ŁĄCZYMY WSZYSTKIE SKŁADNIKI DANIA",
+			"text": "Sałatkę i komosę ryżową układamy w dużej misie. Na nie nakładamy fasolkę edamame i pokrojone w plastry awokado. Dodajemy pieczonego łososia, marynowaną cebulę i grzanki. Całość skrapiamy sosem i posypujemy posiekanym szczypiorkiem, a łososia ozdabiamy ostrym majonezem.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Łosoś"
+	],
+	"ingredientCount": 28,
+	"instructionCount": 9
+}
