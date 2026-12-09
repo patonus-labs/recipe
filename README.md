@@ -23,7 +23,11 @@ func SupportedHosts() []string
 ```
 
 See [`docs/specs/2026-12-08-library-design.md`](docs/specs/2026-12-08-library-design.md)
-for the full design and the public `Recipe` contract.
+for the full design and the public `Recipe` contract. The Go library-author
+guidelines used in this repository are in
+[`docs/go-guidelines/`](docs/go-guidelines/README.md): API design, compatibility,
+errors, concurrency, testing, performance, security, documentation, and release
+practice.
 
 ## Checks
 
