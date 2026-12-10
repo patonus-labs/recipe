@@ -46,9 +46,9 @@ func timesOfIndiaIngredientGroups(ctx *Context) (any, bool, error) {
 	if ctx == nil || ctx.HTML == nil {
 		return nil, false, nil
 	}
-	groups, err := grouping.WithSelectors(
+	groups, err := grouping.WithSelectorsDocument(
 		ingredients,
-		ctx.HTML,
+		ctx.DOM,
 		".specialingrs span",
 		"ul[data-convert] label.clearfix",
 	)

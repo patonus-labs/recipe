@@ -64,9 +64,9 @@ func usaPearsIngredientGroups(ctx *Context) (any, bool, error) {
 	if ctx == nil {
 		return nil, false, nil
 	}
-	groups, err := grouping.WithSelectors(
+	groups, err := grouping.WithSelectorsDocument(
 		usaPearsIngredients(ctx),
-		ctx.HTML,
+		ctx.DOM,
 		`li[itemprop="ingredients"] strong`,
 		usaPearsIngredientSelector,
 	)

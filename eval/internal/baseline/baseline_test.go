@@ -22,8 +22,8 @@ func TestSummarize(t *testing.T) {
 			CaseID: "b/1",
 			Host:   "b",
 			Fields: map[string]model.FieldResult{
-				"title": {Value: "Two", Implemented: true, ImplementedBy: strptr("B"), DurationMS: 3},
-				"image": {Value: "x", ExpectedMatch: boolptr(false), DurationMS: 4},
+				"title": {Value: "Two", Implemented: true, ImplementedBy: new("B"), DurationMS: 3},
+				"image": {Value: "x", ExpectedMatch: new(false), DurationMS: 4},
 			},
 		},
 	}
@@ -36,5 +36,6 @@ func TestSummarize(t *testing.T) {
 	}
 }
 
-func strptr(s string) *string { return &s }
-func boolptr(b bool) *bool    { return &b }
+//go:fix inline
+
+//go:fix inline

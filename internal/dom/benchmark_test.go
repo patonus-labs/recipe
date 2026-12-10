@@ -13,8 +13,7 @@ func BenchmarkParseFiltered(b *testing.B) {
 	html := benchmarkPage()
 	b.SetBytes(int64(len(html)))
 	b.ReportAllocs()
-	b.ResetTimer()
-	for i := 0; i < b.N; i++ {
+	for b.Loop() {
 		if _, err := ParseFiltered(html); err != nil {
 			b.Fatal(err)
 		}
@@ -25,8 +24,7 @@ func BenchmarkParse(b *testing.B) {
 	html := benchmarkPage()
 	b.SetBytes(int64(len(html)))
 	b.ReportAllocs()
-	b.ResetTimer()
-	for i := 0; i < b.N; i++ {
+	for b.Loop() {
 		if _, err := Parse(html); err != nil {
 			b.Fatal(err)
 		}

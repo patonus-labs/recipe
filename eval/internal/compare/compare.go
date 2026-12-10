@@ -1,7 +1,9 @@
+// Package compare implements the case/field comparison engine for the eval.
 package compare
 
 import (
 	"bufio"
+	"bytes"
 	"context"
 	"encoding/json"
 	"fmt"
@@ -14,6 +16,7 @@ import (
 	"sort"
 	"strconv"
 	"strings"
+	"time"
 	"unicode"
 
 	"github.com/patonus-labs/recipe/eval/internal/model"
@@ -756,26 +759,24 @@ func RunCandidate(ctx context.Context, command []string, cases []model.Case) ([]
 	if len(command) == 0 {
 		return nil, fmt.Errorf("empty candidate command")
 	}
-	cmd := exec.CommandContext(ctx, command[0], command[1:]...) //nolint:gosec // candidate command is an explicit operator input.
-	stdin, err := cmd.StdinPipe()
-	if err != nil {
-		return nil, err
+	var input bytes.Buffer
+	enc := json.NewEncoder(&input)
+	for _, c := range cases {
+		if err := enc.Encode(c); err != nil {
+			return nil, fmt.Errorf("encode candidate case: %w", err)
+		}
 	}
+	cmd := exec.CommandContext(ctx, command[0], command[1:]...) //nolint:gosec // candidate command is an explicit operator input.
+	cmd.Stdin = &input
 	stdout, err := cmd.StdoutPipe()
 	if err != nil {
 		return nil, err
 	}
 	cmd.Stderr = os.Stderr
+	cmd.WaitDelay = 10 * time.Second
 	if err := cmd.Start(); err != nil {
 		return nil, err
 	}
-	go func() {
-		defer stdin.Close()
-		enc := json.NewEncoder(stdin)
-		for _, c := range cases {
-			_ = enc.Encode(c)
-		}
-	}()
 	dec := json.NewDecoder(bufio.NewReaderSize(stdout, 1<<20))
 	var out []model.Prediction
 	for {
@@ -785,6 +786,7 @@ func RunCandidate(ctx context.Context, command []string, cases []model.Case) ([]
 			break
 		}
 		if err != nil {
+			_ = cmd.Process.Kill()
 			_ = cmd.Wait()
 			return nil, err
 		}

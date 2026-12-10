@@ -2,8 +2,8 @@
 
 package sites
 
-// Registry maps each accepted host to its site metadata.
-var Registry = map[string]Site{
+// registry maps each accepted host to its site metadata. It is immutable after init.
+var registry = map[string]Site{
 	"abeautifulmess.com": {
 		PythonClass:   "ABeautifulMess",
 		PythonModule:  "recipe_scrapers.abeautifulmess",

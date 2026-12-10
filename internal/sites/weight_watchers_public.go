@@ -1,6 +1,7 @@
 package sites
 
 import (
+	"maps"
 	"strings"
 	"unicode"
 
@@ -53,9 +54,7 @@ func weightWatchersPublicNutrients(ctx *Context) (any, bool, error) {
 	}
 	nutrients := map[string]string{}
 	if ctx.Schema != nil {
-		for key, value := range ctx.Schema.Nutrients() {
-			nutrients[key] = value
-		}
+		maps.Copy(nutrients, ctx.Schema.Nutrients())
 	}
 	if ctx.DOM != nil {
 		if coin := ctx.DOM.Selection("div.Coin_text__3UOb0"); coin != nil {

@@ -264,7 +264,7 @@ func microdataItemprops(element *goquery.Selection) []string {
 		return nil
 	}
 	names := make([]string, 0, 1)
-	for _, token := range strings.Fields(raw) {
+	for token := range strings.FieldsSeq(raw) {
 		if name := microdataPropertyName(token); name != "" {
 			names = append(names, name)
 		}
@@ -279,7 +279,7 @@ func microdataItemTypes(element *goquery.Selection) []string {
 	}
 	var types []string
 	seen := map[string]bool{}
-	for _, token := range strings.Fields(raw) {
+	for token := range strings.FieldsSeq(raw) {
 		name, ok := microdataTypeName(token)
 		if !ok || seen[name] {
 			continue
@@ -304,18 +304,18 @@ func microdataHasType(element *goquery.Selection, want string) bool {
 // accepted; items from other vocabularies are ignored.
 func microdataTypeName(raw string) (string, bool) {
 	token := strings.TrimSpace(raw)
-	if token == "" {
+	if token == "" || !utf8.ValidString(token) {
 		return "", false
 	}
 	lower := strings.ToLower(token)
 	if strings.HasPrefix(lower, "schema:") {
-		name := strings.TrimSpace(token[len("schema:"):])
+		name := strings.TrimSpace(lower[len("schema:"):])
 		return microdataCanonicalType(name), name != ""
 	}
 	if !strings.ContainsAny(token, "/:#") {
 		return microdataCanonicalType(token), true
 	}
-	index := strings.Index(lower, "schema.org")
+	index := indexASCIIFold(token, "schema.org")
 	if index < 0 {
 		return "", false
 	}
@@ -340,14 +340,14 @@ func microdataTypeName(raw string) (string, bool) {
 // token, removing absolute schema.org URLs and schema: prefixes.
 func microdataPropertyName(raw string) string {
 	token := strings.TrimSpace(raw)
-	if token == "" {
+	if token == "" || !utf8.ValidString(token) {
 		return ""
 	}
 	lower := strings.ToLower(token)
 	if strings.HasPrefix(lower, "schema:") {
 		token = token[len("schema:"):]
 	} else {
-		if index := strings.Index(lower, "schema.org"); index >= 0 {
+		if index := indexASCIIFold(token, "schema.org"); index >= 0 {
 			token = token[index+len("schema.org"):]
 		}
 		token = strings.TrimLeft(token, "/#:")
@@ -360,6 +360,15 @@ func microdataPropertyName(raw string) string {
 		return ""
 	}
 	return microdataCanonicalProperty(token)
+}
+
+func indexASCIIFold(value, sub string) int {
+	for i := 0; i+len(sub) <= len(value); i++ {
+		if strings.EqualFold(value[i:i+len(sub)], sub) {
+			return i
+		}
+	}
+	return -1
 }
 
 func microdataCanonicalType(name string) string {

@@ -1,4 +1,5 @@
-// Package plugins implements the internal recipe-scrapers plugin chain.
+// Package plugins implements the HTML/title cleanup helpers used by the
+// extraction pipeline.
 package plugins
 
 import (

@@ -24,7 +24,7 @@ func franzoesischKochenInstructions(ctx *Context) string {
 	}
 	instructions := ctx.Schema.Instructions()
 	filtered := make([]string, 0)
-	for _, line := range strings.Split(instructions, "\n") {
+	for line := range strings.SplitSeq(instructions, "\n") {
 		if strings.HasPrefix(line, "Schritt") {
 			continue
 		}

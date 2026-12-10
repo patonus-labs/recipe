@@ -134,7 +134,7 @@ func directText(element *goquery.Selection) string {
 // nutrition label or section header.
 func isNonNoteWidget(element *goquery.Selection) bool {
 	classes, _ := element.Attr("class")
-	for _, class := range strings.Fields(classes) {
+	for class := range strings.FieldsSeq(classes) {
 		if strings.Contains(class, "nutrition") || strings.Contains(class, "header") {
 			return true
 		}

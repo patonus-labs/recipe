@@ -3,6 +3,7 @@ package recipe
 import (
 	"fmt"
 	"net/url"
+	"slices"
 	"strings"
 	"time"
 
@@ -18,25 +19,50 @@ import (
 	"github.com/patonus-labs/recipe/internal/sites"
 )
 
+func validateSourceURL(sourceURL string) error {
+	if sourceURL == "" {
+		return nil
+	}
+	if _, err := host.Host(sourceURL); err != nil {
+		return fmt.Errorf("%w: %s", ErrInvalidURL, err.Error())
+	}
+	return validateSourceScheme(sourceURL)
+}
+
+func validateSourceScheme(sourceURL string) error {
+	parsed, err := url.Parse(sourceURL)
+	if err != nil {
+		return fmt.Errorf("%w: %s", ErrInvalidURL, err.Error())
+	}
+	if parsed.Scheme == "" {
+		return nil
+	}
+	if strings.EqualFold(parsed.Scheme, "http") || strings.EqualFold(parsed.Scheme, "https") {
+		return nil
+	}
+	return fmt.Errorf("%w: unsupported scheme %q", ErrInvalidURL, parsed.Scheme)
+}
+
 func extract(htmlBytes []byte, sourceURL string, cfg config) (*Recipe, error) {
 	var hostname string
 	if sourceURL != "" {
 		parsed, err := host.Host(sourceURL)
 		if err != nil {
-			return nil, fmt.Errorf("%w: %w", ErrInvalidURL, err)
+			return nil, fmt.Errorf("%w: %s", ErrInvalidURL, err.Error())
+		}
+		if err := validateSourceScheme(sourceURL); err != nil {
+			return nil, err
 		}
 		hostname = parsed
 	}
 	siteInfo, hasSite := sites.Lookup(hostname)
-	if cfg.supportedOnly && hostname != "" {
-		if !hasSite || siteInfo.Scraper == nil {
-			return nil, ErrUnsupportedSite
-		}
+	if cfg.supportedOnly && hostname != "" && !hasSite {
+		return nil, ErrUnsupportedSite
 	}
 
 	doc, err := dom.ParseFiltered(htmlBytes)
 	if err != nil {
-		return nil, fmt.Errorf("%w: %w", ErrNotFound, err)
+		return nil, fmt.Errorf("%w: %s", ErrNotFound, err.Error())
 	}
 	canonical := canonicalURL(doc, sourceURL)
 	language := htmlLanguage(doc)
@@ -47,11 +73,13 @@ func extract(htmlBytes []byte, sourceURL string, cfg config) (*Recipe, error) {
 	}
 	schemaData, err := schema.ParseModeDocument(htmlBytes, doc, schemaMode)
 	if err != nil {
-		return nil, fmt.Errorf("%w: %w", ErrNotFound, err)
+		return nil, fmt.Errorf("%w: %s", ErrNotFound, err.Error())
 	}
 	og, err := opengraph.ParseDocument(doc, sourceURL)
+	var warnings []string
 	if err != nil {
 		og = nil
+		warnings = append(warnings, "opengraph: "+err.Error())
 	}
 
 	reportedHost := hostname
@@ -111,6 +139,7 @@ func extract(htmlBytes []byte, sourceURL string, cfg config) (*Recipe, error) {
 	}
 
 	applySite(out, hostname, htmlBytes, sourceURL, doc, schemaData, og, missing)
+	warnings = append(warnings, out.Warnings...)
 	if cfg.bestImage && hasSite && !siteInfo.SkipBestImage && siteImplements(siteInfo, "image") && !missing[FieldImage] {
 		// Upstream decorates the site image method with BestImagePlugin, so the
 		// site value competes with schema and OpenGraph candidates rather than
@@ -140,18 +169,23 @@ func extract(htmlBytes []byte, sourceURL string, cfg config) (*Recipe, error) {
 			}
 		} else {
 			out.IngredientGroups = []IngredientGroup{{Ingredients: append([]string(nil), out.Ingredients...)}}
+			warnings = append(warnings, "grouping: "+err.Error())
 		}
 	}
 	if !hasSite || !siteImplements(siteInfo, "notes") {
 		out.Notes = []string{}
 		if extracted, err := notes.ExtractDocument(doc); err == nil {
 			out.Notes = extracted
+		} else {
+			warnings = append(warnings, "notes: "+err.Error())
 		}
 	}
-	delete(missing, FieldNotes)
-	out.Missing = sortedMissing(missing)
+	out.Image = sanitizeURL(out.Image)
+	out.CanonicalURL = sanitizeURL(out.CanonicalURL)
+	out.Warnings = warnings
+	out.Missing = finalizeMissing(out)
 	if cfg.requireComplete && (len(out.Ingredients) == 0 || len(out.Instructions) == 0) {
-		return out, &IncompleteError{Missing: out.Missing}
+		return out, &IncompleteError{Missing: append([]Field(nil), out.Missing...)}
 	}
 	return out, nil
 }
@@ -161,6 +195,7 @@ func applySite(out *Recipe, hostname string, htmlBytes []byte, sourceURL string,
 	if !ok || site.Scraper == nil {
 		return
 	}
+	out.Warnings = nil
 	ctx := &sites.Context{
 		HTML:        htmlBytes,
 		URL:         sourceURL,
@@ -168,6 +203,7 @@ func applySite(out *Recipe, hostname string, htmlBytes []byte, sourceURL string,
 		Schema:      schemaData,
 		OpenGraph:   og,
 		Ingredients: out.Ingredients,
+		Cache:       map[string]any{},
 	}
 	apply := func(field string) {
 		if field == "host" {
@@ -182,6 +218,8 @@ func applySite(out *Recipe, hostname string, htmlBytes []byte, sourceURL string,
 			return
 		}
 		if err != nil {
+			out.Warnings = append(out.Warnings, field+": "+err.Error())
+			clearSiteField(out, field)
 			missing[Field(field)] = true
 			return
 		}
@@ -190,6 +228,8 @@ func applySite(out *Recipe, hostname string, htmlBytes []byte, sourceURL string,
 			if field == "ingredients" {
 				ctx.Ingredients = out.Ingredients
 			}
+		} else {
+			out.Warnings = append(out.Warnings, field+": unsupported value type")
 		}
 	}
 	for _, field := range site.Implemented {
@@ -201,12 +241,7 @@ func applySite(out *Recipe, hostname string, htmlBytes []byte, sourceURL string,
 }
 
 func siteImplements(site sites.Site, field string) bool {
-	for _, implemented := range site.Implemented {
-		if implemented == field {
-			return true
-		}
-	}
-	return false
+	return slices.Contains(site.Implemented, field)
 }
 
 func setSiteField(out *Recipe, field string, value any) bool {
@@ -311,6 +346,61 @@ func setSiteField(out *Recipe, field string, value any) bool {
 		return false
 	}
 	return true
+}
+
+func clearSiteField(out *Recipe, field string) {
+	switch field {
+	case "title":
+		out.Title = ""
+	case "description":
+		out.Description = ""
+	case "author":
+		out.Author = ""
+	case "site_name":
+		out.SiteName = ""
+	case "language":
+		out.Language = ""
+	case "canonical_url":
+		out.CanonicalURL = ""
+	case "image":
+		out.Image = ""
+	case "category":
+		out.Category = ""
+		out.Categories = nil
+	case "cuisine":
+		out.Cuisine = ""
+	case "yields":
+		out.Yields = ""
+	case "cooking_method":
+		out.CookingMethod = ""
+	case "ingredients":
+		out.Ingredients = nil
+	case "instructions", "instructions_list":
+		out.Instructions = nil
+		out.InstructionsStructured = nil
+	case "equipment":
+		out.Equipment = nil
+	case "keywords":
+		out.Keywords = nil
+	case "dietary_restrictions":
+		out.DietaryRestrictions = nil
+	case "notes":
+		out.Notes = nil
+	case "prep_time":
+		out.PrepTime = 0
+	case "cook_time":
+		out.CookTime = 0
+	case "total_time":
+		out.TotalTime = 0
+	case "ratings":
+		out.RatingValue = nil
+	case "ratings_count":
+		out.RatingCount = nil
+	case "nutrients":
+		out.Nutrients = nil
+	case "ingredient_groups":
+		out.IngredientGroups = nil
+	}
 }
 
 func asString(value any) string {
@@ -487,6 +577,9 @@ func fillImage(out *Recipe, data *schema.Data, og *opengraph.Data, best bool, mi
 // chooseBestImage applies the upstream BestImagePlugin semantics to primary,
 // schema images, and OpenGraph image metadata.
 func chooseBestImage(primary string, data *schema.Data, og *opengraph.Data, best bool, baseURL string) string {
+	if !best {
+		return primary
+	}
 	ogImage := ""
 	if og != nil {
 		if value, err := og.Image(); err == nil {
@@ -646,6 +739,105 @@ func structuredInstructionsFromFlat(values []string) []Instruction {
 		out[i].Kind = InstructionKind(kinds[i])
 	}
 	return out
+}
+
+// sanitizeURL rejects active/non-web schemes in output URL fields. Relative
+// URLs are preserved because callers may resolve them against SourceURL.
+func sanitizeURL(raw string) string {
+	if raw == "" {
+		return ""
+	}
+	parsed, err := url.Parse(raw)
+	if err != nil {
+		return ""
+	}
+	switch strings.ToLower(parsed.Scheme) {
+	case "", "http", "https":
+		return raw
+	default:
+		return ""
+	}
+}
+
+// finalizeMissing derives Missing from the actual result rather than from
+// path-specific markers. Zero values are defined as absent here; Notes is also
+// derived from its extracted list. This keeps Missing authoritative for both
+// callers and IncompleteError.
+func finalizeMissing(out *Recipe) []Field {
+	missing := map[Field]bool{}
+	if out.Title == "" {
+		missing[FieldTitle] = true
+	}
+	if out.Description == "" {
+		missing[FieldDescription] = true
+	}
+	if out.Author == "" {
+		missing[FieldAuthor] = true
+	}
+	if out.SiteName == "" {
+		missing[FieldSiteName] = true
+	}
+	if out.Language == "" {
+		missing[FieldLanguage] = true
+	}
+	if out.CanonicalURL == "" {
+		missing[FieldCanonicalURL] = true
+	}
+	if out.Image == "" {
+		missing[FieldImage] = true
+	}
+	if len(out.Ingredients) == 0 {
+		missing[FieldIngredients] = true
+	}
+	if len(out.Instructions) == 0 {
+		missing[FieldInstructions] = true
+	}
+	if out.Category == "" {
+		missing[FieldCategories] = true
+	}
+	if out.Cuisine == "" {
+		missing[FieldCuisine] = true
+	}
+	if out.Yields == "" {
+		missing[FieldYields] = true
+	}
+	if out.PrepTime == 0 {
+		missing[FieldPrepTime] = true
+	}
+	if out.CookTime == 0 {
+		missing[FieldCookTime] = true
+	}
+	if out.TotalTime == 0 {
+		missing[FieldTotalTime] = true
+	}
+	if out.RatingValue == nil {
+		missing[FieldRatings] = true
+	}
+	if out.RatingCount == nil {
+		missing[FieldRatingsCount] = true
+	}
+	if len(out.Nutrients) == 0 {
+		missing[FieldNutrients] = true
+	}
+	if len(out.Equipment) == 0 {
+		missing[FieldEquipment] = true
+	}
+	if len(out.Keywords) == 0 {
+		missing[FieldKeywords] = true
+	}
+	if len(out.DietaryRestrictions) == 0 {
+		missing[FieldDiets] = true
+	}
+	if out.CookingMethod == "" {
+		missing[FieldCookingMethod] = true
+	}
+	if len(out.Notes) == 0 {
+		missing[FieldNotes] = true
+	}
+	if len(out.IngredientGroups) == 0 {
+		missing[FieldIngredientGroups] = true
+	}
+	return sortedMissing(missing)
 }
 
 func sortedMissing(set map[Field]bool) []Field {

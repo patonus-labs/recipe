@@ -47,7 +47,7 @@ func tineNoImage(ctx *Context) any {
 
 	var maxResolution *int
 	maxSource := ""
-	for _, candidate := range strings.Split(srcset, ",") {
+	for candidate := range strings.SplitSeq(srcset, ",") {
 		fields := strings.Split(strings.TrimSpace(candidate), " ")
 		if len(fields) == 0 || fields[0] == "" {
 			continue

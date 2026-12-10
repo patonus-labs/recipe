@@ -45,7 +45,7 @@ func goldnPlumpParagraphs(ctx *Context) *goquery.Selection {
 // with an uppercase cased character.
 func goldnPlumpIsGroupHeading(text string) bool {
 	first := ""
-	for _, word := range strings.Fields(text) {
+	for word := range strings.FieldsSeq(text) {
 		if goldnPlumpHasAlnum(word) {
 			first = word
 			break

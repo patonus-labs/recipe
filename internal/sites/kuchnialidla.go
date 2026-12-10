@@ -144,8 +144,8 @@ func kuchnialidlaDeduplicate(value string) string {
 	}
 	name := parts[0]
 	rest := parts[1]
-	if strings.HasSuffix(rest, " "+name) {
-		rest = strings.TrimSuffix(rest, " "+name)
+	if before, ok := strings.CutSuffix(rest, " "+name); ok {
+		rest = before
 		return name + " - " + rest
 	}
 	return value

@@ -297,3 +297,14 @@ func TestExtractMicrodataNoRecipe(t *testing.T) {
 		t.Fatalf("SiteName error = %v", err)
 	}
 }
+
+func TestExtractMicrodataInvalidUTF8PropertyName(t *testing.T) {
+	t.Parallel()
+	if got := microdataPropertyName("\xa4sChemA.org0"); got != "" {
+		t.Fatalf("microdataPropertyName = %q, want empty", got)
+	}
+	data := extractMicrodataPage(t, "<div itemscope itemtype=\"Recipe\"><b itemprop=\"\xa4sChemA.org0\">x</b></div>")
+	if !data.Available() {
+		t.Fatal("recipe item was not found")
+	}
+}

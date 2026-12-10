@@ -55,8 +55,8 @@ func aldiCategory(ctx *Context) (any, bool, error) {
 		return nil, true, nil
 	}
 	title := element.Text()
-	if position := strings.Index(title, " Recipe"); position != -1 {
-		return title[:position], true, nil
+	if before, _, ok := strings.Cut(title, " Recipe"); ok {
+		return before, true, nil
 	}
 	return nil, true, nil
 }

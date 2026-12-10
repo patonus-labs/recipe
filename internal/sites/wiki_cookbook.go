@@ -146,17 +146,17 @@ func wikiCookbookCell(ctx *Context, label string) *goquery.Selection {
 			return true
 		}
 		onlyText := true
-		text := ""
+		var text strings.Builder
 		for child := th.Nodes[0].FirstChild; child != nil; child = child.NextSibling {
 			switch child.Type {
 			case html.TextNode:
-				text += child.Data
+				text.WriteString(child.Data)
 			case html.CommentNode:
 			default:
 				onlyText = false
 			}
 		}
-		if !onlyText || text != label {
+		if !onlyText || text.String() != label {
 			return true
 		}
 		cell = th.NextAllFiltered("td").First()

@@ -1,6 +1,7 @@
 package sites
 
 import (
+	"slices"
 	"strings"
 
 	"github.com/PuerkitoBio/goquery"
@@ -87,8 +88,8 @@ func rutgerBaktInstructions(ctx *Context) string {
 	// a keyword token. Without a match the last examined heading (the first in
 	// document order) is still used.
 	var heading *goquery.Selection
-	for i := len(headings) - 1; i >= 0; i-- {
-		heading = headings[i]
+	for _, heading0 := range slices.Backward(headings) {
+		heading = heading0
 		if rutgerBaktInstructionHeading(heading.Text()) {
 			break
 		}
@@ -113,10 +114,8 @@ func rutgerBaktInstructions(ctx *Context) string {
 func rutgerBaktInstructionHeading(text string) bool {
 	tokens := strings.Split(strings.ToLower(text), " ")
 	for _, keyword := range []string{"recept", "bereiding", "maken", "maak"} {
-		for _, token := range tokens {
-			if token == keyword {
-				return true
-			}
+		if slices.Contains(tokens, keyword) {
+			return true
 		}
 	}
 	return false

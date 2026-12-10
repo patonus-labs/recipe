@@ -1,5 +1,8 @@
 # Go recipe-scrapers port — Migration eval design
 
+> Status: historical design notes. The current CLI is documented in
+> [`eval/README.md`](../eval/README.md) and `go run ./cmd/eval --help`.
+
 Date: 2026-12-08
 Status: Correctness phase active (post-migration)
 Companion: `2026-12-08-library-design.md`
@@ -668,7 +671,6 @@ eval/
 │   └── capture.py            # Python runner
 ├── configs/
 │   ├── thresholds.yaml       # per-field and per-state gates
-│   └── fields.yaml           # field adapters and comparison rules
 ├── known-divergences/        # reviewed exceptions, one file per site
 ├── bugs/                     # bug registry entries
 ├── datasets/                 # cached HTML and baselines, gitignored

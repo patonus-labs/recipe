@@ -1,6 +1,6 @@
-eval/datasets/
+eval/datasets
 eval/reports/
-eval/.venv/
+eval/.venv
 eval/**/__pycache__/
 *.tmp
 coverage.out

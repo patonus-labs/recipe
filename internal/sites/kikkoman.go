@@ -147,9 +147,9 @@ func kikkomanIngredientGroups(ctx *Context) (any, bool, error) {
 	if ingredients == nil {
 		ingredients = kikkomanIngredients(ctx)
 	}
-	groups, err := grouping.WithSelectors(
+	groups, err := grouping.WithSelectorsDocument(
 		ingredients,
-		ctx.HTML,
+		ctx.DOM,
 		".bb-ingredients-calculator__content .bb-ingredients-calculator__ingredient__subtitle",
 		".bb-ingredients-calculator__content .bb-ingredients-calculator__ingredient",
 	)

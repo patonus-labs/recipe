@@ -20,7 +20,7 @@ func ricettaInstructions(ctx *Context) string {
 	}
 	var instructions []string
 	current := ""
-	for _, sentence := range strings.Split(ctx.Schema.Instructions(), ".") {
+	for sentence := range strings.SplitSeq(ctx.Schema.Instructions(), ".") {
 		if strings.TrimSpace(sentence) != "" {
 			current += sentence + "."
 		}

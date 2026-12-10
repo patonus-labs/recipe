@@ -68,7 +68,7 @@ func lidiasItalyIngredients(ctx *Context) []string {
 	}
 	items.Each(func(_ int, item *goquery.Selection) {
 		class, _ := item.Attr("class")
-		for _, token := range strings.Fields(class) {
+		for token := range strings.FieldsSeq(class) {
 			if token == "category" {
 				return
 			}

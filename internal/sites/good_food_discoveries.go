@@ -40,9 +40,9 @@ func goodFoodDiscoveriesIngredientGroups(ctx *Context) (any, bool, error) {
 		return nil, false, nil
 	}
 	ingredients := goodFoodDiscoveriesIngredients(ctx)
-	groups, err := grouping.WithSelectors(
+	groups, err := grouping.WithSelectorsDocument(
 		ingredients,
-		ctx.HTML,
+		ctx.DOM,
 		".ingredient-item-group-title",
 		".ingredient-item:not(.ingredient-item-group)",
 	)

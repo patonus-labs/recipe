@@ -22,7 +22,6 @@ func TestClassify(t *testing.T) {
 		{"empty label body", "Tip:", Step},
 	}
 	for _, test := range cases {
-		test := test
 		t.Run(test.name, func(t *testing.T) {
 			t.Parallel()
 			if got := Classify(test.text); got != test.want {

@@ -21,8 +21,7 @@ func BenchmarkScrape(b *testing.B) {
 	html := benchmarkHTML()
 	b.SetBytes(int64(len(html)))
 	b.ReportAllocs()
-	b.ResetTimer()
-	for i := 0; i < b.N; i++ {
+	for b.Loop() {
 		if _, err := Scrape(html, "https://benchmark.example/recipe", WithSupportedOnly(false), WithBestImage(true)); err != nil {
 			b.Fatal(err)
 		}

@@ -50,9 +50,9 @@ func sallysBlogIngredientGroups(ctx *Context) (any, bool, error) {
 	if ctx == nil {
 		return nil, false, nil
 	}
-	groups, err := grouping.WithSelectors(
+	groups, err := grouping.WithSelectorsDocument(
 		ingredients,
-		ctx.HTML,
+		ctx.DOM,
 		"."+sallysBlogGroupTitleClass,
 		"."+sallysBlogIngredientClass,
 	)

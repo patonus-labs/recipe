@@ -46,9 +46,9 @@ func netaCooksIngredientGroups(ctx *Context) (any, bool, error) {
 	if ctx == nil {
 		return nil, false, nil
 	}
-	groups, err := grouping.WithSelectors(
+	groups, err := grouping.WithSelectorsDocument(
 		ingredients,
-		ctx.HTML,
+		ctx.DOM,
 		".wprm-recipe-ingredient-group-name, .wprm-recipe-ingredient-name strong",
 		".wprm-recipe-ingredient:not(:has(strong))",
 	)

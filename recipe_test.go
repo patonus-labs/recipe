@@ -2,6 +2,7 @@ package recipe
 
 import (
 	"errors"
+	"slices"
 	"sort"
 	"strings"
 	"testing"
@@ -42,13 +43,7 @@ func TestSupportedHosts(t *testing.T) {
 		t.Fatal("SupportedHosts is not sorted")
 	}
 	for _, want := range []string{"kwestiasmaku.com", "aniagotuje.pl", "kuchnialidla.pl", "zajadam.pl", "gotujmy.pl"} {
-		found := false
-		for _, host := range hosts {
-			if host == want {
-				found = true
-				break
-			}
-		}
+		found := slices.Contains(hosts, want)
 		if !found {
 			t.Fatalf("SupportedHosts does not contain %s", want)
 		}
@@ -74,6 +69,9 @@ func TestDefaultOptions(t *testing.T) {
 	}
 	if cfg.requireComplete {
 		t.Error("requireComplete default = true, want false")
+	}
+	if cfg.maxInputBytes != defaultMaxInputBytes {
+		t.Errorf("maxInputBytes default = %d, want %d", cfg.maxInputBytes, defaultMaxInputBytes)
 	}
 }
 
@@ -208,5 +206,15 @@ func TestRecipeFieldConstants(t *testing.T) {
 			t.Fatalf("duplicate Field constant %q", field)
 		}
 		seen[field] = true
+	}
+}
+
+func TestSupportedHostsAllAcceptedByDefault(t *testing.T) {
+	t.Parallel()
+	html := []byte(simpleSchemaHTML)
+	for _, host := range SupportedHosts() {
+		if _, err := Scrape(html, "https://"+host+"/recipe"); err != nil {
+			t.Errorf("%s: %v", host, err)
+		}
 	}
 }

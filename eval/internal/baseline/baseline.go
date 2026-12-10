@@ -1,3 +1,4 @@
+// Package baseline loads and summarizes the pinned Python baseline.
 package baseline
 
 import (

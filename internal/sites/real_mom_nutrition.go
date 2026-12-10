@@ -33,9 +33,9 @@ func realMomNutritionEquipment(ctx *Context) []string {
 
 // realMomNutritionStrippedText mirrors BeautifulSoup's get_text(strip=True).
 func realMomNutritionStrippedText(ctx *Context, selection *goquery.Selection) string {
-	out := ""
+	var out strings.Builder
 	for _, text := range ctx.DOM.TextNodes(selection) {
-		out += strings.TrimSpace(text)
+		out.WriteString(strings.TrimSpace(text))
 	}
-	return out
+	return out.String()
 }

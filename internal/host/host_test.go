@@ -2,6 +2,7 @@ package host
 
 import (
 	"errors"
+	"strings"
 	"testing"
 )
 
@@ -195,5 +196,16 @@ func TestHostInvalid(t *testing.T) {
 				t.Errorf("Host(%q) = %q, want empty host on error", tt.url, got)
 			}
 		})
+	}
+}
+
+func TestHostErrorRedactsCredentials(t *testing.T) {
+	t.Parallel()
+	_, err := Host("https://user:supersecret@example.com:80:80/recipe")
+	if !errors.Is(err, ErrInvalidURL) {
+		t.Fatalf("error = %v, want ErrInvalidURL", err)
+	}
+	if strings.Contains(err.Error(), "supersecret") || strings.Contains(err.Error(), "user:") {
+		t.Fatalf("error leaks credentials: %v", err)
 	}
 }

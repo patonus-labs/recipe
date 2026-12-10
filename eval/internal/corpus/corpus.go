@@ -1,3 +1,4 @@
+// Package corpus discovers and hashes pinned eval fixtures and JSON data.
 package corpus
 
 import (

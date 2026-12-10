@@ -1,5 +1,8 @@
 # One-field site porting guide
 
+> Status: historical. The recipe-scrapers migration is complete; see the README
+> for current status and checks.
+
 This phase ports sites whose upstream class implements exactly one public field
 beyond `host`. Work in disjoint shards; do not edit generated files.
 

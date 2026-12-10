@@ -1,3 +1,4 @@
+// Package report renders baseline and comparison reports.
 package report
 
 import (
@@ -61,10 +62,7 @@ func BaselineMarkdown(summary baseline.Summary, manifest *model.CaptureManifest)
 	if len(summary.FieldErrors) > 0 {
 		b.WriteString("\n## Top field errors\n\n")
 		b.WriteString("| Field | Error | Count |\n|---|---|---:|\n")
-		limit := len(summary.FieldErrors)
-		if limit > 20 {
-			limit = 20
-		}
+		limit := min(len(summary.FieldErrors), 20)
 		for _, e := range summary.FieldErrors[:limit] {
 			fmt.Fprintf(&b, "| %s | %s | %d |\n", e.Field, e.Type, e.Count)
 		}

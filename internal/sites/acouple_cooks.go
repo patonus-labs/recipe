@@ -22,9 +22,9 @@ func aCoupleCooksIngredientGroups(ctx *Context) (any, bool, error) {
 	if ctx == nil {
 		return nil, false, nil
 	}
-	groups, err := grouping.WithSelectors(
+	groups, err := grouping.WithSelectorsDocument(
 		aCoupleCooksIngredients(ctx),
-		ctx.HTML,
+		ctx.DOM,
 		".tasty-recipes-ingredients-body p b",
 		".tasty-recipes-ingredients-body ul li",
 	)

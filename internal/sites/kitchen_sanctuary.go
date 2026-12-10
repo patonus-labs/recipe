@@ -28,14 +28,8 @@ func kitchenSanctuaryIngredientGroups(ctx *Context) (any, bool, error) {
 	base := 0
 	groups.Each(func(_ int, group *goquery.Selection) {
 		count := base + group.Find("li").Length()
-		start := base
-		if start > len(ingredients) {
-			start = len(ingredients)
-		}
-		end := count
-		if end > len(ingredients) {
-			end = len(ingredients)
-		}
+		start := min(base, len(ingredients))
+		end := min(count, len(ingredients))
 		purpose := ""
 		if heading := group.Find("h4.wprm-recipe-ingredient-group-name").First(); heading.Length() > 0 {
 			purpose = heading.Text()

@@ -71,7 +71,6 @@ func TestNeedsStructuredInstructions(t *testing.T) {
 		{"step image", `[{"@type":"HowToStep","text":"Toast.","image":"https://example.com/x.jpg"}]`, true},
 	}
 	for _, test := range cases {
-		test := test
 		t.Run(test.name, func(t *testing.T) {
 			t.Parallel()
 			html := `<html><head><script type="application/ld+json">` +

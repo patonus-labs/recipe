@@ -3,6 +3,7 @@ package host
 import (
 	"errors"
 	"fmt"
+	"net/url"
 	"regexp"
 	"strings"
 )
@@ -39,7 +40,17 @@ func Host(rawURL string) (string, error) {
 	normalized := strings.ReplaceAll(rawURL, "://www.", "://")
 	match := hostPattern.FindStringSubmatch(normalized)
 	if match == nil {
-		return "", fmt.Errorf("%w: %q", ErrInvalidURL, rawURL)
+		return "", fmt.Errorf("%w: %s", ErrInvalidURL, redactedURL(rawURL))
 	}
 	return match[hostGroup], nil
+}
+
+// redactedURL returns scheme and host only. Userinfo, path, query, and
+// fragment can contain credentials or tokens and must not appear in errors.
+func redactedURL(raw string) string {
+	parsed, err := url.Parse(raw)
+	if err != nil || parsed.Host == "" {
+		return "<redacted>"
+	}
+	return parsed.Scheme + "://" + parsed.Host
 }

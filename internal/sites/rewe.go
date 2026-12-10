@@ -44,7 +44,7 @@ func reweEquipment(ctx *Context) []string {
 	if tools.Length() == 0 {
 		return out
 	}
-	for _, item := range strings.Split(reweJoinedText(ctx, tools, ","), ",") {
+	for item := range strings.SplitSeq(reweJoinedText(ctx, tools, ","), ",") {
 		if item = strings.TrimSpace(item); item != "" {
 			out = append(out, item)
 		}

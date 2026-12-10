@@ -41,3 +41,17 @@ func TestStripInertManyUnclosedStyles(t *testing.T) {
 		t.Fatalf("StripInert removed %d bytes from unclosed style input", len(input)-len(got))
 	}
 }
+
+func TestStripInertMixedCaseStyle(t *testing.T) {
+	t.Parallel()
+	for _, input := range []string{
+		`<html><head><Style>.a{color:red}</Style></head><body><h1>Title</h1></body></html>`,
+		`<html><head><sTyLe>.a{color:red}</sTyLe></head><body><h1>Title</h1></body></html>`,
+		`<html><head><STYLE>.a{color:red}</STYLE></head><body><h1>Title</h1></body></html>`,
+	} {
+		got := string(StripInert([]byte(input)))
+		if strings.Contains(got, "color:red") {
+			t.Fatalf("StripInert(%q) = %q, style contents remain", input, got)
+		}
+	}
+}

@@ -5,7 +5,9 @@ on:
     branches: [main]
     paths:
       - "eval/**"
-      - "internal/sites/**"
+      - "extract.go"
+      - "internal/**"
+      - "cmd/**"
       - "recipe.go"
       - "scrape.go"
       - "options.go"
@@ -18,7 +20,9 @@ on:
   pull_request:
     paths:
       - "eval/**"
-      - "internal/sites/**"
+      - "extract.go"
+      - "internal/**"
+      - "cmd/**"
       - "recipe.go"
       - "scrape.go"
       - "options.go"
@@ -65,7 +69,7 @@ jobs:
           path: |
             eval/datasets/recipe-scrapers-15.14.0
             eval/datasets/baseline-15.14.0
-          key: recipe-eval-${{ hashFiles('eval/baseline/upstream.lock', 'eval/baseline/fixtures.lock', 'eval/baseline/python.lock') }}
+          key: recipe-eval-${{ hashFiles('eval/baseline/upstream.lock', 'eval/baseline/fixtures.lock', 'eval/baseline/python.lock', 'eval/baseline/capture.py', 'eval/go.mod', 'eval/go.sum') }}
       - name: Clone pinned corpus
         run: |
           if [ ! -d datasets/recipe-scrapers-15.14.0/tests/test_data ]; then
@@ -91,3 +95,7 @@ jobs:
             --status ported \
             --since snapshots/correctness.json \
             --candidate-command /tmp/recipe-candidate
+      - name: Extension fixtures
+        run: go test ./extensions -count=1
+      - name: Conformance fixtures
+        run: RECIPE_CONFORMANCE=1 go test -tags=conformance ./conformance -run TestFixtures -count=1

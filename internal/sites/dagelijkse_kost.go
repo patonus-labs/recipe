@@ -37,14 +37,11 @@ func dagelijkseKostInstructions(ctx *Context) string {
 		return ""
 	}
 	short := ctx.Schema.Instructions()
-	first := strings.Split(short, "\n")[0]
+	first, _, _ := strings.Cut(short, "\n")
 	if first == "" {
 		return short
 	}
-	distance := len([]rune(first)) / 5
-	if distance > 3 {
-		distance = 3
-	}
+	distance := min(len([]rune(first))/5, 3)
 	for _, candidate := range dagelijkseKostInstructionCandidates(ctx) {
 		firstCandidate, ok := candidate["0"]
 		if !ok {
@@ -169,13 +166,7 @@ func dagelijkseKostLevenshtein(first, second string) int {
 			deletion := previous[j] + 1
 			insertion := current[j-1] + 1
 			substitution := previous[j-1] + cost
-			best := deletion
-			if insertion < best {
-				best = insertion
-			}
-			if substitution < best {
-				best = substitution
-			}
+			best := min(substitution, min(insertion, deletion))
 			current[j] = best
 		}
 		previous, current = current, previous

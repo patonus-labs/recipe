@@ -38,5 +38,5 @@ registry in `eval/bugs/` is the source of truth: each `fixed` entry carries
   or minor differences.
 - `make eval-conformance`: bug-aware fixture suite passes.
 - `make eval-extensions`: 12 / 12 rcpr extension fixtures pass.
-- `make cover-check`: 82.6% root coverage.
-- `make eval-cover-check`: 37.1% eval coverage.
+- `make cover-check`: 84.2% root coverage.
+- `make eval-cover-check`: 39.5% eval coverage.
