@@ -129,7 +129,7 @@ func julieGoodwinIngredients(ctx *Context) (any, bool, error) {
 			return nil, true, errors.New("juliegoodwin: could not find ingredients")
 		}
 		var out []string
-		for _, line := range strings.Split(julieGoodwinNodeText(list), "\n") {
+		for line := range strings.SplitSeq(julieGoodwinNodeText(list), "\n") {
 			parts := strings.SplitN(line, "•", 2)
 			if len(parts) != 2 {
 				return nil, true, errors.New("juliegoodwin: ingredient line has no bullet")

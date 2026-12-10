@@ -94,7 +94,7 @@ func foodNetworkLegacySteps(value string) []string {
 	value = foodNetworkBreak.ReplaceAllString(value, "\n")
 	value = foodNetworkTag.ReplaceAllString(value, " ")
 	var steps []string
-	for _, line := range strings.Split(value, "\n") {
+	for line := range strings.SplitSeq(value, "\n") {
 		line = normalize.String(foodNetworkStep.ReplaceAllString(line, ""))
 		if line != "" {
 			steps = append(steps, line)

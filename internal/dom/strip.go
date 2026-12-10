@@ -30,9 +30,6 @@ func StripInert(input []byte) []byte {
 }
 
 func inertRanges(input []byte) []inertSpan {
-	if !bytes.Contains(input, []byte("<style")) && !bytes.Contains(input, []byte("<STYLE")) && !bytes.Contains(input, []byte("<!--")) {
-		return nil
-	}
 	var ranges []inertSpan
 	i := 0
 	for i < len(input) {

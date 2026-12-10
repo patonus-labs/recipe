@@ -1,3 +1,5 @@
+// Command eval runs the pinned recipe eval harness and correctness gates.
+
 package main
 
 import (
@@ -6,6 +8,7 @@ import (
 	"flag"
 	"fmt"
 	"os"
+	"os/signal"
 	"path/filepath"
 	"sort"
 	"strings"
@@ -27,7 +30,8 @@ func main() {
 		usage()
 		os.Exit(2)
 	}
-	ctx := context.Background()
+	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt)
+	defer stop()
 	var err error
 	switch os.Args[1] {
 	case "capture-baseline":
@@ -57,7 +61,7 @@ func main() {
 	}
 	if err != nil {
 		fmt.Fprintln(os.Stderr, "recipe-eval:", err)
-		os.Exit(1)
+		os.Exit(1) //nolint:gocritic // the CLI exits immediately; signal stop is process teardown.
 	}
 }
 
@@ -106,8 +110,14 @@ func cmdCapture(ctx context.Context, args []string) error {
 	limit := fs.Int("limit", 0, "limit cases for a smoke run")
 	progress := fs.Int("progress-every", 100, "progress interval")
 	verify := fs.Bool("verify-fixtures", false, "verify the existing fixture lock")
+	timeout := fs.Duration("timeout", time.Hour, "capture timeout")
 	if err := fs.Parse(args); err != nil {
 		return err
+	}
+	if *timeout > 0 {
+		var cancel context.CancelFunc
+		ctx, cancel = context.WithTimeout(ctx, *timeout)
+		defer cancel()
 	}
 	if *limit > 0 && *fixturesLock == "baseline/fixtures.lock" {
 		*fixturesLock = filepath.Join(*outDir, "fixtures.lock")
@@ -195,8 +205,14 @@ func cmdSnapshot(ctx context.Context, args []string) error {
 	thresholdPath := fs.String("thresholds", "configs/thresholds.yaml", "thresholds")
 	bugsDir := fs.String("bugs", "bugs", "bug registry directory")
 	coveragePath := fs.String("coverage", "", "coverage JSON map")
+	timeout := fs.Duration("timeout", 30*time.Minute, "snapshot timeout")
 	if err := fs.Parse(args); err != nil {
 		return err
+	}
+	if *timeout > 0 {
+		var cancel context.CancelFunc
+		ctx, cancel = context.WithTimeout(ctx, *timeout)
+		defer cancel()
 	}
 	if *candidate == "" {
 		return fmt.Errorf("snapshot requires --candidate-command")
@@ -258,48 +274,38 @@ func cmdRun(ctx context.Context, args []string, gate bool) error {
 	bugsDir := fs.String("bugs", "bugs", "bug registry directory")
 	since := fs.String("since", "", "previous phase snapshot")
 	coveragePath := fs.String("coverage", "", "coverage JSON map for regression checks")
+	timeout := fs.Duration("timeout", 30*time.Minute, "run/gate timeout")
 	if err := fs.Parse(args); err != nil {
 		return err
+	}
+	if *timeout > 0 {
+		var cancel context.CancelFunc
+		ctx, cancel = context.WithTimeout(ctx, *timeout)
+		defer cancel()
 	}
 	var m model.CaptureManifest
 	if err := corpus.ReadJSON(filepath.Join(*dir, "manifest.json"), &m); err != nil {
 		return fmt.Errorf("read baseline manifest: %w", err)
 	}
+	if err := verifyCaptureFiles(*dir, &m); err != nil {
+		return err
+	}
 	cases, err := baseline.Load(filepath.Join(*dir, "baseline.jsonl"))
 	if err != nil {
 		return err
 	}
-	cases = filterCases(cases, *site, *status, *manifestPath)
+	cases, err = filterCases(cases, *site, *status, *manifestPath)
+	if err != nil {
+		return err
+	}
 	if *limit > 0 && *limit < len(cases) {
 		cases = cases[:*limit]
 	}
 	if len(cases) == 0 {
-		if gate {
-			if *since != "" {
-				previous, loadErr := snapshot.Load(*since)
-				if loadErr != nil {
-					return fmt.Errorf("read previous snapshot: %w", loadErr)
-				}
-				siteManifest, loadErr := manifest.Load(*manifestPath)
-				if loadErr != nil {
-					return fmt.Errorf("read site manifest: %w", loadErr)
-				}
-				thresholds, loadErr := config.LoadThresholds(*thresholdPath)
-				if loadErr != nil {
-					return loadErr
-				}
-				current := snapshot.Build("current", siteManifest, &m, nil, nil, thresholds)
-				if problems := snapshot.Check(previous, current); len(problems) > 0 {
-					for _, problem := range problems {
-						fmt.Fprintln(os.Stderr, "REGRESSION:", problem)
-					}
-					return fmt.Errorf("%d regression(s) against %s", len(problems), *since)
-				}
-			}
-			fmt.Println("no cases matched the gate filters; gate passes")
-			return nil
-		}
-		return fmt.Errorf("no cases matched filters")
+		return fmt.Errorf("no cases matched the filters")
+	}
+	if *since != "" && (*limit > 0 || *site != "" || (*status != "all" && *status != "ported")) {
+		return fmt.Errorf("--since requires the full case set; do not combine it with --limit, --site, or a narrow --status")
 	}
 	if *candidate == "" {
 		if gate {
@@ -470,17 +476,28 @@ func writeCompareReport(results []compare.CaseResult, summary compare.Summary, o
 	return nil
 }
 
-func filterCases(cases []model.BaselineCase, site, status, manifestPath string) []model.BaselineCase {
+func filterCases(cases []model.BaselineCase, site, status, manifestPath string) ([]model.BaselineCase, error) {
+	if status == "" {
+		status = "all"
+	}
+	switch status {
+	case "all", "ported", "verified", "not_started", "in_progress", "excluded":
+	default:
+		return nil, fmt.Errorf("unknown --status %q", status)
+	}
 	hosts := map[string]bool{}
-	filterStatus := status != "" && status != "all"
+	filterStatus := status != "all"
 	if filterStatus {
-		if m, err := manifest.Load(manifestPath); err == nil {
-			for _, s := range m.Sites {
-				if s.Status == status {
-					for _, h := range s.Hosts {
-						hosts[h] = true
-					}
-				}
+		m, err := manifest.Load(manifestPath)
+		if err != nil {
+			return nil, fmt.Errorf("read site manifest: %w", err)
+		}
+		for _, s := range m.Sites {
+			if !statusMatches(s.Status, status) {
+				continue
+			}
+			for _, h := range s.Hosts {
+				hosts[h] = true
 			}
 		}
 	}
@@ -494,7 +511,33 @@ func filterCases(cases []model.BaselineCase, site, status, manifestPath string) 
 		}
 		out = append(out, c)
 	}
-	return out
+	return out, nil
+}
+
+func statusMatches(siteStatus, filter string) bool {
+	if filter == "ported" {
+		return siteStatus == "ported" || siteStatus == "verified"
+	}
+	return siteStatus == filter
+}
+
+func verifyCaptureFiles(dir string, m *model.CaptureManifest) error {
+	for name, want := range map[string]string{
+		"baseline.jsonl": m.BaselineSHA256,
+		"cases.jsonl":    m.CasesSHA256,
+	} {
+		if want == "" {
+			continue
+		}
+		got, err := corpus.SHA256File(filepath.Join(dir, name))
+		if err != nil {
+			return fmt.Errorf("hash %s: %w", name, err)
+		}
+		if got != want {
+			return fmt.Errorf("%s hash mismatch: got %s, want %s", name, got, want)
+		}
+	}
+	return nil
 }
 
 func splitCommand(s string) []string {
@@ -592,13 +635,28 @@ func cmdValidate(args []string) error {
 	if cm.Upstream.Commit != lock.Commit {
 		return fmt.Errorf("baseline commit %s != lock %s", cm.Upstream.Commit, lock.Commit)
 	}
+	if cm.Cases == 0 {
+		return fmt.Errorf("baseline has zero cases")
+	}
+	if err := verifyCaptureFiles(*baselineDir, &cm); err != nil {
+		return err
+	}
+	if len(fl.Files) == 0 {
+		return fmt.Errorf("fixture lock has no files")
+	}
 	m, err := manifest.Load(*siteManifest)
 	if err != nil {
 		return err
 	}
+	if len(m.Sites) == 0 {
+		return fmt.Errorf("site manifest has no sites")
+	}
 	bugs, err := manifest.LoadBugs(*bugsDir)
 	if err != nil {
 		return err
+	}
+	if len(bugs) == 0 {
+		return fmt.Errorf("bug registry is empty")
 	}
 	problems := manifest.Validate(m, bugs, lock.Commit)
 	if len(problems) > 0 {

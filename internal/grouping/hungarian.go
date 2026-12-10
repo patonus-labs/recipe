@@ -12,8 +12,8 @@ func optimalAssignment(scores [][]float64) []int {
 	}
 
 	maxScore := scores[0][0]
-	for i := 0; i < n; i++ {
-		for j := 0; j < n; j++ {
+	for i := range scores {
+		for j := range scores[i] {
 			if scores[i][j] > maxScore {
 				maxScore = scores[i][j]
 			}
@@ -21,9 +21,9 @@ func optimalAssignment(scores [][]float64) []int {
 	}
 
 	cost := make([][]float64, n)
-	for i := 0; i < n; i++ {
-		cost[i] = make([]float64, n)
-		for j := 0; j < n; j++ {
+	for i := range scores {
+		cost[i] = make([]float64, len(scores[i]))
+		for j := range scores[i] {
 			cost[i][j] = maxScore - scores[i][j]
 		}
 	}

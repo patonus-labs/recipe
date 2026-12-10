@@ -219,10 +219,9 @@ A reasonable library policy:
 5. **Publish a support statement**: "supports the two most recent Go releases;
    security fixes on the oldest supported minor."
 
-This repository currently declares `go 1.27.0`. That is fine for a v0 library
-and for a library that uses 1.27 features, but it should be a deliberate choice
-before v1.0.0. If broad adoption matters more than 1.27-only features, lower the
-line to `1.26.0` and test both.
+This repository currently declares `go 1.26.0`, the current default for a new
+library. That is a deliberate minimum and is tested on 1.26.x and 1.27.x. Raise
+the line only when a 1.27 feature is part of the value proposition.
 
 ### Per-file language versions
 

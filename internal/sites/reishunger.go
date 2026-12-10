@@ -115,7 +115,7 @@ func reishungerInstructions(ctx *Context) string {
 		if step.HasClass("leading-normal") {
 			return
 		}
-		for _, line := range strings.Split(reishungerStepText(step), "\n") {
+		for line := range strings.SplitSeq(reishungerStepText(step), "\n") {
 			if instruction := normalize.String(line); instruction != "" {
 				results = append(results, instruction)
 			}

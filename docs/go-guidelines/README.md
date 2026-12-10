@@ -14,7 +14,7 @@ architecture. It assumes you can read Go and have some experience with modules.
 |---|---|
 | Newest Go release | **Go 1.27** (2026-08-19); latest patch at time of writing: 1.27.5 (2026-12-08) |
 | Officially supported releases | **Go 1.26 and Go 1.27** under the [release policy](https://go.dev/doc/devel/release#policy) |
-| Minimum Go version in this repository | `go 1.27.0` (`go.mod`) |
+| Minimum Go version in this repository | `go 1.26.0` (`go.mod`) |
 | Research cut-off | 2026-12-09 |
 
 Every feature discussed in this series names the Go version that introduced it.

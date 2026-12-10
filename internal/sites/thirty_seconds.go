@@ -42,6 +42,36 @@ var (
 	thirtySecondsListItemRegex     = regexp.MustCompile(`(?s)<li>(.*?)</li>`)
 )
 
+func thirtySecondsCachedHTML(ctx *Context) string {
+	if ctx == nil {
+		return ""
+	}
+	if ctx.Cache == nil {
+		ctx.Cache = map[string]any{}
+	}
+	if cached, ok := ctx.Cache["html"].(string); ok {
+		return cached
+	}
+	html := string(ctx.HTML)
+	ctx.Cache["html"] = html
+	return html
+}
+
+func thirtySecondsCachedArticle(ctx *Context) map[string]any {
+	if ctx == nil {
+		return nil
+	}
+	if ctx.Cache == nil {
+		ctx.Cache = map[string]any{}
+	}
+	if cached, ok := ctx.Cache["article"].(map[string]any); ok {
+		return cached
+	}
+	article := thirtySecondsArticle(thirtySecondsCachedHTML(ctx))
+	ctx.Cache["article"] = article
+	return article
+}
+
 // thirtySecondsArticle returns the first JSON-LD node with a name or headline.
 func thirtySecondsArticle(html string) map[string]any {
 	for _, match := range thirtySecondsScriptRegex.FindAllStringSubmatch(html, -1) {
@@ -92,7 +122,7 @@ func thirtySecondsAuthor(ctx *Context) (any, bool, error) {
 	if ctx == nil {
 		return nil, false, nil
 	}
-	article := thirtySecondsArticle(string(ctx.HTML))
+	article := thirtySecondsCachedArticle(ctx)
 	author := article["author"]
 	if list, ok := author.([]any); ok {
 		if len(list) == 0 {
@@ -114,7 +144,7 @@ func thirtySecondsTitle(ctx *Context) (any, bool, error) {
 	if ctx == nil {
 		return "", true, nil
 	}
-	article := thirtySecondsArticle(string(ctx.HTML))
+	article := thirtySecondsCachedArticle(ctx)
 	var value any = ""
 	if thirtySecondsTruthy(article["name"]) {
 		value = article["name"]
@@ -128,7 +158,7 @@ func thirtySecondsImage(ctx *Context) (any, bool, error) {
 	if ctx == nil {
 		return nil, false, nil
 	}
-	article := thirtySecondsArticle(string(ctx.HTML))
+	article := thirtySecondsCachedArticle(ctx)
 	var image any
 	if article != nil {
 		image = article["image"]
@@ -160,7 +190,7 @@ func thirtySecondsTotalTime(ctx *Context) (any, bool, error) {
 	if ctx == nil {
 		return nil, false, nil
 	}
-	match := thirtySecondsTotalTimeRegex.FindStringSubmatch(string(ctx.HTML))
+	match := thirtySecondsTotalTimeRegex.FindStringSubmatch(thirtySecondsCachedHTML(ctx))
 	if match == nil {
 		return 0, true, nil
 	}
@@ -175,7 +205,7 @@ func thirtySecondsYields(ctx *Context) (any, bool, error) {
 	if ctx == nil {
 		return nil, false, nil
 	}
-	match := thirtySecondsServingsRegex.FindStringSubmatch(string(ctx.HTML))
+	match := thirtySecondsServingsRegex.FindStringSubmatch(thirtySecondsCachedHTML(ctx))
 	if match == nil {
 		return nil, true, nil
 	}
@@ -191,7 +221,7 @@ func thirtySecondsIngredients(ctx *Context) (any, bool, error) {
 	if ctx == nil {
 		return out, true, nil
 	}
-	html := string(ctx.HTML)
+	html := thirtySecondsCachedHTML(ctx)
 	start := thirtySecondsIngredientsRegex.FindStringIndex(html)
 	startEnd := 0
 	if start != nil {
@@ -231,7 +261,7 @@ func thirtySecondsInstructions(ctx *Context) (any, bool, error) {
 	if ctx == nil {
 		return "", true, nil
 	}
-	match := thirtySecondsDirectionsRegex.FindStringSubmatch(string(ctx.HTML))
+	match := thirtySecondsDirectionsRegex.FindStringSubmatch(thirtySecondsCachedHTML(ctx))
 	if len(match) < 2 {
 		return "", true, nil
 	}

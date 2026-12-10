@@ -1,3 +1,4 @@
+// Package manifest loads and validates the site and bug manifests.
 package manifest
 
 import (

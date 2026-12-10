@@ -117,7 +117,7 @@ func felixKitchenInstructions(ctx *Context) string {
 		instructions := divs.Eq(1)
 		instructions.Find("p").Each(func(_ int, paragraph *goquery.Selection) {
 			text := felixKitchenInstructionParagraph(paragraph)
-			for _, line := range strings.Split(text, "\n") {
+			for line := range strings.SplitSeq(text, "\n") {
 				lines = append(lines, normalize.String(line))
 			}
 		})

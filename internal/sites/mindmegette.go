@@ -51,9 +51,9 @@ func mindmegetteIngredientGroups(ctx *Context) (any, bool, error) {
 	for i, ingredient := range ingredients {
 		lowered[i] = strings.ToLower(ingredient)
 	}
-	groups, err := grouping.WithSelectors(
+	groups, err := grouping.WithSelectorsDocument(
 		lowered,
-		ctx.HTML,
+		ctx.DOM,
 		".ingredients-wrapper .ingredients-group",
 		".ingredients-wrapper .ingredients-meta",
 	)

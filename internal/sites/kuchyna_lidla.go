@@ -213,7 +213,7 @@ func kuchynaLidlaLanguage(ctx *Context) string {
 				return true
 			}
 			content, _ := item.Attr("content")
-			language := strings.SplitN(content, ",", 2)[0]
+			language, _, _ := strings.Cut(content, ",")
 			if language != "" {
 				add(language)
 			}

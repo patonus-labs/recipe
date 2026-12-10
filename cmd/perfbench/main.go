@@ -44,6 +44,11 @@ type result struct {
 	Rounds                int       `json:"rounds"`
 	Warmup                int       `json:"warmup"`
 	CorpusBytes           int64     `json:"corpus_bytes"`
+	GoVersion             string    `json:"go_version"`
+	GOOS                  string    `json:"goos"`
+	GOARCH                string    `json:"goarch"`
+	GOMAXPROCS            int       `json:"gomaxprocs"`
+	StartedAt             string    `json:"started_at"`
 	TotalSeconds          float64   `json:"total_seconds"`
 	SecondsPerRound       []float64 `json:"seconds_per_round"`
 	MeanMS                float64   `json:"mean_ms"`
@@ -91,7 +96,7 @@ func parseFlags(args []string) (options, error) {
 	fs.SetOutput(os.Stderr)
 	fs.StringVar(&opts.baseline, "baseline", filepath.Join("eval", "datasets", "baseline-15.14.0", "baseline.jsonl"), "baseline JSONL path")
 	fs.StringVar(&opts.htmlRoot, "html-root", "eval", "directory containing baseline html_path entries")
-	fs.IntVar(&opts.rounds, "rounds", 5, "measured rounds")
+	fs.IntVar(&opts.rounds, "rounds", 10, "measured rounds")
 	fs.IntVar(&opts.warmup, "warmup", 1, "warmup rounds")
 	fs.IntVar(&opts.limit, "limit", 0, "maximum cases to run (0 means all)")
 	fs.StringVar(&opts.host, "host", "", "only benchmark one host")
@@ -128,7 +133,11 @@ func run(opts options) (result, error) {
 		}
 	}
 
-	out := result{Cases: len(cases), Rounds: opts.rounds, Warmup: opts.warmup, CorpusBytes: corpusBytes}
+	out := result{
+		Cases: len(cases), Rounds: opts.rounds, Warmup: opts.warmup, CorpusBytes: corpusBytes,
+		GoVersion: runtime.Version(), GOOS: runtime.GOOS, GOARCH: runtime.GOARCH,
+		GOMAXPROCS: runtime.GOMAXPROCS(0), StartedAt: time.Now().UTC().Format(time.RFC3339),
+	}
 	allTimes := make([]float64, 0, len(cases)*opts.rounds)
 	var allocated, allocations uint64
 	for round := 0; round < opts.rounds; round++ {

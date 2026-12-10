@@ -211,11 +211,11 @@ func flavorsByLinbieServingsTimeParagraph(ctx *Context) string {
 // flavorsByLinbieSliceField mirrors the lowercased split used upstream.
 func flavorsByLinbieSliceField(paragraph, label string) string {
 	lower := strings.ToLower(paragraph)
-	index := strings.Index(lower, label)
-	if index < 0 {
+	_, after, ok := strings.Cut(lower, label)
+	if !ok {
 		return ""
 	}
-	value := lower[index+len(label):]
+	value := after
 	for _, delimiter := range []string{
 		"prep time:",
 		"cook time:",

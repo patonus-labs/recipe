@@ -42,9 +42,9 @@ func cleanEatingKitchenIngredientGroups(ctx *Context) (any, bool, error) {
 	if ctx == nil {
 		return nil, false, nil
 	}
-	groups, err := grouping.WithSelectors(
+	groups, err := grouping.WithSelectorsDocument(
 		cleanEatingKitchenIngredients(ctx),
-		ctx.HTML,
+		ctx.DOM,
 		".tasty-recipes-ingredients ul li:has(strong)",
 		".tasty-recipes-ingredients ul li:not(:has(strong))",
 	)

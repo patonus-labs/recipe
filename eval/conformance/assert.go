@@ -1,6 +1,7 @@
 package conformance
 
 import (
+	"slices"
 	"strings"
 	"time"
 
@@ -121,12 +122,7 @@ func PassingStatus(status string) bool {
 }
 
 func knownField(field string) bool {
-	for _, candidate := range model.Fields {
-		if candidate == field {
-			return true
-		}
-	}
-	return false
+	return slices.Contains(model.Fields, field)
 }
 
 func durationMinutes(value time.Duration) any {

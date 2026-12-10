@@ -101,7 +101,7 @@ func poppyCooksImage(ctx *Context) (any, bool, error) {
 	}
 	bestURL := ""
 	bestWidth := -1
-	for _, item := range strings.Split(srcset, ",") {
+	for item := range strings.SplitSeq(srcset, ",") {
 		parts := strings.Split(strings.TrimSpace(item), " ")
 		if len(parts) != 2 {
 			continue

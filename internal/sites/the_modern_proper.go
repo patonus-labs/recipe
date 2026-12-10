@@ -39,8 +39,8 @@ func themodernProperNutrients(ctx *Context) (any, bool, error) {
 		if !ok {
 			continue
 		}
-		if strings.HasSuffix(value, suffix) {
-			results[key] = strings.TrimSpace(strings.TrimSuffix(value, suffix))
+		if before, ok0 := strings.CutSuffix(value, suffix); ok0 {
+			results[key] = strings.TrimSpace(before)
 		}
 	}
 	return results, true, nil

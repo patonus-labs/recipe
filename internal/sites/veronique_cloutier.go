@@ -70,7 +70,7 @@ func veroniqueCloutierYields(ctx *Context) any {
 	}
 	specialCases := map[string]int{"dizaine": 10, "douzaine": 12}
 
-	for _, word := range strings.Fields(veroniqueCloutierNodeText(start.Parent)) {
+	for word := range strings.FieldsSeq(veroniqueCloutierNodeText(start.Parent)) {
 		if veroniqueCloutierDigits(word) {
 			number, err := strconv.Atoi(word)
 			if err != nil {

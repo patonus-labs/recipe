@@ -268,7 +268,7 @@ func fitMenCookYields(ctx *Context) (any, bool, error) {
 	var parseErr error
 	ctx.DOM.Selections("h4").EachWithBreak(func(_ int, heading *goquery.Selection) bool {
 		rawYield := fitMenCookTextNodes(heading, "")
-		for _, word := range strings.Fields(rawYield) {
+		for word := range strings.FieldsSeq(rawYield) {
 			if !fitMenCookIsDigits(word) {
 				continue
 			}

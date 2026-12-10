@@ -188,7 +188,7 @@ func donnaHayYields(ctx *Context) any {
 	if bold := last.Find("b"); bold.Length() > 0 {
 		text = bold.First().Text()
 	} else {
-		for _, sentence := range strings.Split(last.Text(), ".") {
+		for sentence := range strings.SplitSeq(last.Text(), ".") {
 			if strings.Contains(sentence, "Serves") {
 				text = sentence
 				break

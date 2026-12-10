@@ -91,7 +91,7 @@ func aldiSuedListIngredients(list *goquery.Selection) []string {
 	out := make([]string, 0, items.Length())
 	items.Each(func(_ int, item *goquery.Selection) {
 		var parts []string
-		for _, part := range strings.Split(strings.TrimSpace(item.Text()), "\n") {
+		for part := range strings.SplitSeq(strings.TrimSpace(item.Text()), "\n") {
 			if part = strings.TrimSpace(part); part != "" {
 				parts = append(parts, part)
 			}

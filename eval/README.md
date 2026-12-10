@@ -21,7 +21,7 @@ The design is in [`docs/specs/2026-12-08-eval-design.md`](../docs/specs/2026-12-
 - `reports/` — generated reports (gitignored)
 - `snapshots/` — committed phase regression baselines
 - `conformance/` — bug-aware upstream fixture tests (enabled with the conformance tag)
-- `extensions/` — committed rcpr parser-port fixtures and expectations
+- `extensions/` — tests and manifest for the rcpr parser ports; fixtures live in `../testdata/sites/`
 
 ## Setup
 
@@ -77,9 +77,9 @@ RECIPE_CONFORMANCE=1 go test -tags=conformance ./conformance -run TestFixtures
 go test ./extensions -count=1
 ```
 
-The CLI binary is `recipe-eval`; `go run ./cmd/eval` also works. The examples use
-`recipe-eval` in the design spec, but never plain `eval`, which is a shell
-builtin.
+The examples below use `go run ./cmd/eval`; to produce a binary named
+`recipe-eval`, run `go build -o recipe-eval ./cmd/eval`. The module is an
+in-repo development harness and is not published for external `go install`.
 
 ## Candidate protocol
 

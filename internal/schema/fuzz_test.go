@@ -86,6 +86,7 @@ func FuzzParseMicrodata(f *testing.F) {
 		`<div itemscope itemtype="https://schema.org/Recipe"><div itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">A</span></div><div itemprop="aggregateRating" itemscope itemtype="https://schema.org/AggregateRating"><span itemprop="ratingValue">4.5</span><span itemprop="ratingCount">10</span></div><div itemprop="nutrition" itemscope itemtype="https://schema.org/NutritionInformation"><span itemprop="calories">100</span></div></div>`,
 		`<div itemscope itemtype="schema:Recipe"><span itemprop="schema:name">Prefixed</span><a itemprop="schema.org/image" href="https://example.com/a.jpg">x</a><time itemprop="totalTime" datetime="PT10M"></time></div>`,
 		`<div itemscope itemtype="https://schema.org/Recipe"><span itemprop="name">Unclosed<div><p><ul><li itemprop="recipeIngredient">x`,
+		"<div itemscope itemtype=\"Recipe\"><b itemprop=\"\xa4sChemA.org0\">x</b></div>",
 		`<div itemscope itemtype="https://example.org/Recipe"><span itemprop="name">Wrong vocabulary</span></div>`,
 		`<div itemscope itemtype="https://schema.org/Recipe Recipe"><span itemprop="name">Duplicate types</span></div>`,
 	} {

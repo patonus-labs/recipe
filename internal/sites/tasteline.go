@@ -37,9 +37,9 @@ func tastelineIngredientGroups(ctx *Context) (any, bool, error) {
 	if ctx == nil {
 		return nil, false, nil
 	}
-	groups, err := grouping.WithSelectors(
+	groups, err := grouping.WithSelectorsDocument(
 		tastelineIngredients(ctx),
-		ctx.HTML,
+		ctx.DOM,
 		"h3.u-col-span-2",
 		"li.Ingredient",
 	)

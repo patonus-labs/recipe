@@ -5,8 +5,10 @@ import (
 	"encoding/json"
 	"errors"
 	"fmt"
+	"maps"
 	"math"
 	"regexp"
+	"slices"
 	"strconv"
 	"strings"
 
@@ -42,8 +44,8 @@ type Data struct {
 	mode        Mode
 }
 
-// Parse extracts JSON-LD schema.org data. Microdata extraction is a follow-up
-// in the same package.
+// Parse extracts JSON-LD schema.org data, falling back to microdata when no
+// JSON-LD Recipe is present.
 func Parse(htmlBytes []byte) (*Data, error) {
 	return ParseMode(htmlBytes, DefaultMode)
 }
@@ -133,12 +135,8 @@ func parseModeWithDocument(doc *dom.Document, mode Mode) (*Data, error) {
 			if micro.websiteName != "" {
 				out.websiteName = micro.websiteName
 			}
-			for key, value := range micro.people {
-				out.people[key] = value
-			}
-			for key, value := range micro.ratings {
-				out.ratings[key] = value
-			}
+			maps.Copy(out.people, micro.people)
+			maps.Copy(out.ratings, micro.ratings)
 			out.format = "microdata"
 		}
 	}
@@ -569,10 +567,8 @@ func (d *Data) NeedsStructuredInstructions() bool {
 func instructionValueNeedsStructure(value any) bool {
 	switch v := value.(type) {
 	case []any:
-		for _, item := range v {
-			if instructionValueNeedsStructure(item) {
-				return true
-			}
+		if slices.ContainsFunc(v, instructionValueNeedsStructure) {
+			return true
 		}
 	case map[string]any:
 		typ := fmt.Sprint(v["@type"])
@@ -623,7 +619,7 @@ func (d *Data) StructuredInstructions() []Instruction {
 func appendStructuredInstructions(value any, section string, out *[]Instruction) {
 	switch v := value.(type) {
 	case string:
-		for _, line := range strings.Split(v, "\n") {
+		for line := range strings.SplitSeq(v, "\n") {
 			if text := normalizeString(line); text != "" {
 				*out = append(*out, Instruction{Section: section, Text: text})
 			}

@@ -51,9 +51,9 @@ func varechaPravdaSKIngredientGroups(ctx *Context) (any, bool, error) {
 	if ctx == nil {
 		return nil, false, nil
 	}
-	groups, err := grouping.WithSelectors(
+	groups, err := grouping.WithSelectorsDocument(
 		ingredients,
-		ctx.HTML,
+		ctx.DOM,
 		".recipe-ingredients__group",
 		".recipe-ingredients__row",
 	)

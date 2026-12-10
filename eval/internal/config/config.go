@@ -1,3 +1,4 @@
+// Package config loads eval field gates and mode thresholds.
 package config
 
 import (
@@ -24,15 +25,6 @@ type FieldGate struct {
 	Metric string  `yaml:"metric"`
 }
 
-type Fields struct {
-	Fields map[string]FieldConfig `yaml:"fields"`
-}
-
-type FieldConfig struct {
-	Kind string `yaml:"kind"`
-	Core bool   `yaml:"core"`
-}
-
 func LoadThresholds(path string) (*Thresholds, error) {
 	var t Thresholds
 	data, err := os.ReadFile(path)
@@ -43,16 +35,4 @@ func LoadThresholds(path string) (*Thresholds, error) {
 		return nil, err
 	}
 	return &t, nil
-}
-
-func LoadFields(path string) (*Fields, error) {
-	var f Fields
-	data, err := os.ReadFile(path)
-	if err != nil {
-		return nil, err
-	}
-	if err := yaml.Unmarshal(data, &f); err != nil {
-		return nil, err
-	}
-	return &f, nil
 }

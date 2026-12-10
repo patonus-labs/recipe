@@ -146,7 +146,7 @@ func bakelsInstructions(ctx *Context) any {
 	bakelsCollectTextNodes(div.Get(0), &texts)
 	out := make([]string, 0, len(texts))
 	for _, text := range texts {
-		for _, line := range strings.Split(text, "\n") {
+		for line := range strings.SplitSeq(text, "\n") {
 			if parts := strings.SplitN(line, ". ", 2); len(parts) == 2 {
 				line = parts[1]
 			}

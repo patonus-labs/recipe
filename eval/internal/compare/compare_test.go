@@ -1,6 +1,8 @@
 package compare
 
 import (
+	"context"
+	"runtime"
 	"testing"
 
 	"github.com/patonus-labs/recipe/eval/internal/model"
@@ -138,5 +140,24 @@ func TestMinutesParsesUnitStrings(t *testing.T) {
 		if !ok || got != want {
 			t.Fatalf("minutes(%q) = %v, %v; want %v", value, got, ok, want)
 		}
+	}
+}
+
+func TestRunCandidateDoesNotUseCallerSliceAfterReturn(t *testing.T) {
+	t.Parallel()
+	if runtime.GOOS == "windows" {
+		t.Skip("test helper command is Unix-only")
+	}
+	cases := []model.Case{{ID: "case-1", Host: "example.com", URL: "example.com"}}
+	preds, err := RunCandidate(context.Background(), []string{"cat"}, cases)
+	if err != nil {
+		t.Fatalf("RunCandidate: %v", err)
+	}
+	if len(preds) != 1 {
+		t.Fatalf("predictions = %d, want 1", len(preds))
+	}
+	cases[0].ID = "mutated"
+	if preds[0].CaseID != "" {
+		t.Fatalf("prediction unexpectedly decoded case id: %q", preds[0].CaseID)
 	}
 }

@@ -159,7 +159,16 @@ func alittleBitYummyInstructions(ctx *Context) string {
 // token stream. The HTML parser used by goquery closes <li> elements that are
 // nested inside another <li>, while BeautifulSoup keeps the nesting; tokenizing
 // the source preserves the upstream step structure and text.
+//
+// The tokenizer deliberately has limits: nested <li> items make upstream's
+// "append every text token to every open frame" behavior quadratic, and the
+// raw tokenizer bypasses the HTML tree parser's depth cap. maxTokenFrames and
+// maxTokenBytes bound the work and output for hostile or pathological pages.
 func alittleBitYummyTokenSteps(htmlBytes []byte) []string {
+	const (
+		maxTokenFrames = 512
+		maxTokenBytes  = 1 << 20
+	)
 	if len(htmlBytes) == 0 {
 		return nil
 	}
@@ -172,25 +181,34 @@ func alittleBitYummyTokenSteps(htmlBytes []byte) []string {
 	olDepth := 0
 	frames := []*frame{}
 	stack := []*frame{}
+	written := 0
+
+	returnFrames := func() []string {
+		if len(frames) == 0 {
+			return nil
+		}
+		out := make([]string, len(frames))
+		for i, item := range frames {
+			out[i] = item.text.String()
+		}
+		return out
+	}
 
 	for {
 		switch tokenizer.Next() {
 		case html.ErrorToken:
-			if len(frames) == 0 {
-				return nil
-			}
-			out := make([]string, len(frames))
-			for i, item := range frames {
-				out[i] = item.text.String()
-			}
-			return out
+			return returnFrames()
 		case html.TextToken:
 			if !inMethod {
 				continue
 			}
 			text := string(tokenizer.Text())
 			for _, item := range stack {
+				if written+len(text) > maxTokenBytes {
+					return returnFrames()
+				}
 				item.text.WriteString(text)
+				written += len(text)
 			}
 		case html.StartTagToken:
 			token := tokenizer.Token()
@@ -209,6 +227,9 @@ func alittleBitYummyTokenSteps(htmlBytes []byte) []string {
 				olDepth++
 			case "li":
 				if olDepth > 0 {
+					if len(frames) >= maxTokenFrames {
+						return returnFrames()
+					}
 					item := &frame{}
 					frames = append(frames, item)
 					stack = append(stack, item)

@@ -54,9 +54,9 @@ func justAPinchIngredientGroups(ctx *Context) (any, bool, error) {
 	if ctx == nil {
 		return nil, false, nil
 	}
-	groups, err := grouping.WithSelectors(
+	groups, err := grouping.WithSelectorsDocument(
 		justAPinchIngredients(ctx),
-		ctx.HTML,
+		ctx.DOM,
 		"#recipe-ingredients-list > li.lead",
 		"#recipe-ingredients-list > li:has([data-ingredient-name])",
 	)

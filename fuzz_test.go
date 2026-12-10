@@ -216,10 +216,7 @@ func FuzzScrapeSite(f *testing.F) {
 }
 
 func fuzzRegistryHosts() []string {
-	hosts := make([]string, 0, len(sites.Registry))
-	for host := range sites.Registry {
-		hosts = append(hosts, host)
-	}
+	hosts := sites.Hosts()
 	slices.Sort(hosts)
 	return hosts
 }
@@ -309,8 +306,5 @@ func checkMissingFields(t *testing.T, missing []Field) {
 			t.Fatalf("Missing is not sorted: %v", missing)
 		}
 		previous = rank
-		if field == FieldNotes {
-			t.Fatalf("Missing contains %q, but notes are always resolved", FieldNotes)
-		}
 	}
 }

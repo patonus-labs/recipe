@@ -109,6 +109,11 @@ func hasMatches(doc *dom.Document, selector string) bool {
 	return selections != nil && selections.Length() > 0
 }
 
+// maxGroupingItems bounds the Hungarian assignment. The matrix is N×N and the
+// algorithm is O(N³); a hostile page can otherwise force hundreds of megabytes
+// and seconds of CPU from a few hundred KiB of HTML.
+const maxGroupingItems = 512
+
 func groupIngredients(ingredients []string, doc *dom.Document, headingSelector, elementSelector string) ([]Group, error) {
 	foundIngredients := doc.Selections(elementSelector)
 	foundCount := 0
@@ -121,6 +126,9 @@ func groupIngredients(ingredients []string, doc *dom.Document, headingSelector, 
 			foundCount,
 			len(ingredients),
 		)
+	}
+	if len(ingredients) > maxGroupingItems {
+		return nil, fmt.Errorf("grouping: %d ingredients exceeds limit %d", len(ingredients), maxGroupingItems)
 	}
 
 	type item struct {

@@ -18,7 +18,7 @@ const maxHTMLEntityPasses = 16
 // DecodeHTMLEntities repeatedly applies html.UnescapeString until the value is
 // stable or the pass budget is exhausted.
 func DecodeHTMLEntities(value string) string {
-	for pass := 0; pass < maxHTMLEntityPasses; pass++ {
+	for range maxHTMLEntityPasses {
 		unescaped := html.UnescapeString(value)
 		if unescaped == value {
 			break

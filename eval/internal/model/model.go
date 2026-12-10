@@ -1,3 +1,4 @@
+// Package model defines the eval JSON model and field vocabulary.
 package model
 
 import "time"

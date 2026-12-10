@@ -50,7 +50,6 @@ func TestRCPRFixtures(t *testing.T) {
 	registered := registeredSites(t, root)
 
 	for _, site := range m.Sites {
-		site := site
 		if len(site.Hosts) == 0 {
 			t.Fatalf("%s has no hosts", site.PythonClass)
 		}
@@ -62,7 +61,6 @@ func TestRCPRFixtures(t *testing.T) {
 		}
 		urls := fixtureURLs(t, root, site.Fixtures)
 		for _, fixture := range site.Fixtures {
-			fixture := fixture
 			t.Run(host+"/"+strings.TrimSuffix(filepath.Base(fixture), ".html"), func(t *testing.T) {
 				htmlPath := filepath.Join(root, fixture)
 				expectedPath := strings.TrimSuffix(htmlPath, ".html") + ".expected.json"

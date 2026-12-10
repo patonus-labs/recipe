@@ -90,7 +90,7 @@ func receitasNestleBRRatings(ctx *Context) any {
 		return nil
 	}
 	classes, _ := stars.Attr("class")
-	for _, class := range strings.Fields(classes) {
+	for class := range strings.FieldsSeq(classes) {
 		if !strings.HasPrefix(class, "stars--") {
 			continue
 		}

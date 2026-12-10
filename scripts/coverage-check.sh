@@ -8,6 +8,10 @@ if [[ ! -f "$profile" ]]; then
   echo "coverage profile not found: $profile" >&2
   exit 1
 fi
+if [[ ! "$minimum" =~ ^[0-9]+([.][0-9]+)?$ ]]; then
+  echo "minimum coverage is not numeric: $minimum" >&2
+  exit 1
+fi
 
 total="$(go tool cover -func="$profile" | awk '/^total:/ {gsub(/%/, "", $3); print $3}')"
 if [[ -z "$total" ]]; then

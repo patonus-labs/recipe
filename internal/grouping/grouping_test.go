@@ -220,3 +220,15 @@ func TestGroupingAssignmentIsOneToOne(t *testing.T) {
 		t.Fatalf("ingredients = %v, want each target exactly once", got[0].Ingredients)
 	}
 }
+
+func TestGroupingItemLimit(t *testing.T) {
+	t.Parallel()
+	ingredients := make([]string, maxGroupingItems+1)
+	for i := range ingredients {
+		ingredients[i] = "ingredient"
+	}
+	html := "<h4>Group</h4><ul>" + strings.Repeat("<li>ingredient</li>", len(ingredients)) + "</ul>"
+	if _, err := WithSelectors(ingredients, []byte(html), "h4", "li"); err == nil {
+		t.Fatalf("WithSelectors accepted %d ingredients, want limit error", len(ingredients))
+	}
+}

@@ -1,8 +1,9 @@
 # Appendix: applying the guidelines to this repository
 
-This appendix is an optional worked example. It is not a formal audit and it does
-not change any code. It shows how to use the series on a real library:
-`github.com/patonus-labs/recipe`.
+This appendix is an optional worked example. It is not a formal audit and it did
+not change code when written. It shows how to use the series on a real library:
+`github.com/patonus-labs/recipe`. A later audit applied many of these suggestions;
+see `audit/00-executive-summary.md` and `CHANGELOG.md` in the repository.
 
 The library already follows many of the guidelines. The suggestions below are
 ordered by user impact, not by effort.
@@ -131,7 +132,7 @@ This turns the docs into tests and gives users a starting point.
 ### 5. Modernize the benchmark
 
 `benchmark_test.go` uses the pre-1.24 `for i := 0; i < b.N; i++` form. The
-module declares `go 1.27.0`, so `B.Loop` is available and preferred:
+module declares `go 1.26.0`, so `B.Loop` is available and preferred:
 
 ```go
 func BenchmarkScrape(b *testing.B) {
@@ -177,7 +178,7 @@ expect from a maintained library.
 
 ### 8. Decide the minimum Go version before v1
 
-`go.mod` declares `go 1.27.0`. That is fine for a v0 library that wants the
+`go.mod` declares `go 1.26.0`. That is fine for a v0 library that wants the
 latest features. Before v1, decide deliberately:
 
 - If broad adoption matters more than 1.27-only features, lower the line to
