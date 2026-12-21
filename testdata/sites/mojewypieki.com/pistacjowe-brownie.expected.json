@@ -1,0 +1,51 @@
+{
+	"name": "Pistacjowe brownie",
+	"description": "Pistacjowe brownie tu zupełnie nowy wymiar brownie. Jest pyszne! Do wykonania potrzebujecie dużą ilość gorzkiej czekolady i pastę pistacjową.",
+	"imageUrl": "https://mojewypieki.com/wp-content/uploads/2025/01/Pistacjowe_brownie_1.jpg",
+	"ingredients": [
+		"180 g masła",
+		"100 g gorzkiej czekolady 70%, posiekanej",
+		"150 g gorzkiej czekolady 50%, posiekanej",
+		"3 duże jajka",
+		"2 łyżeczki ekstraktu z wanilii",
+		"250 g drobnego cukru do wypieków",
+		"100 g mąki pszennej",
+		"½ łyżeczki proszku do pieczenia",
+		"szczypta soli",
+		"250 g pasty pistacjowej z cukrem*",
+		"pół szklanki posiekanych niesolonych pistacji"
+	],
+	"instructions": [
+		{
+			"text": "Wszystkie składniki powinny być w temperaturze pokojowej.",
+			"kind": "step"
+		},
+		{
+			"text": "W garnuszku roztopić masło, zdjąć z palnika. Do gorącego dodać posiekaną gorzką czekoladę, odstawić na 2 minuty. Po tym czasie wymieszać do powstania gładkiego sosu czekoladowego. Sos czekoladowy wystudzić (lub pozostawić lekko ciepły, ale NIE GORĄCY), powinien też pozostać płynny.",
+			"kind": "step"
+		},
+		{
+			"text": "W naczyniu lekko roztrzepać jajka rózgą kuchenną (nie ubijać!). Dodać ekstrakt z wanilii, cukier i wymieszać przez dłuższą chwilę do dokładnego połączenia się składników rózgą kuchenną. Dodać przestudzony sos czekoladowy, wymieszać rózgą kuchenną. Bezpośrednio do mieszanki czekoladowej przesiać mąkę z proszkiem do pieczenia, dodać sól, a następnie wymieszać tylko do połączenia się składników.",
+			"kind": "step"
+		},
+		{
+			"text": "Masę czekoladową przelać do formy kwadratowej o boku 23 cm, wysmarowanej masłem i wyłożonej papierem do pieczenia. Małą łyżeczką wykładać na górę pastę pistacjową i wymieszać końcówką noża, tworząc na powierzchni esy – floresy. Posiekane pistacje wyłożyć na górę.",
+			"kind": "step"
+		},
+		{
+			"text": "Pistacjowe brownie piec w temperaturze 160°C (z termoobiegiem) lub w 180°C (bez termoobiegu) przez około 30 – 33 minuty. Ciasto lekko wyrośnie i może popękać wokół brzegów lub pomarszczyć się. Patyczek włożony do ciasta może być mokry, ale nie może być na nim śladów surowego ciasta; zazwyczaj jednak nie testujemy brownie przy pomocy patyczka, ponieważ nie jest to miarodajne.",
+			"kind": "step"
+		},
+		{
+			"text": "Pistacjowe brownie wystudzić, pokroić na kwadraty.",
+			"kind": "step"
+		},
+		{
+			"text": "*Pasta pistacjowa (masło pistacjowe) to produkt zawierający wyłącznie zmielone pistacje (100%) bez innych dodatków. Ma konsystencję naturalnego masła orzechowego i pachnie cudownie pistacjowo. Jeżeli nie możecie dostać w sklepach pasty pistacjowej z cukrem, wystarczy dosłodzić pastę 100% – wymieszać z przesianym cukrem pudrem, do smaku.",
+			"kind": "step"
+		}
+	],
+	"categories": [],
+	"ingredientCount": 11,
+	"instructionCount": 7
+}

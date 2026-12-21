@@ -41,7 +41,7 @@ func TestSupportedHosts(t *testing.T) {
 	if !sort.StringsAreSorted(hosts) {
 		t.Fatal("SupportedHosts is not sorted")
 	}
-	for _, want := range []string{"kwestiasmaku.com", "aniagotuje.pl", "kuchnialidla.pl", "zajadam.pl", "gotujmy.pl"} {
+	for _, want := range []string{"kwestiasmaku.com", "aniagotuje.pl", "kuchnialidla.pl", "zajadam.pl", "gotujmy.pl", "mojewypieki.com"} {
 		found := false
 		for _, host := range hosts {
 			if host == want {

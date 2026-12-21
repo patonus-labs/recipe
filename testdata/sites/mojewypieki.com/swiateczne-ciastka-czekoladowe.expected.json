@@ -1,0 +1,43 @@
+{
+	"name": "Świąteczne ciastka czekoladowe",
+	"description": "Proste świąteczne ciastka czekoladowe. Kakaowe, z lukrem i posypką. Do przygotowania razem z dziećmi na święta lub Mikołajki.",
+	"imageUrl": "https://mojewypieki.com/wp-content/uploads/2020/03/Swiąteczne_ciastka_czekoladowe_1.jpg",
+	"ingredients": [
+		"250 g masła",
+		"150 g drobnego cukru do wypieków",
+		"40 g kakao",
+		"300 g mąki pszennej",
+		"1 łyżeczka proszku do pieczenia",
+		"pół łyżeczki sody oczyszczonej",
+		"2 łyżki kakao",
+		"170 g cukru pudru",
+		"60 ml wrzącej wody",
+		"1 łyżeczka ekstraktu z wanilii",
+		"posypka cukrowa"
+	],
+	"instructions": [
+		{
+			"text": "Wszystkie składniki powinny być w temperaturze pokojowej.",
+			"kind": "step"
+		},
+		{
+			"text": "W misie miksera umieścić masło i cukier. Utrzeć do otrzymania jasnej i puszystej masy maślanej. Dodać kakao, mąkę pszenną, proszek do pieczenia i sodę oczyszczoną. Zmiksować do połączenia. Powstanie klejące ciasto.",
+			"kind": "step"
+		},
+		{
+			"text": "Z ciasta odrywać kulki i układać na blaszce wyłożonej papierem do pieczenia, w kilkucentymetrowej odległości od siebie. Lekko spłaszczyć. Piec w temperaturze 150ºC (piekłam z termoobiegiem) przez około 15 minut. Ciasteczka popękają pod koniec pieczenia. Wyjąć, przestudzić przez chwilę na blaszce, a następnie przełożyć na kratkę do wystudzenia.",
+			"kind": "step"
+		},
+		{
+			"text": "Wszystkie składniki umieścić w małym garnuszku i połączyć, podgrzewając na średniej mocy palnika, często mieszając. Powinien powstać gładki lukier. Ściągnąć z palnika i odstawić na 10 minut, po czym natychmiast przystąpić do lukrowania.",
+			"kind": "step"
+		},
+		{
+			"text": "Wystudzone świąteczne ciastka czekoladowe lukrować po kilka, następnie obsypywać posypką cukrową. Odstawiać do zastygnięcia lukru.",
+			"kind": "step"
+		}
+	],
+	"categories": [],
+	"ingredientCount": 11,
+	"instructionCount": 5
+}

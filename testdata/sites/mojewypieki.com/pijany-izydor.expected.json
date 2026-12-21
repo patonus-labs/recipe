@@ -1,0 +1,92 @@
+{
+	"name": "Pijany Izydor",
+	"description": "Pijany Izydor - ciasto przekładane mocno nasączone alkoholem. Warstwy ciasta kakaowego z kremem czekoladowym, warstwą orzechową i wiśniami.",
+	"imageUrl": "https://mojewypieki.com/wp-content/uploads/2022/01/Pijany_Izydor_1.jpg",
+	"ingredients": [
+		"150 g masła",
+		"100 g drobnego cukru do wypieków",
+		"5 dużych jajek, osobno białko i żółtka",
+		"100 g zmielonych orzechów włoskich",
+		"50 g mąki pszennej",
+		"2 łyżki kakao",
+		"pół łyżeczki sody oczyszczonej",
+		"400 g zmielonych orzechów włoskich",
+		"250 – 300 ml wódki, whiskey lub ciemnego rumu",
+		"200 g gorzkiej czekolady, drobno posiekanej",
+		"50 g mlecznej czekolady, drobno posiekanej",
+		"125 ml mleka",
+		"250 g masła, w temperaturze pokojowej",
+		"3/4 – 1 szklanki cukru pudru",
+		"30 ml wódki, whiskey lub ciemnego rumu",
+		"1 słoiczek dżemu wiśniowego (około 300 – 350 g)",
+		"4 jajka",
+		"130 g drobnego cukru do wypieków",
+		"85 g mąki pszennej (tortowej)",
+		"25 g kakao",
+		"60 ml wody",
+		"70 ml wódki, whiskey lub ciemnego rumu",
+		"150 g czekolady deserowej lub gorzkiej i mlecznej pół na pół, posiekanej",
+		"120 ml śmietany kremówki 30%"
+	],
+	"instructions": [
+		{
+			"text": "Wszystkie składniki powinny być w temperaturze pokojowej.",
+			"kind": "step"
+		},
+		{
+			"text": "W misie miksera umieścić masło i drobny cukier do wypieków. Utrzeć do powstania jasnej i puszystej masy maślanej. Dodać żółtka i utrzeć. Dodać orzechy i dokładnie wymieszać. Bezpośrednio do masy przesiać mąkę pszenną, kakao i sodę oczyszczoną. Wymieszać szpatułką do połączenia.",
+			"kind": "step"
+		},
+		{
+			"text": "W osobnym naczyniu ubić białka. W dwóch turach dodać do utartej wcześniej masy i delikatnie wymieszać, tylko do połączenia się składników.",
+			"kind": "step"
+		},
+		{
+			"text": "Formę o wymiarach 25 x 38 cm wyłożyć papierem do pieczenia. Przełożyć do niej ciasto, wyrównać szpatułką.",
+			"kind": "step"
+		},
+		{
+			"text": "Piec w temperaturze 170°C (najlepiej bez termoobiegu) przez około 30 minut lub do tzw. suchego patyczka. Wyjąć, wystudzić.",
+			"kind": "step"
+		},
+		{
+			"text": "Wszystkie składniki wymieszać i odstawić na 1 godzinę: zacząć od dodania mniejszej ilości alkoholu np. 250 ml, po wchłonięciu alkoholu przez orzechy można dodać więcej, jeśli jest taka konieczność.",
+			"kind": "step"
+		},
+		{
+			"text": "Masło i cukier umieścić w misie miksera i utrzeć do otrzymania jasnej i puszystej masy maślanej.",
+			"kind": "step"
+		},
+		{
+			"text": "Mleko zagrzać do wrzenia, zdjąć z palnika. Dodać do niego posiekaną czekoladę i wymieszać do jej roztopienia się w mleku. Przestudzić. Roztopioną czekoladę dodawać partiami do utartego masła, cały czas ucierając, do połączenia. Dodać alkohol i utrzeć.",
+			"kind": "step"
+		},
+		{
+			"text": "Wszystkie składniki powinny być w temperaturze pokojowej.",
+			"kind": "step"
+		},
+		{
+			"text": "Białka oddzielić od żółtek, ubić na sztywną pianę, pod koniec ubijania dodawać partiami cukier, łyżka po łyżce, ubijając po każdym dodaniu. Dodawać po kolei żółtka, nadal ubijając. Bezpośrednio do ubitej piany jajecznej przesiać mąkę pszenną i kakao. Delikatnie wymieszać do przy pomocy szpatułki lub rózgi kuchennej, by składniki się połączyły.",
+			"kind": "step"
+		},
+		{
+			"text": "Formę o wymiarach 25 x 38 cm wyłożyć papierem do pieczenia. Delikatnie przełożyć ciasto, wyrównać. Piec w temperaturze 170ºC (najlepiej bez termoobiegu) przez około 17 – 20 minut lub do tzw. suchego patyczka. Wyjąć, wystudzić.",
+			"kind": "step"
+		},
+		{
+			"text": "W małym garnuszku podgrzać śmietanę kremówkę, prawie do wrzenia, zdjąć z palnika. Zalać nią posiekaną czekoladę, odstawić na 2 minuty. Po tym czasie wymieszać do powstania gładkiego sosu czekoladowego.",
+			"kind": "step"
+		},
+		{
+			"text": "Orzechowo – kakaowy spód położyć na paterze/tacy, posmarować równo dżemem wiśniowym. Na dżem równo wyłożyć nasączoną alkoholem warstwę orzechową. Na warstwie orzechowej rozsmarować krem czekoladowy. Przykryć kakaowym blatem biszkoptowym, nasączyć go ponczem. Odstawić na 1 godzinę do lodówki. Po tym czasie na wierzch wylać gęstniejącą polewę czekoladową, odstawić do stężenia.",
+			"kind": "step"
+		},
+		{
+			"text": "Ciasto Pijany Izydor przechowywać w lodówce. Po wyjęciu z lodówki pozwolić ciastu zmięknąć w temperaturze pokojowej przez przynamniej 1 godzinę (masło i czekolada zawarta w kremie musi zmięknąć, by tort był smaczniejszy).",
+			"kind": "step"
+		}
+	],
+	"categories": [],
+	"ingredientCount": 24,
+	"instructionCount": 14
+}

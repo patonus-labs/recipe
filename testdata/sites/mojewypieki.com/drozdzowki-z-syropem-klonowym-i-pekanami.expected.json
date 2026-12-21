@@ -1,0 +1,54 @@
+{
+	"name": "Drożdżówki z syropem klonowym i pekanami",
+	"description": "Wspaniałe drożdżówki z syropem klonowym i pekanami - naprawdę trudno się od nich oderwać! To jedno z najlepszych orzechowych połączeń!",
+	"imageUrl": "https://mojewypieki.com/wp-content/uploads/2020/03/Drożdżówki_z_syropem_klonowym_i_pekanami_1.jpg",
+	"ingredients": [
+		"540 g mąki pszennej do ciasta drożdżowego",
+		"80 g drobnego cukru do wypieków",
+		"3/4 łyżeczki soli",
+		"10 g suchych drożdży lub 20 g drożdży świeżych",
+		"75 g masła, roztopionego",
+		"250 ml mleka",
+		"2 duże jajka",
+		"1/4 szklanki syropu klonowego",
+		"120 g jasnego i miałkiego brązowego cukru",
+		"1 łyżka zmielonego cynamonu",
+		"150 g drobno posiekanych orzechów pekan (lub włoskich)",
+		"1 szklanka cukru pudru",
+		"3 łyżki syropu klonowego",
+		"garstka grubo posiekanych orzechów pekan (lub włoskich) do posypania"
+	],
+	"instructions": [
+		{
+			"text": "Mąkę pszenną wymieszać z suchymi drożdżami (ze świeżymi najpierw zrobić rozczyn). Dodać resztę składników i wyrobić, pod koniec dodając roztopiony tłuszcz. Wyrobić ciasto, odpowiednio długo, by było miękkie i elastyczne. Włożyć do oprószonej mąką miski, odstawić w ciepłe miejsce, przykryte ręczniczkiem kuchennym, do podwojenia objętości (zajmie to około 1,5 godziny).",
+			"kind": "step"
+		},
+		{
+			"text": "Po tym czasie ciasto rozwałkować na prostokąt o wymiarach 40 x 50 cm, delikatnie podsypując mąką stolnicę i wałek, by ciasto się nie kleiło. Przygotowany prostokąt posmarować syropem klonowym i posypać brązowym cukrem i cynamonem a następnie posiekanymi orzechami. Następnie zwinąć ściśle wzdłuż krótszego boku, na kształt rolady. Ostrym nożem pokroić na mniej więcej 3 – 3,5 cm kawałki* (podzielić na równe 12 części). Ułożyć je w formie o wymiarach 23 x 33 cm (wyłożonej uprzednio papierem do pieczenia) – bułeczki zetkną się ze sobą podczas wyrastania. Przykryć ręczniczkiem kuchennym, odstawić na około 30 minut do ponownego wyrośnięcia (powinny podwoić objętość).",
+			"kind": "step"
+		},
+		{
+			"text": "Wyrośnięte bułeczki wstawić do piekarnika rozgrzanego do 180ºC i piec około 20 minut (piekłam z termoobiegiem, ale można i bez niego). Wyjąć z piekarnika i przestudzić.",
+			"kind": "step"
+		},
+		{
+			"text": "Lekko ciepłe bułeczki polukrować i posypać dodatkowymi orzechami; odrywać i podawać.",
+			"kind": "step"
+		},
+		{
+			"text": "Z cukru i syropu klonowego utrzeć lukier – grzbietem łyżki lub w mikserze. Konsystencję lukru należy regulować dodatkiem wody – jeśli jest zbyt gęsty dolać wody, jeśli zbyt rzadki – dodać cukru pudru.",
+			"kind": "step"
+		},
+		{
+			"text": "Wszystkie składniki umieścić w maszynie w kolejności: płynne, sypkie, na końcu suche drożdże. Nastawić program do wyrabiania i wyrastania ciasta ’dough’ (1,5 h), po skończeniu którego ciasto wyjąć, krótko wyrobić i dalej postępować według powyższego przepisu.",
+			"kind": "step"
+		},
+		{
+			"text": "* Dobrym patentem jest również użycie kawałka nitki, którą układamy pod zwiniętym ciastem i zaciskamy na cieście, przekrajając je.",
+			"kind": "step"
+		}
+	],
+	"categories": [],
+	"ingredientCount": 14,
+	"instructionCount": 7
+}
