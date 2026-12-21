@@ -658,9 +658,10 @@ models. `InstructionsStructured` and `Categories` provide the structured model
 path. The backend keeps its LLM fallback, cache format, and validation gate. The
 library supplies deterministic extraction only.
 
-Four rcpr-only hosts are registered as extension sites:
-aniagotuje.pl, kuchnialidla.pl, zajadam.pl, and gotujmy.pl. kwestiasmaku.com
-remains an upstream site. The extension gate is `make eval-extensions`.
+Five rcpr-only hosts are registered as extension sites:
+aniagotuje.pl, kuchnialidla.pl, zajadam.pl, gotujmy.pl, and mojewypieki.com.
+kwestiasmaku.com remains an upstream site. The extension gate is
+`make eval-extensions`.
 
 ## Phasing
 

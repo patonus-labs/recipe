@@ -1,0 +1,70 @@
+{
+	"name": "Sernik żurawinowy z kremem ciasteczkowym",
+	"description": "Dwukolorowy sernik żurawinowy bez pieczenia na korzennym spodzie, z masą serową z kremem ciasteczkowym i musem żurawinowo-pomarańczowym.",
+	"imageUrl": "https://mojewypieki.com/wp-content/uploads/2026/12/Sernik_zurawinowo-ciasteczkowy_1.jpg",
+	"ingredients": [
+		"250 g ciastek Lotus Biscoff",
+		"100 g masła, roztopionego",
+		"1 łyżeczka zmielonego cynamonu",
+		"700 g twarogu tłustego lub półtłustego, zmielonego trzykrotnie lub serka kremowego typu philadelphia",
+		"180 g drobnego cukru do wypieków",
+		"świeżo otarta skórka z 1 pomarańczy (najlepiej ekologicznej, niewoskowanej)",
+		"300 g żurawiny, świeżej lub mrożonej",
+		"120 ml świeżo wyciśniętego soku z pomarańczy",
+		"150 g drobnego cukru do wypieków",
+		"240 ml śmietanki kremówki 36%, schłodzonej",
+		"280 g kremu ciasteczkowego Lotus Biscoff, w temperaturze pokojowej",
+		"kandyzowana skórka pomarańczowa",
+		"„oszroniona” świeża żurawina",
+		"rozmaryn"
+	],
+	"instructions": [
+		{
+			"text": "Ciastka, masło i cynamon umieścić w malakserze i zmiksować do momentu otrzymania masy ciasteczkowej o konsystencji mokrego piasku. W przypadku braku malaksera – ciastka umieścić w mocnym woreczku (np. z zapięciem) i uderzać mocno wałkiem lub tłuczkiem, do ich dokładnego pokruszenia, na końcu połączyć z roztopionym masłem.",
+			"kind": "step"
+		},
+		{
+			"text": "Tortownicę o średnicy 23 cm wyłożyć papierem do pieczenia, sam spód. Na papier wysypać ciasteczka. Wyrównać, dokładnie wklepać w spód formy i jej boki do połowy. Tortownicę wstawić do lodówki na czas przygotowywania masy serowej.",
+			"kind": "step"
+		},
+		{
+			"text": "Wszystkie składniki powinny być w temperaturze pokojowej.",
+			"kind": "step"
+		},
+		{
+			"text": "W misie miksera umieścić wszystkie składniki na masę serową i utrzeć, następnie podzielić na dwie równe części.",
+			"kind": "step"
+		},
+		{
+			"text": "Żurawinę przełożyć do garnuszka, dodać sok pomarańczowy i cukier. Podgrzewać na średniej mocy palnika, cały czas mieszając, aż mieszanka się zagotuje. Zmniejszyć moc palnika i gotować przez kilka minut, często mieszając, aż żurawina popęka, a ilość płynu zmniejszy się mniej więcej o połowę.",
+			"kind": "step"
+		},
+		{
+			"text": "Mieszankę żurawinową przetrzeć przez sitko do miseczki, przecierając owoce łyżką. Powinniśmy otrzymać około 240 ml gładkiego sosu żurawinowego. Jeżeli powstało więcej, razem z pozostałościami żurawiny na sitku wyrzucić lub wykorzystać np. jako dodatek do jogurtu – nie będzie to potrzebne do przepisu.",
+			"kind": "step"
+		},
+		{
+			"text": "Powstały sos żurawinowy wystudzić do temperatury pokojowej.",
+			"kind": "step"
+		},
+		{
+			"text": "Krem ciasteczkowy Lotus Biscoff dodać do połowy masy serowej i zmiksować do dokładnego połączenia składników i powstania gładkiej masy bez smug. Do pozostałej masy serowej dodać sos żurawinowy i wymieszać rózgą kuchenną do uzyskania jednolitej, gładkiej, różowej masy.",
+			"kind": "step"
+		},
+		{
+			"text": "Tortownicę ze spodem ciasteczkowym wyjąć z lodówki. Śmietankę kremówkę ubić na sztywno. Połowę ubitej śmietanki dodać do masy serowej z kremem ciasteczkowym i delikatnie wymieszać szpatułką, tylko do połączenia składników. Masę przełożyć na ciasteczkowy spód i wyrównać powierzchnię. Pozostałą ubitą śmietankę dodać do masy żurawinowej i również delikatnie wymieszać szpatułką. Wyłożyć na warstwę ciasteczkową i ponownie wyrównać powierzchnię. Sernik wstawić do lodówki, bez przykrycia, na 24 godziny do całkowitego stężenia obu warstw.",
+			"kind": "step"
+		},
+		{
+			"text": "Wyjąć sernik z lodówki i udekorować. Aby uzyskać oszronioną żurawinę wystarczy ją zamoczyć w surowym białku lub suropie cukrowym i obtoczyć w drobnym cukrze do wypieków.",
+			"kind": "step"
+		},
+		{
+			"text": "*Oryginalnie sernik przygotowany jest bez dodatku żelatyny i w takiej wersji możecie zobaczyć go na zdjęciach. Uważam jednak, że dodatek żelatyny sprawi, że masa serowa (ta z żurawiną, bo ta z dodatkiem kremu Lotus jest ok) będzie bardziej stabilna, a sernik dłużej zachowa swoją formę na świątecznym stole. Proponuję dodać 2 łyżeczki żelatyny w proszku, namoczone w 40 ml zimnej wody. Żelatynę należy pozostawić na około 10 minut do napęcznienia, a następnie delikatnie podgrzać, aż stanie się płynna i gładka. Dodać ją do lekko przestudzonego sosu żurawinowego i dokładnie wymieszać. Dalej postępować zgodnie z przepisem.",
+			"kind": "step"
+		}
+	],
+	"categories": [],
+	"ingredientCount": 14,
+	"instructionCount": 11
+}

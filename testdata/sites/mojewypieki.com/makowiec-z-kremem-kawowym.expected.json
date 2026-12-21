@@ -1,0 +1,66 @@
+{
+	"name": "Makowiec z kremem kawowym",
+	"description": "Makowiec z kawowym kremem maślanym i czekoladowym ganache. Wilgotny, pełen bakalii makowiec w odświętnej, wyjątkowo pysznej odsłonie.",
+	"imageUrl": "https://mojewypieki.com/wp-content/uploads/2026/12/Makowiec_z_kremem_kawowym_10.jpg",
+	"ingredients": [
+		"700 g maku",
+		"150 g masła",
+		"230 g drobnego cukru do wypieków",
+		"70 g miodu",
+		"100 g rodzynek",
+		"100 g orzechów włoskich, posiekanych",
+		"50 g kandyzowanej skórki pomarańczowej",
+		"1,5 łyżeczki zmielonego cynamonu",
+		"5 dużych jajek, białka i żółtka oddzielnie",
+		"2 łyżki mąki pszennej",
+		"2 łyżeczki ekstraktu z migdałów",
+		"250 g masła, pokrojonego w kostkę",
+		"250 g słodzonego mleka skondensowanego (z puszki)",
+		"1 łyżka kawy rozpuszczalnej",
+		"1,5 łyżki naturalnej kawy, zmielonej",
+		"30 ml likieru kawowego lub migdałowego",
+		"40 ml śmietanki kremówki 30% lub 36%",
+		"40 g deserowej lub gorzkiej czekolady, posiekanej"
+	],
+	"instructions": [
+		{
+			"text": "Wszystkie składniki powinny być w temperaturze pokojowej.",
+			"kind": "step"
+		},
+		{
+			"text": "Mak zalać wrzącą wodą (do jego przykrycia), wymieszać i odstawić do wystudzenia, a następnie odsączyć z nadmiaru wody i dwukrotnie zemleć w maszynce do mięsa przez drobne sitko do maku (mak można też zalać wrzątkiem do przykrycia i gotować przez 20 minut, odcisnąć z nadmiaru wody i wystudzić, a następnie dwukrotnie zemleć w maszynce do mięsa z drobnym sitkiem do maku). Do przygotowania masy makowej można również użyć często dostępnego w sklepach maku zmielonego. Jest to spore uproszczenie, ponieważ maku nie trzeba już mielić. Wystarczy zalać go wrzątkiem, tak aby był przykryty, i odstawić do wystudzenia, a następnie dokładnie odcisnąć z nadmiaru wody, np. w lnianym ręczniczku kuchennym.",
+			"kind": "step"
+		},
+		{
+			"text": "W misie miksera umieścić masło i cukier, następnie utrzeć do otrzymania jasnej i puszystej masy maślanej. Dodać żółtka, dalej ucierając. Dodać namoczony (odciśnięty) i zmielony mak, miód, rodzynki, kandyzowaną skórkę pomarańczową, posiekane orzechy, zmielony cynamon, mąkę pszenną oraz ekstrakt z migdałów i zmiksować do połączenia. Białka ubić na sztywną pianę i wymieszać delikatnie z masą makową.",
+			"kind": "step"
+		},
+		{
+			"text": "Tak przygotowaną masę makową przełożyć do formy o wymiarach 22 z 33 cm wyłożonej wcześniej papierem do pieczenia i wyrównać.",
+			"kind": "step"
+		},
+		{
+			"text": "Makowiec piec w temperaturze 180°C z grzaniem góra-dół przez około 50 minut lub do tzw. suchego patyczka (makowiec lekko wyrośnie i popęka, ale podczas studzenia wróci do poprawnego wyglądu – nie należy tym się martwić). Makowiec wyjąć z piekarnika i odstawić do wystudzenia.",
+			"kind": "step"
+		},
+		{
+			"text": "Wszystkie składniki na krem powinny być w temperaturze pokojowej.",
+			"kind": "step"
+		},
+		{
+			"text": "W misie miksera umieścić masło. Utrzeć do otrzymania jasnej i puszystej masy maślanej, co zajmie od kilku do kilkunastu minut w zależności od miksera. Wlewać powoli mleko skondensowane słodzone, nie przerywając ucierania. Ucierać do połączenia i powstania gładkiego i puszystego kremu. Pod koniec dodać obie kawy i likier, a następnie utrzeć do połączenia. W kremie powinny być wyczuwalne drobinki kawy.",
+			"kind": "step"
+		},
+		{
+			"text": "Śmietankę kremówkę podgrzać w małym garnuszku. Zdjąć z palnika, dodać posiekaną czekoladę, odstawić na 2 minuty. Po tym czasie wymieszać, do roztopienia czekolady i otrzymania gładkiej polewy. Przestudzić, ale powinna pozostać płynna.",
+			"kind": "step"
+		},
+		{
+			"text": "Na wystudzonym makowcu rozsmarować krem kawowy i wyrównać jego powierzchnię. Ozdobić zygzakami z czekoladowego ganache, następnie odczekać do jego stężenia. Można ozdobić ziarnami kawy.",
+			"kind": "step"
+		}
+	],
+	"categories": [],
+	"ingredientCount": 18,
+	"instructionCount": 9
+}

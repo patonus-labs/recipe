@@ -1,0 +1,52 @@
+{
+	"name": "Oliebollen",
+	"description": "Tradycyjna holenderska słodkość na Sylwestra, w Wielkiej Brytanii popularna jako 'pączki holenderskie'. Nieforemne kulki z ciasta drożdżowego smażone na głębokim oleju. Surowe ciasto ma konsystencję",
+	"imageUrl": "https://mojewypieki.com/wp-content/uploads/2020/03/noworoczne2.jpg",
+	"ingredients": [
+		"10 g świeżych drożdży lub 5 g suchych drożdży",
+		"2 łyżki drobnego cukru do wypieków",
+		"125 ml letniego mleka",
+		"190 g mąki pszennej",
+		"duża szczypta soli",
+		"1 łyżka rumu (opcjonalnie)",
+		"1 małe jajko",
+		"1,5 łyżki rodzynków",
+		"1 jabłko, obrane i drobno posiekane",
+		"1/2 łyżeczki otartej skórki z cytryny",
+		"cukier puder do oprószenia",
+		"olej do smażenia"
+	],
+	"instructions": [
+		{
+			"text": "Świeże drożdże rozgnieść z 1 łyżeczką cukru i 60 ml mleka (1/4 szklanki). Odstawić na 15 minut w ciepłe miejsce, aż rozczyn będzie gotowy.*",
+			"kind": "step"
+		},
+		{
+			"text": "Do rozczynu dodać pozostałe składniki i wymieszać (ciasto będzie bardzo luźne, dodałam 2 łyżki mąki dodatkowo). Dodać rodzynki, otartą skórkę, jabłko i wymieszać. Przykryć, odstawić w ciepłe miejsce na 1 godzinę. Ciasto więcej niż podwoi objętość.",
+			"kind": "step"
+		},
+		{
+			"text": "W szerszym rondelku rozgrzać olej (jak na pączki) do temperatury 175°C (skórka chleba wrzucona do oleju zarumieni się w ciągu 15 sekund).",
+			"kind": "step"
+		},
+		{
+			"text": "Na rozgrzany olej kłaść okrągłą łyżkę ciasta (formując ją między dwoma łyżkami)** i smażyć, aż ciasto będzie lekko brązowe z obu stron, przez kilka minut. Odsączyć na bibułce.",
+			"kind": "step"
+		},
+		{
+			"text": "Podawać oprószone cukrem pudrem.",
+			"kind": "step"
+		},
+		{
+			"text": "* Drożdże suche wystarczy wymieszać z mąką.",
+			"kind": "step"
+		},
+		{
+			"text": "** Ja nabierałam łyżką maczaną uprzednio w oleju.",
+			"kind": "step"
+		}
+	],
+	"categories": [],
+	"ingredientCount": 12,
+	"instructionCount": 7
+}

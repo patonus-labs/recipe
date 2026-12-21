@@ -1,0 +1,37 @@
+{
+	"name": "Granola",
+	"description": "Granola - nie może być zdrowiej na początek dnia. Śniadaniowy przysmak składający się z płatków, orzechów i miodu, pieczonych do chrupkości, podawana często z suszonymi owocami. Idealna z mlekiem, jogurtem",
+	"imageUrl": "https://mojewypieki.com/wp-content/uploads/2008/01/gr_nigelli_30.jpg",
+	"ingredients": [
+		"450 g płatków owsianych",
+		"120 g ziaren słonecznika",
+		"120 g ziaren sezamu (jasnego)",
+		"175 g przecieru z jabłek (zamiast dodałam 1 jabłko starte na tarce)",
+		"2 łyżeczki cynamonu",
+		"1 łyżeczka imbiru",
+		"120 g brązowego syropu ryżowego lub ryżowego syropu słodowego lub golden syrupu (można zastąpić płynnym miodem)",
+		"4 łyżki płynnego miodu",
+		"100 g jasnego brązowego cukru",
+		"250 g migdałów",
+		"1 łyżeczka soli",
+		"2 łyżki oleju słonecznikowego",
+		"300 g rodzynków"
+	],
+	"instructions": [
+		{
+			"text": "Wymieszać wszystko za wyjątkiem rodzynków. Wysypać na blachę wyłożoną papierem do pieczenia.",
+			"kind": "step"
+		},
+		{
+			"text": "Piec w temperaturze 170ºC około 40 minut (piekłam krócej), mieszając w trakcie kilka razy. Po wystudzeniu wymieszać z rodzynkami. Można ją przechowywać wiele tygodni w szczelnie zamkniętym pojemniku.",
+			"kind": "step"
+		},
+		{
+			"text": "Uwaga: przepis jest bezglutenowy tylko kiedy użyjemy płatków owsianych nie zanieczyszczonych glutenem.",
+			"kind": "step"
+		}
+	],
+	"categories": [],
+	"ingredientCount": 13,
+	"instructionCount": 3
+}

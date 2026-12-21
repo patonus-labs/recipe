@@ -1,0 +1,39 @@
+{
+	"name": "Biscotti z migdałami i morelą",
+	"description": "Biscotti z migdałami i morelą to tradycyjne włoskie ciasteczka wypiekane dwukrotnie. Idealne do kawy lub do wina, zachwycą Cię swoim smakiem!",
+	"imageUrl": "https://mojewypieki.com/wp-content/uploads/2020/03/Biscotti_z_migdałami_i_morelą_2.jpg",
+	"ingredients": [
+		"1 duże jajko",
+		"90 g drobnego cukru do wypieków",
+		"1 szklanka mąki pszennej",
+		"pół łyżeczki proszku do pieczenia",
+		"1 łyżeczka ekstraktu z wanilii lub z migdałów",
+		"100 g całych, obranych migdałów",
+		"70 g drobno posiekanej suszonej moreli"
+	],
+	"instructions": [
+		{
+			"text": "Wszystkie składniki powinny być w temperaturze pokojowej.",
+			"kind": "step"
+		},
+		{
+			"text": "Jajko lekko roztrzepać mikserem razem z cukrem (bez rozdzielania na białko i żółtko). Dodać ekstrakt, mąkę wymieszaną z proszkiem, wsypać migdały, morelę, zmiksować do dokładnego połączenia się składników.",
+			"kind": "step"
+		},
+		{
+			"text": "Obsypując dłonie mąką uformować ciasto w podłużny chlebek o długości około 20 cm. Ułożyć na blaszce oprószonej mąką (ciasto będzie lepiące).",
+			"kind": "step"
+		},
+		{
+			"text": "Piec w temperaturze 175ºC przez około 25 minut, aż będzie złotobrązowe i twardsze. Wyjąć, wystudzić. Po wystudzeniu podłużny chlebek pokroić nożem z piłką na 1 cm kromeczki, na ukos. Ułożyć je na blaszce (poziomo) i podpiekać, aż wyschną i zrobią się chrupiące (odwracając w połowie pieczenia na drugą stronę), w temperaturze 180ºC przez około 15 minut.",
+			"kind": "step"
+		},
+		{
+			"text": "Biscotti z migdałami i morelą można długo przechowywać w szczelnym pojemniku w temperaturze pokojowej.",
+			"kind": "step"
+		}
+	],
+	"categories": [],
+	"ingredientCount": 7,
+	"instructionCount": 5
+}

@@ -1,0 +1,44 @@
+{
+	"name": "Imbirowe ciasteczka świąteczne",
+	"description": "Imbirowe ciasteczka są doskonałe zimową porą, kiedy potrzeba ciastek rozgrzewających od środka... Kruche i mocno imbirowe ciasteczka.",
+	"imageUrl": "https://mojewypieki.com/wp-content/uploads/2020/03/gingernuts.jpg",
+	"ingredients": [
+		"2 szklanki mąki pszennej",
+		"3 łyżki zmielonego imbiru (lub mniej)",
+		"1 łyżeczka zmielonego cynamonu",
+		"1 łyżeczka sody oczyszczonej",
+		"1/4 łyżeczki zmielonych goździków",
+		"1/4 łyżeczki soli",
+		"170 g masła",
+		"2/3 szklanki drobnego cukru do wypieków",
+		"1/2 szklanki ciemnego cukru brązowego",
+		"1 duże jajko",
+		"1 łyżeczka ekstraktu z wanilii",
+		"cukier do obtoczenia ciastek"
+	],
+	"instructions": [
+		{
+			"text": "Wszystkie składniki powinny być w temperaturze pokojowej. Mąkę pszenną wymieszać ze zmielonym imbirem, zmielonym cynamonem, sodą oczyszczoną, zmielonymi goździkami, solą; odłożyć.",
+			"kind": "step"
+		},
+		{
+			"text": "W misie miksera umieścić masło i oba cukry, a następnie utrzeć do otrzymania jasnej i puszystej masy maślanej. Dodać jajko, wanilię i utrzeć. Do masy maślanej wsypać odłożone suche składniki i zmiksować. Powstała masa będzie bardzo miękka, lecz nie klejąca (ciasto można schłodzić w lodówce, jeśli się klei).",
+			"kind": "step"
+		},
+		{
+			"text": "Obtaczając dłonie w mące formować kulki wielkości niedużego orzecha włoskiego, następnie obtaczać je w dodatkowym cukrze i układać na wyłożonej papierem do pieczenia blaszce, w sporej odległości od siebie (mocno rosną na boki). Ciasteczka spłaszczyć dłonią.",
+			"kind": "step"
+		},
+		{
+			"text": "Imbirowe ciasteczka świąteczne piec w temperaturze 175°C przez 12-18 minut do lekkiego zezłocenia. Ciastka dłużej pieczone będą bardziej kruche i twardsze. Wyjąć z piekarnika i wystudzić na metalowej kratce.",
+			"kind": "step"
+		},
+		{
+			"text": "Imbirowe ciasteczka świąteczne przechowywać w puszce w temperaturze pokojowej, do 7 dni.",
+			"kind": "step"
+		}
+	],
+	"categories": [],
+	"ingredientCount": 12,
+	"instructionCount": 5
+}

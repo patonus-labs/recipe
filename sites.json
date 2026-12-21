@@ -6441,6 +6441,37 @@
       "go_file": "internal/sites/modern_honey.go"
     },
     {
+      "python_class": "Mojewypieki",
+      "python_module": "rcpr",
+      "hosts": [
+        "mojewypieki.com",
+        "www.mojewypieki.com"
+      ],
+      "fixtures": [
+        "testdata/sites/mojewypieki.com/cycki-murzynki.html",
+        "testdata/sites/mojewypieki.com/granola.html",
+        "testdata/sites/mojewypieki.com/biscotti-z-migdalami-i-morela.html",
+        "testdata/sites/mojewypieki.com/oliebollen.html",
+        "testdata/sites/mojewypieki.com/imbirowe-ciasteczka-swiateczne.html",
+        "testdata/sites/mojewypieki.com/kawowy-tort-orzechowy-z-malinami.html",
+        "testdata/sites/mojewypieki.com/muffiny-z-zoltym-serem.html",
+        "testdata/sites/mojewypieki.com/cronut-croissant-czy-donut.html",
+        "testdata/sites/mojewypieki.com/sernik-z-musem-baileys.html",
+        "testdata/sites/mojewypieki.com/makowiec-w-ciescie-polfrancuskim.html",
+        "testdata/sites/mojewypieki.com/swiateczne-ciastka-czekoladowe.html",
+        "testdata/sites/mojewypieki.com/drozdzowki-z-syropem-klonowym-i-pekanami.html",
+        "testdata/sites/mojewypieki.com/pijany-izydor.html",
+        "testdata/sites/mojewypieki.com/pistacjowe-brownie.html",
+        "testdata/sites/mojewypieki.com/sernik-zurawinowy-z-kremem-ciasteczkowym.html",
+        "testdata/sites/mojewypieki.com/makowiec-z-kremem-kawowym.html"
+      ],
+      "implemented_fields": [
+        "ingredients",
+        "instructions"
+      ],
+      "go_file": "internal/sites/mojewypieki.go"
+    },
+    {
       "python_class": "MollyBaz",
       "python_module": "recipe_scrapers.mollybaz",
       "hosts": [

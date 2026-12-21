@@ -1,0 +1,47 @@
+{
+	"name": "Cronut – croissant czy donut?",
+	"description": "Okazuje się, że dwa w jednym! Przepis na cronuty (amerykańskie pączki), które chciałaś/eś usmażyć od dawna.",
+	"imageUrl": "https://mojewypieki.com/wp-content/uploads/2020/03/Cronut_3.jpg",
+	"ingredients": [
+		"100 ml wody",
+		"100 ml mleka",
+		"1 duże jajko",
+		"350 g mąki pszennej chlebowej",
+		"7 g (1 saszetka) drożdży suchych lub 15 g drożdży świeżych",
+		"pół łyżeczki soli",
+		"30 g drobnego cukru do wypieków",
+		"250 g masła, zimnego, pokrojonego w cienkie plasterki",
+		"olej do smażenia",
+		"1 szklanka cukru pudru",
+		"3 – 4 łyżki soku z porzeczki czerwonej (zamrożoną porzeczkę, około 100 g umieścić w garnuszku z 2 łyżkami cukru, zagotować, przetrzeć przez sitko)"
+	],
+	"instructions": [
+		{
+			"text": "Do miseczki wlać wodę, mleko, wbić jajko i roztrzepać widelcem. Odstawić na chwilę.",
+			"kind": "step"
+		},
+		{
+			"text": "Do większego naczynia przesiać mąkę, dodać suche drożdże, sól, cukier i wymieszać. Dodać zimne kawałki masła i miksować powoli, by składniki się połączyły, ale bardzo krótko – kawałki masła powinny być nadal widoczne. Do masy dodać zawartość miseczki i wymieszać szpatułką. Nie wyrabiać: ciasto powinno być klejące z widocznymi plasterkami masła. Ciasto przykryć szczelnie folią spożywczą i odstawić do lodówki na całą noc, do wyrośnięcia (lub krócej, do podwojenia objętości).",
+			"kind": "step"
+		},
+		{
+			"text": "Po tym czasie ciasto wyjąć na blat. Rozwałkować na kwadrat o boku 40 cm, lekko podsypując mąką stolnicę i wałek. Rozwałkowane ciasto złożyć na 3 części, jak list: część bliżej nas zakładamy do 2/3 wysokości ciasta, następnie bok dalej od nas zakładamy na ciasto w taki sposób, by je przykryć (tutaj podobny sposób składania ciasta). Ciasto obrócić o 90 stopni, ponownie rozwałkować na kwadrat o boku 40 cm. Czynności te powtarzać trzykrotnie. Jeśli kawałki masła są w dalszym ciągu mocno widoczne, wałkowanie powtórzyć raz jeszcze (jednak nie więcej: masło zespoli się z ciastem i warstwy nie bądą się listkować podczas smażenia). Kończąc wałkowanie przygotować płat ciasta o grubości około 1,3 cm (tak, cronuty są wysokie!).",
+			"kind": "step"
+		},
+		{
+			"text": "Z rozwałkowanego ciasta wykrawać kółka, następnie mniejszą okrągłą foremką wykrawać dziurki. Odkładać je na blaszkę oprószoną mąką do podwojenia objętości (na około 1 godzinę).",
+			"kind": "step"
+		},
+		{
+			"text": "Po wyrośnięciu smażyć cronuty w głębokim oleju rozgrzanym do temperatury 175ºC, z obu stron, do ciemnozłotego koloru. Temperatura oleju nie powinna być zbyt wysoka, ponieważ cronuty szybko zbrązowieją od zewnątrz, a w środku będą surowe. Po usmażeniu odkładać na bibułkę do odsączenia. Lukrować.",
+			"kind": "step"
+		},
+		{
+			"text": "Cukier puder utrzeć z sokiem do gładkości (grzbietem dużej łyżki lub drewnianą kulą). Gęstość lukru regulować przez dodatek soku lub cukru.",
+			"kind": "step"
+		}
+	],
+	"categories": [],
+	"ingredientCount": 11,
+	"instructionCount": 6
+}

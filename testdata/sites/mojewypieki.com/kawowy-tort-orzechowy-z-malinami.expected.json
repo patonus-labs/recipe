@@ -1,0 +1,85 @@
+{
+	"name": "Kawowy tort orzechowy z malinami",
+	"description": "Lekki tort kawowy, wręcz chciałoby się powiedzieć - w klimacie letnim. Na leciutkim orzechowym spodzie biszkoptowym. Z kremem kawowym na bazie śmietanki i białej czekolady. Osłodzony malinami. Tort nie",
+	"imageUrl": "https://mojewypieki.com/wp-content/uploads/2020/03/tort_kawowy_z_orzechami_biala_czekol_i_malinami_1.jpg",
+	"ingredients": [
+		"1 szklanka świeżych lub mrożonych malin",
+		"1 szklanka dżemu malinowego",
+		"600 ml śmietany kremówki 36%",
+		"260 g białej czekolady, dobrej jakości",
+		"3 łyżki i 1 łyżeczka kawy rozpuszczalnej",
+		"1 szklanka orzechów laskowych, podprażonych, obranych",
+		"1 szklanka mąki pszennej, przesianej",
+		"1 i 1/4 szklanki drobnego cukru do wypieków",
+		"1 łyżeczka kawy rozpuszczalnej",
+		"1/4 łyżeczki soli",
+		"6 dużych jajek, białka i żółtka osobno",
+		"1/4 szklanki wody",
+		"1 łyżeczka ekstraktu z wanilii"
+	],
+	"instructions": [
+		{
+			"text": "Maliny mrożone wcześniej odmrozić i odsączyć z soku na papierowym ręczniczku kuchennym. Przetrzeć je przez sitko razem z dżemem, usunąć pesteczki. Odstawić.*",
+			"kind": "step"
+		},
+		{
+			"text": "Czekoladę posiekać na drobne kawałki.",
+			"kind": "step"
+		},
+		{
+			"text": "Kremówkę przelać do garnuszka, dodać czekoladę, kawę, postawić na palnik i podgrzewać, aż czekolada i kawa się rozpuści i powstanie gładka masa. Zdjąć z palnika, przykryć folią spożywczą, ostudzić. Włożyć do lodówki na całą noc (12 h).",
+			"kind": "step"
+		},
+		{
+			"text": "Przed samym wykonaniem tortu powyższą masę wyjąć z lodówki, przelać do misy miksera i ubić do momentu powstania gęstego kremu (jak bitą śmietanę, końcówką do ubijania białek), uważając by nie ubijać zbyt długo, by masa się nie zwarzyła.",
+			"kind": "step"
+		},
+		{
+			"text": "Gotowy krem przechowywać cały czas w lodówce.",
+			"kind": "step"
+		},
+		{
+			"text": "Wszystkie składniki powinny być w temperaturze pokojowej.",
+			"kind": "step"
+		},
+		{
+			"text": "W misie malaksera umieścić orzechy, mąkę, 1/4 szklanki cukru, kawę i sól. Zmiksować do momentu, aż orzechy będą całkowicie zmielone.**",
+			"kind": "step"
+		},
+		{
+			"text": "W misie miksera utrzeć żółtka z połową szklanki cukru na gęstą, jasną masę (końcówką do ubijania białek). Dodać 1/4 szklanki wody (zimnej) i ekstrakt z wanilii. Zmiksować. Dodać mąkę z orzechami, delikatnie wymieszać.",
+			"kind": "step"
+		},
+		{
+			"text": "W osobnym naczyniu ubić na sztywno białka. Stopniowo, łyżka po łyżce, dodawać pozostały cukier (pół szklanki), miksując.",
+			"kind": "step"
+		},
+		{
+			"text": "Ubite białka dodawać do masy z żółtkami, stopniowo, wymieszać szpatułką.",
+			"kind": "step"
+		},
+		{
+			"text": "3 okrągłe formy o średnicy 23 cm wysmarować masłem i wyłożyć papierem do pieczenia (samo dno). Pomiędzy nie równo rozdzielić masę biszkoptowo – orzechową. Wyrównać.",
+			"kind": "step"
+		},
+		{
+			"text": "Piec w temperaturze 175ºC przez około 18 – 22 minuty, do tzw. suchego patyczka. Wyjąć z piekarnika, wystudzić (mogą delikatnie opaść), uwolnić z formy.",
+			"kind": "step"
+		},
+		{
+			"text": "Na paterze położyć pierwszy z blatów biszkoptowych, posmarować go 1/3 szklanki sosu malinowego, poczekać 20 minut, wyłożyć 3/4 szklanki kremu kawowego, wyrównać. Na wierzch położyć drugi blat ciasta, posmarować sosem malinowym, odczekać 20 minut i wyłożyć kolejne 3/4 szklanki kremu kawowego. Przykryć ostatnim blatem ciasta. Wierzch i boku ozdobić pozostałym kremem. Dowolnie udekorować.",
+			"kind": "step"
+		},
+		{
+			"text": "* Dodatkowo można zredukować ilość sosu gotując go przez kilka minut (bez pokrywki), ja tak zrobiłam, ponieważ wydawał mi się zbyt rzadki; z braku malin można zamiast tej warstwy wykorzystać 2/3 szklanki dżemu malinowego bezpestkowego (lub przetartego przez sitko).",
+			"kind": "step"
+		},
+		{
+			"text": "** Jeśli nie posiadacie malaksera można dodać już zmielonych orzechów laskowych i wymieszać z podanymi składnikami.",
+			"kind": "step"
+		}
+	],
+	"categories": [],
+	"ingredientCount": 13,
+	"instructionCount": 15
+}
