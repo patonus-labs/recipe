@@ -1,0 +1,16 @@
+{
+  "python_class": "SprinkleBakes",
+  "python_module": "rcpr",
+  "hosts": [
+    "sprinklebakes.com"
+  ],
+  "fixtures": [
+    "testdata/sites/sprinklebakes.com/bourbon-ball-brownies.html",
+    "testdata/sites/sprinklebakes.com/pumpkin-cranberry-oatmeal-cookies.html"
+  ],
+  "implemented_fields": [
+    "host",
+    "instructions"
+  ],
+  "go_file": "internal/sites/sprinkle_bakes.go"
+}

@@ -1,0 +1,59 @@
+{
+	"name": "Rogaliki waniliowe, austriackie ciasteczka na święta",
+	"description": "Kruche rogaliki z mielonymi migdałami obtoczone w cukrze pudrze z wanilią, znane jako Vanillekipferl. Proste ciasteczka świąteczne, które długo zachowują świeżość.",
+	"imageUrl": "https://bulgot.pl/wp-content/uploads/2026/12/bdk-schema/rogaliki-waniliowe-1x1.webp",
+	"ingredients": [
+		"250 g mąki pszennej",
+		"200 g zimnego masła",
+		"100 g mielonych migdałów lub orzechów laskowych",
+		"70 g cukru pudru",
+		"2 żółtka",
+		"szczypta soli",
+		"Do obtoczenia: 80 g cukru pudru, 1 laska wanilii lub 2 opakowania cukru z prawdziwą wanilią"
+	],
+	"instructions": [
+		{
+			"text": "Przesiej mąkę z cukrem pudrem i solą, a potem dodaj mielone migdały.",
+			"imageUrl": "https://bulgot.pl/wp-content/uploads/2026/12/rogaliki-waniliowe.webp",
+			"kind": "step"
+		},
+		{
+			"text": "Dodaj masło pokrojone w kostkę i żółtka. Szybko zagnieć gładkie ciasto.",
+			"imageUrl": "https://bulgot.pl/wp-content/uploads/2026/12/rogaliki-waniliowe.webp",
+			"kind": "step"
+		},
+		{
+			"text": "Uformuj z ciasta wałek, owiń folią i schłódź w lodówce przez 30 minut.",
+			"imageUrl": "https://bulgot.pl/wp-content/uploads/2026/12/rogaliki-waniliowe.webp",
+			"kind": "step"
+		},
+		{
+			"text": "Rozgrzej piekarnik do 170°C (góra i dół) i wyłóż blachy papierem do pieczenia.",
+			"imageUrl": "https://bulgot.pl/wp-content/uploads/2026/12/rogaliki-waniliowe.webp",
+			"kind": "step"
+		},
+		{
+			"text": "Odrywaj kawałki ciasta wielkości orzecha włoskiego, formuj wałeczki długości około 6 cm z cieńszymi końcami i zaginaj je w rogaliki.",
+			"imageUrl": "https://bulgot.pl/wp-content/uploads/2026/12/rogaliki-waniliowe.webp",
+			"kind": "step"
+		},
+		{
+			"text": "Piecz 12 do 14 minut, aż końce lekko się zezłocą. Środek ma pozostać jasny.",
+			"imageUrl": "https://bulgot.pl/wp-content/uploads/2026/12/rogaliki-waniliowe.webp",
+			"kind": "step"
+		},
+		{
+			"text": "Wymieszaj cukier puder z ziarenkami wyskrobanymi z laski wanilii.",
+			"imageUrl": "https://bulgot.pl/wp-content/uploads/2026/12/rogaliki-waniliowe.webp",
+			"kind": "step"
+		},
+		{
+			"text": "Odczekaj 3 do 5 minut i obtocz jeszcze ciepłe rogaliki w cukrze. Po wystudzeniu obtocz je drugi raz.",
+			"imageUrl": "https://bulgot.pl/wp-content/uploads/2026/12/rogaliki-waniliowe.webp",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Ciasteczka"
+	]
+}

@@ -1,0 +1,42 @@
+{
+	"name": "Five Ingredient Blender Muffins",
+	"description": "Five Ingredient Blender Muffins are a quick, healthy and gluten-free treat your family can grab and take on the run. They are easy to throw in the blender and way healthier than packaged muffins.",
+	"imageUrl": "https://www.seasonalcravings.com/wp-content/uploads/2016/06/fiveingredientmuffins20ps.jpg",
+	"ingredients": [
+		"1/2 cup cashew butter",
+		"1 ripe banana",
+		"1 egg",
+		"1/2 tsp baking powder",
+		"1 tbsp pure maple syrup",
+		"Toppings: chocolate chips (fruit, chia seeds, coconut, cocoa nibs, bacon))"
+	],
+	"instructions": [
+		{
+			"text": "Preheat oven to 375º.",
+			"kind": "step"
+		},
+		{
+			"text": "Put all ingredients into a blender and mix.",
+			"kind": "step"
+		},
+		{
+			"text": "Spray muffin pan with cooking spray.",
+			"kind": "step"
+		},
+		{
+			"text": "Spoon batter into muffin pans halfway full.",
+			"kind": "step"
+		},
+		{
+			"text": "Bake for 6-9 minutes.",
+			"kind": "step"
+		},
+		{
+			"text": "I doubled this to make 24 mini muffins.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Breakfast"
+	]
+}

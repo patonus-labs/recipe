@@ -1,0 +1,49 @@
+{
+	"name": "Banana Bread",
+	"description": "This classic banana bread recipe is wonderfully spiced with cinnamon, cardamom and cloves.",
+	"imageUrl": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/WW2VMTLGCQX342QV65E7G32ZAE.jpg\u0026w=1100",
+	"ingredients": [
+		"3 large very ripe bananas, peeled and mashed (1 1/2 cups)",
+		"3 large eggs",
+		"1 stick (8 tablespoons/113 grams) unsalted butter, melted and cooled",
+		"1/2 cup (100 grams) granulated sugar",
+		"1/2 cup (110 grams) packed light or dark brown sugar",
+		"1 teaspoon vanilla extract",
+		"2 cups (250 grams) all-purpose flour",
+		"2 teaspoons baking powder",
+		"1 teaspoon ground cinnamon",
+		"1/2 teaspoon ground cardamom",
+		"1/2 teaspoon ground clove",
+		"1/2 teaspoon fine salt",
+		"1/2 cup (85 grams) chopped unsweetened or dark chocolate chips or discs (optional)"
+	],
+	"instructions": [
+		{
+			"text": "Position a rack in the middle of the oven and preheat to 350 degrees. Line a 9-by-5-inch loaf pan with parchment paper, leaving at least 1 inch of overhang on the long sides.",
+			"kind": "step"
+		},
+		{
+			"text": "In a large bowl, mix together the bananas, eggs, butter, granulated sugar, brown sugar and vanilla until evenly combined. In a separate medium bowl, whisk together the flour, baking powder, cinnamon, cardamom, cloves and salt until combined.",
+			"kind": "step"
+		},
+		{
+			"text": "Add the dry ingredients to the banana mixture and stir just enough to incorporate, scraping down the sides and bottom of the bowl with a rubber spatula and stirring in any streaks. Fold in the chocolate pieces, if using.",
+			"kind": "step"
+		},
+		{
+			"text": "Scrape the batter into the prepared loaf pan and smooth out the top. (If you want a split top, run a wet butter knife down the center of the loaf pan 1/2 to 1 inch deep.)",
+			"kind": "step"
+		},
+		{
+			"text": "Bake for 1 hour to 1 hour 10 minutes, or until a tester inserted into the center comes out mostly clean with a few crumbs (wipe it off and retest if you encounter chocolate) and the top is browned.",
+			"kind": "step"
+		},
+		{
+			"text": "Let the loaf cool in the pan for 10 to 15 minutes, then use the parchment overhang to gently lift it out and transfer it to a wire rack or serving tray. Serve the slices warm or at room temperature.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Bread"
+	]
+}

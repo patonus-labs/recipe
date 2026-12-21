@@ -1,0 +1,16 @@
+{
+  "python_class": "HomesickTexan",
+  "python_module": "rcpr",
+  "hosts": [
+    "homesicktexan.com"
+  ],
+  "fixtures": [
+    "testdata/sites/homesicktexan.com/jalapeno-jelly.html",
+    "testdata/sites/homesicktexan.com/pumpkin-snickerdoodle-bars.html"
+  ],
+  "implemented_fields": [
+    "category",
+    "description"
+  ],
+  "go_file": "internal/sites/homesick_texan.go"
+}

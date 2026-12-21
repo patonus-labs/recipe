@@ -1,0 +1,46 @@
+{
+	"name": "Oven Roasted Diced Sweet Potatoes",
+	"description": "Simple diced sweet potatoes smothered in savory oregeno and lots of butter is a delicious way to enjoy the underrated sweet potato vegetable. Marshmallows isn't the only way to bite into a sweet potato!",
+	"imageUrl": "https://www.saltysidedish.com/wp-content/uploads/2020/04/oven-roasted-sweet-potatoes-savory-recipe.jpg",
+	"ingredients": [
+		"2 tablespoons cooking oil",
+		"3 sweet potatoes (peeled and cut into 1/2\" pieces)",
+		"1/4 teaspoon oregano",
+		"1/4 teaspoon salt",
+		"1/4 teaspoon black pepper",
+		"butter for serving"
+	],
+	"instructions": [
+		{
+			"text": "Preheat the oven to 350°F and grease an oven-safe baking dish with nonstick cooking spray.",
+			"kind": "step"
+		},
+		{
+			"text": "Peel and dice the sweet potatoes into 1/2-inch pieces, ensuring they're all similar in size for even cooking.",
+			"kind": "step"
+		},
+		{
+			"text": "Place the sweet potatoes in the baking dish, drizzle with oil, and toss to coat evenly.",
+			"kind": "step"
+		},
+		{
+			"text": "In a small bowl, mix the oregano, salt, and pepper, then sprinkle the seasoning over the sweet potatoes.",
+			"kind": "step"
+		},
+		{
+			"text": "Cover the dish with foil and bake for 20 minutes.",
+			"kind": "step"
+		},
+		{
+			"text": "Remove the foil and continue baking for another 20 minutes or until the potatoes are fork-tender.",
+			"kind": "step"
+		},
+		{
+			"text": "Serve with a generous amount of butter.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Side Dishes"
+	]
+}

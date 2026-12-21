@@ -1,0 +1,16 @@
+{
+  "python_class": "MojeGotowanie",
+  "python_module": "rcpr",
+  "hosts": [
+    "mojegotowanie.pl"
+  ],
+  "fixtures": [
+    "testdata/sites/mojegotowanie.pl/sernik-baskijski.html",
+    "testdata/sites/mojegotowanie.pl/zupa-klopsowa.html"
+  ],
+  "implemented_fields": [
+    "ingredients",
+    "instructions"
+  ],
+  "go_file": "internal/sites/moje_gotowanie.go"
+}

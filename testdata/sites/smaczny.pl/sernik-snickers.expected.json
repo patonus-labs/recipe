@@ -1,0 +1,39 @@
+{
+	"name": "Sernik Snickers",
+	"description": "Sernik na kruchym cieście z masą twarogową, rodzynkami i aromatem pomarańczowym, zwieńczony karmelem i orzechami włoskimi w stylu Snickers.",
+	"imageUrl": "https://img.smaczny.pl/recipes/v1/recipe-3103.jpg",
+	"ingredients": [
+		"1 szklanka mąki pszennej",
+		"2 łyżki cukru",
+		"1 jajko",
+		"5 dag masła",
+		"1 łyżeczka proszku do pieczenia",
+		"1 kg mielonego twarogu",
+		"8 jajek",
+		"1 szklanka cukru pudru",
+		"25 dag margaryny Kasia",
+		"2 łyżki mąki ziemniaczanej",
+		"2 łyżki mąki pszennej",
+		"aromat pomarańczowy",
+		"10 dag rodzynek",
+		"1 puszka mleka skondensowanego słodzonego",
+		"20 dag orzechów włoskich"
+	],
+	"instructions": [
+		{
+			"text": "Do mąki pszennej dodać cukier, jajko, masło i proszek do pieczenia. Wszystko razem wymieszać i zagnieść ciasto. Włożyć do wyłożonej papierem do pieczenia prostokątnej formy o wymiarach 25 na 36 cm. Piec około 12 minut w temperaturze 180 st. C.",
+			"kind": "step"
+		},
+		{
+			"text": "Żółtka zmiksować z cukrem pudrem. Dalej ucierając dodawać miękką margarynę. Gdy powstanie jednolita masa, dodawać po trochu twaróg, mąkę ziemniaczaną, mąką pszenną i aromat pomarańczowy. Na koniec dodać rodzynki (wcześniej namoczone w ciepłej wodzie z aromatem pomarańczowym) i ubitą pianę z białek. Wszystko razem delikatnie wymieszać i wyłożyć na podpieczony spód. Włożyć do nagrzanego piekarnika i piec około 55 minut w temperaturze 180 st. C.",
+			"kind": "step"
+		},
+		{
+			"text": "Na jeszcze ciepły sernik wyłożyć ciepły karmel, a na nim wyłożyć pokrojone orzechy włoskie. Puszkę mleka skondensowanego słodzonego należy wcześniej ugotować. Puszkę należy włożyć do dużego garnka z wodą i gotować pod przykryciem na średnim ogniu przez 3 godziny. Puszka ma być cały czas zakryta wodą.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Ciasta i słodkości"
+	]
+}

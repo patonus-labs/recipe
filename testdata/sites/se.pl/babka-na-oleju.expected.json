@@ -1,0 +1,49 @@
+{
+	"name": "Puszysta, delikatna i długo świeża. Ta babka na oleju siostry Anastazji to pewniak do kawy i na święta",
+	"description": "Babka na oleju siostry Anastazji to jeden z tych przepisów, które nigdy nie zawodzą – jest puszysta, wilgotna i długo zachowuje świeżość. Sekret tkwi w prostym składniku, który zastępuje masło i sprawia, że ciasto wychodzi idealne nawet początkującym. Jeśli szukasz niezawodnego wypieku na Wielkanoc lub do kawy, ten przepis naprawdę robi robotę.",
+	"imageUrl": "https://cdn.galleries.smcloud.net/thumbs/gf-rgtz-bmHr-s6pZ_babka-na-oleju-siostry-anastazji-15-j.jpg",
+	"ingredients": [
+		"4 duże jajka",
+		"15 dag mąki pszennej tortowej",
+		"10 dag cukru",
+		"125 ml oleju rzepakowego lub słonecznikowego",
+		"2 łyżeczki ciemnego kakao",
+		"1 łyżeczka proszku do pieczenia",
+		"opcjonalnie: łyżka jogurtu dla jeszcze większej wilgotności",
+		"opcjonalnie: 1 łyżeczka ekstraktu waniliowego albo odrobina skórki cytrynowej",
+		"cukier puder do oprószenia"
+	],
+	"instructions": [
+		{
+			"text": "Na początek nagrzej piekarnik do 180°C. Formę do babki dokładnie posmaruj tłuszczem i oprósz mąką albo bułką tartą, żeby ciasto po upieczeniu łatwo odchodziło od brzegów.",
+			"kind": "step"
+		},
+		{
+			"text": "Mąkę przesiej razem z proszkiem do pieczenia. Ten prosty ruch naprawdę robi różnicę, bo napowietrza suche składniki i pomaga uzyskać lżejszą strukturę ciasta.",
+			"kind": "step"
+		},
+		{
+			"text": "Białka oddziel od żółtek i ubij na sztywną pianę. Następnie, cały czas miksując, dosypuj stopniowo cukier. Gdy masa stanie się lśniąca i gęsta, dodawaj po jednym żółtku. Jeśli chcesz, na tym etapie możesz dodać wanilię albo odrobinę skórki cytrynowej.",
+			"kind": "step"
+		},
+		{
+			"text": "Do puszystej masy wlewaj partiami olej i dosypuj mąkę z proszkiem do pieczenia, najlepiej na zmianę. Mieszaj krótko, tylko do połączenia składników. Dzięki temu masa zostanie lekka i nie straci puszystości.",
+			"kind": "step"
+		},
+		{
+			"text": "Większą część ciasta przelej do formy. Do pozostałej dodaj kakao, delikatnie wymieszaj i wyłóż na jasną warstwę. Lekko przeciągnij patyczkiem lub łyżką, żeby powstał efekt marmurka.",
+			"kind": "step"
+		},
+		{
+			"text": "Wstaw formę do nagrzanego piekarnika i piecz około 40 minut. Pod koniec sprawdź patyczkiem, czy środek jest już suchy. Po upieczeniu zostaw babkę na kilka minut w formie, potem ostrożnie wyjmij ją na kratkę do całkowitego ostudzenia.",
+			"kind": "step"
+		},
+		{
+			"text": "Przed podaniem oprósz cukrem pudrem. Taka babka świetnie smakuje sama, ale można podać ją także z lukrem cytrynowym albo cienką polewą czekoladową.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Ciasta bazowe"
+	]
+}

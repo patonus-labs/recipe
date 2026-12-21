@@ -1,0 +1,37 @@
+{
+	"name": "Szybka meksykańska kukurydza",
+	"description": "Sezon na kukurydzę, choć krótki, zachęca nas do spojrzenia na przepisy z regionów, gdzie kukurydza jest smacznym składnikiem codziennego jadłospisu. Taką podróż palcem po mapie dobrze zacząć oczywiście od Meksyku (thank you, captain obvious!).",
+	"imageUrl": "https://jadlonomia.com/wp-content/uploads/2020/09/IMG_5705-1444x443.jpg",
+	"ingredients": [
+		"2 kolby kukurydzy",
+		"olej",
+		"sól",
+		"100 g pomidorków koktajlowych",
+		"1/4 pęczka świeżej kolendry",
+		"1/4 pęczka szczypiorku",
+		"2 – 3 łyżki soku z limonki",
+		"kawałek świeżej papryczki lub szczypta chili"
+	],
+	"instructions": [
+		{
+			"text": "Kolby kukurydzy obrać z liści. Z każdej kolby oskrobać ziarna metodą przedstawioną na zdjęciu – kolbę włożyć do miski i ścinać ostrym nożem ziarna. Dzięki temu nie skaczą po całej kuchni. Oskrobane kolby zachować, można na nim zrobić zupę.",
+			"kind": "step"
+		},
+		{
+			"text": "W dużej patelni rozgrzać 2 – 3 łyżki oleju. Dodać kukurydzę i smażyć na dużym ogniu przez 2 – 3 minuty nie mieszając. Następnie dość hojnie posolić, pomieszać i smażyć kolejne 2 – 3 minuty. Potem zmniejszyć ogień i smażyć częściej mieszając jakieś 5 – 6 minut, do momentu, aż będzie miękka i karmelowa, rumiana na końcach ziaren.",
+			"kind": "step"
+		},
+		{
+			"text": "W międzyczasie posiekać zioła i ostrą papryczkę. Pomidorki pokroić w plastry.",
+			"kind": "step"
+		},
+		{
+			"text": "Kiedy kukurydza będzie gotowa połączyć z przygotowanymi składnikami, wycisnąć na nią sok z limonki i dokładnie wymieszać. Dobre tuż po przygotowaniu na ciepło oraz na zimno. Pyszne na poważny obiad z chili sin carne lub w wrapie z pastą z czerwonej fasoli.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"lunche do pracy",
+		"przystawki"
+	]
+}

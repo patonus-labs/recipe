@@ -1,0 +1,51 @@
+{
+	"name": "Aloo Gobi (Indian Potatoes and Cauliflower)",
+	"description": "This easy aloo gobi recipe cooks potatoes and cauliflower in one pan with cumin, turmeric, ginger and garam masala for a flavor-packed, naturally vegan Indian side or main dish.",
+	"imageUrl": "https://ohmyveggies.com/wp-content/uploads/2026/11/aloo-gobi-square.jpg",
+	"ingredients": [
+		"2 tablespoons vegetable oil",
+		"1 medium yellow onion (coarsely chopped)",
+		"3 garlic cloves (finely chopped)",
+		"2 teaspoons fresh ginger (peeled and minced)",
+		"1 green chili (jalapeño or serrano, sliced)",
+		"1/2 teaspoon cumin seeds",
+		"1 1/2 pounds russet potatoes (about 2 large, peeled and cut into 1-inch cubes)",
+		"1 pound cauliflower (about 1 medium head, cut into 2-inch florets)",
+		"1/2 teaspoon sea salt",
+		"1/2 teaspoon ground turmeric",
+		"1 1/2 - 2 cups water",
+		"1 large tomato (cut into 1-inch cubes)",
+		"1/2 teaspoon garam masala",
+		"1/2 cup fresh cilantro (chopped)"
+	],
+	"instructions": [
+		{
+			"text": "Heat the oil in a large, wide saucepan or deep skillet over medium heat. Add the cumin seeds and let them sizzle until they darken a shade and smell toasty, about 30 seconds.",
+			"kind": "step"
+		},
+		{
+			"text": "Add the onion and cook, stirring often, until soft and translucent, 4-5 minutes. Add the garlic, ginger and green chili and cook for 1 minute more, until fragrant.",
+			"kind": "step"
+		},
+		{
+			"text": "Add the potatoes, cauliflower, salt and turmeric. Stir to coat the vegetables in the spiced oil and cook, stirring frequently, for 4-5 minutes.",
+			"kind": "step"
+		},
+		{
+			"text": "Pour in 1 1/2 cups of water and bring to a boil. Reduce the heat to a simmer, cover and cook, stirring gently now and then, until the potatoes and cauliflower are fork-tender and most of the liquid has been absorbed, 15-20 minutes. Add a splash more water (up to 1/2 cup) only if the pan gets dry before the vegetables are tender. If liquid remains at the end, uncover and simmer for a few minutes; the dish should be thick and fairly dry.",
+			"kind": "step"
+		},
+		{
+			"text": "Stir in the tomato and cook for 2-3 minutes, until just softened. Sprinkle in the garam masala and cilantro, toss gently and taste for salt.",
+			"kind": "step"
+		},
+		{
+			"text": "Serve hot with basmati rice or Indian bread.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Main Course",
+		"Side Dish"
+	]
+}

@@ -1,0 +1,16 @@
+{
+  "python_class": "SlenderKitchen",
+  "python_module": "rcpr",
+  "hosts": [
+    "slenderkitchen.com"
+  ],
+  "fixtures": [
+    "testdata/sites/slenderkitchen.com/easy-turkey-chili.html",
+    "testdata/sites/slenderkitchen.com/healthy-cabbage-soup.html"
+  ],
+  "implemented_fields": [
+    "host",
+    "instructions"
+  ],
+  "go_file": "internal/sites/slender_kitchen.go"
+}

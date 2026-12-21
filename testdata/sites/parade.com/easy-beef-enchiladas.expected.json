@@ -1,0 +1,76 @@
+{
+	"name": "Best Easy Beef Enchilada Recipe",
+	"description": "This best beef enchilada recipe has a short ingredient list and can be on the table in under one hour.",
+	"imageUrl": "https://parade.com/.image/w_1200,h_630,g_auto,c_fill/MTkwNTgwMTcyMDUxMTk1MDA1/beefenchiladas-parade.jpg",
+	"ingredients": [
+		"8 flour tortillas, soft taco size",
+		"1 lb ground beef",
+		"Salt",
+		"Pepper",
+		"1 (16-oz) jar picante sauce , divided",
+		"8 oz shredded sharp cheddar cheese, divided",
+		"sour cream, for garnish",
+		"green onions, for garnish"
+	],
+	"instructions": [
+		{
+			"text": "Preheat oven to 325°F.",
+			"kind": "step"
+		},
+		{
+			"text": "Wrap tortillas in foil.",
+			"kind": "step"
+		},
+		{
+			"text": "Place on oven rack and warm for 5-7 minutes.",
+			"kind": "step"
+		},
+		{
+			"text": "Remove and increase heat to 350°F.",
+			"kind": "step"
+		},
+		{
+			"text": "In a large skillet, brown beef seasoned with salt and pepper, until no longer pink.",
+			"kind": "step"
+		},
+		{
+			"text": "Drain if necessary.",
+			"kind": "step"
+		},
+		{
+			"text": "Add ½ cup picante sauce and 1 cup cheese.",
+			"kind": "step"
+		},
+		{
+			"text": "Mix well and cook until combined, just a few minutes.",
+			"kind": "step"
+		},
+		{
+			"text": "Spread ½ cup picante sauce in bottom of 9x13 pan.",
+			"kind": "step"
+		},
+		{
+			"text": "Spoon 2-3 tablespoons of beef mixture down center of each tortilla.",
+			"kind": "step"
+		},
+		{
+			"text": "Roll and place seam side down in pan.",
+			"kind": "step"
+		},
+		{
+			"text": "Top with remaining picante sauce and cheese.",
+			"kind": "step"
+		},
+		{
+			"text": "Bake uncovered for 20 minutes until heated through and cheese melts.",
+			"kind": "step"
+		},
+		{
+			"text": "Top with sour cream and green onions, if desired.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Recipes"
+	]
+}

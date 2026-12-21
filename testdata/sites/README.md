@@ -1,9 +1,12 @@
 # Committed site fixtures
 
-These fixtures back the rcpr extension ports. They were copied from rcpr's
-`apps/backend/internal/scraper/testdata` and reviewed for distribution in this
-repository. They are not part of the pinned recipe-scrapers corpus and are not
-used by the upstream parity gate.
+These fixtures back the rcpr extension ports. The original five site
+directories were copied from rcpr's `apps/backend/internal/scraper/testdata`
+and reviewed for distribution in this repository. The later extension fixtures
+are reviewed public recipe-page snapshots fetched from the live sites (or
+Wayback Machine captures where a live host blocks access). They are not part
+of the pinned recipe-scrapers corpus and are not used by the upstream parity
+gate.
 
 Each host directory has:
 

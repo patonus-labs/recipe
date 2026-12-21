@@ -1,0 +1,34 @@
+{
+	"name": "Spiced Peaches",
+	"description": "I've used bottled peaches, I've used canned peaches, and it honestly doesn't matter which, but I'm afraid you have to resist the peaches canned in fruit juice rather than syrup. If you can find only slices, not halves, so be it. This is a beautiful condiment to eat with roast ham, hot or cold, and I love it with cheese too. It makes the kitchen feel like a proper holiday kitchen, and it's a very good thing to take with you if you are going to someone's house for Christmas lunch — beautiful in old-fashioned glass jars. And please read the Additional Information section at the end of the recipe before proceeding.",
+	"imageUrl": "http://www.nigella.com/assets/uploads/recipes/img_4134-6b29066971a7a.jpg",
+	"ingredients": [
+		"800 grams canned peach halves in syrup",
+		"1 tablespoon rice wine vinegar (or white wine vinegar)",
+		"2 short cinnamon sticks",
+		"1 x 4 centimetres piece of fresh ginger (peeled and sliced thinly into rounds)",
+		"½ teaspoon dried chilli flakes",
+		"½ teaspoon Maldon sea salt flakes (or ¼ teaspoon table salt)",
+		"¼ teaspoon whole black peppercorns",
+		"3 cloves"
+	],
+	"instructions": [
+		{
+			"text": "Empty the cans of peaches with their syrup into a saucepan.",
+			"kind": "step"
+		},
+		{
+			"text": "Add the vinegar, cinnamon, sliced ginger, chilli flakes, salt, peppercorns and cloves.",
+			"kind": "step"
+		},
+		{
+			"text": "Bring the pan to the boil, and let the contents bubble for a minute or so, then turn off the heat and leave in the pan to keep warm.",
+			"kind": "step"
+		},
+		{
+			"text": "Serve the peaches with a hot ham, letting people take a peach half each and some of the spiced juice. (Any leftover spiced peaches can, and should, be stored in a jar and then eaten cold with cold ham.)",
+			"kind": "step"
+		}
+	],
+	"categories": []
+}

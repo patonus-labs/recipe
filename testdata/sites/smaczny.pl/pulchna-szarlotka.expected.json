@@ -1,0 +1,34 @@
+{
+	"name": "Pulchna szarlotka",
+	"description": "Pulchna szarlotka — puszyste ciasto biszkoptowe z duszonymi jabłkami i kisielem cytrynowym. Soczysta i aromatyczna, posypana cukrem pudrem.",
+	"imageUrl": "https://img.smaczny.pl/recipes/v1/recipe-161.jpg",
+	"ingredients": [
+		"5 jajek",
+		"1 szklanka cukru",
+		"1 1/2 szklanki mąki pszennej",
+		"1/2 szklanki mąki ziemniaczanej",
+		"1 1/2 łyżeczki proszku do pieczenia",
+		"25 dag margaryny",
+		"1 kg jabłek",
+		"1 kisiel cytrynowy",
+		"3 łyżki cukru",
+		"cukier puder"
+	],
+	"instructions": [
+		{
+			"text": "Jabłka obrać i pokroić w ósemki. Smażyć z cukrem około 15 minut. Ostudzić, dodać kisiel w proszku i dokładnie wymieszać.",
+			"kind": "step"
+		},
+		{
+			"text": "Białka ubić, dodać cukier, a następnie żółtka i dalej ubijać. Mąkę pszenną, ziemniaczaną i proszek do pieczenia połączyć, dodać do ubitych jajek. Następnie dodać roztopioną gorącą margarynę i wszystko razem delikatnie wymieszać.",
+			"kind": "step"
+		},
+		{
+			"text": "Połowę ciasta wylać na wysmarowaną tłuszczem prostokątną formę o wymiarach 25 na 36 cm i wstawić do nagrzanego piekarnika do 180 st. C na 15 minut. Na podpieczone ciasto wyłożyć jabłka i przykryć pozostałym ciastem. Całość piec przez 45 minut. Ostudzić i posypać cukrem pudrem.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Ciasta i słodkości"
+	]
+}

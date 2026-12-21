@@ -1,0 +1,43 @@
+{
+	"name": "Traditional Key Lime Pie Recipe",
+	"description": "Quick and easy key lime pie recipe starts with a graham cracker crust and filling of egg yolks, sweetened condensed milk, key lime juice \u0026 zest.",
+	"imageUrl": "https://www.browneyedbaker.com/wp-content/uploads/2012/05/key-lime-pie-2-SM.jpg",
+	"ingredients": [
+		"4 teaspoons grated key lime zest",
+		"4 egg yolks",
+		"14 ounces sweetened condensed milk",
+		"½ cup fresh key lime juice",
+		"2 cups graham cracker crumbs (approximately 14 full graham crackers)",
+		"1/3 cup light brown sugar",
+		"1/2 cup unsalted butter (melted)",
+		"Pinch salt",
+		"1½ cups heavy cream (chilled)",
+		"½ cup powdered sugar",
+		"½ teaspoon vanilla extract"
+	],
+	"instructions": [
+		{
+			"text": "Preheat oven to 350 degrees F.",
+			"kind": "step"
+		},
+		{
+			"text": "Make the Filling: Whisk the lime zest and egg yolks in a medium bowl for 2 minutes. Whisk in the sweetened condensed milk, then the lime juice. Set aside at room temperature to thicken while you prepare the crust.",
+			"kind": "step"
+		},
+		{
+			"text": "Make the Crust: In a medium bowl, stir together the graham cracker crumbs, brown sugar, and salt, ensuring no lumps of brown sugar remain. Drizzle the melted butter over the graham cracker mixture and toss to combine with a fork, ensuring the mixture is evenly moistened. Press the crust mixture evenly into the bottom and sides of a 9-inch pie plate, and pack tightly using the back of a measuring cup. Bake for 10 minutes; transfer to a wire rack to cool to room temperature.",
+			"kind": "step"
+		},
+		{
+			"text": "Once the crust has cooled to room temperature, pour the lime filling into the crust. Bake until the center is set yet still wiggly when jiggled, 15 to 17 minutes. Return the pie to a wire rack; cool to room temperature. Refrigerate until well-chilled, at least 3 hours, or overnight.",
+			"kind": "step"
+		},
+		{
+			"text": "Make the Whipped Cream: Using an electric mixer, whip the cream on medium speed until soft peaks form. At this point, add the powdered sugar, a small amount at a time, then the vanilla extract, while continuing to whip the cream until stiff peaks form. Decoratively pipe the whipped cream over the filling or spread the whipped cream evenly with a spatula. Garnish with lime slices, if desired, and serve. Cover leftovers with plastic wrap and refrigerate for up to 3 days.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Dessert"
+	]
+}

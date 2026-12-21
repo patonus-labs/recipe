@@ -1,0 +1,24 @@
+{
+	"name": "Szynka pieczona w musztardowo-miodowej marynacie",
+	"description": "Szynka pieczona w marynacie musztardowo-miodowej posmakuje wszystkim mięsożercom. Mięsko robi się błyskawicznie, a efekt jest genialny. Podawajcie z ulubionymi dodatkami i obiad gotowy.",
+	"imageUrl": "https://pliki.doradcasmaku.pl/szynka-pieczona-w-musztardowo-miodowej-marynacie0-4.jpg",
+	"ingredients": [
+		"czosnek 2 ząbki",
+		"oliwa 1 łyżka",
+		"musztarda 2 łyżki",
+		"miód 1 łyżka",
+		"Pieprz czarny mielony Prymat",
+		"szynka 1 kilograma",
+		"Tymianek suszony Prymat 1 łyżeczka",
+		"Sól morska jodowana drobnoziarnista Prymat"
+	],
+	"instructions": [
+		{
+			"text": "Szynkę oczyścić, wypłukać i osuszyć, natrzeć solą i pieprzem. Do naczynia żaroodpornego dodajemy miód, oliwę, przeciśnięty przez praskę czosnek, przyprawę do mięs, musztardę oraz tymianek. Wszystko dokładnie wymieszać i natrzeć dokładnie mięso. Pozostawić w naczyniu przez kilka godzin lub całą noc. Piekarnik nagrzać do 170 stopni i piec pod przykryciem przez 45 minut, kolejno ściągnąć pokrywkę, podlać powstałym sosem i piec z termoobiegiem przez 30 minut. Po zrumienieniu przewrócić mięso na drugą stronę, podlać sosem i piec przez kolejne 30 minut. Jeśli zajdzie taka potrzeba wydłużyć czas pieczenia.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Marynaty"
+	]
+}

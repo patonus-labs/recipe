@@ -1,0 +1,15 @@
+{
+  "python_class": "LoveAndOliveOil",
+  "python_module": "rcpr",
+  "hosts": [
+    "loveandoliveoil.com"
+  ],
+  "fixtures": [
+    "testdata/sites/loveandoliveoil.com/brown_butter_banana_bread.html",
+    "testdata/sites/loveandoliveoil.com/chewy_lemon_almond_crinkle_cookies.html"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": "internal/sites/love_and_olive_oil.go"
+}

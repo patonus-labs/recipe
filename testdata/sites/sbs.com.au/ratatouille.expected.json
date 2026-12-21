@@ -1,0 +1,37 @@
+{
+	"name": "Ratatouille",
+	"description": "From Provence in the south of France, this simple recipe sings with summer vegetables – eggplant, zucchini, capsicum and tomato. Guillaume likes to cook the vegetables separately first, then combine them to cook to a glorious creamy stew that reminds him of childhood summers spent in Provence. Ratatouille was made before the family went to the beach and the flavours were perfectly melded by the time they arrived home.",
+	"imageUrl": "https://assets.sbs.com.au/dims4/default/2c2df25/2147483647/strip/true/crop/1843x1037+0+96/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Ffood%2Fpublic%2FIMG_1105.jpg",
+	"ingredients": [
+		"extra virgin olive oil",
+		"2 eggplants, diced",
+		"3 garlic cloves, finely chopped",
+		"sea salt and freshly ground black pepper",
+		"4 zucchini, diced",
+		"½ bunch thyme, leaves picked",
+		"1 onion, diced",
+		"2 red capsicum, diced",
+		"1 kg tomatoes, seeded and diced",
+		"500 ml (2 cups) tomato juice",
+		"bunch of basil, chopped"
+	],
+	"instructions": [
+		{
+			"text": "Heat a generous splash of oil in a frying pan over low heat and add the eggplant and one-third of the garlic. Season with salt and pepper and sauté until tender. Tip into a large bowl.",
+			"kind": "step"
+		},
+		{
+			"text": "Return the pan to the heat and add more oil. Add the zucchini, another third of the garlic, half the thyme and some salt and pepper. Sauté until tender, then add to the bowl with the eggplant.",
+			"kind": "step"
+		},
+		{
+			"text": "Add more oil to the pan and sauté the onion, capsicum and remaining garlic and thyme until tender.",
+			"kind": "step"
+		},
+		{
+			"text": "Combine all the cooked vegetables in a pot. Add the tomatoes and juice and simmer gently for 1½ hours. Remove from the heat, taste for seasoning and stir in the basil.",
+			"kind": "step"
+		}
+	],
+	"categories": []
+}

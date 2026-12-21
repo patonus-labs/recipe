@@ -1,0 +1,15 @@
+{
+  "python_class": "BrownEyedBaker",
+  "python_module": "rcpr",
+  "hosts": [
+    "browneyedbaker.com"
+  ],
+  "fixtures": [
+    "testdata/sites/browneyedbaker.com/old_fashioned_coconut_cake.html",
+    "testdata/sites/browneyedbaker.com/key_lime_pie.html"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": "internal/sites/brown_eyed_baker.go"
+}

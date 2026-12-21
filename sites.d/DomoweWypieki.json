@@ -1,0 +1,17 @@
+{
+  "python_class": "DomoweWypieki",
+  "python_module": "rcpr",
+  "hosts": [
+    "domowe-wypieki.pl"
+  ],
+  "fixtures": [
+    "testdata/sites/domowe-wypieki.pl/szybki-piernik-bez-miksera.html",
+    "testdata/sites/domowe-wypieki.pl/monoporcje-ala-snickers.html"
+  ],
+  "implemented_fields": [
+    "category",
+    "ingredients",
+    "instructions"
+  ],
+  "go_file": "internal/sites/domowe_wypieki.go"
+}

@@ -1,0 +1,45 @@
+{
+	"name": "Eggs in a Cloud",
+	"description": "These fluffy and light Eggs In a Cloud make an impressive, yet simple, breakfast/brunch/light lunch in less than 15 minutes.",
+	"imageUrl": "https://www.thepetitecook.com/wp-content/uploads/2017/02/Eggs-in-a-Cloud-2.jpg",
+	"ingredients": [
+		"4 eggs",
+		"2 tablespoon chives (finely chopped)",
+		"a generous pinch of sea salt",
+		"freshly cracked black pepper (to taste)",
+		"1 tbsp cooked ham (finely chopped (optional))"
+	],
+	"instructions": [
+		{
+			"text": "Preheat oven to 220C / 450F, and line a baking tray with parchment paper.",
+			"kind": "step"
+		},
+		{
+			"text": "Carefully separate the egg whites from the yolk, making sure not to break the yolks.",
+			"kind": "step"
+		},
+		{
+			"text": "Add the egg whites and a pinch of salt in a stand mixer with a whisk attachment, and whisk the egg whites until stiff peaks form. Gently mix in the chives and bacon bits (optional)",
+			"kind": "step"
+		},
+		{
+			"text": "Spoon the egg whites mixture into even little clouds over your prepared baking tray.",
+			"kind": "step"
+		},
+		{
+			"text": "Arrange the baking tray the middle rack of your oven, and bake the egg whites for 3 minutes.",
+			"kind": "step"
+		},
+		{
+			"text": "Gently place 1 egg yolk on top of each cloud, and bake for a further 3 minutes.",
+			"kind": "step"
+		},
+		{
+			"text": "Remove from the oven and serve immediately, with freshly cracked black pepper on top.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Breakfast"
+	]
+}

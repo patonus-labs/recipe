@@ -1,0 +1,60 @@
+{
+	"name": "Cast Iron Dutch Oven Chili",
+	"description": "Dutch Oven Chili hits the spot when you want a taste of the outdoors! Whether you’re camping, hunting, having a backyard campfire, or just want chili from a Dutch oven, this recipe won’t disappoint.",
+	"imageUrl": "https://thestayathomechef.com/wp-content/uploads/2020/04/Dutch-Oven-Chili-8.jpg",
+	"ingredients": [
+		"2 pounds beef chuck roast (cut into 1 inch cubes)",
+		"1 teaspoon salt",
+		"1 teaspoon black pepper",
+		"2 tablespoons vegetable oil",
+		"1 small white onion (diced)",
+		"1 large red bell pepper (diced)",
+		"3 ribs celery (sliced)",
+		"2 tablespoons tomato paste",
+		"1 tablespoon chili powder",
+		"2 teaspoons ground cumin",
+		"2 teaspoons paprika",
+		"1 teaspoon garlic powder",
+		"1 cup beef broth",
+		"30 ounces red kidney beans (rinsed)",
+		"15 ounces diced tomatoes",
+		"7 ounces diced green chiles",
+		"1/2 cup finely crushed tortilla chips",
+		"1 cup shredded cheddar cheese",
+		"1/2 cup sour cream",
+		"1/4 cup chopped fresh cilantro"
+	],
+	"instructions": [
+		{
+			"text": "Preheat a 12-inch (6-quart) cast iron Dutch oven over 15 briquettes for about 5 minutes. Season 2 pounds beef chuck roast with 1 teaspoon salt and 1 teaspoon black pepper.",
+			"kind": "step"
+		},
+		{
+			"text": "Add 2 tablespoons vegetable oil to the preheated Dutch oven and sear the beef cubes until browned.",
+			"kind": "step"
+		},
+		{
+			"text": "Add 1 small white onion, 1 large red bell pepper, 3 ribs celery, and 2 tablespoons tomato paste. Sauté for 5–7 minutes, until vegetables are soft.",
+			"kind": "step"
+		},
+		{
+			"text": "Stir in 1 tablespoon chili powder, 2 teaspoons ground cumin, 2 teaspoons paprika, and 1 teaspoon garlic powder. Cook for 60–90 seconds to toast the spices.",
+			"kind": "step"
+		},
+		{
+			"text": "Pour in 1 cup beef broth and add 30 ounces red kidney beans, 15 ounces diced tomatoes, and 7 ounces diced green chiles. Cover with a lid and cook for 60 minutes.",
+			"kind": "step"
+		},
+		{
+			"text": "Remove the lid and stir in 1/2 cup finely crushed tortilla chips. Let the chili rest uncovered for 10 minutes to thicken.",
+			"kind": "step"
+		},
+		{
+			"text": "Serve hot, optionally topped with 1 cup shredded cheddar cheese, 1/2 cup sour cream, and 1/4 cup chopped fresh cilantro.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Main Dish"
+	]
+}

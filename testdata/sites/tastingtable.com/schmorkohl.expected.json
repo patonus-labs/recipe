@@ -1,0 +1,74 @@
+{
+	"name": "Schmorkohl (German Braised Cabbage With Ground Beef) Recipe",
+	"description": "Hearty, rich, and ultra-savory, schmorkohl (German braised cabbage with ground beef) highlights the leafy green in all its tender, braised glory.",
+	"imageUrl": "https://www.tastingtable.com/img/gallery/schmorkohl-german-braised-cabbage-with-ground-beef-recipe/intro-1797442676.jpg",
+	"ingredients": [
+		"2 tablespoons vegetable oil, divided",
+		"1 pound ground beef",
+		"1 medium head green cabbage (about 2 pounds), cored and roughly chopped",
+		"1 large yellow onion, diced",
+		"3 cloves garlic, minced",
+		"2 tablespoons tomato paste",
+		"1 teaspoon caraway seeds",
+		"1 teaspoon sweet paprika",
+		"1 teaspoon light brown sugar",
+		"1 teaspoon salt, plus more to taste",
+		"½ teaspoon pepper",
+		"¾ cup German dunkel or lager",
+		"¾ cup beef broth",
+		"1 bay leaf",
+		"1 tablespoon apple cider vinegar",
+		"2 tablespoons unsalted butter",
+		"2 tablespoons chopped fresh parsley, for serving"
+	],
+	"instructions": [
+		{
+			"text": "Heat 1 tablespoon of oil in a large Dutch oven or braising pan over medium-high heat.",
+			"kind": "step"
+		},
+		{
+			"text": "Add the ground beef and cook until deeply browned, breaking it into bite-sized crumbles, about 5 to 7 minutes. Remove with a slotted spoon and set aside, leaving the rendered fat in the pot.",
+			"kind": "step"
+		},
+		{
+			"text": "Add the remaining tablespoon of oil and the cabbage. Cook until wilted and browned in places, about 10 minutes, stirring occasionally. Work in batches if needed.",
+			"kind": "step"
+		},
+		{
+			"text": "Add the onion and cook until softened, about 4 to 5 minutes.",
+			"kind": "step"
+		},
+		{
+			"text": "Stir in the garlic, tomato paste, caraway seeds, paprika, brown sugar, salt, and pepper. Cook until the tomato paste darkens and begins to stick to the bottom of the pot, about 2 minutes.",
+			"kind": "step"
+		},
+		{
+			"text": "Pour in the beer, scraping any browned bits from the bottom of the pot. Bring to a simmer and cook for 2 to 3 minutes.",
+			"kind": "step"
+		},
+		{
+			"text": "Return the beef to the pot and add the broth and bay leaf. Stir to combine.",
+			"kind": "step"
+		},
+		{
+			"text": "Reduce the heat to medium-low, cover, and gently simmer until the cabbage is very tender, about 20 to 25 minutes.",
+			"kind": "step"
+		},
+		{
+			"text": "Remove the lid and simmer for another 5 to 10 minutes, or until the excess liquid has reduced into a light sauce.",
+			"kind": "step"
+		},
+		{
+			"text": "Remove the bay leaf and stir in the apple cider vinegar and butter. Season to taste with salt and pepper.",
+			"kind": "step"
+		},
+		{
+			"text": "Garnish with fresh parsley and serve warm.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"dinner",
+		"side dish"
+	]
+}

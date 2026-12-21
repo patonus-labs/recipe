@@ -1,0 +1,15 @@
+{
+  "python_class": "TheStayAtHomeChef",
+  "python_module": "rcpr",
+  "hosts": [
+    "thestayathomechef.com"
+  ],
+  "fixtures": [
+    "testdata/sites/thestayathomechef.com/dutch-oven-chili.html",
+    "testdata/sites/thestayathomechef.com/popovers.html"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": "internal/sites/the_stay_at_home_chef.go"
+}

@@ -1,0 +1,16 @@
+{
+  "python_class": "GoodToKnow",
+  "python_module": "rcpr",
+  "hosts": [
+    "goodto.com",
+    "goodtoknow.co.uk"
+  ],
+  "fixtures": [
+    "testdata/sites/goodto.com/basic-cupcake-recipe.html",
+    "testdata/sites/goodto.com/mary-berrys-chocolate-cake-recipe.html"
+  ],
+  "implemented_fields": [
+    "category"
+  ],
+  "go_file": "internal/sites/good_to_know.go"
+}

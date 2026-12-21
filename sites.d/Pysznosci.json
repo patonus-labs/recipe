@@ -1,0 +1,20 @@
+{
+  "python_class": "Pysznosci",
+  "python_module": "rcpr",
+  "hosts": [
+    "pysznosci.pl"
+  ],
+  "fixtures": [
+    "testdata/sites/pysznosci.pl/domowy-smalec.html",
+    "testdata/sites/pysznosci.pl/zupa-gulaszowa.html"
+  ],
+  "implemented_fields": [
+    "title",
+    "description",
+    "image",
+    "category",
+    "ingredients",
+    "instructions"
+  ],
+  "go_file": "internal/sites/pysznosci.go"
+}

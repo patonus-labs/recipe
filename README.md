@@ -7,8 +7,9 @@ The module implements generic JSON-LD, microdata, OpenGraph, plugin,
 normalization, grouping, and notes extraction, plus site-specific scrapers for
 the complete recipe-scrapers 15.14.0 host set. The eval harness in
 [`eval/`](eval/) captures the pinned Python baseline and compares a Go
-candidate against it. Five rcpr extension sites are ported with committed local
-fixtures under [`testdata/sites/`](testdata/sites/) and [`eval/extensions/`](eval/extensions/).
+candidate against it. Seventy-three rcpr extension sites are ported with
+committed local fixtures under [`testdata/sites/`](testdata/sites/) and
+[`eval/extensions/`](eval/extensions/).
 
 Site metadata lives in [`sites.d/`](sites.d/). Generated aggregates are
 `sites.json` and `internal/sites/registry.go`; regenerate them with
@@ -76,8 +77,9 @@ Python parity to correctness:
   fixes applied
 - **26 documented upstream bugs fixed** and gated by `make eval-correctness`
   (see [`docs/correctness-fixes.md`](docs/correctness-fixes.md))
-- **5 rcpr extension sites** (aniagotuje.pl, kuchnialidla.pl, zajadam.pl,
-  gotujmy.pl, mojewypieki.com) pass **28 committed extension fixtures**
+- **73 rcpr extension sites** pass **164 committed extension fixtures**; this
+  includes the original five ports (aniagotuje.pl, kuchnialidla.pl, zajadam.pl,
+  gotujmy.pl, mojewypieki.com) plus 68 Polish and English-language recipe sites
 - `MobKitchen` is excluded because upstream has no fixture for it
 - `--mode parity` remains available as a diagnostic comparison, but it is no
   longer the merge gate
@@ -87,4 +89,4 @@ The rcpr integration boundary is documented in
 `InstructionsStructured`, and `Categories` are the contract; callers map them
 directly to their own models or cache DTO.
 
-Core library coverage is 82.6%; eval harness coverage is 37.1%.
+Core library coverage is 82.9%; eval harness coverage is 37.1%.

@@ -1,0 +1,42 @@
+{
+	"name": "Vegan banana bread",
+	"description": "Whether you’re embracing Veganuary or simply looking for a plant-based bake to satisfy your sweet tooth, this easy vegan banana bread ticks all the boxes",
+	"imageUrl": "https://static.independent.co.uk/2025/01/06/10/Vegan-Banana-Bread.jpg?width=1200\u0026height=800\u0026crop=1200:800",
+	"ingredients": [
+		"4 ripe bananas",
+		"75g vegetable oil",
+		"1 tsp vanilla extract",
+		"225g self-raising flour",
+		"2 tsp baking powder",
+		"100g light brown soft sugar"
+	],
+	"instructions": [
+		{
+			"text": "Preheat the oven to 160C.",
+			"kind": "step"
+		},
+		{
+			"text": "Mash 3 of the bananas into the measuring jug with the vegetable oil and vanilla.",
+			"kind": "step"
+		},
+		{
+			"text": "In the mixing bowl, combine the dry ingredients.",
+			"kind": "step"
+		},
+		{
+			"text": "Add the wet mix to the dry mix and combine.",
+			"kind": "step"
+		},
+		{
+			"text": "Pour into the lined loaf tin and top with the 4th banana, halved lengthways.",
+			"kind": "step"
+		},
+		{
+			"text": "Bake for 40-45 minutes until golden on top and springy to touch in the centre.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Recipes"
+	]
+}

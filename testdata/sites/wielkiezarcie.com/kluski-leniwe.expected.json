@@ -1,0 +1,22 @@
+{
+	"name": "Kluski Leniwe",
+	"description": "Wszystkie składniki łączymy a następnie formujemy wałeczki i kroimy na małe kawałki. Gotujemy w osolonej wodzie aż kluski wypłyną na wierzch, przed podaniem posypujemy cukrem",
+	"imageUrl": "http://wielkiezarcie.com/file/18241344629088048023f.jpeg",
+	"ingredients": [
+		"250 g sera białego śmietankowego w kostce",
+		"jajko",
+		"szczypta soli",
+		"1/2 szklanki mąki",
+		"cukier trzcinowy do posypania"
+	],
+	"instructions": [
+		{
+			"text": "Wszystkie składniki łączymy a następnie formujemy wałeczki i kroimy na małe kawałki. Gotujemy w osolonej wodzie aż kluski wypłyną na wierzch, przed podaniem posypujemy cukrem trzcinowym",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Potrawy mączne",
+		"Kluski, pyzy, kopytka"
+	]
+}

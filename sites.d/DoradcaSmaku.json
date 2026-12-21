@@ -1,0 +1,16 @@
+{
+  "python_class": "DoradcaSmaku",
+  "python_module": "rcpr",
+  "hosts": [
+    "doradcasmaku.pl"
+  ],
+  "fixtures": [
+    "testdata/sites/doradcasmaku.pl/szynka-pieczona.html",
+    "testdata/sites/doradcasmaku.pl/kapusta-z-grochem.html"
+  ],
+  "implemented_fields": [
+    "host",
+    "instructions"
+  ],
+  "go_file": "internal/sites/doradcasmaku.go"
+}

@@ -1,0 +1,15 @@
+{
+  "python_class": "Smaczny",
+  "python_module": "rcpr",
+  "hosts": [
+    "smaczny.pl"
+  ],
+  "fixtures": [
+    "testdata/sites/smaczny.pl/pulchna-szarlotka.html",
+    "testdata/sites/smaczny.pl/sernik-snickers.html"
+  ],
+  "implemented_fields": [
+    "instructions"
+  ],
+  "go_file": "internal/sites/smaczny.go"
+}

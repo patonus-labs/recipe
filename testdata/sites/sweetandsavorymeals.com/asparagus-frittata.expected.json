@@ -1,0 +1,65 @@
+{
+	"name": "Asparagus Frittata",
+	"description": "This asparagus Frittata is loaded with chewy veggies and four types of cheese. It's easy to make and ready in just under 40 minutes!",
+	"imageUrl": "https://sweetandsavorymeals.com/wp-content/uploads/2019/06/Asparagus-Frittata-3.jpg",
+	"ingredients": [
+		"2 tablespoons unsalted butter",
+		"1 pound asparagus (ends trimmed and cut into 1-inch pieces)",
+		"1 cup mushrooms (sliced)",
+		"1 cup cherry tomatoes (halved)",
+		"8 large eggs",
+		"1 cup shredded mozzarella cheese (divided)",
+		"1 cup shredded cheddar cheese (divided)",
+		"1/2 cup grated Parmesan cheese",
+		"1/2 cup feta cheese (crumbled)",
+		"1/2 teaspoon salt",
+		"1/2 teaspoon ground black pepper",
+		"1/2 cup green onions (chopped)",
+		"Green onions"
+	],
+	"instructions": [
+		{
+			"name": "preheat",
+			"text": "Preheat oven to 350 degrees F.",
+			"kind": "step"
+		},
+		{
+			"name": "whisk",
+			"text": "In a medium bowl, whisk eggs and add ½ cup shredded mozzarella cheese, ½ cup shredded cheddar cheese, and ½ cup grated parmesan cheese. Whisk to combine. Add salt and pepper. Set aside.",
+			"kind": "step"
+		},
+		{
+			"name": "melt",
+			"text": "Melt butter in a 10-inch cast iron skillet over medium heat.",
+			"kind": "step"
+		},
+		{
+			"name": "saute",
+			"text": "Add chopped asparagus and mushrooms, sprinkle with salt, and sauté until tender, about 5 minutes. Add tomatoes and saute for another 2 minutes.",
+			"kind": "step"
+		},
+		{
+			"name": "combine",
+			"text": "Stir the egg mixture and add it to the skillet, folding gently to combine with the veggies. Cook until almost set.",
+			"kind": "step"
+		},
+		{
+			"name": "sprinkle",
+			"text": "Sprinkle remaining ½ cup mozzarella cheese and ½ cup cheddar cheese on top. Sprinkle the feta cheese on top and green onions.",
+			"kind": "step"
+		},
+		{
+			"name": "bake",
+			"text": "Bake in the preheated oven until frittata is puffed and cheese begins to turn lightly golden in color, about 10 minutes.",
+			"kind": "step"
+		},
+		{
+			"name": "serve",
+			"text": "Garnish with green onions before serving. Cut into wedges and serve.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Breakfast"
+	]
+}

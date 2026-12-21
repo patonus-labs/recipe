@@ -1,0 +1,20 @@
+{
+  "python_class": "Rozkoszny",
+  "python_module": "rcpr",
+  "hosts": [
+    "rozkoszny.pl"
+  ],
+  "fixtures": [
+    "testdata/sites/rozkoszny.pl/perfect-crepes-chocolate-sauce.html",
+    "testdata/sites/rozkoszny.pl/tomato-soup-tahini.html"
+  ],
+  "implemented_fields": [
+    "category",
+    "description",
+    "image",
+    "ingredients",
+    "instructions",
+    "title"
+  ],
+  "go_file": "internal/sites/rozkoszny.go"
+}

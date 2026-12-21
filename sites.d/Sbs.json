@@ -1,0 +1,15 @@
+{
+  "python_class": "Sbs",
+  "python_module": "rcpr",
+  "hosts": [
+    "sbs.com.au"
+  ],
+  "fixtures": [
+    "testdata/sites/sbs.com.au/ratatouille.html",
+    "testdata/sites/sbs.com.au/frying-pan-neapolitan-pizza.html"
+  ],
+  "implemented_fields": [
+    "instructions"
+  ],
+  "go_file": "internal/sites/sbs.go"
+}

@@ -1,0 +1,20 @@
+{
+  "python_class": "MaryBerry",
+  "python_module": "rcpr",
+  "hosts": [
+    "maryberry.co.uk"
+  ],
+  "fixtures": [
+    "testdata/sites/maryberry.co.uk/classic-special-scones.html",
+    "testdata/sites/maryberry.co.uk/butternut-squash-soup.html"
+  ],
+  "implemented_fields": [
+    "category",
+    "description",
+    "image",
+    "ingredients",
+    "instructions",
+    "title"
+  ],
+  "go_file": "internal/sites/mary_berry.go"
+}

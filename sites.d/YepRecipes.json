@@ -1,0 +1,16 @@
+{
+  "python_class": "YepRecipes",
+  "python_module": "rcpr",
+  "hosts": [
+    "yeprecipes.com"
+  ],
+  "fixtures": [
+    "testdata/sites/yeprecipes.com/cobb-salad-with-red-wine-vinaigrette.html",
+    "testdata/sites/yeprecipes.com/pizza-hut-inspired-pan-pizza.html"
+  ],
+  "implemented_fields": [
+    "host",
+    "instructions"
+  ],
+  "go_file": "internal/sites/yep_recipes.go"
+}

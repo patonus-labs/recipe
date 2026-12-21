@@ -1,0 +1,46 @@
+{
+	"name": "Vegan Banana Oatmeal Cookies",
+	"description": "Soft, chewy vegan banana oatmeal cookies sweetened with ripe banana and made in one bowl with no oil, flour or added sugar. A great grab-and-go breakfast or snack.",
+	"imageUrl": "https://ohmyveggies.com/wp-content/uploads/2021/04/Vegan-Banana-Oatmeal-Cookies-1200px-square.jpg",
+	"ingredients": [
+		"1.5 cups gluten-free oats (old-fashioned rolled oats)",
+		"1/2 tsp baking powder",
+		"1/2 tsp baking soda",
+		"1/2 tsp ground cinnamon",
+		"2 tbsp chopped nuts (almonds or walnuts)",
+		"2 medium bananas (very ripe, mashed (about 3/4 cup))",
+		"1 tbsp apple cider vinegar",
+		"1/4 cup vegan chocolate chips"
+	],
+	"instructions": [
+		{
+			"text": "Preheat the oven to 350°F (180°C) and line a baking sheet with parchment paper.",
+			"kind": "step"
+		},
+		{
+			"text": "In a large mixing bowl, whisk together the oats, baking powder, baking soda and cinnamon.",
+			"kind": "step"
+		},
+		{
+			"text": "Add the mashed bananas and apple cider vinegar and stir until everything is evenly combined.",
+			"kind": "step"
+		},
+		{
+			"text": "Fold in the chocolate chips and chopped nuts.",
+			"kind": "step"
+		},
+		{
+			"text": "Scoop about 2 tablespoons of dough per cookie, roll into balls and place on the baking sheet. Flatten each to about 1/2 inch thick; they won't spread in the oven.",
+			"kind": "step"
+		},
+		{
+			"text": "Bake for 10 to 12 minutes, until the edges are golden and the tops feel set. Cool on the baking sheet for 5 minutes, then move to a wire rack to cool completely.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Breakfast",
+		"Dessert",
+		"Snack"
+	]
+}

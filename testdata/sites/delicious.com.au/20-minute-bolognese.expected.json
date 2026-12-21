@@ -1,0 +1,35 @@
+{
+	"name": "20-minute bolognese",
+	"description": "This bright and modern take on bolognese is ready in just 20 minutes.",
+	"imageUrl": "https://img.delicious.com.au/_VMMxiST/w1200-h1200-cfill-q80/del/2015/10/20-minute-healthy-bolognese-41913-2.jpg",
+	"ingredients": [
+		"2 tbs extra virgin olive oil",
+		"500g beef mince",
+		"1/3 cup (95g) tomato paste",
+		"4 garlic cloves, finely grated",
+		"1/4 cup (75g) caramelised onion jam",
+		"2 tbs soy sauce",
+		"400g can lentils, rinsed, drained",
+		"375g instant lasagna sheets",
+		"500g mixed cherry tomatoes, halved",
+		"Basil leaves and grated parmesan, to serve"
+	],
+	"instructions": [
+		{
+			"name": "Step 1",
+			"text": "Heat the oil in a large pan over high heat. Cook mince, stirring, for 3 minutes or until browned. Add tomato paste and garlic, and cook for 2 minutes, then add onion jam, soy sauce, lentils and 1 cup (250ml) water. Reduce heat to medium. Season with black pepper. Cook for 12 minutes or until slightly reduced. Remove from heat.",
+			"kind": "step"
+		},
+		{
+			"name": "Step 2",
+			"text": "Meanwhile, cook lasagna sheets in a pan of boiling salted water according to packet instructions until al dente. Drain.",
+			"kind": "step"
+		},
+		{
+			"name": "Step 3",
+			"text": "Top lasagne sheets with bolognese, tomatoes, basil and parmesan to serve.",
+			"kind": "step"
+		}
+	],
+	"categories": []
+}

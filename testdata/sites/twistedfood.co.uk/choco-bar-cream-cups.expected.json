@@ -1,0 +1,40 @@
+{
+	"name": "Choco Bar Cream Cups",
+	"description": "This years viral summer treat, except ours in only 4 ingredients!",
+	"imageUrl": "https://images.twistedfood.co.uk/wp-content/uploads/ChocoCup.jpg_fPqtiM?config=JTdCJTIyYWx0ZXJuYXRpdmVfdGV4dCUyMjolMjJDaG9jbyUyMEN1cC5qcGclMjIsJTIyY2FwdGlvbiUyMjolMjIlMjIsJTIyY29vcmRpbmF0ZXMlMjI6JTdCJTIyZGVza3RvcCUyMjolN0IlMjJsZWZ0JTIyOjAsJTIydG9wJTIyOjExNSwlMjJyaWdodCUyMjo5MDAsJTIyYm90dG9tJTIyOjcxNSwlMjJyb3RhdGlvbiUyMjowJTdELCUyMnRhYmxldCUyMjolN0IlMjJsZWZ0JTIyOm51bGwsJTIydG9wJTIyOm51bGwsJTIycmlnaHQlMjI6bnVsbCwlMjJib3R0b20lMjI6bnVsbCwlMjJyb3RhdGlvbiUyMjowJTdELCUyMm1vYmlsZSUyMjolN0IlMjJsZWZ0JTIyOm51bGwsJTIydG9wJTIyOm51bGwsJTIycmlnaHQlMjI6bnVsbCwlMjJib3R0b20lMjI6bnVsbCwlMjJyb3RhdGlvbiUyMjowJTdEJTdELCUyMnV1aWQlMjI6JTIyMWQzZjliNTktNjk4YS00ZWQ2LThmMjktNTU1ODc4ZDg1ZjVjX193cC1jb250ZW50L3VwbG9hZHMvQ2hvY29DdXAuanBnX2ZQcXRpTSUyMiU3RA%3D%3D",
+	"ingredients": [
+		"Bananas 6",
+		"Dark Chocolate 300 g",
+		"Peanuts (Chopped)",
+		"Salted Caramel",
+		"Plastic Cups 4",
+		"Wooden Sticks 4"
+	],
+	"instructions": [
+		{
+			"text": "Start by melting dark chocolate and coating the inside of 4 plastic cups.",
+			"kind": "step"
+		},
+		{
+			"text": "Sprinkle chopped peanuts over the setting chocolate then place in the fridge to set.",
+			"kind": "step"
+		},
+		{
+			"text": "Blend 6 banana then add the melted dark chocolate (saving some for later to seal the tops of the cups), then divide between the chocolate cups.",
+			"kind": "step"
+		},
+		{
+			"text": "Pipe salted caramel into the centers.",
+			"kind": "step"
+		},
+		{
+			"text": "Seal the tops with the remaining melted chocolate and stick in the wooden sticks.",
+			"kind": "step"
+		},
+		{
+			"text": "Set in the fridge.",
+			"kind": "step"
+		}
+	],
+	"categories": []
+}

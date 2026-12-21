@@ -1,0 +1,59 @@
+{
+	"name": "To dawny duet wigilijny. Ten przepis wraca na świąteczne stoły",
+	"description": "Zanim na wigilijnych stołach na dobre rozgościły się uszka, karp i sałatka jarzynowa, w wielu domach pojawiała się kapusta z grochem. Proste składniki, żadnych drogich dodatków, a mimo to danie było konkretne...",
+	"imageUrl": "https://v.wpimg.pl/NjI0NWY0YQsoUjhkdktsHmsKbD4wEmJIPBJ0dXYBfFp5SHZnaR8oAyVVPDIpX2ANO0U-Ni5AYBolHy8nMB84W2ZUJyQpXC8TZlUjNTxUYQ57AXw2agAsRyxUL2d0BH4Pex12bz0GYwssVHhlbQUoXigFKHUk",
+	"ingredients": [
+		"500 g kiszonej kapusty,",
+		"250 g grochu łuskanego w połówkach,",
+		"2 cebule,",
+		"30 g suszonych grzybów (opcjonalnie),",
+		"3 łyżki oleju rzepakowego,",
+		"2 liście laurowe,",
+		"4 ziarna ziela angielskiego,",
+		"1/2 łyżeczki majeranku,",
+		"1/2 łyżeczki pieprzu czarnego,",
+		"1/2 łyżeczki soli."
+	],
+	"instructions": [
+		{
+			"text": "Przepłucz groch na sitku, zalej go zimną wodą i odstaw na noc.",
+			"kind": "step"
+		},
+		{
+			"text": "Przełóż suszone grzyby do miseczki, zalej je gorącą wodą i odstaw na około 30 minut.",
+			"kind": "step"
+		},
+		{
+			"text": "Odcedź groch, przełóż go do garnka, zalej świeżą wodą i gotuj przez około 35–40 minut, aż będzie miękki.",
+			"kind": "step"
+		},
+		{
+			"text": "Odsącz grzyby, zachowaj wodę z moczenia i pokrój je w drobne kawałki.",
+			"kind": "step"
+		},
+		{
+			"text": "Jeśli kapusta jest bardzo kwaśna, szybko opłucz ją pod zimną wodą. Posiekaj ją, przełóż do drugiego garnka, dodaj grzyby, liście laurowe, ziele angielskie i wodę z moczenia grzybów.",
+			"kind": "step"
+		},
+		{
+			"text": "Duś kapustę pod przykryciem przez około 30 minut, aż zmięknie.",
+			"kind": "step"
+		},
+		{
+			"text": "Obierz cebule, pokrój je w drobną kostkę i podsmaż na oleju, aż się zezłocą.",
+			"kind": "step"
+		},
+		{
+			"text": "Dodaj do kapusty ugotowany groch, podsmażoną cebulę, majeranek, pieprz i sól.",
+			"kind": "step"
+		},
+		{
+			"text": "Gotuj całość jeszcze przez 10 minut na małym ogniu, często mieszając. Gotowe!",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Okazje",
+		"Boże Narodzenie"
+	]
+}

@@ -1,0 +1,41 @@
+{
+	"name": "Basic bone broth",
+	"description": "The longer you cook this nourishing broth, the more nutritious it will become. You can sip the broth on its own for a quick health-boost, or use it in place of stock in your soups, stews or casseroles.",
+	"imageUrl": "http://d3lp4xedbqa8a5.cloudfront.net/s3/digital-cougar-assets/food/2015/10/26/30951/bone-broth-(1).jpg?width=1229\u0026height=768\u0026mode=crop\u0026quality=75",
+	"ingredients": [
+		"3 kg bones",
+		"3 L cold tap water",
+		"1/2 cup vinegar",
+		"2 onions, roughly chopped",
+		"3 carrots, roughly chopped",
+		"3 celery sticks, roughly chopped",
+		"3 dried bay leaves",
+		"handful fresh thyme and parsley (stalks included), tied together with kitchen twine",
+		"2 tsp peppercorns"
+	],
+	"instructions": [
+		{
+			"text": "Put the bones, water and vinegar in a pot. If the bones aren’t quite covered with water, add a little more. Let sit for one hour.",
+			"kind": "step"
+		},
+		{
+			"text": "Now add the vegetables and peppercorns, and bring to the boil. Remove any scum that floats to the top.",
+			"kind": "step"
+		},
+		{
+			"text": "Reduce the heat, cover and gently simmer for 24-72 hours. You’ll know it’s ready when you can crush the bones with your fingers.",
+			"kind": "step"
+		},
+		{
+			"text": "About 10 minutes before you remove the broth from the stove, add the fresh herbs.",
+			"kind": "step"
+		},
+		{
+			"text": "Once cooled, remove all the gelatinous goo from the liquid then strain the broth, keeping the liquid and throwing away any residual goo.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Starter"
+	]
+}

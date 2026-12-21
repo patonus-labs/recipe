@@ -1,0 +1,15 @@
+{
+  "python_class": "SlowLivingKitchen",
+  "python_module": "rcpr",
+  "hosts": [
+    "slowlivingkitchen.com"
+  ],
+  "fixtures": [
+    "testdata/sites/slowlivingkitchen.com/sugo-di-pomodoro.html",
+    "testdata/sites/slowlivingkitchen.com/cranberry-sauce.html"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": "internal/sites/slow_living_kitchen.go"
+}

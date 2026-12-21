@@ -1,0 +1,51 @@
+{
+	"name": "Babcine gołąbki",
+	"description": "Gołąbki to bardzo smaczne, a przy tym efektowne danie. Klasyk polskiej kuchni doczekał się licznych wariantów. W restauracjach można dziś zamówić gołąbki z dorsza, wegetariańskie i wiele innych. Ze wszystkich oryginalnych smaków żaden jednak nie może równać się z tym, które miały babcine gołąbki, jakie pamiętamy z dzieciństwa.",
+	"imageUrl": "https://staticsmaker.iplsc.com/smaker_production_2022_08_09/a283ccc70eeeb8aed3a4460ec7ac6d87-content.jpg",
+	"ingredients": [
+		"1 średnia główka kapusty",
+		"¾ kg mięsa mielonego wołowo –wieprzowego",
+		"200 g ryżu (najlepiej krótkoziarnistego)",
+		"2 cebule",
+		"1 jajko",
+		"50 g koncentratu pomidorowego",
+		"100 ml śmietany kremówki (30%)",
+		"sól, pieprz, cukier (do smaku)",
+		"olej (do smażenia)"
+	],
+	"instructions": [
+		{
+			"name": "Krok 1",
+			"text": "Ugotuj ryż zgodnie z opisem na opakowaniu. Zostaw do przestudzenia.",
+			"kind": "step"
+		},
+		{
+			"name": "Krok 2",
+			"text": "Obierz i pokrój drobno cebulę. Zeszklij na oleju. Połowę tak przygotowanej cebuli połącz w misce z mięsem, ugotowanym ryżem i rozkłóconym jajkiem. Dopraw do smaku solą i pieprzem.",
+			"kind": "step"
+		},
+		{
+			"name": "Krok 3",
+			"text": "Zdejmij z kapusty wierzchnie, zniszczone liście. Wykrój głąb. Włóż całą główkę do garnka i zalej wodą. Doprowadź ją do wrzenia na palniku o średniej mocy. Oddziel od zblanszowanej kapusty największe liście i powycinaj z nich twardą część.",
+			"kind": "step"
+		},
+		{
+			"name": "Krok 4",
+			"text": "Na środek każdego liścia nałóż porcję farszu. Zawiń brzegi liści tak, by uformować gołąbki.",
+			"kind": "step"
+		},
+		{
+			"name": "Krok 5",
+			"text": "Wyłóż dno i boki dużego garnka lub głębokiej patelni pozostałymi liśćmi kapusty. Ułóż na nich gołąbki (tak, by się nie rozwinęły) i zalej wodą (do ¾ wysokości gołąbków). Przykryj gołąbki liśćmi kapusty i ustaw garnek na palniku o niewielkiej mocy. Duś przez około 40 minut.",
+			"kind": "step"
+		},
+		{
+			"name": "Krok 6",
+			"text": "Odlej z gołąbków wywar. Połącz z koncentratem pomidorowym, śmietaną i resztą zeszklonej na oleju cebuli. Wymieszaj i dopraw do smaku solą, pieprzem i odrobiną cukru. Wlej sos do gołąbków i duś je jeszcze przez kilkanaście minut na „wolnym ogniu”.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Dania główne"
+	]
+}

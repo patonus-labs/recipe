@@ -1,0 +1,20 @@
+{
+  "python_class": "JoyOfBaking",
+  "python_module": "rcpr",
+  "hosts": [
+    "joyofbaking.com"
+  ],
+  "fixtures": [
+    "testdata/sites/joyofbaking.com/chocolate-chip-cookies.html",
+    "testdata/sites/joyofbaking.com/pancakes.html"
+  ],
+  "implemented_fields": [
+    "category",
+    "description",
+    "image",
+    "ingredients",
+    "instructions",
+    "title"
+  ],
+  "go_file": "internal/sites/joy_of_baking.go"
+}

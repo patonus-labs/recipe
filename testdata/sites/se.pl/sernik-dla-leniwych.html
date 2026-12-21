@@ -1,0 +1,2995 @@
+
+
+
+<!DOCTYPE html>
+<html lang="pl">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+        <!-- Favicon -->
+<link rel="shortcut icon" href="/favicon.ico"/>
+<link rel="icon" type="image/x-icon" sizes="96x96" href="/favicon_96x96.ico" />
+<link rel="icon" type="image/x-icon" sizes="192x192" href="/favicon_192x192.ico" />
+
+<!-- Apple Touch Icon -->
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<link rel="apple-touch-icon" sizes="192x192" href="/web-app-manifest-192x192.png" />
+<link rel="apple-touch-icon" sizes="512x512" href="/web-app-manifest-512x512.png" />
+
+        
+    <link rel="stylesheet" type="text/css" href="/media/desktop/zpr_layouts_web/css/wide_plugins.css?__f4f259ab">
+
+
+        
+
+
+  <link rel="stylesheet" type="text/css" href="/topboard.css">
+  <script src="/media/desktop/zpr_layouts_web/js/topboard.min.js?__f4f259ab" async></script>
+
+
+
+        
+        
+
+        <!-- hook_header_css -->
+        
+            
+<!-- RENDER_LINK -->
+
+
+    <link rel="preconnect"  href="https://smart.idmnet.pl/" >
+
+    <link rel="preconnect"  href="https://cdn.galleries.smcloud.net/" >
+
+    <link rel="preconnect"  href="https://cdn.files.smcloud.net/" >
+
+    <link rel="preconnect"  href="https://fonts.googleapis.com/" >
+
+    <link rel="preconnect"  href="https://cdn2.pollster.pl/" >
+
+    <link rel="preconnect"  href="https://ced.sascdn.com/" >
+
+    <link rel="preconnect"  href="//r.sascdn.com/" >
+
+    <link rel="preconnect"  href="//ced-ns.sascdn.com/" >
+
+    <link rel="preconnect"  href="//pagead2.googlesyndication.com/" >
+
+    <link rel="preconnect"  href="//idm.hit.gemius.pl/" >
+
+
+
+<!-- RENDER_PLUGIN_LINK_NEW -->
+
+
+    <link rel="stylesheet" type="text/css" href="
+/media/desktop/zpr_recipes_web/css/template_recipe_article.css?__f4f259ab" >
+
+
+
+<!-- RENDER_CSS -->
+
+
+    <link rel="stylesheet" type="text/css" href="/media/beszamel.se/desktop/css/styleguide_beszamel2025.css?__f4f259ab" >
+
+
+
+<!-- RENDER_CSS -->
+
+
+    <link rel="stylesheet" type="text/css" href="/media/desktop/zpr_layouts_web/css/paid_google_search.css?__f4f259ab" >
+
+
+
+        
+        <!-- /hook_header_css -->
+
+        <!--[if IE]>
+        <link rel="stylesheet" type="text/css" href="/media/css/ie.css?__f4f259ab">
+        <![endif]-->
+
+        <!-- ticket112510 do przeniesienia w ramach porzadkowania analityk -->
+        <script>
+    class ViewSourceManager {
+        constructor() {
+            this.referrerUrl = document.referrer;
+            this.currentDomain = window.location.hostname
+            this.pageUrl = window.location.href
+            this.sourceCookieName = "pageViewSource"
+        }
+
+        setCookie() {
+            const sourceCookieValue = this.getSourceCookie()
+            const mainDomain = this.getMainDomainName()
+
+            if (this.sourceCookieExist(sourceCookieValue)) {
+                this.updateCookie(sourceCookieValue, mainDomain)
+            } else {
+                const source = this.getSource()
+                this.createCookie(source, mainDomain)
+            }
+        }
+
+        getMainDomainName() {
+            return this.currentDomain.substring(this.currentDomain.lastIndexOf(".", this.currentDomain.lastIndexOf(".") - 1) + 1);
+        }
+
+        getSourceCookie() {
+            let sourceCookie = {};
+            document.cookie.split(';').forEach(function(el) {
+                let [key, value] = el.split('=');
+                sourceCookie[key.trim()] = value;
+            })
+            return sourceCookie[this.sourceCookieName];
+        }
+
+        sourceCookieExist(sourceCookieValue) {
+            return (typeof sourceCookieValue !== "undefined")
+        }
+
+        updateCookie(sourceCookieValue, mainDomain) {
+            const reInt = /\d+/;
+            let currentCount = null;
+            let lastCount = sourceCookieValue.match(reInt);
+            currentCount = parseInt(lastCount[0]) > 9 ? 10 : parseInt(lastCount[0]) + 1;
+            console.log("lastCount: "+lastCount+"; currentCount: "+currentCount)
+            let updatedSourceValue = sourceCookieValue.replace(lastCount, currentCount)
+            document.cookie = `${this.sourceCookieName}=${updatedSourceValue};domain=${mainDomain};path=/`;
+        }
+
+        // order must be maintained
+        getSource() {
+            if (this.pageUrl.includes("utm_medium=push")) {
+                return "push"
+            }
+            if (this.pageUrl.includes("utm_source=facebook") || this.pageUrl.includes("utm_medium=paidsocial")) {
+                return "paid_facebook"
+            }
+            if (this.isDirect()) {
+                return "direct"
+            }
+            if (this.referrerUrl.includes("quicksearchbox") || this.referrerUrl.includes("googleapis")) {
+                return "google_discover"
+            }
+            if (this.referrerUrl.includes("www.google.")) {
+                return "google_search"
+            }
+            if (this.referrerUrl.includes(".facebook.com")) {
+                return "facebook"
+            }
+            return "other"
+        }
+
+        isDirect() {
+            return (this.pageUrl === `https://www.${this.currentDomain}/` && (this.referrerUrl.includes("//www.google")) || this.referrerUrl === "")
+        }
+
+        createCookie(source, mainDomain) {
+            document.cookie = `${this.sourceCookieName}=${source}_1;domain=${mainDomain};path=/`;
+        }
+    }
+
+    const viewSourceManagerInstance = new ViewSourceManager()
+    viewSourceManagerInstance.setCookie()
+</script>
+
+        <script>
+var dataLayer = typeof dataLayer === "undefined" ? [] : dataLayer;
+dataLayer.forEach((element, index) => {
+    if ("objectId" in element || "objectType" in element) {
+      delete dataLayer[index];
+    }
+  });
+</script>
+        <!-- hook_header_meta -->
+        
+            <!-- META_TITLE -->
+<title>Sernik dla leniwych jest równy, kremowy i nie wymaga ubijania białek. Jego sekret tkwi w 110 stopniach - Beszamel.pl</title>
+<!-- META -->
+<meta name="description" content="Sernik z białą czekoladą na spodzie z herbatników to prosty wypiek, który nie wymaga ubijania białek ani długiego miksowania. Wszystkie składniki masy serowej w...">
+
+<!-- OPENGRAPH -->
+
+<meta name="twitter:card" content="summary_large_image"/>
+<meta property="og:title" content="Sernik dla leniwych jest równy, kremowy i nie wymaga ubijania białek. Jego sekret tkwi w 110 stopniach" />
+
+<meta property="og:type" content="Recipe" />
+
+<meta property="og:image" content="https://cdn.galleries.smcloud.net/thumbs/gf-pB4H-UgcZ-SivQ_sernik-dla-leniwych-jest-rowny-kremowy-i-nie-wymaga-ubijania-bialek-jego-sekret-tkwi-w-110-stopniach-15-j.jpg" />
+<meta name="twitter:image" content="https://cdn.galleries.smcloud.net/thumbs/gf-pB4H-UgcZ-SivQ_sernik-dla-leniwych-jest-rowny-kremowy-i-nie-wymaga-ubijania-bialek-jego-sekret-tkwi-w-110-stopniach-15-j.jpg" />
+
+<meta property="og:description" content="Sernik z białą czekoladą na spodzie z herbatników to prosty wypiek, który nie wymaga ubijania białek ani długiego miksowania. Wszystkie składniki masy serowej w..." />
+
+
+<meta name="robots" content="max-image-preview:large">
+<script>
+    
+    var dataLayer = typeof dataLayer === "undefined" ? [] : dataLayer;
+    dataLayer.push(
+        {"objectId": "re-HAPX-Y9Aw-QWo8", "objectType": "article", "title": "Sernik dla leniwych jest r\u00f3wny, kremowy i nie wymaga ubijania bia\u0142ek. Jego sekret tkwi w 110 stopniach", "author": "Anna \u015amia\u0142ek", "authorId": "at-EReY-3nY8-gCy9", "pubdate": "2026-11-16T04:04+01:00", "createdDate": "2026-11-09T21:17+01:00", "editDate": "2026-11-17T04:00+01:00", "blockVideoOn": true, "blockGalleryOn": false, "blockQuizOn": false, "zprShopping": false, "publish": true, "adult": false, "container": "pa-i7fW-K3Vr-EUtR", "feedCount": 8, "sponsorType": "Brak", "openingComponent": "zdj\u0119cia"}
+    )
+    
+</script>
+<!-- Marfeel Meta Tags -->
+
+  
+    <meta property="mrf:tags" encrypted="true" content="xYv1155sB44o5GC1NhLpL5z0jJcKKkjvpiLuJjroNwjyxhu2a8UGjc915LB8+kfoo7Lrktsa1XSFXi+GGGYD6vDCGwV6oQRpQWxvJwpxA0lp1ijHXwOTUc/ksRTzntG9p5at/g0kIQ/rh499ue8JhhA67wqz9ejJpbA/GyAMSOx4P/y4T3cmYWUzAV4TUeCpeTauZqcZiH6Ue7GMPnzoW18lxkHIlC255gmJWp7m+Rsb9VAzL4xC++IXk0XArOt/rKIwew2hRW5ftUJF7suLSM2X5EEmZbiTOGO6huS2A1iKpJcMbz7neG0xy/aZpVqeqCJJzNmxBab9vIA8khRUgqeLZBfbckt2cDxVFbnphOfLxxKVu5V89bA6JeXgIEaBwsvqTxbkDYiHL7510OLmu56OUFRsS48+PHYfi742Khx1KRI2BgxMX8AsbsB7OW0+OSnAmqkOh+oSoaZvQgSDR3ZxtzGLCVctpUmEF79o8mRDvZsXibLpa2gapddTYkQmMkZqPGC+hmnQowE5qa6ulZeSuaYDf0K/dNl02HDA3eMgOWZoeUkQriEfxlq0yVcl52gv5W0xcNaOlJVcyR71Q1qIjOdk2zv2CKvqpqG/lWz4lZ40nHCHdDfKqyvE6VwK9rVAo+VfG5k6MWjexi1AVMWq+NdlpCjhR+4usSLskbk=" />
+  
+
+<script>
+    
+</script>
+<script>
+var dataLayer = typeof dataLayer === "undefined" ? [] : dataLayer;
+
+dataLayer.forEach((element, index) => {
+    if ("adblockStatus" in element || "section" in element) {
+      delete dataLayer[index];
+    }
+  });
+
+dataLayer.push({
+    adblockStatus: typeof idmNetAdblockStatus === "undefined" ? "off" : "on",
+    url: window.location.href,
+})
+
+dataLayer.push(
+    {"domain": "se.pl", "adsOffStatus": false, "isPaid": false, "section": "beszamel_ciasta-bazowe,beszamel_przepisy,beszamel", "pageType": "recipe"}
+)
+
+const sourceValForPrism = typeof viewSourceManagerInstance !== "undefined" ? viewSourceManagerInstance.getSourceCookie() : null;
+if (sourceValForPrism) {
+  dataLayer.push({sourcePrism:sourceValForPrism});
+}
+
+</script>
+        
+        <!-- /hook_header_meta -->
+
+        
+
+        
+<script>
+  window._taboola_notifications = window._taboola_notifications || [];
+  window._taboola_notifications.push({ swPath: '/tb_sw.js' });
+</script>
+<script async src="https://cdn.taboola.com/webpush/publishers/1968564/taboola-push-sdk.js"></script>
+
+
+        
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-53W55K9');</script>
+<!-- End Google Tag Manager -->
+<script>
+function ads_slot_responded(){
+	dataLayer.push({event: "slot_response_received_event"})
+}
+
+function ads_slot_requested(){
+	dataLayer.push({event: "slot_requested_event"})
+}
+
+function addEventListenerOnce(event, fn) {
+var func = function () {
+	googletag.pubads().removeEventListener(event, func);
+	fn();
+};
+googletag.pubads().addEventListener(event, func);
+}
+	window.googletag = window.googletag || {cmd: []};
+	googletag.cmd.push(function() {
+    dataLayer.push({event: "gam_library_loaded"})
+	addEventListenerOnce("slotRequested", ads_slot_requested)
+	addEventListenerOnce("slotResponseReceived", ads_slot_responded)
+	})
+</script>
+
+
+
+        
+        
+
+        <!-- hook_header -->
+        
+            <!-- CMP -->
+
+<script>
+/*******TCF 2.0******************/
+window.sas_idmnet = window.sas_idmnet || {};
+window.sas_idmnet.cmd = window.sas_idmnet.cmd || [];
+
+// Wywołanie okna z konsoli  window.__tcfapi("displayCmpModal", 2, () => {});   do wykorzystania  np. pod przyciski  na stronie  w polityce cookie.
+
+if (!sas_idmnet.tcf2){
+  sas_idmnet.tcf2 = 1;
+
+  window.cmpConfig = {
+    worker: {
+      cmpID: 225,
+      iabVendorUrl: "https://smart.idmnet.pl/consent/",
+      googleVendorUrl: "https://smart.idmnet.pl/consent/google-vendors.json",
+      locale: "pl",
+    },
+    ui: {
+      logoUrl: "https://beszamel.se.pl/media/beszamel.se/desktop/images/beszamel-logo.svg",
+      consentText: "https://smart.idmnet.pl/consent/consent-grupazpr.json",
+      theme: {
+        textColor: "#000",
+        secondaryTextColor: "#999",
+        primaryColor: "#41afbb",
+      },
+    },
+  };
+  /*********************/
+  "use strict";!function(){var e=function(){var e,t="__tcfapiLocator",a=[],r=window;for(;r;){try{if(r.frames[t]){e=r;break}}catch(e){}if(r===window.top)break;r=r.parent}e||(!function e(){var a=r.document,n=!!r.frames[t];if(!n)if(a.body){var s=a.createElement("iframe");s.style.cssText="display:none",s.name=t,s.id="iframe",a.body.appendChild(s)}else setTimeout(e,5);return!n}(),r.__tcfapi=function(){for(var e,t=arguments.length,r=new Array(t),n=0;n<t;n++)r[n]=arguments[n];if(!r.length)return a;if("setGdprApplies"===r[0])r.length>3&&2===parseInt(r[1],10)&&"boolean"==typeof r[3]&&(e=r[3],"function"==typeof r[2]&&r[2]("set",!0));else if("ping"===r[0]){var s={gdprApplies:e,cmpLoaded:!1,cmpStatus:"stub"};"function"==typeof r[2]&&r[2](s)}else a.push(r)},r.addEventListener("message",function(e){var t="string"==typeof e.data,a={};try{a=t?JSON.parse(e.data):e.data}catch(e){}var r=a.__tcfapiCall;r&&window.__tcfapi(r.command,r.version,function(a,n){var s={__tcfapiReturn:{returnValue:a,success:n,callId:r.callId}};t&&(s=JSON.stringify(s)),e&&e.source&&e.source.postMessage&&e.source.postMessage(s,"*")},r.parameter)},!1))};"undefined"!=typeof module?module.exports=e:e()}();
+  /*********************/
+}
+</script>
+
+<script type = "text/javascript" src="https://smart.idmnet.pl/consent/cmp-widget-latest.js" charset="UTF-8" async fetchpriority="high"> </script>
+
+<!-- ADS_HEAD -->
+
+    <!-- InVideoGam -->
+
+
+    <!-- FloorAd -->
+
+
+    <!-- SmartAdServer -->
+
+
+
+
+
+<!-- SmartAdServer -->
+ <!-- Wyłączenie ładowania zewnętrznych rzeczy -->
+<script>
+  var sas_idmnet = sas_idmnet || {}; sas_idmnet.cmd = sas_idmnet.cmd || [];
+  var sas = sas || {}; sas.cmd = sas.cmd || [];
+  var NzpPyBmOTGuZ = NzpPyBmOTGuZ || false;
+</script>
+
+
+<script id="gptScript" async src="https://securepubads.g.doubleclick.net/tag/js/gpt.js"></script>
+
+
+
+
+
+  <script type="text/javascript" src="//smart.idmnet.pl/116964/smartConfig_1362263.js" async fetchpriority="high"></script>
+
+
+
+<script type="text/javascript" src="//cdn2.pollster.pl/nw.js" async></script>
+
+  <script type="text/javascript" src="//smart.idmnet.pl/prebidBoilerplate.js" async fetchpriority="high"></script>
+
+<!-- /SmartAdServer -->
+  
+  <script type="text/javascript">
+    var wbtg_value = 'cat=przepisy;subc=ciasta-bazowe;art=re-HAPX-Y9Aw-QWo8;notsafety=[Sexual,Derogatory,profanity,alcoholdrugstabacco,Religion,TragedyTransportationAccidents,Shocking,SensitiveSocialIssues,DziecięcaParentingowaNiepełnoletni,gambling,DownloadsAndSharing,Weapons,violence,Suggestive,publicis_kp,omd_mcdonalds_wojna,fer_bs]';
+    const sourceValForGAM = typeof viewSourceManagerInstance !== "undefined" ? viewSourceManagerInstance.getSourceCookie() : null;
+    wbtg_value = sourceValForGAM ? `${wbtg_value};source=${sourceValForGAM}` : wbtg_value;
+  </script>
+  
+
+
+
+    <!-- InAudioStreamGam -->
+
+<link rel="stylesheet" type="text/css" href="/media/desktop/zpr_ads_web/css/videojs.ima.turbo.css?__f4f259ab">
+
+
+<!-- META -->
+<meta name="google-site-verification" content="KIykXBjpqJqs3XVbMPE9SRmC6POWRkwMHjqM4JzwMM8">
+
+        
+        <!-- /hook_header -->
+        <!-- hook_header_extended -->
+        
+            <script {&#x27;container_id&#x27;: &#x27;taboola-below-article-thumbnails&#x27;, &#x27;container_type&#x27;: &#x27;article&#x27;, &#x27;placement_name&#x27;: &#x27;Below Article Thumbnails&#x27;, &#x27;publisher_id&#x27;: &#x27;timezpr-network&#x27;} type="text/javascript">
+    window._taboola = window._taboola || [];
+    _taboola.push({article:'auto'});
+    !function (e, f, u, i) {
+      if (!document.getElementById(i)){
+        e.async = 1;
+        e.src = u;
+        e.id = i;
+        f.parentNode.insertBefore(e, f);
+      }
+    }(document.createElement('script'),
+    document.getElementsByTagName('script')[0],
+    '//cdn.taboola.com/libtrc/timezpr-network/loader.js',
+    'tb_loader_script');
+    if(window.performance && typeof window.performance.mark == 'function')
+      {window.performance.mark('tbl_ic');}
+</script>
+
+<link rel="stylesheet" type="text/css" href="/media/desktop/site_header/css/desktop_site_header.css?__f4f259ab" >
+
+        
+        <!-- /hook_header_extended -->
+
+        <link rel="canonical" href="https://beszamel.se.pl/przepisy/ciasta-bazowe/sernik-dla-leniwych-jest-rowny-kremowy-i-nie-wymaga-ubijania-bialek-jego-sekret-tkwi-w-110-stopniach-re-HAPX-Y9Aw-QWo8.html">
+
+        <!-- marfeel-static -->
+<script type="text/javascript">
+!function(){"use strict";function e(e){var t=!(arguments.length>1&&void 0!==arguments[1])||arguments[1],c=document.createElement("script");c.src=e,t?c.type="module":(c.async=!0,c.type="text/javascript",c.setAttribute("nomodule",""));var n=document.getElementsByTagName("script")[0];n.parentNode.insertBefore(c,n)}!function(t,c){!function(t,c,n){var a,o,r;n.accountId=c,null!==(a=t.marfeel)&&void 0!==a||(t.marfeel={}),null!==(o=(r=t.marfeel).cmd)&&void 0!==o||(r.cmd=[]),t.marfeel.config=n;var i="https://sdk.mrf.io/statics";e("".concat(i,"/marfeel-sdk.js?id=").concat(c),!0),e("".concat(i,"/marfeel-sdk.es5.js?id=").concat(c),!1)}(t,c,arguments.length>2&&void 0!==arguments[2]?arguments[2]:{})}(window,2716,{} /* Config */)}();
+const isMarfeelInitialized = true;
+</script>
+
+
+        <!-- no-8807 -->
+        
+
+
+
+    </head>
+
+    <body class="recipe-layout wide ">
+        
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-53W55K9"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+
+
+        <div class="dummy_header" style="display: none;"></div>
+
+        
+            <div id='hook_body_start'>
+
+<!-- RECIPE_RICH_SNIPPET -->
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org/",
+    "@type": "Recipe",
+    "name": "Sernik dla leniwych jest równy, kremowy i nie wymaga ubijania białek. Jego sekret tkwi w 110 stopniach",
+    "description": "Sernik z białą czekoladą na spodzie z herbatników to prosty wypiek, który nie wymaga ubijania białek ani długiego miksowania. Wszystkie składniki masy serowej wystarczy połączyć w jednej misce, a następnie piec ciasto powoli w niskiej temperaturze. Na wierzchu znajduje się delikatna polewa z białej czekolady, którą można udekorować pistacjami lub liofilizowanymi malinami.",
+    
+    "datePublished": "2026-11-16T04:04:23+01:00",
+    
+    
+    "author": [
+      {"@type": "Person", "name": "Anna Śmiałek"}
+    ],
+    
+
+    
+
+    
+    "image": {
+        "@type": "ImageObject",
+        "url": "//cdn.galleries.smcloud.net/thumbs/gf-pB4H-UgcZ-SivQ_sernik-dla-leniwych-jest-rowny-kremowy-i-nie-wymaga-ubijania-bialek-jego-sekret-tkwi-w-110-stopniach-15-j.jpg",
+        "width": 1920,
+        "height": 1080
+    },
+    
+    "totalTime": "PT00H25M00S",
+    "recipeYield": "4",
+    "recipeIngredient": [
+        "Spód","200 g herbatników","80-100 g masła","Masa serowa","1 kg gęstego twarogu sernikowego z wiaderka","6 jajek","120 g drobnego cukru","1 opakowanie cukru wanilinowego, około 16 g","1 łyżeczka ekstraktu waniliowego","200 g białej czekolady","100 ml śmietanki 30%","1 opakowanie budyniu waniliowego bez cukru, około 40 g","1 płaska łyżka mąki pszennej tortowej","Polewa i dekoracja","100 g białej czekolady","40 ml śmietanki 30%","2–3 łyżki posiekanych pistacji lub pokruszonych malin liofilizowanych"
+    ],
+    "recipeInstructions": [
+        {"@type": "HowToStep", "text": "Wyjmij wcześniej z lodówki twaróg, jajka i śmietankę, aby osiągnęły temperaturę pokojową. Dno tortownicy o średnicy 24 cm wyłóż papierem do pieczenia. Rozgrzej piekarnik do 175°C, grzanie góra–dół."},{"@type": "HowToStep", "text": "Herbatniki zmiksuj na drobne okruszki. Masło roztop i wymieszaj z herbatnikami, aż powstanie masa przypominająca wilgotny piasek. Przełóż ją do tortownicy i dokładnie dociśnij do dna. Wstaw do piekarnika na 5–7 minut. Wyjmij i pozostaw do przestudzenia. Zmniejsz temperaturę piekarnika do 110°C."},{"@type": "HowToStep", "text": "Białą czekoladę połam na kawałki i rozpuść w kąpieli wodnej lub krótkimi seriami w kuchence mikrofalowej. Wymieszaj na gładko i odstaw do przestudzenia. Czekolada powinna pozostać płynna, ale nie może być gorąca."},{"@type": "HowToStep", "text": "Do dużej miski przełóż twaróg sernikowy. Dodaj cukier, cukier wanilinowy, ekstrakt waniliowy, suchy proszek budyniowy, mąkę, śmietankę i jajka. Miksuj na małych obrotach tylko do połączenia składników. Nie ubijaj masy na puszysto."},{"@type": "HowToStep", "text": "Wlej przestudzoną, płynną białą czekoladę i ponownie krótko wymieszaj, aż równomiernie połączy się z masą serową."},{"@type": "HowToStep", "text": "Przelej masę na podpieczony spód z herbatników. Delikatnie wyrównaj powierzchnię szpatułką. Kilka razy lekko stuknij tortownicą o blat, aby usunąć większe pęcherzyki powietrza."},{"@type": "HowToStep", "text": "Wstaw sernik do piekarnika nagrzanego do 110°C. Piecz przez około 2–2,5 godziny, aż brzegi masy będą ścięte, a środek pozostanie jedynie lekko drżący. Jeśli po tym czasie masa nadal wyraźnie faluje i jest płynna, wydłuż pieczenie o kolejne 15–20 minut, kontrolując jej stan."},{"@type": "HowToStep", "text": "Wyłącz piekarnik i pozostaw sernik w środku przy lekko uchylonych drzwiczkach na około 30 minut. Następnie wyjmij go i pozostaw do całkowitego wystudzenia w temperaturze pokojowej."},{"@type": "HowToStep", "text": "Przygotuj polewę. Podgrzej śmietankę, ale jej nie gotuj. Dodaj połamaną białą czekoladę, odczekaj minutę i mieszaj, aż powstanie gładka masa. Jeśli czekolada nie rozpuści się całkowicie, podgrzej całość bardzo delikatnie."},{"@type": "HowToStep", "text": "Lekko przestudzoną polewę rozprowadź na powierzchni wystudzonego sernika. Brzegi posyp posiekanymi pistacjami lub liofilizowanymi malinami."},{"@type": "HowToStep", "text": "Wstaw sernik do lodówki na co najmniej 6 godzin, najlepiej na całą noc. Przed krojeniem wyjmij go z formy i używaj ostrego noża, zanurzanego w gorącej wodzie i wycieranego po każdym cięciu."}
+    ],
+    "video": {
+        "@type": "VideoObject",
+        "name": "Twaróg - jadalne białe złoto",
+        "description": "Twaróg - jadalne białe złoto",
+        "thumbnailUrl": ["https://static.stream.smcdn.pl/tovfr/6/321/6249B143B62B4C7AA26A2863995B3333/1.jpg"],
+        "contentUrl": "https://cache.stream.smcdn.pl/tovid/_definst_/5/321/7541324221FB427D807B0CFF9252DDAC/ef507cf0-7461-4e65-a44c-e84294a42f9e.mp4/playlist.m3u8",
+        "duration": "PT00H02M02S",
+        "uploadDate": "2022-04-27T15:59:10+00:00"
+    }
+    
+    }
+</script>
+</div>
+        
+
+        <!-- stylebook topboard -->
+        <section>
+            <div class="zpr_box_topboard beszamel-se-pl_topboard" id="hook_box_topboard">
+                <!-- hook_box_topboard -->
+                
+                    <!-- ADS top_0 -->
+
+    <!-- SmartAdServer -->
+
+
+
+
+
+
+
+
+
+
+
+<div id="top_0" class="zpr_top_0">
+    
+        <script type="text/javascript">
+        try {
+            sas_idmnet.cmd.push(function(){ sas_idmnet.release("top_0"); });
+        } catch (ReferenceError) {console.log('Reklamy są wyłączone.');}
+        </script>
+    
+</div>
+
+
+
+
+<!-- ADS m_top_0 -->
+
+
+                
+                <!-- /hook_box_topboard -->
+            </div>
+        </section>
+        <!--- / stylebook topboard -->
+
+        <!-- gl_plugin header -->
+        <header class="gl_plugin header">
+            <!-- hook_top -->
+            
+                <div id='hook_top'><!-- Site Header -->
+<div class="site-header">
+  <div class="site-header__container">
+    <div class="site-header__left">
+      <div class="site-header__logo">
+        <a class="site-header__logo-link" href="https://beszamel.se.pl/" aria-label="Przejście do strony głównej">
+          <img class="site-header__logo-image" src="/media/desktop/site_header/images/logos/logo-beszamel.svg" alt="" width="165" height="36">
+        </a>
+      </div>
+      <nav class="site-header__nav">
+        <ul class="site-header__nav-list">
+          
+          <li class="site-header__nav-item site-header__nav-item--active">
+            <a href="https://beszamel.se.pl/przepisy/" class="site-header__nav-link">
+              <img class="site-header__nav-icon" src="/media/desktop/site_header/images/cooking-book.svg" alt="Przepisy" width="24" height="24">
+              <span class="site-header__nav-label">Przepisy</span>
+            </a>
+          </li>
+          
+          <li class="site-header__nav-item">
+            <a href="https://beszamel.se.pl/porady/" class="site-header__nav-link">
+              <img class="site-header__nav-icon" src="/media/desktop/site_header/images/cooking-hat.svg" alt="Porady" width="24" height="24">
+              <span class="site-header__nav-label">Porady</span>
+            </a>
+          </li>
+          
+          <li class="site-header__nav-item">
+            <a href="https://beszamel.se.pl/diety/" class="site-header__nav-link">
+              <img class="site-header__nav-icon" src="/media/desktop/site_header/images/bowl.svg" alt="Diety" width="24" height="24">
+              <span class="site-header__nav-label">Diety</span>
+            </a>
+          </li>
+          
+          <li class="site-header__nav-item">
+            <a href="https://beszamel.se.pl/produkty/" class="site-header__nav-link">
+              <img class="site-header__nav-icon" src="/media/desktop/site_header/images/fridge.svg" alt="Produkty" width="24" height="24">
+              <span class="site-header__nav-label">Produkty</span>
+            </a>
+          </li>
+          
+        </ul>
+      </nav>
+    </div>
+    <div class="site-header__right">
+      
+      <a class="site-header__highlighted" href="https://beszamel.se.pl/wyniki-wyszukiwania/" target="_blank">
+        <img class="site-header__highlighted-icon" src="/media/desktop/site_header/images/cta/cta-search-universal.svg" alt="" width="40" height="40">
+        <span class="site-header__highlighted-label">Wyszukiwarka</span>
+      </a>
+      
+      <button class="site-header__menu-button" aria-expanded="false" aria-label="Menu">
+        <span class="site-header__menu-button-content">
+          <span class="site-header__menu-icon">
+          <svg class="site-header__menu-icon__svg" width="21" height="24" viewBox="0 0 21 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 3.75C0 3.32812 0.328125 3 0.75 3H20.25C20.6719 3 21 3.32812 21 3.75C21 4.17188 20.6719 4.5 20.25 4.5H0.75C0.328125 4.5 0 4.17188 0 3.75ZM0 12C0 11.5781 0.328125 11.25 0.75 11.25H20.25C20.6719 11.25 21 11.5781 21 12C21 12.4219 20.6719 12.75 20.25 12.75H0.75C0.328125 12.75 0 12.4219 0 12ZM21 20.25C21 20.6719 20.6719 21 20.25 21H0.75C0.328125 21 0 20.6719 0 20.25C0 19.8281 0.328125 19.5 0.75 19.5H20.25C20.6719 19.5 21 19.8281 21 20.25Z" fill="#000000" />
+          </svg>
+          <svg class="site-header__menu-icon__svg site-header__menu-icon__svg--hover" width="21" height="24" viewBox="0 0 21 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 4.5C0 3.65625 0.65625 3 1.5 3H19.5C20.3438 3 21 3.65625 21 4.5C21 5.34375 20.3438 6 19.5 6H1.5C0.65625 6 0 5.34375 0 4.5ZM0 12C0 11.1562 0.65625 10.5 1.5 10.5H19.5C20.3438 10.5 21 11.1562 21 12C21 12.8438 20.3438 13.5 19.5 13.5H1.5C0.65625 13.5 0 12.8438 0 12ZM21 19.5C21 20.3438 20.3438 21 19.5 21H1.5C0.65625 21 0 20.3438 0 19.5C0 18.6562 0.65625 18 1.5 18H19.5C20.3438 18 21 18.6562 21 19.5Z" fill="#000000"/>
+          </svg>
+        </span>
+        <span class="site-header__menu-label">Menu</span>
+        </span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Site Menu -->
+<div class="site-menu">
+  <div class="site-menu__header">
+    <div class="site-menu__logo-wrapper">
+      <img class="site-menu__logo-image" src="/media/desktop/site_header/images/signets/signet-beszamel.svg?nocache" alt="signet-beszamel" width="36" height="36">
+      <span class="site-menu__title">Menu</span>
+    </div>
+    <button class="site-menu__close" aria-label="Close menu">
+      <svg class="site-menu__close-icon" width="19" height="24" viewBox="0 0 19 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M17.8594 4.26562L10.1719 12L17.8594 19.7344C18.1875 20.0156 18.1875 20.4844 17.8594 20.7656C17.5781 21.0938 17.1094 21.0938 16.8281 20.7656L9.09375 13.0781L1.35938 20.7656C1.07812 21.0938 0.609375 21.0938 0.328125 20.7656C0 20.4844 0 20.0156 0.328125 19.7344L8.01562 12L0.328125 4.26562C0 3.98438 0 3.51562 0.328125 3.23438C0.609375 2.95312 1.07812 2.95312 1.35938 3.23438L9.09375 10.9219L16.8281 3.23438C17.1094 2.95312 17.5781 2.95312 17.8594 3.23438C18.1875 3.51562 18.1875 3.98438 17.8594 4.26562Z" fill="black" />
+      </svg>
+    </button>
+  </div>
+  <div class="site-menu__body">
+    
+    <div class="site-menu__highlighted-container">
+      <a href="https://beszamel.se.pl/wyniki-wyszukiwania/" class="site-menu__highlighted" target="_blank">
+        <img class="site-menu__highlighted-icon" src="/media/desktop/site_header/images/cta/cta-search-universal.svg" alt="" width="40" height="40">
+        <span class="site-menu__highlighted-label">Wyszukiwarka</span>
+      </a>
+    </div>
+    
+    
+    	<div class="site-menu__search site-search">
+        <form class="site-search__form" action="/wyniki-wyszukiwania/" method="get" role="search">
+          <input
+            class="site-search__input"
+            type="text"
+            name="q"
+            placeholder="Wyszukaj"
+            aria-label="Wyszukaj"
+            autocomplete="off"
+            spellcheck="false"
+            required
+          >
+          <button class="site-search__button" type="submit">
+            <img class="site-search__icon" src="/media/icons/gsc-search-icon.svg" alt="Wyszukaj frazę">
+          </button>
+        </form>
+      </div>
+    
+    <ul class="site-menu__list">
+      
+      <li class="site-menu__item">
+        <a href="//beszamel.se.pl/przepisy/" class="site-menu__link" >
+          <div class="site-menu__link-left">
+            
+            <span class="site-menu__text">Przepisy</span>
+          </div>
+          
+        </a>
+        
+        <button type="button" aria-label="Rozwiń kategorię Przepisy" class="site-menu__icon-right" aria-expanded="false">
+          <svg class="site-menu__icon-right--chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12.4297 18.0547C12.1953 18.3281 11.8047 18.3281 11.5703 18.0547L3.44531 9.92969C3.17188 9.69531 3.17188 9.30469 3.44531 9.07031C3.67969 8.83594 4.07031 8.83594 4.30469 9.07031L12 16.7266L19.6953 9.07031C19.9297 8.83594 20.3203 8.83594 20.5547 9.07031C20.8281 9.30469 20.8281 9.69531 20.5547 9.92969L12.4297 18.0547Z" fill="black" fill-opacity="0.6"></path>
+          </svg>
+        </button>
+        <ul class="site-menu__sublist site-menu__sublist--hidden">
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/przepisy/sniadania/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Śniadania</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/przepisy/nalesniki/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Naleśniki</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/przepisy/przystawki-i-przekaski/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Przystawki i przekąski</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/przepisy/zupy-na-cieplo/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Zupy na ciepło</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/przepisy/zupy-na-zimno/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Zupy na zimno</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/przepisy/dania-glowne-rybne/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Dania główne rybne</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/przepisy/dania-glowne-miesne/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Dania główne mięsne</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/przepisy/dania-glowne-bezmiesne/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Dania główne bezmięsne</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/przepisy/pierogi/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Pierogi</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/przepisy/makarony-i-kluski/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Makarony i kluski</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/przepisy/pizza-i-ciasta-wytrawne/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Pizza i ciasta wytrawne</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/przepisy/przetwory/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Przetwory</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/przepisy/napoje/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Napoje</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/przepisy/warzywa-na-cieplo/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Warzywa na ciepło</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/przepisy/salatki-miesne/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Sałatki mięsne</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/przepisy/salatki-z-warzyw/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Sałatki z warzyw</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/przepisy/salatki-rybne/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Sałatki rybne</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/przepisy/salatki-sycace/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Sałatki sycące</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/przepisy/salatki-inne/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Sałatki inne</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/przepisy/ciasta-okazjonalne/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Ciasta okazjonalne</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/przepisy/ciastka-i-ciasteczka/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Ciastka i ciasteczka</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/przepisy/ciasta-na-pocieszenie/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Ciasta na pocieszenie</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/przepisy/serniki/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Serniki</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/przepisy/desery/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Desery</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/przepisy/ciasta-bazowe/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Ciasta bazowe</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/przepisy/inne-ciasta/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Inne ciasta</span>
+              </div>
+              
+            </a>
+          </li>
+          
+        </ul>
+        
+      </li>
+      
+      <li class="site-menu__item">
+        <a href="//beszamel.se.pl/porady/" class="site-menu__link" >
+          <div class="site-menu__link-left">
+            
+            <span class="site-menu__text">Porady</span>
+          </div>
+          
+        </a>
+        
+        <button type="button" aria-label="Rozwiń kategorię Porady" class="site-menu__icon-right" aria-expanded="false">
+          <svg class="site-menu__icon-right--chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12.4297 18.0547C12.1953 18.3281 11.8047 18.3281 11.5703 18.0547L3.44531 9.92969C3.17188 9.69531 3.17188 9.30469 3.44531 9.07031C3.67969 8.83594 4.07031 8.83594 4.30469 9.07031L12 16.7266L19.6953 9.07031C19.9297 8.83594 20.3203 8.83594 20.5547 9.07031C20.8281 9.30469 20.8281 9.69531 20.5547 9.92969L12.4297 18.0547Z" fill="black" fill-opacity="0.6"></path>
+          </svg>
+        </button>
+        <ul class="site-menu__sublist site-menu__sublist--hidden">
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/porady/newsy-kulinarne/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Newsy kulinarne</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/porady/jak-zrobic/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Jak zrobić</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/porady/zakupy-i-przechowywanie/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Zakupy i przechowywanie</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/porady/ciekawostki-kulinarne/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Ciekawostki kulinarne</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="/przepisy-gessler/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Przepisy Magdy Gessler</span>
+              </div>
+              
+            </a>
+          </li>
+          
+        </ul>
+        
+      </li>
+      
+      <li class="site-menu__item">
+        <a href="//beszamel.se.pl/diety/" class="site-menu__link" >
+          <div class="site-menu__link-left">
+            
+            <span class="site-menu__text">Diety</span>
+          </div>
+          
+        </a>
+        
+      </li>
+      
+      <li class="site-menu__item">
+        <a href="//beszamel.se.pl/produkty/" class="site-menu__link" >
+          <div class="site-menu__link-left">
+            
+            <span class="site-menu__text">Produkty</span>
+          </div>
+          
+        </a>
+        
+        <button type="button" aria-label="Rozwiń kategorię Produkty" class="site-menu__icon-right" aria-expanded="false">
+          <svg class="site-menu__icon-right--chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12.4297 18.0547C12.1953 18.3281 11.8047 18.3281 11.5703 18.0547L3.44531 9.92969C3.17188 9.69531 3.17188 9.30469 3.44531 9.07031C3.67969 8.83594 4.07031 8.83594 4.30469 9.07031L12 16.7266L19.6953 9.07031C19.9297 8.83594 20.3203 8.83594 20.5547 9.07031C20.8281 9.30469 20.8281 9.69531 20.5547 9.92969L12.4297 18.0547Z" fill="black" fill-opacity="0.6"></path>
+          </svg>
+        </button>
+        <ul class="site-menu__sublist site-menu__sublist--hidden">
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/produkty/grzyby/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Grzyby</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/produkty/owoce-morza/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Owoce morza</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/produkty/ryby-morskie/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Ryby morskie</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/produkty/ryby-slodkowodne/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Ryby słodkowodne</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/produkty/wedliny/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Wędliny</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/produkty/drob/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Drób</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/produkty/mieso/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Mięso</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/produkty/nabial/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Nabiał</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/produkty/owoce-jagodowe/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Owoce jagodowe</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/produkty/owoce-egzotyczne/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Owoce egzotyczne</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/produkty/jablka-i-gruszki/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Jabłka i gruszki</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/produkty/pestkowe/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Pestkowe</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/produkty/inne-owoce/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Inne owoce</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/produkty/popularne-warzywa/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Popularne warzywa</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/produkty/warzywa-korzeniowe/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Warzywa korzeniowe</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/produkty/warzywa-straczkowe/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Warzywa strączkowe</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="//beszamel.se.pl/produkty/warzywa-kapustne-i-lisciaste/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Warzywa kapustne i liściaste</span>
+              </div>
+              
+            </a>
+          </li>
+          
+        </ul>
+        
+      </li>
+      
+      <li class="site-menu__item">
+        <a href="https://beszamel.se.pl/okazjonalne/" class="site-menu__link" >
+          <div class="site-menu__link-left">
+            
+            <span class="site-menu__text">Na specjalne okazje</span>
+          </div>
+          
+        </a>
+        
+        <button type="button" aria-label="Rozwiń kategorię Na specjalne okazje" class="site-menu__icon-right" aria-expanded="false">
+          <svg class="site-menu__icon-right--chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12.4297 18.0547C12.1953 18.3281 11.8047 18.3281 11.5703 18.0547L3.44531 9.92969C3.17188 9.69531 3.17188 9.30469 3.44531 9.07031C3.67969 8.83594 4.07031 8.83594 4.30469 9.07031L12 16.7266L19.6953 9.07031C19.9297 8.83594 20.3203 8.83594 20.5547 9.07031C20.8281 9.30469 20.8281 9.69531 20.5547 9.92969L12.4297 18.0547Z" fill="black" fill-opacity="0.6"></path>
+          </svg>
+        </button>
+        <ul class="site-menu__sublist site-menu__sublist--hidden">
+          
+          <li class="site-menu__subitem">
+            <a href="https://beszamel.se.pl/przepisy-na-andrzejki/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Andrzejki</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://beszamel.se.pl/przepisy-na-boze-narodzenie/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Boże Narodzenie</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://beszamel.se.pl/przepisy-na-chrzest-i-komunie/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Chrzest i komunia</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://beszamel.se.pl/przepisy-na-halloween/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Halloween</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://beszamel.se.pl/przepisy-na-sylwester-i-karnawal/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Sylwester i karnawał</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://beszamel.se.pl/przepisy-na-tlusty-czwartek/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Tłusty czwartek</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://beszamel.se.pl/przepisy-na-walentynki/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Walentynki</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://beszamel.se.pl/przepisy-na-wielkanoc/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Wielkanoc</span>
+              </div>
+              
+            </a>
+          </li>
+          
+          <li class="site-menu__subitem">
+            <a href="https://beszamel.se.pl/przepisy-na-dania-wigilijne/" class="site-menu__sublink" >
+              <div class="site-menu__link-left">
+                
+                <span class="site-menu__subtext">Wigilia</span>
+              </div>
+              
+            </a>
+          </li>
+          
+        </ul>
+        
+      </li>
+      
+      <li class="site-menu__item">
+        <a href="https://beszamel.se.pl/srodziemnomorskie-smaki/" class="site-menu__link" >
+          <div class="site-menu__link-left">
+            
+            <span class="site-menu__text">Śródziemnomorskie smaki</span>
+          </div>
+          
+        </a>
+        
+      </li>
+      
+    </ul>
+  </div>
+</div>
+</div>
+            
+            <!-- /hook_top -->
+        </header>
+
+        <section class="main__section">
+            <!-- zpr_screening -->
+            <div class="zpr_screening">
+                <section>
+                    <!-- zpr_combo -->
+                    <div class="zpr_combo">
+                        
+                        <!-- zpr_top1 -->
+                        <div class="zpr_box_top1" id="hook_box_top1">
+                            <!-- hook_box_top1 -->
+                            
+                               <!-- ADS top_1 -->
+
+    <!-- SmartAdServer -->
+
+
+
+
+
+
+
+
+
+
+
+<div id="top_1" class="zpr_top_1">
+    
+        <script type="text/javascript">
+        try {
+            sas_idmnet.cmd.push(function(){ sas_idmnet.release("top_1"); });
+        } catch (ReferenceError) {console.log('Reklamy są wyłączone.');}
+        </script>
+    
+</div>
+
+
+
+
+
+                            
+                            <!-- /hook_box_top1 -->
+                        </div>
+                        <!-- /zpr_top1 -->
+                        
+
+                        <!-- zpr_sky -->
+                        <div class="zpr_skyscrapper">
+                            <div class="zpr_box_sky" id="hook_box_sky">
+                                <!-- hook_box_sky -->
+                                
+                                    
+                                
+                                <!-- /hook_box_sky -->
+                            </div>
+                         </div>
+                        <!-- /zpr_sky -->
+                    </div>
+                    <!-- /zpr_combo -->
+                </section>
+
+                <section>
+                    <!-- gl_wrapper -->
+                    <div class="gl_wrapper">
+
+
+
+                        <!-- hook_pre_content -->
+                        
+                            
+                        
+                        <!-- /hook_pre_content -->
+
+                        
+                        <!-- row -->
+                        <div class="row">
+                            <!-- col-8 -->
+                            <div class="col col-8">
+                                <div class="main-content">
+                                    <!-- hook_content -->
+                                    
+                                        <div id='hook_content'>
+<section>
+    <nav class="row">
+        <ol class="breadcrumbs">
+            <li class="breadcrumbs__item"><a class="breadcrumbs__link" href="/">Beszamel</a></li>
+            
+                
+                    <li class="breadcrumbs__item"><a class="breadcrumbs__link" href="/przepisy/">Przepisy</a></li>
+                
+            
+                
+                    <li class="breadcrumbs__item"><a class="breadcrumbs__link" href="/przepisy/ciasta-bazowe/">Ciasta bazowe</a></li>
+                
+            
+                
+                    <li class="breadcrumbs__item">Sernik dla leniwych jest równy, kremowy i nie wymaga ubijania białek. Jego sekret tkwi w 110 stopniach</li>
+                
+            
+        </ol>
+    </nav>
+</section>
+<script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+        
+            {"@type": "ListItem",
+                "position": 1,
+                "name": "Beszamel",
+                "item": "https://beszamel.se.pl/"
+            },
+        
+        
+            {"@type": "ListItem",
+             "position": 2,
+             "name": "Przepisy",
+             "item": "https://beszamel.se.pl/przepisy/"
+            },
+        
+            {"@type": "ListItem",
+             "position": 3,
+             "name": "Ciasta bazowe",
+             "item": "https://beszamel.se.pl/przepisy/ciasta-bazowe/"
+            },
+        
+            {"@type": "ListItem",
+             "position": 4,
+             "name": "Sernik dla leniwych jest równy, kremowy i nie wymaga ubijania białek. Jego sekret tkwi w 110 stopniach",
+             "item": "https://beszamel.se.pl/przepisy/ciasta-bazowe/sernik-dla-leniwych-jest-rowny-kremowy-i-nie-wymaga-ubijania-bialek-jego-sekret-tkwi-w-110-stopniach-re-HAPX-Y9Aw-QWo8.html"
+            }
+        
+        ]
+    }
+</script>
+
+<!-- RECIPE -->
+
+<article recipe_uid="re-HAPX-Y9Aw-QWo8" class="recipe">
+  <div class="recipe__title">
+     <h1>Sernik dla leniwych jest równy, kremowy i nie wymaga ubijania białek. Jego sekret tkwi w 110 stopniach</h1>
+  </div>
+  <div class="neck display-flex">
+    <div class="autor flex display-flex items-spaced-between">
+        <!--authors-top-->
+        
+            
+
+
+
+<div class="article-authors">
+	
+	
+	    
+			
+				<div class="article-author">
+					
+						<a href="https://beszamel.se.pl/autor/anna-smialek-at-EReY-3nY8-gCy9/">
+							<div class="article-author__thumb">
+								<img src="https://cdn.authors.smcloud.net/t/authors/F37A1711_at-EReY-3nY8-gCy9_148x196.jpg" alt="Anna Śmiałek" />
+							</div>
+						</a>
+					
+					
+					<span class="article-author__name h3">
+						<a href="https://beszamel.se.pl/autor/anna-smialek-at-EReY-3nY8-gCy9/">Anna Śmiałek</a>
+					</span>
+				</div>
+			
+	    
+	
+	
+	
+</div>
+        
+        <!--/authors-top-->
+
+        <span id="timezone" title="Europe/Warsaw">
+            <span class="h3 pub_time_date" >2026-11-16</span>
+            <span class="h3 pub_time_hours_minutes">4:04</span>
+        </span>
+
+        
+    </div>
+
+    
+<!-- SHARE_BUTTONS -->
+
+<div class="share-buttons-wrapper">
+    <a
+    id="google-preferences"
+    target="_blank"
+    href="https://google.com/preferences/source?q=https://beszamel.se.pl"
+    class="google-preference-btn"
+    >
+        <span class="google-preference-btn__icon"></span>
+        <span class="google-preference-btn__text">Dodaj do źródeł w Google</span>
+    </a>
+    <div class="share-buttons">
+        <a rel="nofollow" class="fb-button" href="https://www.facebook.com/sharer/sharer.php?u=https:%23source%3Dfb" target="_blank"></a>
+        <a rel="nofollow" class="tt-button" href="https://www.twitter.com/share?url=https:%23source%3Dtt" target="_blank"></a>
+        <a rel="nofollow" class="mail-button" href="/cdn-cgi/l/email-protection#dde2bfb2b9a4e0fdb5a9a9adaee7f8efeeaeb2a8afbeb8f8ee99b0bcb4b1" target="_blank"></a>
+    </div>
+</div>
+
+  </div>
+
+  <div class="recipe__lead">
+    <p>Sernik z białą czekoladą na spodzie z herbatników to prosty wypiek, który nie wymaga ubijania białek ani długiego miksowania. Wszystkie składniki masy serowej wystarczy połączyć w jednej misce, a następnie piec ciasto powoli w niskiej temperaturze. Na wierzchu znajduje się delikatna polewa z białej czekolady, którą można udekorować pistacjami lub liofilizowanymi malinami.</p>
+  </div>
+
+  <div id="lead_object">
+    <div class="recipe__photo">
+      <div class="neck"></div>
+      
+
+      
+          
+              <!--gl_plugin webp_photo -->
+              
+<!-- $Source$ -->
+<!-- zdjęcie webp w artykule -->
+<div class="article-photo article-photo--lead article-photo--framed">
+    
+      <figure class="article-photo__figure">
+          
+              <div class="article-photo__media">
+                  <picture class="article-photo__picture">
+                      
+                          
+                            <source srcset="https://cdn.galleries.smcloud.net/thumbs/gf-pB4H-UgcZ-SivQ_sernik-dla-leniwych-jest-rowny-kremowy-i-nie-wymaga-ubijania-bialek-jego-sekret-tkwi-w-110-stopniach-12-j.webp 1280w" type="image/webp" media="(min-width: 1280px)" sizes="1280px"/>
+                          
+                            <source srcset="https://cdn.galleries.smcloud.net/thumbs/gf-pB4H-UgcZ-SivQ_sernik-dla-leniwych-jest-rowny-kremowy-i-nie-wymaga-ubijania-bialek-jego-sekret-tkwi-w-110-stopniach-9-j.webp 994w" type="image/webp" media="(max-width: 1279px)" sizes="1279px"/>
+                          
+                            <source srcset="https://cdn.galleries.smcloud.net/thumbs/gf-pB4H-UgcZ-SivQ_sernik-dla-leniwych-jest-rowny-kremowy-i-nie-wymaga-ubijania-bialek-jego-sekret-tkwi-w-110-stopniach-5-j.webp 576w" type="image/webp" media="(max-width: 576px)" sizes="576px"/>
+                          
+                            <source srcset="https://cdn.galleries.smcloud.net/thumbs/gf-pB4H-UgcZ-SivQ_sernik-dla-leniwych-jest-rowny-kremowy-i-nie-wymaga-ubijania-bialek-jego-sekret-tkwi-w-110-stopniach-3-j.webp 300w" type="image/webp" media="(max-width: 300px)" sizes="300px"/>
+                          
+                      
+                      <img src="https://cdn.galleries.smcloud.net/thumbs/gf-pB4H-UgcZ-SivQ_sernik-dla-leniwych-jest-rowny-kremowy-i-nie-wymaga-ubijania-bialek-jego-sekret-tkwi-w-110-stopniach-9-j.jpg" srcset="https://cdn.galleries.smcloud.net/thumbs/gf-pB4H-UgcZ-SivQ_sernik-dla-leniwych-jest-rowny-kremowy-i-nie-wymaga-ubijania-bialek-jego-sekret-tkwi-w-110-stopniach-9-j.jpg" alt="Sernik dla leniwych jest równy, kremowy i nie wymaga ubijania białek. Jego sekret tkwi w 110 stopniach" data-link="https://cdn.galleries.smcloud.net/thumbs/gf-pB4H-UgcZ-SivQ_sernik-dla-leniwych-jest-rowny-kremowy-i-nie-wymaga-ubijania-bialek-jego-sekret-tkwi-w-110-stopniach-9-j.jpg" width="994" height="828"/>
+                  </picture>
+              </div>
+          
+            <figcaption class="article-photo__caption">
+                <span class="article-photo__author">Autor: Wygenerowane przez AI</span>
+                <span class="article-photo__description">Równiutki jak stół sernik zrobisz w kilka minut. Wstaw go do piekarnika i masz wolne 2 godziny</span>
+                
+            </figcaption>
+      </figure>
+    
+</div>
+<!-- zdjęcie webp w artykule -->
+<!-- /$Source$ -->
+              <!--/gl_plugin webp_photo -->
+          
+      
+    </div>
+  </div>
+  <div class="recipe__details">
+    <div class="recipe__ease">
+      <div class="ease-item">
+          <div class="ease-box preparation_complexity_0"></div>
+          <span>łatwy</span>
+      </div>
+      <div class="ease-item">
+        <div class="ease-box"></div>
+          <span>25 min</span>
+      </div>
+      <div class="ease-item">
+        <div class="ease-box"></div>
+          <span>4</span>
+      </div>
+    </div>
+    
+  </div>
+
+  
+    <p>
+      <h2>Sernik z białą czekoladą na herbatnikach. Prosty przepis na kremowe ciasto</h2>
+<p>Sernik z białą czekoladą to propozycja dla osób, które lubią domowe ciasta, ale nie chcą spędzać wielu godzin na przygotowaniach. Spód powstaje z pokruszonych herbatników i roztopionego masła, a masa serowa nie wymaga osobnego ubijania białek. Wszystkie składniki wystarczy krótko wymieszać mikserem, aby uzyskać jednolitą konsystencję.</p>
+<p>W tym przepisie ważną rolę odgrywa biała czekolada. Dodana do twarogu nadaje sernikowi łagodny, mleczny smak i dodatkową kremowość. Nie trzeba już używać dużej ilości cukru, ponieważ sama czekolada jest słodka. Całość uzupełnia wanilia, która świetnie pasuje do delikatnej masy serowej.</p>
+<p>Sernik piecze się długo w niskiej temperaturze. Dzięki temu masa nagrzewa się powoli, nie wyrasta gwałtownie i ma mniejszą skłonność do pękania. Po wystudzeniu ciasto można polać białą czekoladą i posypać posiekanymi pistacjami albo liofilizowanymi malinami. Najlepiej smakuje po kilku godzinach chłodzenia.</p>
+<h2>Jak zrobić sernik z białą czekoladą bez ubijania białek?</h2>
+<p>Wszystkie składniki masy serowej powinny mieć temperaturę pokojową. Dzięki temu łatwiej połączą się w jednolitą masę, a roztopiona czekolada nie zacznie zastygać w kontakcie z zimnym twarogiem.</p>
+<p>Nie należy miksować składników zbyt długo. Wystarczy krótko połączyć je na niewielkich obrotach. Nadmierne napowietrzenie masy może spowodować, że sernik mocno wyrośnie w piekarniku, a później opadnie.</p>
+<h2>Dlaczego sernik piecze się w temperaturze 110°C?</h2>
+<p>Niska temperatura pozwala powoli ścinać masę serową. Dzięki temu powierzchnia pozostaje bardziej płaska, a środek nie wysycha tak szybko jak podczas intensywnego pieczenia.</p>
+<p>Czas pieczenia zależy jednak od wielkości formy, rodzaju twarogu i piekarnika. Gotowy sernik powinien mieć ścięte brzegi, a jego środek może jeszcze lekko drżeć przy poruszeniu formą. Nie należy piec go do całkowitej sztywności, ponieważ podczas stygnięcia i chłodzenia masa dodatkowo tężeje.</p>
+<h2>Jaki ser z wiaderka wybrać do kremowego sernika?</h2>
+<p>Najlepiej sprawdzi się gęsty twaróg sernikowy o jednolitej konsystencji. Zbyt rzadki ser może sprawić, że masa będzie potrzebowała znacznie dłuższego pieczenia i pozostanie nadmiernie wilgotna.</p>
+<p>Warto zwrócić uwagę na skład produktu. Dobry twaróg sernikowy nie powinien zawierać dużej ilości dodanej wody. Jeśli ser jest wyraźnie wodnisty, lepiej wybrać inny produkt niż próbować ratować konsystencję dużą ilością mąki.</p>
+<h2>Po co dodawać budyń waniliowy do sernika?</h2>
+<p>Proszek budyniowy zawiera skrobię, która pomaga ustabilizować masę serową podczas pieczenia. Dzięki temu sernik łatwiej pokroić po schłodzeniu, a jego środek pozostaje delikatny.</p>
+<p>Budyń dodaje się w postaci suchego proszku, bez wcześniejszego gotowania. Najlepiej wybrać wersję bez dodatku cukru, ponieważ w masie znajduje się już biała czekolada.</p>
+<h2>Kiedy polać sernik białą czekoladą?</h2>
+<p>Polewa z białej czekolady i śmietanki powinna być gładka i lekko przestudzona. Najwygodniej rozprowadzić ją na wystudzonym serniku, zanim ciasto trafi do lodówki na dłuższe chłodzenie.</p>
+<p>Do dekoracji można wykorzystać drobno posiekane pistacje lub pokruszone liofilizowane maliny. Pistacje dodadzą chrupkości, a maliny przyjemnej kwasowości, która przełamie słodycz czekolady.</p>
+    </p>
+  
+
+  <!--reklama-->
+  <div class="zpr_box_inside_top_video">
+    <!-- ADS inside_top_video -->
+
+    <!-- SmartAdServer -->
+
+
+
+
+
+
+
+
+
+
+
+<div id="inside_top_video" class="zpr_inside_top_video">
+    
+        <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="text/javascript">
+        try {
+            sas_idmnet.cmd.push(function(){ sas_idmnet.release("inside_top_video"); });
+        } catch (ReferenceError) {console.log('Reklamy są wyłączone.');}
+        </script>
+    
+</div>
+
+
+
+
+
+  </div>
+  <!--/reklama-->
+
+  <div class="recipe__ingredients">
+    <div class="ingredients__title">
+      <h2>SKŁADNIKI</h2>
+    </div>
+    <div class="ingredients__items">
+      <span><ul><li>Spód</li>
+<li>200 g herbatników</li>
+<li>80-100 g masła</li>
+<li>Masa serowa</li>
+<li>1 kg gęstego twarogu sernikowego z wiaderka</li>
+<li>6 jajek</li>
+<li>120 g drobnego cukru</li>
+<li>1 opakowanie cukru wanilinowego, około 16 g</li>
+<li>1 łyżeczka ekstraktu waniliowego</li>
+<li>200 g białej czekolady</li>
+<li>100 ml śmietanki 30%</li>
+<li>1 opakowanie budyniu waniliowego bez cukru, około 40 g</li>
+<li>1 płaska łyżka mąki pszennej tortowej</li>
+<li>Polewa i dekoracja</li>
+<li>100 g białej czekolady</li>
+<li>40 ml śmietanki 30%</li>
+<li>2–3 łyżki posiekanych pistacji lub pokruszonych malin liofilizowanych</li></ul></span>
+    </div>
+  </div>
+  <div class="recipe__preparation">
+    <div class="preparation__headline">
+      <h2>PRZYGOTOWANIE KROK PO KROKU</h2>
+    </div>
+    <div class="preparation__list">
+      <span><ul><li>Wyjmij wcześniej z lodówki twaróg, jajka i śmietankę, aby osiągnęły temperaturę pokojową. Dno tortownicy o średnicy 24 cm wyłóż papierem do pieczenia. Rozgrzej piekarnik do 175°C, grzanie góra–dół.</li>
+<li>Herbatniki zmiksuj na drobne okruszki. Masło roztop i wymieszaj z herbatnikami, aż powstanie masa przypominająca wilgotny piasek. Przełóż ją do tortownicy i dokładnie dociśnij do dna. Wstaw do piekarnika na 5–7 minut. Wyjmij i pozostaw do przestudzenia. Zmniejsz temperaturę piekarnika do 110°C.</li>
+<li>Białą czekoladę połam na kawałki i rozpuść w kąpieli wodnej lub krótkimi seriami w kuchence mikrofalowej. Wymieszaj na gładko i odstaw do przestudzenia. Czekolada powinna pozostać płynna, ale nie może być gorąca.</li>
+<li>Do dużej miski przełóż twaróg sernikowy. Dodaj cukier, cukier wanilinowy, ekstrakt waniliowy, suchy proszek budyniowy, mąkę, śmietankę i jajka. Miksuj na małych obrotach tylko do połączenia składników. Nie ubijaj masy na puszysto.</li>
+<li>Wlej przestudzoną, płynną białą czekoladę i ponownie krótko wymieszaj, aż równomiernie połączy się z masą serową.</li>
+<li>Przelej masę na podpieczony spód z herbatników. Delikatnie wyrównaj powierzchnię szpatułką. Kilka razy lekko stuknij tortownicą o blat, aby usunąć większe pęcherzyki powietrza.</li>
+<li>Wstaw sernik do piekarnika nagrzanego do 110°C. Piecz przez około 2–2,5 godziny, aż brzegi masy będą ścięte, a środek pozostanie jedynie lekko drżący. Jeśli po tym czasie masa nadal wyraźnie faluje i jest płynna, wydłuż pieczenie o kolejne 15–20 minut, kontrolując jej stan.</li>
+<li>Wyłącz piekarnik i pozostaw sernik w środku przy lekko uchylonych drzwiczkach na około 30 minut. Następnie wyjmij go i pozostaw do całkowitego wystudzenia w temperaturze pokojowej.</li>
+<li>Przygotuj polewę. Podgrzej śmietankę, ale jej nie gotuj. Dodaj połamaną białą czekoladę, odczekaj minutę i mieszaj, aż powstanie gładka masa. Jeśli czekolada nie rozpuści się całkowicie, podgrzej całość bardzo delikatnie.</li>
+<li>Lekko przestudzoną polewę rozprowadź na powierzchni wystudzonego sernika. Brzegi posyp posiekanymi pistacjami lub liofilizowanymi malinami.</li>
+<li>Wstaw sernik do lodówki na co najmniej 6 godzin, najlepiej na całą noc. Przed krojeniem wyjmij go z formy i używaj ostrego noża, zanurzanego w gorącej wodzie i wycieranego po każdym cięciu.</li></ul></span>
+    </div>
+  </div>
+  
+  
+  <div class="recipe__video">
+    
+
+<!-- VIDEO_YPLAYER -->
+
+<div class="gl_plugin player video_player">
+  
+    <div class="player__title">Twaróg - jadalne białe złoto</div>
+  
+
+  
+
+  <!-- ADS invideogam yplayer -->
+
+
+  
+  <script>
+    window.IMA_VIDEO_PREROLL = true; 
+  </script>
+  
+
+
+
+  <script>
+    window["vv-jv5s-HrUJ-1ViN"] = {
+      length: 122,
+      splash: "https://static.stream.smcdn.pl/tovfr/6/321/6249B143B62B4C7AA26A2863995B3333/1.jpg",
+      sticky: true,
+      title: "Twaróg \u002D jadalne białe złoto",
+      turn_off_ads: false,
+      is_vertical: false,
+      uid: "vv-jv5s-HrUJ-1ViN",
+      url: "https://cache.stream.smcdn.pl/tovid/_definst_/5/321/7541324221FB427D807B0CFF9252DDAC/ef507cf0\u002D7461\u002D4e65\u002Da44c\u002De84294a42f9e.mp4/playlist.m3u8",
+      loadSubsequentVideo: false,
+      block_autoplay: false,
+      is_live: false,
+      time_minutes_to_end: 0,
+    }
+    if (typeof wbtg_value !== "undefined") {
+      wbtg_value += ";testAB=hp092026";
+    }
+  </script>
+  <div class="r-video-player" data-video-id="vv-jv5s-HrUJ-1ViN"></div>
+</div>
+
+
+
+
+
+  </div>
+  
+  
+  
+  
+    
+      
+<div class="extended-recipe-author">
+  
+    <div class="extended-recipe-author__thumb">
+      <img src="https://cdn.authors.smcloud.net/t/authors/F37A1711_at-EReY-3nY8-gCy9_148x196.jpg" />
+    </div>
+  
+  <div class="extended-recipe-author__body">
+    
+      <div class="extended-recipe-author__name">
+        Anna Śmiałek
+      </div>
+    
+    
+    
+      <div class="extended-recipe-author__description">
+        <p>Pomysłodawczyni i redaktorka prowadząca serwis beszamel.pl. Swoją pasję i hobby, jakim są kulinaria, połączyła z pracą. Zadowolona w towarzystwie ludzi, którzy cenią sobie dobre jedzenie i ciekawą rozmowę. Wciąż głodna nowych wyzwań, …
+      </div>
+    
+    
+      <a href="https://beszamel.se.pl/autor/anna-smialek-at-EReY-3nY8-gCy9/" class="extended-recipe-author__link">więcej...</a>
+    
+  </div>
+</div>
+    
+  
+</article>
+</div>
+                                    
+                                    <!-- /hook_content -->
+                                </div>
+                            </div>
+                            <!-- /col-8 -->
+
+                            <!-- col-4 -->
+                            <div class="col col-4">
+                                <div class="aside">
+                                    <!-- hook_content_right -->
+                                    
+                                        
+                                    
+                                    <!-- /hook_content_right -->
+
+                                    <!--reklama-->
+                                    <div class="side_box_container">
+                                        <div class="zpr_box_half_page">
+                                            <div class="half_page_sticky"></div>
+                                            <div class="zpr_hp" id="hook_box_half_page">
+                                                <!-- hook_box_half_page -->
+                                                
+                                                    <!-- ADS side_1 -->
+
+    <!-- SmartAdServer -->
+
+
+
+
+
+
+
+
+
+
+
+<div id="side_1" class="zpr_side_1">
+    
+        <script type="text/javascript">
+        try {
+            sas_idmnet.cmd.push(function(){ sas_idmnet.release("side_1"); });
+        } catch (ReferenceError) {console.log('Reklamy są wyłączone.');}
+        </script>
+    
+</div>
+
+
+
+
+
+                                                
+                                                <!-- /hook_box_half_page -->
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="zpr_box_side_bottom">
+                                        <div class="rectangle_sticky"></div>
+                                        <div class="zpr_rect" id="hook_box_side_bottom">
+                                            <!-- hook_box_side_bottom -->
+                                            
+                                                
+                                            
+                                            <!-- /hook_box_side_bottom -->
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                            <!-- /col-4 -->
+                        </div>
+                        <!-- /row -->
+                        
+
+                    </div>
+                    <!-- /gl_wrapper -->
+                </section>
+
+                <section>
+                    <div class="gl_wrapper">
+                        <div class="row">
+                            <div class="col col-12">
+                                <div class="bottom_hook" id="hook_content_bottom">
+                                    <!-- hook_content_bottom -->
+                                    
+<!-- LISTING -->
+
+<!--   [beszamel.se.pl - kolekcja] Przepisy - Ciasta bazowe -->
+<div class="gl_plugin listing v30  listing-wi-5eoX-G6wb-fW2Y" data-upscore-zone="[beszamel.se.pl - kolekcja] Przepisy - Ciasta bazowe" data-recommendation-id="wi-5eoX-G6wb-fW2Y">
+    
+        
+            
+            <div id="wi-5eoX-G6wb-fW2Y" class="main-title-listing">
+                
+                    
+    <a href="/przepisy/ciasta-bazowe/">Najnowsze z kategorii Ciasta bazowe</a>
+
+                
+            </div>
+            
+            
+        
+    
+    
+    
+    <div class="listing-container listing-container v30 display-flex">
+        
+    
+        
+
+<div class="element   type--recipe v30" >
+    <div class="element__media ">
+        <a href="https://beszamel.se.pl/przepisy/ciasta-bazowe/ciasto-obloczne-jest-puszyste-jak-zadne-inne-sekret-tkwi-w-ubijaniu-jajek-i-nietypowym-studzeniu-re-m2Aw-5jzT-f2xJ.html" title="Ciasto obłoczne jest puszyste jak żadne inne. Sekret tkwi w ubijaniu jajek i nietypowym studzeniu" data-box-id="cc-xgtn-BNkA-Vdgg" data-box-art-id="re-m2Aw-5jzT-f2xJ" data-box-art-num="1"  target="_self"   data-recommendation-id="wi-5eoX-G6wb-fW2Y">
+            
+                
+        
+        <img loading="lazy" src="https://cdn.galleries.smcloud.net/thumbs/gf-hLxF-ydKt-qNTL_ciasto-obloczne-jest-puszyste-jak-zadne-inne-sekret-tkwi-w-ubijaniu-jajek-i-nietypowym-studzeniu-3-j.jpg" srcset="https://cdn.galleries.smcloud.net/thumbs/gf-hLxF-ydKt-qNTL_ciasto-obloczne-jest-puszyste-jak-zadne-inne-sekret-tkwi-w-ubijaniu-jajek-i-nietypowym-studzeniu-3-j.jpg" alt="Ciasto obłoczne jest puszyste jak żadne inne. Sekret tkwi w ubijaniu jajek i nietypowym studzeniu" data-link="https://cdn.galleries.smcloud.net/thumbs/gf-hLxF-ydKt-qNTL_ciasto-obloczne-jest-puszyste-jak-zadne-inne-sekret-tkwi-w-ubijaniu-jajek-i-nietypowym-studzeniu-3-j.jpg" width="300" height="250" />
+
+            
+        </a>
+    </div>
+    
+        
+            
+<div class="element__content">
+    <div class="element__headline">
+        
+                <a href="https://beszamel.se.pl/przepisy/ciasta-bazowe/ciasto-obloczne-jest-puszyste-jak-zadne-inne-sekret-tkwi-w-ubijaniu-jajek-i-nietypowym-studzeniu-re-m2Aw-5jzT-f2xJ.html" title="Ciasto obłoczne jest puszyste jak żadne inne. Sekret tkwi w ubijaniu jajek i nietypowym studzeniu" data-box-id="cc-xgtn-BNkA-Vdgg" data-box-art-id="re-m2Aw-5jzT-f2xJ" data-box-art-num="1"  target="_self"   data-recommendation-id="wi-5eoX-G6wb-fW2Y">
+                    
+                    
+                    Ciasto obłoczne jest puszyste jak żadne inne. Sekret tkwi w ubijaniu jajek i nietypowym studzeniu
+                    
+                </a>
+        
+
+    </div>
+    
+</div>
+
+        
+    
+</div>
+
+
+    
+        
+
+<div class="element   type--recipe v30" >
+    <div class="element__media ">
+        <a href="https://beszamel.se.pl/przepisy/ciasta-bazowe/najlepszy-sernik-nie-zawsze-jest-rowny-i-jasny-ten-peka-rumieni-sie-i-wlasnie-za-to-go-lubie-re-isav-nSMs-rnLb.html" title="Najlepszy sernik nie zawsze jest równy i jasny. Ten pęka, rumieni się i właśnie za to go lubię" data-box-id="cc-xgtn-BNkA-Vdgg" data-box-art-id="re-isav-nSMs-rnLb" data-box-art-num="2"  target="_self"   data-recommendation-id="wi-5eoX-G6wb-fW2Y">
+            
+                
+        
+        <img loading="lazy" src="https://cdn.galleries.smcloud.net/thumbs/gf-Fudg-AYUx-Xydm_sernik-baskijski-z-pomarancza-i-palonym-miodem-3-j.jpg" srcset="https://cdn.galleries.smcloud.net/thumbs/gf-Fudg-AYUx-Xydm_sernik-baskijski-z-pomarancza-i-palonym-miodem-3-j.jpg" alt="Najlepszy sernik nie zawsze jest równy i jasny. Ten pęka, rumieni się i właśnie za to go lubię" data-link="https://cdn.galleries.smcloud.net/thumbs/gf-Fudg-AYUx-Xydm_sernik-baskijski-z-pomarancza-i-palonym-miodem-3-j.jpg" width="300" height="250" />
+
+            
+        </a>
+    </div>
+    
+        
+            
+<div class="element__content">
+    <div class="element__headline">
+        
+                <a href="https://beszamel.se.pl/przepisy/ciasta-bazowe/najlepszy-sernik-nie-zawsze-jest-rowny-i-jasny-ten-peka-rumieni-sie-i-wlasnie-za-to-go-lubie-re-isav-nSMs-rnLb.html" title="Najlepszy sernik nie zawsze jest równy i jasny. Ten pęka, rumieni się i właśnie za to go lubię" data-box-id="cc-xgtn-BNkA-Vdgg" data-box-art-id="re-isav-nSMs-rnLb" data-box-art-num="2"  target="_self"   data-recommendation-id="wi-5eoX-G6wb-fW2Y">
+                    
+                    
+                    Najlepszy sernik nie zawsze jest równy i jasny. Ten pęka, rumieni się i właśnie za to go lubię
+                    
+                </a>
+        
+
+    </div>
+    
+</div>
+
+        
+    
+</div>
+
+
+    
+        
+
+<div class="element   type--recipe v30" >
+    <div class="element__media ">
+        <a href="https://beszamel.se.pl/przepisy/ciasta-bazowe/do-tego-ciasta-nie-potrzeba-masy-makowej-wystarczy-garsc-maku-i-kilka-gruszek-re-7kkx-HTzq-pskR.html" title="Do tego ciasta nie potrzeba masy makowej. Wystarczy garść maku i kilka gruszek" data-box-id="cc-xgtn-BNkA-Vdgg" data-box-art-id="re-7kkx-HTzq-pskR" data-box-art-num="3"  target="_self"   data-recommendation-id="wi-5eoX-G6wb-fW2Y">
+            
+                
+        
+        <img loading="lazy" src="https://cdn.galleries.smcloud.net/thumbs/gf-wY23-ozM5-QKVw_do-tego-ciasta-nie-potrzeba-masy-makowej-wystarczy-garsc-maku-i-kilka-gruszek-3-j.jpg" srcset="https://cdn.galleries.smcloud.net/thumbs/gf-wY23-ozM5-QKVw_do-tego-ciasta-nie-potrzeba-masy-makowej-wystarczy-garsc-maku-i-kilka-gruszek-3-j.jpg" alt="Do tego ciasta nie potrzeba masy makowej. Wystarczy garść maku i kilka gruszek" data-link="https://cdn.galleries.smcloud.net/thumbs/gf-wY23-ozM5-QKVw_do-tego-ciasta-nie-potrzeba-masy-makowej-wystarczy-garsc-maku-i-kilka-gruszek-3-j.jpg" width="300" height="250" />
+
+            
+        </a>
+    </div>
+    
+        
+            
+<div class="element__content">
+    <div class="element__headline">
+        
+                <a href="https://beszamel.se.pl/przepisy/ciasta-bazowe/do-tego-ciasta-nie-potrzeba-masy-makowej-wystarczy-garsc-maku-i-kilka-gruszek-re-7kkx-HTzq-pskR.html" title="Do tego ciasta nie potrzeba masy makowej. Wystarczy garść maku i kilka gruszek" data-box-id="cc-xgtn-BNkA-Vdgg" data-box-art-id="re-7kkx-HTzq-pskR" data-box-art-num="3"  target="_self"   data-recommendation-id="wi-5eoX-G6wb-fW2Y">
+                    
+                    
+                    Do tego ciasta nie potrzeba masy makowej. Wystarczy garść maku i kilka gruszek
+                    
+                </a>
+        
+
+    </div>
+    
+</div>
+
+        
+    
+</div>
+
+
+    
+        
+
+<div class="element   type--recipe v30" >
+    <div class="element__media ">
+        <a href="https://beszamel.se.pl/przepisy/ciasta-bazowe/zurawina-trafia-na-samo-dno-formy-po-odwroceniu-tworzy-rubinowy-wierzch-ciasta-re-LWyC-JUQf-dSA8.html" title="Żurawina trafia na samo dno formy. Po odwróceniu tworzy rubinowy wierzch ciasta" data-box-id="cc-xgtn-BNkA-Vdgg" data-box-art-id="re-LWyC-JUQf-dSA8" data-box-art-num="4"  target="_self"   data-recommendation-id="wi-5eoX-G6wb-fW2Y">
+            
+                
+        
+        <img loading="lazy" src="https://cdn.galleries.smcloud.net/thumbs/gf-xBLU-HkeS-CFWz_zurawina-trafia-na-samo-dno-formy-po-odwroceniu-tworzy-rubinowy-wierzch-ciasta-3-j.jpg" srcset="https://cdn.galleries.smcloud.net/thumbs/gf-xBLU-HkeS-CFWz_zurawina-trafia-na-samo-dno-formy-po-odwroceniu-tworzy-rubinowy-wierzch-ciasta-3-j.jpg" alt="Żurawina trafia na samo dno formy. Po odwróceniu tworzy rubinowy wierzch ciasta" data-link="https://cdn.galleries.smcloud.net/thumbs/gf-xBLU-HkeS-CFWz_zurawina-trafia-na-samo-dno-formy-po-odwroceniu-tworzy-rubinowy-wierzch-ciasta-3-j.jpg" width="300" height="250" />
+
+            
+        </a>
+    </div>
+    
+        
+            
+<div class="element__content">
+    <div class="element__headline">
+        
+                <a href="https://beszamel.se.pl/przepisy/ciasta-bazowe/zurawina-trafia-na-samo-dno-formy-po-odwroceniu-tworzy-rubinowy-wierzch-ciasta-re-LWyC-JUQf-dSA8.html" title="Żurawina trafia na samo dno formy. Po odwróceniu tworzy rubinowy wierzch ciasta" data-box-id="cc-xgtn-BNkA-Vdgg" data-box-art-id="re-LWyC-JUQf-dSA8" data-box-art-num="4"  target="_self"   data-recommendation-id="wi-5eoX-G6wb-fW2Y">
+                    
+                    
+                    Żurawina trafia na samo dno formy. Po odwróceniu tworzy rubinowy wierzch ciasta
+                    
+                </a>
+        
+
+    </div>
+    
+</div>
+
+        
+    
+</div>
+
+
+    
+
+        
+    </div>
+    
+        
+            <a class="button" href="/przepisy/ciasta-bazowe/" >Więcej</a>
+        
+    
+</div>
+
+
+
+<div id="taboola-below-article-thumbnails"></div>
+<script type="text/javascript">
+  window._taboola = window._taboola || [];
+  _taboola.push({
+    mode: 'thumbnails-a',
+    container: 'taboola-below-article-thumbnails',
+    placement: 'Below Article Thumbnails',
+    target_type: 'mix'
+  });
+  let widgetTaboola = document.querySelector("#taboola-below-article-thumbnails")
+  let taboolaObserver = new MutationObserver(function(entires, observer) {
+    entires.forEach(function(entry) {
+      observer.disconnect()
+      if (typeof(setVisibilityEvent) !== "undefined"){
+          setVisibilityEvent(entry.target,"taboola")
+      }
+      else{
+          console.log("nie znaleziono funkcji")
+      }
+    });
+  });
+  taboolaObserver.observe(widgetTaboola, {childList: true});
+</script>
+
+<!-- LISTING -->
+
+<!--   [beszamel.se.pl - kolekcja] Porady - Newsy kulinarne -->
+<div class="gl_plugin listing listing-wi-HFNd-e7pw-w9EB" data-upscore-zone="[beszamel.se.pl - kolekcja] Porady - Newsy kulinarne" data-recommendation-id="wi-HFNd-e7pw-w9EB">
+    
+        
+            
+            <div id="wi-HFNd-e7pw-w9EB" class="main-title-listing">
+                
+                    
+    
+        <span>
+            To cię zainteresuje
+        </span>
+    
+
+                
+            </div>
+            
+            
+        
+    
+    
+    
+    <div class="listing-container listing-container v30 display-flex">
+        
+    
+        
+
+<div class="element   type--article " >
+    <div class="element__media ">
+        <a href="https://beszamel.se.pl/porady/jak-zrobic/karp-z-luska-czy-krolewski-czy-jest-roznica-w-smaku-aa-kZF3-CyWC-Cbjr.html" title="Karp królewski czy z łuską? Sprawdziłam, która ryba naprawdę smakuje lepiej na Wigilię" data-box-id="cc-AYAC-8kU5-N6mG" data-box-art-id="aa-kZF3-CyWC-Cbjr" data-box-art-num="1"  target="_self"   data-recommendation-id="wi-HFNd-e7pw-w9EB">
+            
+                
+        
+        <img loading="lazy" src="https://cdn.galleries.smcloud.net/thumbs/gf-hHPT-syLL-Sghz_jak-sprawdzic-swiezosc-karpia-dowiedz-sie-jak-wybrac-karpia-na-wigilie-wideo-3-j.jpg" srcset="https://cdn.galleries.smcloud.net/thumbs/gf-hHPT-syLL-Sghz_jak-sprawdzic-swiezosc-karpia-dowiedz-sie-jak-wybrac-karpia-na-wigilie-wideo-3-j.jpg" alt="Karp królewski czy z łuską? Sprawdziłam, która ryba naprawdę smakuje lepiej na Wigilię" data-link="https://cdn.galleries.smcloud.net/thumbs/gf-hHPT-syLL-Sghz_jak-sprawdzic-swiezosc-karpia-dowiedz-sie-jak-wybrac-karpia-na-wigilie-wideo-3-j.jpg" width="300" height="250" />
+
+            
+        </a>
+    </div>
+    
+        
+            
+<div class="element__content">
+    <div class="element__headline">
+        
+                <a href="https://beszamel.se.pl/porady/jak-zrobic/karp-z-luska-czy-krolewski-czy-jest-roznica-w-smaku-aa-kZF3-CyWC-Cbjr.html" title="Karp królewski czy z łuską? Sprawdziłam, która ryba naprawdę smakuje lepiej na Wigilię" data-box-id="cc-AYAC-8kU5-N6mG" data-box-art-id="aa-kZF3-CyWC-Cbjr" data-box-art-num="1"  target="_self"   data-recommendation-id="wi-HFNd-e7pw-w9EB">
+                    
+                    
+                    Karp królewski czy z łuską? Sprawdziłam, która ryba naprawdę smakuje lepiej na Wigilię
+                    
+                </a>
+        
+
+    </div>
+    
+</div>
+
+        
+    
+</div>
+
+
+    
+        
+
+<div class="element   type--article " >
+    <div class="element__media ">
+        <a href="https://beszamel.se.pl/porady/zakupy-i-przechowywanie/5-ryb-na-wigilie-ktore-warto-przygotowac-zamiast-karpia-wybierz-najlepsza-dla-ciebie-aa-NMpU-su6e-PM8u.html" title="Masz dość karpia? Te 5 niezwykłych ryb odmieni Twoją Wigilię i zaskoczy całą rodzinę" data-box-id="cc-AYAC-8kU5-N6mG" data-box-art-id="aa-NMpU-su6e-PM8u" data-box-art-num="2"  target="_self"   data-recommendation-id="wi-HFNd-e7pw-w9EB">
+            
+                
+        
+        <img loading="lazy" src="https://cdn.galleries.smcloud.net/thumbs/gf-CD7n-KFhG-2vYd_panierowany-karp-pieczony-jak-smazony-3-j.jpg" srcset="https://cdn.galleries.smcloud.net/thumbs/gf-CD7n-KFhG-2vYd_panierowany-karp-pieczony-jak-smazony-3-j.jpg" alt="Masz dość karpia? Te 5 niezwykłych ryb odmieni Twoją Wigilię i zaskoczy całą rodzinę" data-link="https://cdn.galleries.smcloud.net/thumbs/gf-CD7n-KFhG-2vYd_panierowany-karp-pieczony-jak-smazony-3-j.jpg" width="300" height="250" />
+
+            
+        </a>
+    </div>
+    
+        
+            
+<div class="element__content">
+    <div class="element__headline">
+        
+                <a href="https://beszamel.se.pl/porady/zakupy-i-przechowywanie/5-ryb-na-wigilie-ktore-warto-przygotowac-zamiast-karpia-wybierz-najlepsza-dla-ciebie-aa-NMpU-su6e-PM8u.html" title="Masz dość karpia? Te 5 niezwykłych ryb odmieni Twoją Wigilię i zaskoczy całą rodzinę" data-box-id="cc-AYAC-8kU5-N6mG" data-box-art-id="aa-NMpU-su6e-PM8u" data-box-art-num="2"  target="_self"   data-recommendation-id="wi-HFNd-e7pw-w9EB">
+                    
+                    
+                    Masz dość karpia? Te 5 niezwykłych ryb odmieni Twoją Wigilię i zaskoczy całą rodzinę
+                    
+                </a>
+        
+
+    </div>
+    
+</div>
+
+        
+    
+</div>
+
+
+    
+        
+
+<div class="element   type--article " >
+    <div class="element__media ">
+        <a href="https://beszamel.se.pl/porady/zakupy-i-przechowywanie/jak-upiec-i-zamrozic-pasztet-na-swieta-mrozony-pasztet-bedzie-smakowal-jak-prosto-z-pieca-aa-pEX8-fKdC-WRVT.html" title="Zapomnij o świątecznym pośpiechu! Mrożony pasztet będzie smakował jak prosto z pieca" data-box-id="cc-AYAC-8kU5-N6mG" data-box-art-id="aa-pEX8-fKdC-WRVT" data-box-art-num="3"  target="_self"   data-recommendation-id="wi-HFNd-e7pw-w9EB">
+            
+                
+        
+        <img loading="lazy" src="https://cdn.galleries.smcloud.net/thumbs/gf-26mH-AZtS-Rwsg_zapomnij-o-swiatecznym-pospiechu-mrozony-pasztet-bedzie-smakowal-jak-prosto-z-pieca-3-j.jpg" srcset="https://cdn.galleries.smcloud.net/thumbs/gf-26mH-AZtS-Rwsg_zapomnij-o-swiatecznym-pospiechu-mrozony-pasztet-bedzie-smakowal-jak-prosto-z-pieca-3-j.jpg" alt="Zapomnij o świątecznym pośpiechu! Mrożony pasztet będzie smakował jak prosto z pieca" data-link="https://cdn.galleries.smcloud.net/thumbs/gf-26mH-AZtS-Rwsg_zapomnij-o-swiatecznym-pospiechu-mrozony-pasztet-bedzie-smakowal-jak-prosto-z-pieca-3-j.jpg" width="300" height="250" />
+
+            
+        </a>
+    </div>
+    
+        
+            
+<div class="element__content">
+    <div class="element__headline">
+        
+                <a href="https://beszamel.se.pl/porady/zakupy-i-przechowywanie/jak-upiec-i-zamrozic-pasztet-na-swieta-mrozony-pasztet-bedzie-smakowal-jak-prosto-z-pieca-aa-pEX8-fKdC-WRVT.html" title="Zapomnij o świątecznym pośpiechu! Mrożony pasztet będzie smakował jak prosto z pieca" data-box-id="cc-AYAC-8kU5-N6mG" data-box-art-id="aa-pEX8-fKdC-WRVT" data-box-art-num="3"  target="_self"   data-recommendation-id="wi-HFNd-e7pw-w9EB">
+                    
+                    
+                    Zapomnij o świątecznym pośpiechu! Mrożony pasztet będzie smakował jak prosto z pieca
+                    
+                </a>
+        
+
+    </div>
+    
+</div>
+
+        
+    
+</div>
+
+
+    
+        
+
+<div class="element  listing-item--protected type--article " >
+    <div class="element__media ">
+        <a href="https://beszamel.se.pl/porady/jak-zrobic/zamiast-wody-i-mleka-wymocz-sledzie-w-piwie-a-beda-kruche-i-delikatne-jak-nigdy-dotad-aa-HTgN-ueHD-c4Ju.html" title="Zamiast wody i mleka. Wymocz śledzie w piwie, a będą kruche i delikatne jak nigdy dotąd" data-box-id="cc-AYAC-8kU5-N6mG" data-box-art-id="aa-HTgN-ueHD-c4Ju" data-box-art-num="4"  target="_self"   data-recommendation-id="wi-HFNd-e7pw-w9EB">
+            
+                
+        
+        <img loading="lazy" src="https://cdn.galleries.smcloud.net/thumbs/gf-Rqx4-f9Je-UBr9_zamiast-wody-i-mleka-wymocz-sledzie-w-piwie-a-beda-kruche-i-delikatne-jak-nigdy-dotad-3-j.jpg" srcset="https://cdn.galleries.smcloud.net/thumbs/gf-Rqx4-f9Je-UBr9_zamiast-wody-i-mleka-wymocz-sledzie-w-piwie-a-beda-kruche-i-delikatne-jak-nigdy-dotad-3-j.jpg" alt="Zamiast wody i mleka. Wymocz śledzie w piwie, a będą kruche i delikatne jak nigdy dotąd" data-link="https://cdn.galleries.smcloud.net/thumbs/gf-Rqx4-f9Je-UBr9_zamiast-wody-i-mleka-wymocz-sledzie-w-piwie-a-beda-kruche-i-delikatne-jak-nigdy-dotad-3-j.jpg" width="300" height="250" />
+
+            
+        </a>
+    </div>
+    
+        
+            
+<div class="element__content">
+    <div class="element__headline">
+        
+                <a href="https://beszamel.se.pl/porady/jak-zrobic/zamiast-wody-i-mleka-wymocz-sledzie-w-piwie-a-beda-kruche-i-delikatne-jak-nigdy-dotad-aa-HTgN-ueHD-c4Ju.html" title="Zamiast wody i mleka. Wymocz śledzie w piwie, a będą kruche i delikatne jak nigdy dotąd" data-box-id="cc-AYAC-8kU5-N6mG" data-box-art-id="aa-HTgN-ueHD-c4Ju" data-box-art-num="4"  target="_self"   data-recommendation-id="wi-HFNd-e7pw-w9EB">
+                    
+                    
+                    Zamiast wody i mleka. Wymocz śledzie w piwie, a będą kruche i delikatne jak nigdy dotąd
+                    
+                </a>
+        
+
+    </div>
+    
+</div>
+
+        
+    
+</div>
+
+
+    
+        
+
+<div class="element item-sp  type--article " >
+    <div class="element__media ">
+        <a href="https://beszamel.se.pl/porady/newsy-kulinarne/porady-ekspertow-jak-utrzymac-kolbowy-ekspres-delonghi-w-idealnym-stanie-aa-g8uR-JUH8-bPQa.html" title="Porady ekspertów: jak utrzymać kolbowy ekspres DeLonghi w idealnym stanie" data-box-id="cc-AYAC-8kU5-N6mG" data-box-art-id="aa-g8uR-JUH8-bPQa" data-box-art-num="5"  target="_self"   data-recommendation-id="wi-HFNd-e7pw-w9EB">
+            
+                
+        
+        <img loading="lazy" src="https://cdn.galleries.smcloud.net/thumbs/gf-fuey-RfbY-VJR1_ekstres-do-kawy-jak-dbac-3-j.jpg" srcset="https://cdn.galleries.smcloud.net/thumbs/gf-fuey-RfbY-VJR1_ekstres-do-kawy-jak-dbac-3-j.jpg" alt="Porady ekspertów: jak utrzymać kolbowy ekspres DeLonghi w idealnym stanie" data-link="https://cdn.galleries.smcloud.net/thumbs/gf-fuey-RfbY-VJR1_ekstres-do-kawy-jak-dbac-3-j.jpg" width="300" height="250" />
+
+            
+        </a>
+    </div>
+    
+        
+            
+<div class="element__content">
+    <div class="element__headline">
+        <a href="https://beszamel.se.pl/porady/newsy-kulinarne/porady-ekspertow-jak-utrzymac-kolbowy-ekspres-delonghi-w-idealnym-stanie-aa-g8uR-JUH8-bPQa.html" title="Porady ekspertów: jak utrzymać kolbowy ekspres DeLonghi w idealnym stanie" data-box-id="cc-AYAC-8kU5-N6mG" data-box-art-id="aa-g8uR-JUH8-bPQa" data-box-art-num="5"  target="_self"   data-recommendation-id="wi-HFNd-e7pw-w9EB">
+            Porady ekspertów: jak utrzymać kolbowy ekspres DeLonghi w idealnym stanie
+        </a>
+    </div>
+    <div class="element__extras">
+        <div class="extras_component extras__component--spon">
+            <p>Materiał sponsorowany</p>
+        </div>
+    </div>
+</div>
+
+        
+    
+</div>
+
+
+    
+        
+
+<div class="element   type--article " >
+    <div class="element__media ">
+        <a href="https://beszamel.se.pl/porady/jak-zrobic/jak-gotowac-fasolke-szparagowa-zeby-byla-jedrna-i-nie-stracila-koloru-aa-YEj7-UhxM-mwVt.html" title=" Jak gotować fasolkę szparagową, żeby była jędrna i nie straciła koloru?" data-box-id="cc-AYAC-8kU5-N6mG" data-box-art-id="aa-YEj7-UhxM-mwVt" data-box-art-num="6"  target="_self"   data-recommendation-id="wi-HFNd-e7pw-w9EB">
+            
+                
+        
+        <img loading="lazy" src="https://cdn.galleries.smcloud.net/t/galleries/gf-rv6j-CihV-P3oc_jak-gotowac-fasolke-szparagowa-300x250.jpg" srcset="https://cdn.galleries.smcloud.net/t/galleries/gf-rv6j-CihV-P3oc_jak-gotowac-fasolke-szparagowa-300x250.jpg" alt=" Jak gotować fasolkę szparagową, żeby była jędrna i nie straciła koloru?" data-link="https://cdn.galleries.smcloud.net/t/galleries/gf-rv6j-CihV-P3oc_jak-gotowac-fasolke-szparagowa-300x250.jpg" width="300" height="250" />
+
+            
+        </a>
+    </div>
+    
+        
+            
+<div class="element__content">
+    <div class="element__headline">
+        
+                <a href="https://beszamel.se.pl/porady/jak-zrobic/jak-gotowac-fasolke-szparagowa-zeby-byla-jedrna-i-nie-stracila-koloru-aa-YEj7-UhxM-mwVt.html" title=" Jak gotować fasolkę szparagową, żeby była jędrna i nie straciła koloru?" data-box-id="cc-AYAC-8kU5-N6mG" data-box-art-id="aa-YEj7-UhxM-mwVt" data-box-art-num="6"  target="_self"   data-recommendation-id="wi-HFNd-e7pw-w9EB">
+                    
+                    
+                     Jak gotować fasolkę szparagową, żeby była jędrna i nie straciła koloru?
+                    
+                </a>
+        
+
+    </div>
+    
+</div>
+
+        
+    
+</div>
+
+
+    
+        
+
+<div class="element   type--article " >
+    <div class="element__media ">
+        <a href="https://beszamel.se.pl/porady/jak-zrobic/plamy-z-owocow-czym-domyc-rece-po-czarnych-porzeczkach-jagodach-sliwkach-i-grzybach-aa-3ZM1-Qdyy-VZHy.html" title="Domowe sposoby na plamy z jagód i innych owoców. Moje ręce i bluzka są czyste w mig!" data-box-id="cc-AYAC-8kU5-N6mG" data-box-art-id="aa-3ZM1-Qdyy-VZHy" data-box-art-num="7"  target="_self"   data-recommendation-id="wi-HFNd-e7pw-w9EB">
+            
+                
+        
+        <img loading="lazy" src="https://cdn.galleries.smcloud.net/t/galleries/gf-MdKn-fxvR-zZw3_plamy-z-owocow-czym-domyc-rece-po-czarnych-porzeczkach-jagodach-sliwkach-i-grzybach-300x250.jpg" srcset="https://cdn.galleries.smcloud.net/t/galleries/gf-MdKn-fxvR-zZw3_plamy-z-owocow-czym-domyc-rece-po-czarnych-porzeczkach-jagodach-sliwkach-i-grzybach-300x250.jpg" alt="Domowe sposoby na plamy z jagód i innych owoców. Moje ręce i bluzka są czyste w mig!" data-link="https://cdn.galleries.smcloud.net/t/galleries/gf-MdKn-fxvR-zZw3_plamy-z-owocow-czym-domyc-rece-po-czarnych-porzeczkach-jagodach-sliwkach-i-grzybach-300x250.jpg" width="300" height="250" />
+
+            
+        </a>
+    </div>
+    
+        
+            
+<div class="element__content">
+    <div class="element__headline">
+        
+                <a href="https://beszamel.se.pl/porady/jak-zrobic/plamy-z-owocow-czym-domyc-rece-po-czarnych-porzeczkach-jagodach-sliwkach-i-grzybach-aa-3ZM1-Qdyy-VZHy.html" title="Domowe sposoby na plamy z jagód i innych owoców. Moje ręce i bluzka są czyste w mig!" data-box-id="cc-AYAC-8kU5-N6mG" data-box-art-id="aa-3ZM1-Qdyy-VZHy" data-box-art-num="7"  target="_self"   data-recommendation-id="wi-HFNd-e7pw-w9EB">
+                    
+                    
+                    Domowe sposoby na plamy z jagód i innych owoców. Moje ręce i bluzka są czyste w mig!
+                    
+                </a>
+        
+
+    </div>
+    
+</div>
+
+        
+    
+</div>
+
+
+    
+        
+
+<div class="element   type--article " >
+    <div class="element__media ">
+        <a href="https://beszamel.se.pl/porady/jak-zrobic/ciasta-na-herbatnikach-13-ciast-bez-pieczenia-robie-je-w-15-minut-a-goscie-prosza-o-przepis-aa-iShq-wkWx-n2VA.html" title="Goście oszaleli na punkcie tego tortu! Zrobiłam go bez pieczenia w 15 minut" data-box-id="cc-AYAC-8kU5-N6mG" data-box-art-id="aa-iShq-wkWx-n2VA" data-box-art-num="8"  target="_self"   data-recommendation-id="wi-HFNd-e7pw-w9EB">
+            
+                
+        
+        <img loading="lazy" src="https://cdn.galleries.smcloud.net/t/galleries/gf-NPgm-BqnW-XeSq_ciasto-bez-pieczenia-13-super-przepisow-na-ciasta-na-herbatnikach-300x250.jpg" srcset="https://cdn.galleries.smcloud.net/t/galleries/gf-NPgm-BqnW-XeSq_ciasto-bez-pieczenia-13-super-przepisow-na-ciasta-na-herbatnikach-300x250.jpg" alt="Goście oszaleli na punkcie tego tortu! Zrobiłam go bez pieczenia w 15 minut" data-link="https://cdn.galleries.smcloud.net/t/galleries/gf-NPgm-BqnW-XeSq_ciasto-bez-pieczenia-13-super-przepisow-na-ciasta-na-herbatnikach-300x250.jpg" width="300" height="250" />
+
+            
+        </a>
+    </div>
+    
+        
+            
+<div class="element__content">
+    <div class="element__headline">
+        
+                <a href="https://beszamel.se.pl/porady/jak-zrobic/ciasta-na-herbatnikach-13-ciast-bez-pieczenia-robie-je-w-15-minut-a-goscie-prosza-o-przepis-aa-iShq-wkWx-n2VA.html" title="Goście oszaleli na punkcie tego tortu! Zrobiłam go bez pieczenia w 15 minut" data-box-id="cc-AYAC-8kU5-N6mG" data-box-art-id="aa-iShq-wkWx-n2VA" data-box-art-num="8"  target="_self"   data-recommendation-id="wi-HFNd-e7pw-w9EB">
+                    
+                    
+                    Goście oszaleli na punkcie tego tortu! Zrobiłam go bez pieczenia w 15 minut
+                    
+                </a>
+        
+
+    </div>
+    
+</div>
+
+        
+    
+</div>
+
+
+    
+
+        
+    </div>
+    
+        
+    
+</div>
+
+
+
+
+<!-- LISTING -->
+
+<!--   [beszamel.se.pl - kolekcja] Redakcja poleca -->
+<div class="gl_plugin listing listing-wi-QVjS-vWaf-RrLf" data-upscore-zone="[beszamel.se.pl - kolekcja] Redakcja poleca" data-recommendation-id="wi-QVjS-vWaf-RrLf">
+    
+        
+            
+            <div id="wi-QVjS-vWaf-RrLf" class="main-title-listing">
+                
+                    
+    
+        <span>
+            Sprawdź to!
+        </span>
+    
+
+                
+            </div>
+            
+            
+        
+    
+    
+    
+    <div class="listing-container listing-container v30 display-flex">
+        
+    
+        
+
+<div class="element   type--recipe " >
+    <div class="element__media ">
+        <a href="https://beszamel.se.pl/przepisy/ciasta-okazjonalne/piernik-zawijany-z-powidlami-pieke-jak-makowiec-nie-trzeba-go-przekladac-ani-czekac-tygodniami-re-E76s-7ULu-HrdE.html" title="Piernik zawijany z powidłami piekę jak makowiec. Nie trzeba go przekładać ani czekać tygodniami" data-box-id="cc-mfE7-e5Ln-VqBu" data-box-art-id="re-E76s-7ULu-HrdE" data-box-art-num="1"  target="_self"   data-recommendation-id="wi-QVjS-vWaf-RrLf">
+            
+                
+        
+        <img loading="lazy" src="https://cdn.galleries.smcloud.net/thumbs/gf-Mrow-x1p9-wE6a_piernik-zawijany-z-powidlami-pieke-jak-makowiec-nie-trzeba-go-przekladac-ani-czekac-tygodniami-3-j.jpg" srcset="https://cdn.galleries.smcloud.net/thumbs/gf-Mrow-x1p9-wE6a_piernik-zawijany-z-powidlami-pieke-jak-makowiec-nie-trzeba-go-przekladac-ani-czekac-tygodniami-3-j.jpg" alt="Piernik zawijany z powidłami piekę jak makowiec. Nie trzeba go przekładać ani czekać tygodniami" data-link="https://cdn.galleries.smcloud.net/thumbs/gf-Mrow-x1p9-wE6a_piernik-zawijany-z-powidlami-pieke-jak-makowiec-nie-trzeba-go-przekladac-ani-czekac-tygodniami-3-j.jpg" width="300" height="250" />
+
+            
+        </a>
+    </div>
+    
+        
+            
+<div class="element__content">
+    <div class="element__headline">
+        
+                <a href="https://beszamel.se.pl/przepisy/ciasta-okazjonalne/piernik-zawijany-z-powidlami-pieke-jak-makowiec-nie-trzeba-go-przekladac-ani-czekac-tygodniami-re-E76s-7ULu-HrdE.html" title="Piernik zawijany z powidłami piekę jak makowiec. Nie trzeba go przekładać ani czekać tygodniami" data-box-id="cc-mfE7-e5Ln-VqBu" data-box-art-id="re-E76s-7ULu-HrdE" data-box-art-num="1"  target="_self"   data-recommendation-id="wi-QVjS-vWaf-RrLf">
+                    
+                    
+                    Piernik zawijany z powidłami piekę jak makowiec. Nie trzeba go przekładać ani czekać tygodniami
+                    
+                </a>
+        
+
+    </div>
+    
+</div>
+
+        
+    
+</div>
+
+
+    
+        
+
+<div class="element   type--recipe " >
+    <div class="element__media ">
+        <a href="https://beszamel.se.pl/przepisy/inne-ciasta/manna-z-nieba-to-wyjatkowe-ciasto-z-bakaliami-zamiast-maki-wystarczy-kasza-manna-i-jogurt-re-zvyd-9bLT-c4AL.html" title="Manna z nieba to wyjątkowe ciasto z bakaliami. Zamiast mąki wystarczy kasza manna i jogurt" data-box-id="cc-mfE7-e5Ln-VqBu" data-box-art-id="re-zvyd-9bLT-c4AL" data-box-art-num="2"  target="_self"   data-recommendation-id="wi-QVjS-vWaf-RrLf">
+            
+                
+        
+        <img loading="lazy" src="https://cdn.galleries.smcloud.net/thumbs/gf-sggM-eGPi-QedN_manna-z-nieba-to-wyjatkowe-ciasto-z-bakaliami-zamiast-maki-wystarczy-kasza-manna-i-jogurt-3-j.jpg" srcset="https://cdn.galleries.smcloud.net/thumbs/gf-sggM-eGPi-QedN_manna-z-nieba-to-wyjatkowe-ciasto-z-bakaliami-zamiast-maki-wystarczy-kasza-manna-i-jogurt-3-j.jpg" alt="Manna z nieba to wyjątkowe ciasto z bakaliami. Zamiast mąki wystarczy kasza manna i jogurt" data-link="https://cdn.galleries.smcloud.net/thumbs/gf-sggM-eGPi-QedN_manna-z-nieba-to-wyjatkowe-ciasto-z-bakaliami-zamiast-maki-wystarczy-kasza-manna-i-jogurt-3-j.jpg" width="300" height="250" />
+
+            
+        </a>
+    </div>
+    
+        
+            
+<div class="element__content">
+    <div class="element__headline">
+        
+                <a href="https://beszamel.se.pl/przepisy/inne-ciasta/manna-z-nieba-to-wyjatkowe-ciasto-z-bakaliami-zamiast-maki-wystarczy-kasza-manna-i-jogurt-re-zvyd-9bLT-c4AL.html" title="Manna z nieba to wyjątkowe ciasto z bakaliami. Zamiast mąki wystarczy kasza manna i jogurt" data-box-id="cc-mfE7-e5Ln-VqBu" data-box-art-id="re-zvyd-9bLT-c4AL" data-box-art-num="2"  target="_self"   data-recommendation-id="wi-QVjS-vWaf-RrLf">
+                    
+                    
+                    Manna z nieba to wyjątkowe ciasto z bakaliami. Zamiast mąki wystarczy kasza manna i jogurt
+                    
+                </a>
+        
+
+    </div>
+    
+</div>
+
+        
+    
+</div>
+
+
+    
+        
+
+<div class="element   type--recipe " >
+    <div class="element__media ">
+        <a href="https://beszamel.se.pl/przepisy/zupy-na-cieplo/barszcz-czerwony-wigilijny-bez-zakwasu-aromatyczny-z-jablkami-i-majerankiem-re-NUev-zKhb-pTEL.html" title="Barszcz czerwony wigilijny bez zakwasu. Aromatyczny, z jabłkami i majerankiem" data-box-id="cc-mfE7-e5Ln-VqBu" data-box-art-id="re-NUev-zKhb-pTEL" data-box-art-num="3"  target="_self"   data-recommendation-id="wi-QVjS-vWaf-RrLf">
+            
+                
+        
+        <img loading="lazy" src="https://cdn.galleries.smcloud.net/thumbs/gf-mXqt-jDL8-viLU_barszcz-czerwony-wigilijny-bez-zakwasu-aromatyczny-z-jablkami-i-majerankiem-3-j.jpg" srcset="https://cdn.galleries.smcloud.net/thumbs/gf-mXqt-jDL8-viLU_barszcz-czerwony-wigilijny-bez-zakwasu-aromatyczny-z-jablkami-i-majerankiem-3-j.jpg" alt="Barszcz czerwony wigilijny bez zakwasu. Aromatyczny, z jabłkami i majerankiem" data-link="https://cdn.galleries.smcloud.net/thumbs/gf-mXqt-jDL8-viLU_barszcz-czerwony-wigilijny-bez-zakwasu-aromatyczny-z-jablkami-i-majerankiem-3-j.jpg" width="300" height="250" />
+
+            
+        </a>
+    </div>
+    
+        
+            
+<div class="element__content">
+    <div class="element__headline">
+        
+                <a href="https://beszamel.se.pl/przepisy/zupy-na-cieplo/barszcz-czerwony-wigilijny-bez-zakwasu-aromatyczny-z-jablkami-i-majerankiem-re-NUev-zKhb-pTEL.html" title="Barszcz czerwony wigilijny bez zakwasu. Aromatyczny, z jabłkami i majerankiem" data-box-id="cc-mfE7-e5Ln-VqBu" data-box-art-id="re-NUev-zKhb-pTEL" data-box-art-num="3"  target="_self"   data-recommendation-id="wi-QVjS-vWaf-RrLf">
+                    
+                    
+                    Barszcz czerwony wigilijny bez zakwasu. Aromatyczny, z jabłkami i majerankiem
+                    
+                </a>
+        
+
+    </div>
+    
+</div>
+
+        
+    
+</div>
+
+
+    
+        
+
+<div class="element   type--recipe " >
+    <div class="element__media ">
+        <a href="https://beszamel.se.pl/przepisy/dania-glowne-miesne/kurczak-po-katalonsku-to-swiateczny-przysmak-sekretem-wyjatkowego-sosu-sa-orzechy-i-gorzka-czekolada-re-GQHz-sC2a-dTTE.html" title="Kurczak po katalońsku to świąteczny przysmak. Sekretem wyjątkowego sosu są orzechy i gorzka czekolada" data-box-id="cc-mfE7-e5Ln-VqBu" data-box-art-id="re-GQHz-sC2a-dTTE" data-box-art-num="4"  target="_self"   data-recommendation-id="wi-QVjS-vWaf-RrLf">
+            
+                
+        
+        <img loading="lazy" src="https://cdn.galleries.smcloud.net/thumbs/gf-dDTC-rDmq-XjZ1_kurczak-po-katalonsku-to-swiateczny-przysmak-sekretem-wyjatkowego-sosu-sa-orzechy-i-gorzka-czekolada-3-j.jpg" srcset="https://cdn.galleries.smcloud.net/thumbs/gf-dDTC-rDmq-XjZ1_kurczak-po-katalonsku-to-swiateczny-przysmak-sekretem-wyjatkowego-sosu-sa-orzechy-i-gorzka-czekolada-3-j.jpg" alt="Kurczak po katalońsku to świąteczny przysmak. Sekretem wyjątkowego sosu są orzechy i gorzka czekolada" data-link="https://cdn.galleries.smcloud.net/thumbs/gf-dDTC-rDmq-XjZ1_kurczak-po-katalonsku-to-swiateczny-przysmak-sekretem-wyjatkowego-sosu-sa-orzechy-i-gorzka-czekolada-3-j.jpg" width="300" height="250" />
+
+            
+        </a>
+    </div>
+    
+        
+            
+<div class="element__content">
+    <div class="element__headline">
+        
+                <a href="https://beszamel.se.pl/przepisy/dania-glowne-miesne/kurczak-po-katalonsku-to-swiateczny-przysmak-sekretem-wyjatkowego-sosu-sa-orzechy-i-gorzka-czekolada-re-GQHz-sC2a-dTTE.html" title="Kurczak po katalońsku to świąteczny przysmak. Sekretem wyjątkowego sosu są orzechy i gorzka czekolada" data-box-id="cc-mfE7-e5Ln-VqBu" data-box-art-id="re-GQHz-sC2a-dTTE" data-box-art-num="4"  target="_self"   data-recommendation-id="wi-QVjS-vWaf-RrLf">
+                    
+                    
+                    Kurczak po katalońsku to świąteczny przysmak. Sekretem wyjątkowego sosu są orzechy i gorzka czekolada
+                    
+                </a>
+        
+
+    </div>
+    
+</div>
+
+        
+    
+</div>
+
+
+    
+
+        
+    </div>
+    
+        
+    
+</div>
+
+
+
+
+<!-- LISTING -->
+
+<!--   [beszamel.se.pl - kolekcja] Dziś polecamy -->
+<div class="gl_plugin listing listing-wi-a4Mh-jjXj-WAMJ" data-upscore-zone="[beszamel.se.pl - kolekcja] Dziś polecamy" data-recommendation-id="wi-a4Mh-jjXj-WAMJ">
+    
+        
+            
+            <div id="wi-a4Mh-jjXj-WAMJ" class="main-title-listing">
+                
+                    
+    
+        <span>
+            Dziś polecamy
+        </span>
+    
+
+                
+            </div>
+            
+            
+        
+    
+    
+    
+    <div class="listing-container listing-container v30 display-flex">
+        
+    
+        
+
+<div class="element   type--recipe " >
+    <div class="element__media ">
+        <a href="https://beszamel.se.pl/przepisy/zupy-na-cieplo/na-podkarpaciu-mowia-na-nia-dziad-z-baba-ta-zupa-jest-pyszna-tania-i-bardzo-latwa-re-cnrd-YN1f-BLrC.html" title="Na Podkarpaciu mówią na nią dziad z babą. Ta zupa jest pyszna, tania i bardzo łatwa" data-box-id="cc-K52C-muv6-FpTD" data-box-art-id="re-cnrd-YN1f-BLrC" data-box-art-num="1"  target="_self"   data-recommendation-id="wi-a4Mh-jjXj-WAMJ">
+            
+                
+        
+        <img loading="lazy" src="https://cdn.galleries.smcloud.net/thumbs/gf-uGXf-xybF-HGXr_zupa-dziad-z-baba-3-j.jpg" srcset="https://cdn.galleries.smcloud.net/thumbs/gf-uGXf-xybF-HGXr_zupa-dziad-z-baba-3-j.jpg" alt="Na Podkarpaciu mówią na nią dziad z babą. Ta zupa jest pyszna, tania i bardzo łatwa" data-link="https://cdn.galleries.smcloud.net/thumbs/gf-uGXf-xybF-HGXr_zupa-dziad-z-baba-3-j.jpg" width="300" height="250" />
+
+            
+        </a>
+    </div>
+    
+        
+            
+<div class="element__content">
+    <div class="element__headline">
+        
+                <a href="https://beszamel.se.pl/przepisy/zupy-na-cieplo/na-podkarpaciu-mowia-na-nia-dziad-z-baba-ta-zupa-jest-pyszna-tania-i-bardzo-latwa-re-cnrd-YN1f-BLrC.html" title="Na Podkarpaciu mówią na nią dziad z babą. Ta zupa jest pyszna, tania i bardzo łatwa" data-box-id="cc-K52C-muv6-FpTD" data-box-art-id="re-cnrd-YN1f-BLrC" data-box-art-num="1"  target="_self"   data-recommendation-id="wi-a4Mh-jjXj-WAMJ">
+                    
+                    
+                    Na Podkarpaciu mówią na nią dziad z babą. Ta zupa jest pyszna, tania i bardzo łatwa
+                    
+                </a>
+        
+
+    </div>
+    
+</div>
+
+        
+    
+</div>
+
+
+    
+        
+
+<div class="element   type--recipe " >
+    <div class="element__media ">
+        <a href="https://beszamel.se.pl/przepisy/sniadania/jedna-patelnia-zero-stresu-to-sniadanie-to-idealny-poczatek-dnia-re-uqL2-dceW-2rv7.html" title="Jedna patelnia, zero stresu. To śniadanie to idealny początek dnia" data-box-id="cc-K52C-muv6-FpTD" data-box-art-id="re-uqL2-dceW-2rv7" data-box-art-num="2"  target="_self"   data-recommendation-id="wi-a4Mh-jjXj-WAMJ">
+            
+                
+        
+        <img loading="lazy" src="https://cdn.galleries.smcloud.net/thumbs/gf-fqXu-2h2y-LQGx_jedna-patelnia-zero-stresu-to-sniadanie-to-idealny-poczatek-dnia-3-j.jpg" srcset="https://cdn.galleries.smcloud.net/thumbs/gf-fqXu-2h2y-LQGx_jedna-patelnia-zero-stresu-to-sniadanie-to-idealny-poczatek-dnia-3-j.jpg" alt="Jedna patelnia, zero stresu. To śniadanie to idealny początek dnia" data-link="https://cdn.galleries.smcloud.net/thumbs/gf-fqXu-2h2y-LQGx_jedna-patelnia-zero-stresu-to-sniadanie-to-idealny-poczatek-dnia-3-j.jpg" width="300" height="250" />
+
+            
+        </a>
+    </div>
+    
+        
+            
+<div class="element__content">
+    <div class="element__headline">
+        
+                <a href="https://beszamel.se.pl/przepisy/sniadania/jedna-patelnia-zero-stresu-to-sniadanie-to-idealny-poczatek-dnia-re-uqL2-dceW-2rv7.html" title="Jedna patelnia, zero stresu. To śniadanie to idealny początek dnia" data-box-id="cc-K52C-muv6-FpTD" data-box-art-id="re-uqL2-dceW-2rv7" data-box-art-num="2"  target="_self"   data-recommendation-id="wi-a4Mh-jjXj-WAMJ">
+                    
+                    
+                    Jedna patelnia, zero stresu. To śniadanie to idealny początek dnia
+                    
+                </a>
+        
+
+    </div>
+    
+</div>
+
+        
+    
+</div>
+
+
+    
+        
+
+<div class="element   type--recipe " >
+    <div class="element__media ">
+        <a href="https://beszamel.se.pl/przepisy/ciasta-okazjonalne/te-mini-paczki-z-air-fryera-znikaja-w-5-minut-sekret-krem-czekoladowy-re-TtJ2-tjU4-gKw7.html" title="Te mini pączki z air fryera znikają w 5 minut. Sekret? Krem czekoladowy" data-box-id="cc-K52C-muv6-FpTD" data-box-art-id="re-TtJ2-tjU4-gKw7" data-box-art-num="3"  target="_self"   data-recommendation-id="wi-a4Mh-jjXj-WAMJ">
+            
+                
+        
+        <img loading="lazy" src="https://cdn.galleries.smcloud.net/thumbs/gf-JFyN-J3z2-ciew_te-mini-paczki-z-air-fryera-znikaja-w-5-minut-sekret-krem-czekoladowy-3-j.jpg" srcset="https://cdn.galleries.smcloud.net/thumbs/gf-JFyN-J3z2-ciew_te-mini-paczki-z-air-fryera-znikaja-w-5-minut-sekret-krem-czekoladowy-3-j.jpg" alt="Te mini pączki z air fryera znikają w 5 minut. Sekret? Krem czekoladowy" data-link="https://cdn.galleries.smcloud.net/thumbs/gf-JFyN-J3z2-ciew_te-mini-paczki-z-air-fryera-znikaja-w-5-minut-sekret-krem-czekoladowy-3-j.jpg" width="300" height="250" />
+
+            
+        </a>
+    </div>
+    
+        
+            
+<div class="element__content">
+    <div class="element__headline">
+        
+                <a href="https://beszamel.se.pl/przepisy/ciasta-okazjonalne/te-mini-paczki-z-air-fryera-znikaja-w-5-minut-sekret-krem-czekoladowy-re-TtJ2-tjU4-gKw7.html" title="Te mini pączki z air fryera znikają w 5 minut. Sekret? Krem czekoladowy" data-box-id="cc-K52C-muv6-FpTD" data-box-art-id="re-TtJ2-tjU4-gKw7" data-box-art-num="3"  target="_self"   data-recommendation-id="wi-a4Mh-jjXj-WAMJ">
+                    
+                    
+                    Te mini pączki z air fryera znikają w 5 minut. Sekret? Krem czekoladowy
+                    
+                </a>
+        
+
+    </div>
+    
+</div>
+
+        
+    
+</div>
+
+
+    
+        
+
+<div class="element   type--recipe " >
+    <div class="element__media ">
+        <a href="https://beszamel.se.pl/przepisy/dania-glowne-miesne/bigos-staropolski-magdy-gessler-szlachecki-przepis-z-dziczyzna-grzybami-i-wedzonymi-sliwkami-re-VF9z-7QWN-Hsvo.html" title="Bigos staropolski Magdy Gessler. Szlachecki przepis z dziczyzną, grzybami i wędzonymi śliwkami" data-box-id="cc-K52C-muv6-FpTD" data-box-art-id="re-VF9z-7QWN-Hsvo" data-box-art-num="4"  target="_self"   data-recommendation-id="wi-a4Mh-jjXj-WAMJ">
+            
+                
+        
+        <img loading="lazy" src="https://cdn.galleries.smcloud.net/thumbs/gf-5qCi-zoG6-75Td_bigos-staropolski-magdy-gessler-szlachecki-przepis-z-dziczyzna-grzybami-i-wedzonymi-sliwkami-3-j.jpg" srcset="https://cdn.galleries.smcloud.net/thumbs/gf-5qCi-zoG6-75Td_bigos-staropolski-magdy-gessler-szlachecki-przepis-z-dziczyzna-grzybami-i-wedzonymi-sliwkami-3-j.jpg" alt="Bigos staropolski Magdy Gessler. Szlachecki przepis z dziczyzną, grzybami i wędzonymi śliwkami" data-link="https://cdn.galleries.smcloud.net/thumbs/gf-5qCi-zoG6-75Td_bigos-staropolski-magdy-gessler-szlachecki-przepis-z-dziczyzna-grzybami-i-wedzonymi-sliwkami-3-j.jpg" width="300" height="250" />
+
+            
+        </a>
+    </div>
+    
+        
+            
+<div class="element__content">
+    <div class="element__headline">
+        
+                <a href="https://beszamel.se.pl/przepisy/dania-glowne-miesne/bigos-staropolski-magdy-gessler-szlachecki-przepis-z-dziczyzna-grzybami-i-wedzonymi-sliwkami-re-VF9z-7QWN-Hsvo.html" title="Bigos staropolski Magdy Gessler. Szlachecki przepis z dziczyzną, grzybami i wędzonymi śliwkami" data-box-id="cc-K52C-muv6-FpTD" data-box-art-id="re-VF9z-7QWN-Hsvo" data-box-art-num="4"  target="_self"   data-recommendation-id="wi-a4Mh-jjXj-WAMJ">
+                    
+                    
+                    Bigos staropolski Magdy Gessler. Szlachecki przepis z dziczyzną, grzybami i wędzonymi śliwkami
+                    
+                </a>
+        
+
+    </div>
+    
+</div>
+
+        
+    
+</div>
+
+
+    
+
+        
+    </div>
+    
+        
+    
+</div>
+
+
+
+
+                                    <!-- /hook_content_bottom -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+
+                <div class="gl_plugin footer">
+                    
+                        <!-- hook_footer -->
+                        <div id='hook_footer'>
+<footer class="site-footer">
+    <div class="site-footer__wrapper">
+        <div class="site-footer__row">
+            
+            <div class="site-footer__logo">
+                <a class="site-footer__logo-link" href="https://www.grupazpr.pl" target="_blank">
+                    <img class="site-footer__logo-image" loading="lazy" src="/media/images/logo-grupazpr.svg" alt="group logo" width="200" height="92">
+                </a>
+            </div>
+            
+            
+            <div class="site-footer__legal-info">
+                <p class="site-footer__legal-text">Żaden utwór zamieszczony w serwisie nie może być powielany i rozpowszechniany lub dalej rozpowszechniany w jakikolwiek sposób (w tym także elektroniczny lub mechaniczny) na jakimkolwiek polu eksploatacji w jakiejkolwiek formie, włącznie z umieszczaniem w Internecie bez pisemnej zgody właściciela praw. Jakiekolwiek użycie lub wykorzystanie utworów w całości lub w części z naruszeniem prawa, tzn. bez właściwej zgody, jest zabronione pod groźbą kary i może być ścigane prawnie.</p>
+            </div>
+            
+            <div class="site-footer__section site-footer__section--about" data-footer-section>
+                <div class="site-footer__section-title" data-footer-toggle="about">O nas <i class="site-footer__caret" aria-hidden="true"></i></div>
+                <ul class="site-footer__links">
+                    
+                    <li class="site-footer__links-item"><a class="site-footer__link" href="https://www.grupazpr.pl">O wydawnictwie</a></li>
+                    
+                    <li class="site-footer__links-item"><a class="site-footer__link" href="/info/redakcja-aa-MGBV-qZkY-e5LG.html">Redakcja serwisu</a></li>
+                    
+                    <li class="site-footer__links-item"><a class="site-footer__link" href="https://www.grupazpr.pl/marka/1073">Reklama</a></li>
+                    
+                </ul>
+            </div>
+            
+            <div class="site-footer__section site-footer__section--legal" data-footer-section>
+                <div class="site-footer__section-title" data-footer-toggle="legal">Informacje prawne <i class="site-footer__caret" aria-hidden="true"></i></div>
+                <ul class="site-footer__links">
+                    
+                    <li class="site-footer__links-item"><a class="site-footer__link" href="https://rodo.grupazpr.pl/#time-regulamin-serwisow" rel="nofollow">Regulamin</a></li>
+                    
+                    <li class="site-footer__links-item"><a class="site-footer__link" href="https://www.grupazpr.pl/licencje_time.pdf" rel="nofollow">Licencje</a></li>
+                    
+                    <li class="site-footer__links-item"><a class="site-footer__link" href="https://rodo.grupazpr.pl/#time-polityka-prywatnosci-cookies" rel="nofollow">Polityka prywatności i cookies</a></li>
+                    
+                    <li class="site-footer__links-item"><a class="site-footer__link" href="https://rodo.grupazpr.pl/#time-dane-osobowe" rel="nofollow">Dane osobowe</a></li>
+                    
+                </ul>
+            </div>
+            <div class="site-footer__section site-footer__section--services" data-footer-section>
+    
+    <div class="site-footer__services-toggle" data-footer-toggle="services">Nasze serwisy <i class="site-footer__caret" aria-hidden="true"></i></div>
+    <div class="site-footer__service-list">
+        <ul class="site-footer__service-group">
+            <li class="site-footer__service-item site-footer__service-item--label"><span class="site-footer__service-label">Budowa i Wnętrza:</span></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://muratordom.pl/">Murator.pl</a></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://projekty.muratordom.pl/">Projekty.murator.pl</a></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://www.urzadzamy.pl/">Urzadzamy.pl</a></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://architektura.muratorplus.pl/">Architektura.murator.pl</a></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://www.muratorplus.pl/">Muratorplus.pl</a></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://haleprzemyslowe.muratorplus.pl/">Haleprzemyslowe.muratorplus.pl</a></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://obiektykomercyjne.muratorplus.pl/">Obiektykomercyjne.muratorplus.pl</a></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://obiektymieszkalne.muratorplus.pl/">Obiektymieszkalne.muratorplus.pl</a></li>
+        </ul>
+        <ul class="site-footer__service-group">
+            <li class="site-footer__service-item site-footer__service-item--label"><span class="site-footer__service-label">Zdrowie i parenting:</span></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://www.poradnikzdrowie.pl/">Poradnikzdrowie.pl</a></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://www.mjakmama24.pl/">Mjakmama.pl</a></li>
+        </ul>
+        <ul class="site-footer__service-group">
+            <li class="site-footer__service-item site-footer__service-item--label"><span class="site-footer__service-label">Hobby:</span></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://podroze.pl/">Podroze.pl</a></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://beszamel.se.pl/">Beszamel.pl</a></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://www.poradyplus.pl/">Poradyplus.pl</a></li>
+        </ul>
+        <ul class="site-footer__service-group">
+            <li class="site-footer__service-item site-footer__service-item--label"><span class="site-footer__service-label">News:</span></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://www.se.pl/">Se.pl</a></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://superbiz.se.pl/">Superbiz.se.pl</a></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://superseriale.se.pl/">Superseriale.se.pl</a></li>
+        </ul>
+        <ul class="site-footer__service-group">
+            <li class="site-footer__service-item site-footer__service-item--label"><span class="site-footer__service-label">Radio:</span></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://www.eska.pl/">Eska.pl</a></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://dwa.eska.pl/">dwa.eska.pl</a></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://www.eskarock.pl/">Eskarock.pl</a></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://www.voxfm.pl/">Voxfm.pl</a></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://www.radioplus.pl/">RadioPLUS.pl</a></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://www.vibefm.pl/">Vibefm.pl</a></li>
+        </ul>
+        <ul class="site-footer__service-group">
+            <li class="site-footer__service-item site-footer__service-item--label"><span class="site-footer__service-label">Centrum Usług Wspólnych:</span></li>
+            <li class="site-footer__service-item"><a class="site-footer__service-link" target="_blank" href="https://azb-cuw.pl/">azb-cuw.pl</a></li>
+        </ul>
+    </div>
+    
+    <div class="site-footer__copyright">
+        <div class="site-footer__copyright-text">&copy; 2026 Grupa ZPR Media</div>
+    </div>
+</div>
+
+        </div>
+    </div>
+</footer>
+</div>
+                        <!-- /hook_footer -->
+                    
+                    
+                        <!-- hook_footer_extended -->
+                        
+                        <!-- /hook_footer_extended -->
+                    
+                </div>
+
+                <div class="gl_plugin cookies">
+                    
+                        <!-- hook_footer_cookies -->
+                        
+                        <!-- /hook_footer_cookies -->
+                    
+                </div>
+
+            </div>
+            <!-- /zpr_screening -->
+        </section>
+
+        
+            <!-- hook_layer -->
+            
+            <!-- /hook_layer -->
+        
+
+        
+        
+
+        <script async src="/media/desktop/zpr_layouts_web/js/common.min.js?__f4f259ab"></script>
+
+
+
+        
+            <!-- hook_end_body -->
+            <div id='hook_end_body'><!-- ADS_END -->
+
+    <!-- InVideoGam -->
+
+
+    <!-- FloorAd -->
+<script type="text/javascript">
+    try {sas_idmnet.cmd.push(function(){ try {sas_idmnet.layerRelease()}catch (e){}});} catch (ReferenceError) {console.log('Reklamy są wyłączone.');}
+</script>
+
+
+    <!-- SmartAdServer -->
+
+
+
+<script>
+  function sendPushPlacements() {
+    let placementsList = ["s1","s2","s3","t0","t1"];
+    let allPlacements;
+
+    if (typeof fixedPlacements === "undefined") {
+      allPlacements = placementsList;
+    } else {
+      allPlacements = placementsList.concat(fixedPlacements || []);
+    }
+
+    dataLayer[0]["placements"] = allPlacements.toString()
+    
+    }
+  sendPushPlacements();
+</script>
+
+
+    <!-- InAudioStreamGam -->
+
+
+</div>
+            <!-- /hook_end_body -->
+        
+        
+            <!-- hook_end_body_extended -->
+            <div id='hook_end_body_extended'>
+<script type="text/javascript" src="/media/desktop/js/article_ads_inserter.min.js?__f4f259ab" async></script>
+<script type="text/javascript" src="/media/desktop/js/blocks-lazy-load.js?__f4f259ab" async></script>
+<script type="text/javascript" src="https://cdn.static.smcloud.net/front/videoPlayer.js" ></script><script {&#x27;container_id&#x27;: &#x27;taboola-below-article-thumbnails&#x27;, &#x27;container_type&#x27;: &#x27;article&#x27;, &#x27;placement_name&#x27;: &#x27;Below Article Thumbnails&#x27;, &#x27;publisher_id&#x27;: &#x27;timezpr-network&#x27;} type="text/javascript">
+    window._taboola = window._taboola || [];
+    _taboola.push({flush: true});
+</script>
+
+<script type="text/javascript" src="/media/desktop/site_header/js/desktop_site_header.min.js?__f4f259ab" ></script></div>
+            <!-- /hook_end_body_extended -->
+        
+
+    <a href="/cdn-cgi/l/email-protection#6f0a091b0e03060e410c07000c07030e2f1c1a1f0a1d020a0b060e411f03" class="link__hide" style="display: none;">email</a>
+    <!-- SENTRY-->
+    
+    <!-- /SENTRY-->
+
+    <!-- LAYOUT -->
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>
+</html>

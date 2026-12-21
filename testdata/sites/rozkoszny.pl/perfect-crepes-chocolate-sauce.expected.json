@@ -1,0 +1,46 @@
+{
+	"name": "Perfect Polish Crepes Naleśniki + Chocolate Sauce",
+	"description": "How to prepare perfect naleśniki, Polish crepes? I have some tricks to achieve utter success – crepes delicate as silk and thin as a paper sheet at the very first attempt. More to that: a recipe for a simple chocolate sauce that plays wonderfully with bananas and crepes – the iconic trio.",
+	"imageUrl": "https://www.rozkoszny.pl/wp-content/uploads/2023/02/DSC02289-Duzy.jpg",
+	"ingredients": [
+		"1 cup (250 ml) milk or plant-based drink",
+		"1 cup (250 ml) sparkling water or more milk",
+		"2 tablespoons extra virgin olive oil",
+		"2 large eggs",
+		"1 and ½ cups (200 g) cake wheat flour",
+		"2 teaspoons white sugar",
+		"½ teaspoon fine sea salt",
+		"2 tablespoons cold butter",
+		"⅔ cup (160 g) heavy cream",
+		"1 ¾ oz. (50 g) milk chocolate, chopped",
+		"1 ¾ oz. (50 g) dark chocolate, chopped",
+		"¼ teaspoon sea salt",
+		"bananas, to serve"
+	],
+	"instructions": [
+		{
+			"text": "1. Put milk, sparkling water, olive oil, and eggs in a blender pitcher or a big bowl. Add flour, sugar, and salt. If you use a blender, blend the ingredients together until the batter is smooth, about 15 seconds. You can also mix ingredients using a whisk, but do it very thoroughly in order to avoid any lumps. Put the batter in a fridge for about 15 minutes for the gluten to start working and the batter to achieve a desirable consistency.",
+			"kind": "step"
+		},
+		{
+			"text": "2. Heat the medium size crepe pan over high heat (you can also use a normal pan, but the crepe one makes cooking easier). Put some batter on a paper towel and grease the pan with it – be careful, the pan is hot! It has to be just slightly greased. Save the rest of the butter for later.",
+			"kind": "step"
+		},
+		{
+			"text": "3. Pour about ¼ cup of batter onto the crepe pan and swirl it around the whole pan. Cook until gold bubbles appear at the bottom of a crepe, about 60 seconds. Then, using a spatula flip the crepe over (if needed, lever the crepe a bit). Cook until golden on the other side, about 30 seconds. Put on a plate and cover with plastic wrap to keep the temperature. Repeat the procedure of greasing the pan with butter and cooking crepes until using the whole batter.",
+			"kind": "step"
+		},
+		{
+			"text": "4. In the meantime, prepare the chocolate sauce. Pour the heavy cream into a pot. Bring to a boil on medium heat. Take off the heat. Add milk and dark chocolate together with sea salt. Combine using a whisk or wooden spoon until the chocolate melts and the sauce is smooth. Set aside to cool. The sauce will thicken. When fully cooled, it has a consistency of a cream, but you can melt it to make it more liquid.",
+			"kind": "step"
+		},
+		{
+			"text": "5. Serve crepes with chocolate sauce and banana or anything you fancy.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"breakfast",
+		"desserts"
+	]
+}

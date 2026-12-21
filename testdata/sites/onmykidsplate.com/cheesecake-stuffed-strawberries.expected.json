@@ -1,0 +1,39 @@
+{
+	"name": "Cheesecake Stuffed Strawberries",
+	"description": "These cheesecake stuffed strawberries are creamy, juicy and so delicious! Packed with sweet cream filling, blueberries and chocolate!",
+	"imageUrl": "https://i0.wp.com/onmykidsplate.com/wp-content/uploads/2021/06/Strawberries-filed-with-cheesecake-wide.jpg",
+	"ingredients": [
+		"16 ounces cream cheese (softened, 2 blocks)",
+		"1 1/2 cups powdered sugar",
+		"1 teaspoon vanilla",
+		"24 Large Strawberries (about 2 16 ounce containers)",
+		"12 blueberries",
+		"3 tablespoons mini chocolate chips"
+	],
+	"instructions": [
+		{
+			"text": "With a stand or hand mixer mix together the softened cream cheese, powdered sugar and vanilla until fluffy, 3-4 minutes.",
+			"kind": "step"
+		},
+		{
+			"text": "Add any small star-shaped tip to a piping bag and fill the bag with the cream cheese filling. Twist the bag closed and place in the refrigerator for about five minutes to help the cream cheese firm up a little more.",
+			"kind": "step"
+		},
+		{
+			"text": "Slice the green tops off all of the strawberries. Use a half teaspoon to scoop out the center of each strawberry to form a small cup. Slice the tips off each strawberry so they can stand.",
+			"kind": "step"
+		},
+		{
+			"text": "Dry both the insides and outside of the strawberries until completely dry. This is important because if your berries are too wet, the filling may slip out of the berry.",
+			"kind": "step"
+		},
+		{
+			"text": "Refrigerate the strawberries for at least 20 minutes, or until ready to serve. These berries are best when served the same day.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Dessert",
+		"Desserts"
+	]
+}

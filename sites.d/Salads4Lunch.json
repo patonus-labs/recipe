@@ -1,0 +1,16 @@
+{
+  "python_class": "Salads4Lunch",
+  "python_module": "rcpr",
+  "hosts": [
+    "salads4lunch.com"
+  ],
+  "fixtures": [
+    "testdata/sites/salads4lunch.com/7-grain-salad-with-lemon-vinaigrette.html",
+    "testdata/sites/salads4lunch.com/grilled-peach-quinoa-salad.html"
+  ],
+  "implemented_fields": [
+    "host",
+    "instructions"
+  ],
+  "go_file": "internal/sites/salads4_lunch.go"
+}

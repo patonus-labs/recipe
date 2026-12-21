@@ -1,0 +1,39 @@
+{
+	"name": "Babcia na święta zawsze robiła rogaliki na smalcu. Kruchutkie, pełne różanego nadzienia",
+	"description": "Przepis na rogaliki na smalcu z różanym nadzieniem. Dzięki zimnej śmietanie i odpowiedniemu zawijaniu konfitura pozostaje w środku.",
+	"imageUrl": "https://i.iplsc.com/-/000NNDAVIUNQRNYU-C461.jpg",
+	"ingredients": [
+		"400 g mąki pszennej typu 450 lub 500",
+		"200 g zimnego smalcu bez dodatków",
+		"160–180 g gęstej, kwaśnej śmietany 18 proc.",
+		"szczypta soli",
+		"około 120–150 g gęstej marmolady lub konfitury różanej",
+		"odrobina mąki do podsypania",
+		"cukier puder do oprószenia."
+	],
+	"instructions": [
+		{
+			"text": "Zagnieć ciasto. Wsyp mąkę i sól do miski, dodaj pokrojony smalec i rozetrzyj palcami, aż powstaną drobne grudki. Dodaj najpierw 160 g śmietany i krótko zagnieć. Jeśli ciasto nadal się rozsypuje i trudno zebrać je w kulę, dodaj po trochu pozostałą śmietanę.",
+			"kind": "step"
+		},
+		{
+			"text": "Podziel i schłodź. Uformuj trzy płaskie krążki, przykryj je i włóż do lodówki na około 30 minut. Rozgrzej piekarnik do 185°C, grzanie góra-dół, a blachę wyłóż papierem do pieczenia.",
+			"kind": "step"
+		},
+		{
+			"text": "Rozwałkuj i nałóż nadzienie. Wyjmij jeden krążek, rozwałkuj go na koło o grubości około 3 mm i pokrój na osiem trójkątów. Przy szerokim końcu każdego połóż mniej więcej pół łyżeczki konfitury. Zostaw po bokach trochę wolnego ciasta.",
+			"kind": "step"
+		},
+		{
+			"text": "Zawiń rogaliki. Przełóż szeroki brzeg ciasta nad nadzieniem i dociśnij po bokach, zanim zwiniesz resztę trójkąta. Tak zamkniesz konfiturę w pierwszym zwoju. Ułóż rogalik na blasze czubkiem trójkąta do dołu, żeby nie rozwinął się podczas pieczenia. Powtórz z pozostałym ciastem.",
+			"kind": "step"
+		},
+		{
+			"text": "Upiecz do lekkiego zrumienienia. Wstaw blachę na środkowy poziom piekarnika na około 18-22 minuty. Wyjmij rogaliki, kiedy brzegi się zezłocą. Daj im kilka minut na blasze, bo zaraz po upieczeniu łatwo je pokruszyć. Gdy ostygną, oprósz cukrem pudrem.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Przepisy"
+	]
+}

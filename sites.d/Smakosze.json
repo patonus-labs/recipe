@@ -1,0 +1,20 @@
+{
+  "python_class": "Smakosze",
+  "python_module": "rcpr",
+  "hosts": [
+    "smakosze.pl"
+  ],
+  "fixtures": [
+    "testdata/sites/smakosze.pl/ciasto-na-pierogi.html",
+    "testdata/sites/smakosze.pl/schab-pieczony.html"
+  ],
+  "implemented_fields": [
+    "title",
+    "description",
+    "image",
+    "category",
+    "ingredients",
+    "instructions"
+  ],
+  "go_file": "internal/sites/smakosze.go"
+}

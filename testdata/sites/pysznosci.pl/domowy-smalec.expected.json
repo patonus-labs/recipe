@@ -1,0 +1,37 @@
+{
+	"name": "Nie ma lepszego przepisu. Tak dobrego swojskiego smalcu jeszcze nie jadłeś",
+	"description": "Pyszny, domowy smalec ze skwarkami to specjał polskiej kuchni. W połączeniu z pajdą chleba smakuje po prostu obłędnie. Ten przepis to mistrzostwo świata.",
+	"imageUrl": "https://v.wpimg.pl/YW52YS5qdjZUUC9gGgp7IxcIezpcU3V1QBBjcRpAamIFSm5jDF4pLkZINzxGEjB6RV53JEUSPTkbQjV8XBw-eAcCa2AaQWx4Zl84P1ASdAdMQSM9WgI6PhhIKzxRHTZ6dlM3JVRfMydSECQ",
+	"ingredients": [
+		"1 kg słoniny",
+		"2 cebule",
+		"2 ząbki czosnku",
+		"majeranek",
+		"sól i pieprz"
+	],
+	"instructions": [
+		{
+			"text": "Od słoniny odetnij skórkę i zmiel ją w maszynce. Opcjonalnie możesz też bardzo drobno posiekać mięso.",
+			"kind": "step"
+		},
+		{
+			"text": "Wrzuć całość do garnka i wytapiaj na wolnym ogniu przez ok. 1-3 godziny.",
+			"kind": "step"
+		},
+		{
+			"text": "Cebulę obierz, pokrój w kostkę i dodaj do wytopionego tłuszczu. Dorzuć przyprawy.",
+			"kind": "step"
+		},
+		{
+			"text": "Przesmaż chwilę i zdejmij garnek z palnika, aby cebulka się nie przypaliła.",
+			"kind": "step"
+		},
+		{
+			"text": "Gotowy smalec przelej do słoiczków i poczekaj, aż stężeje. Wstaw do lodówki.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Przepisy"
+	]
+}

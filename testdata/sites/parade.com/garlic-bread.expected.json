@@ -1,0 +1,41 @@
+{
+	"name": "Best Homemade Garlic Bread Recipe (with How-to Video)",
+	"description": "Parade Chef Jon Ashton shows you how to make homemade garlic bread with his easy, cheesy recipe.",
+	"imageUrl": "https://parade.com/.image/w_1200,h_630,g_auto,c_fill/MTk0NzQyNzU3OTgwNTEzODE2/29_02_garlic-bread-with-basil_presentation-04.png",
+	"ingredients": [
+		"1 tsp roasted garlic granules or garlic powder",
+		"1 tsp water",
+		"8 Tbsp unsalted butter, slightly melted",
+		"Pinch red pepper flakes",
+		"Salt and pepper",
+		"4-5 garlic cloves, minced",
+		"1 loaf soft Italian bread, halved horizontally",
+		"½ cup grated Parmesan",
+		"Fresh basil leaves (optional)"
+	],
+	"instructions": [
+		{
+			"text": "Heat the oven to 425 F degrees.",
+			"kind": "step"
+		},
+		{
+			"text": "In a small bowl whisk together the garlic granules and water.",
+			"kind": "step"
+		},
+		{
+			"text": "Place melted butter, pepper flakes, garlic paste and garlic granule mixture in a bowl. Season with a little salt and pepper, and stir together. Spread the cut sides of bread evenly with the butter mixture.",
+			"kind": "step"
+		},
+		{
+			"text": "Transfer bread, cut sides up, to a rimmed baking sheet. Bake for 3 to 4 minutes. Remove the baking sheet from oven. Turn the bread over so that the cut sides are facing down. Bake for another 6 to 8 minutes longer for desired crispiness.",
+			"kind": "step"
+		},
+		{
+			"text": "Using tongs, transfer the bread, face up, to a cutting board and sprinkle evenly with the Parmesan and basil, if desired. Using a serrated knife, cut each half into 8 slices.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Recipes"
+	]
+}

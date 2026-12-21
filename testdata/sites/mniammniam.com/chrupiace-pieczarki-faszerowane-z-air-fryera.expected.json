@@ -1,0 +1,55 @@
+{
+	"name": "Chrupiące pieczarki faszerowane z air fryera",
+	"description": "Pieczarki faszerowane z air fryera są szybkie, aromatyczne i mają dokładnie ten typ smaku, przez który człowiek podjada \"tylko jedną\", a chwilę później pusty talerz patrzy z lekkim wyrzutem. W środku kremowy serek, szczypiorek i ciągnący ser, a na wierzchu lekko chrupiąca zapieczona warstwa. 1 porcja: kalorie: ~214 kcal | białko: ~12.1 g | tłuszcze: ~15.7 g | węglowodany: ~6.8 g | IG: ~12",
+	"imageUrl": "https://www.mniammniam.com/obrazki_cs/chrupiace-pieczarki.jpg",
+	"ingredients": [
+		"12 dużych pieczarek",
+		"120 g serka śmietankowego",
+		"80 g tartego sera mozzarella",
+		"2 łyżki szczypiorku",
+		"1 łyżka oliwy",
+		"1/2 łyżeczki czosnku granulowanego sól",
+		"pieprz"
+	],
+	"instructions": [
+		{
+			"text": "Pieczarki umyj i usuń ogonki.",
+			"kind": "step"
+		},
+		{
+			"text": "Skrop kapelusze pieczarek oliwą i oprósz lekko solą oraz pieprzem.",
+			"kind": "step"
+		},
+		{
+			"text": "W misce wymieszaj serek śmietankowy, połowę mozzarelli, szczypiorek i czosnek granulowany.",
+			"kind": "step"
+		},
+		{
+			"text": "Nadziewaj pieczarki przygotowanym farszem.",
+			"kind": "step"
+		},
+		{
+			"text": "Posyp wierzch pozostałą mozzarellą.",
+			"kind": "step"
+		},
+		{
+			"text": "Ułóż pieczarki w koszyku air fryera.",
+			"kind": "step"
+		},
+		{
+			"text": "Piecz 10-12 minut w 180°C, aż ser lekko się zarumieni.",
+			"kind": "step"
+		},
+		{
+			"text": "Podawaj gorące, najlepiej od razu po upieczeniu.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"PRZEPISY WEDŁUG GŁÓWNYCH SKŁADNIKÓW",
+		"PRZEKĄSKI GORĄCE",
+		"PRZEKĄSKI",
+		"PIECZARKI",
+		"GRZYBY"
+	]
+}

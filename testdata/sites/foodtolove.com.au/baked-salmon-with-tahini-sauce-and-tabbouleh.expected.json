@@ -1,0 +1,34 @@
+{
+	"name": "Baked salmon with tahini sauce and tabbouleh",
+	"description": "These delicate, exotic Middle Eastern flavours make this luxurious baked salmon dish simply irresistible.",
+	"imageUrl": "http://d3lp4xedbqa8a5.cloudfront.net/s3/digital-cougar-assets/food/2015/03/19/bffc27cfa79144d285a564bfda16e37d/baked-salmon-with-tahini-sauce---tabbouleh.jpg?width=1229\u0026height=768\u0026mode=crop\u0026quality=75",
+	"ingredients": [
+		"1 cup firmly packed small fresh flat-leaf parsley leaves",
+		"1/4 cup firmly packed small fresh mint leaves",
+		"2 green onions (scallions), sliced thinly",
+		"1/2 cup coarse cracked wheat",
+		"1 1/2 cups water",
+		"200 g heirloom tomatoes, quartered",
+		"1 tbsp lemon juice",
+		"1/2 cup greek-style yoghurt",
+		"1 1/2 tbsp tahini",
+		"1 clove garlic, crushed",
+		"2 tsp lemon juice",
+		"700 gram piece salmon fillet, skin-on, pin-boned",
+		"1 1/2 tsp sumac",
+		"2 tbsp extra-virgin olive oil"
+	],
+	"instructions": [
+		{
+			"text": "Combine herbs and green onion in a large bowl; reserve half the mixture for serving. Bring cracked wheat and the water to the boil in a small saucepan. Reduce heat to low; cook 20 minutes or until tender. Drain. Add cracked wheat to large bowl with tomatoes and juice; toss gently to combine. Season.",
+			"kind": "step"
+		},
+		{
+			"text": "Preheat oven to 200°C/400°F. To make tahini sauce, whisk ingredients in a small bowl until combined; season to taste. Line an oven tray with baking paper. Place salmon on tray; sprinkle with 1 teaspoon of the sumac, then drizzle with oil. Season. Bake for 20 minutes or until salmon is almost cooked through. Top salmon with reserved herb mixture and remaining sumac; serve with tahini sauce and tabbouleh.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Dinner"
+	]
+}

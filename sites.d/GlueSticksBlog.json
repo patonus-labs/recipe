@@ -1,0 +1,15 @@
+{
+  "python_class": "GlueSticksBlog",
+  "python_module": "rcpr",
+  "hosts": [
+    "gluesticksblog.com"
+  ],
+  "fixtures": [
+    "testdata/sites/gluesticksblog.com/strawberry-shortcake.html",
+    "testdata/sites/gluesticksblog.com/quick-rise-cinnamon-rolls.html"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": "internal/sites/glue_sticks_blog.go"
+}

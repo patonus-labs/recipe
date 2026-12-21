@@ -1,0 +1,15 @@
+{
+  "python_class": "ThePerfectLoaf",
+  "python_module": "rcpr",
+  "hosts": [
+    "theperfectloaf.com"
+  ],
+  "fixtures": [
+    "testdata/sites/theperfectloaf.com/simple-weekday-sourdough-bread.html",
+    "testdata/sites/theperfectloaf.com/super-soft-sourdough-hot-cross-buns.html"
+  ],
+  "implemented_fields": [
+    "instructions"
+  ],
+  "go_file": "internal/sites/the_perfect_loaf.go"
+}

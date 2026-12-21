@@ -1,0 +1,29 @@
+{
+	"name": "Herbes De Provence Recipe",
+	"description": "This herbs de Provence spice blend recipe is not only delicious and savory, but versatile for everything from marinades to soups.",
+	"imageUrl": "https://www.tastingtable.com/img/gallery/herbs-de-provence-recipe/intro-1749759125.jpg",
+	"ingredients": [
+		"2 tablespoons dried rosemary",
+		"1 tablespoon fennel seed",
+		"3 tablespoons dried thyme",
+		"3 tablespoons dried marjoram",
+		"3 tablespoons dried savory",
+		"1 teaspoon dried basil",
+		"1 teaspoon dried mint",
+		"1 teaspoon dried oregano",
+		"1 teaspoon dried tarragon"
+	],
+	"instructions": [
+		{
+			"text": "Grind the rosemary and fennel seeds until semi-fine in texture.",
+			"kind": "step"
+		},
+		{
+			"text": "Combine the freshly ground rosemary and fennel with the thyme, marjoram, savory, basil, mint, oregano, and tarragon. Transfer to a container with a lid, and store in a dry location.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"spice blend"
+	]
+}

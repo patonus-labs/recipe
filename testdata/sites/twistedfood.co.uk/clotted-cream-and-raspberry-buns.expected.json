@@ -1,0 +1,57 @@
+{
+	"name": "Clotted Cream and Raspberry Buns",
+	"description": "These but with a cup of tea... Heaven.",
+	"imageUrl": "https://images.twistedfood.co.uk/wp-content/uploads/buns.jpg_oLTsX0?config=JTdCJTIyYWx0ZXJuYXRpdmVfdGV4dCUyMjolMjJidW5zLmpwZyUyMiwlMjJjYXB0aW9uJTIyOiUyMiUyMiwlMjJjb29yZGluYXRlcyUyMjolN0IlMjJkZXNrdG9wJTIyOiU3QiUyMmxlZnQlMjI6MCwlMjJ0b3AlMjI6MzIyLCUyMnJpZ2h0JTIyOjYxMCwlMjJib3R0b20lMjI6NzI5LCUyMnJvdGF0aW9uJTIyOjAlN0QsJTIydGFibGV0JTIyOiU3QiUyMmxlZnQlMjI6bnVsbCwlMjJ0b3AlMjI6bnVsbCwlMjJyaWdodCUyMjpudWxsLCUyMmJvdHRvbSUyMjpudWxsLCUyMnJvdGF0aW9uJTIyOjAlN0QsJTIybW9iaWxlJTIyOiU3QiUyMmxlZnQlMjI6bnVsbCwlMjJ0b3AlMjI6bnVsbCwlMjJyaWdodCUyMjpudWxsLCUyMmJvdHRvbSUyMjpudWxsLCUyMnJvdGF0aW9uJTIyOjAlN0QlN0QsJTIydXVpZCUyMjolMjI0NDFmNjAwZS03MzAzLTRjZTgtOTIxOS1kNzkxZDRmYmRlN2RfX3dwLWNvbnRlbnQvdXBsb2Fkcy9idW5zLmpwZ19vTFRzWDAlMjIlN0Q%3D",
+	"ingredients": [
+		"Clotted Cream 240 g",
+		"Milk 90 ml",
+		"Cornstarch 20 g",
+		"Egg Yolk 1",
+		"Vanilla Extract 1 tsp",
+		"Sugar 60 g",
+		"Milk 250 ml",
+		"Dry Active Yeast 1 tbsp",
+		"Sugar 60 g",
+		"All Purpose Flour 525 g",
+		"Soft Salted Butter 75 g",
+		"Large Egg 1",
+		"Raspberry Jam",
+		"Raspberries",
+		"Flour 50 g",
+		"Butter 35 g",
+		"Sugar 35 g",
+		"Vanilla Extract 1 tsp",
+		"Salt Pinch"
+	],
+	"instructions": [
+		{
+			"text": "Preheat oven to 180ºC (160ºC fan) and line a rectangle tin",
+			"kind": "step"
+		},
+		{
+			"text": "Heat the clotted cream, sugar, vanilla extract and half the milk in a small saucepan until it boils. Meanwhile whisk the cornstarch, egg yolk and remaining milk in a separate bowl. Slowly pour the starch mixture into the boiling cream, whisking constantly until it thickens into a smooth pudding. Remove from heat and let cool completely before setting aside.",
+			"kind": "step"
+		},
+		{
+			"text": "Gently warm the milk until luke warm (around 37ºC) and stir in the yeast and a tablespoon of sugar, then leave to one side for 5 minutes. In a large mixing bowl, combine the flour, the remaining sugar, egg, soft butter and salt. Add the yeast mixture and knead for about 10 minutes until you have a smooth soft dough that doesn’t stick. Cover the bowl tightly with plastic wrap and let it rise in a warm spot for 90 minutes.",
+			"kind": "step"
+		},
+		{
+			"text": "Combine the butter, sugar, flour, vanilla extract and a pinch of salt and mix until crumbly. Chill the streusel until ready to use.",
+			"kind": "step"
+		},
+		{
+			"text": "After the dough has risen, briefly knead it and divide it into 12 equal balls, each weighing around 70g to 80g. Line a rectangular baking dish with parchment paper and place the dough balls inside. Let them rest for 20 minutes.",
+			"kind": "step"
+		},
+		{
+			"text": "Press into the dough balls to form bowls, the fill with vanilla pudding and raspberry jam. Insert a fresh raspberry then sprinkle over the streusel.",
+			"kind": "step"
+		},
+		{
+			"text": "Preheat the oven to 180°C or 160ºC Fan assisted and bake for 55 minutes, or until golden. Serve warm or cooled with a extra spoonful of clotted cream custard.",
+			"kind": "step"
+		}
+	],
+	"categories": []
+}

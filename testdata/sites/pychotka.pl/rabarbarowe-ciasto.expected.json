@@ -1,0 +1,60 @@
+{
+	"name": "Rabarbarowe ciasto",
+	"description": "Najlepsze przepisy na domowe wypieki. Tym razem przepis na rabarbarowe ciasto. Przepis zawiera: rabarbar, jogurt, mąkę i jajka.",
+	"imageUrl": "https://pychotka.pl/wp-content/uploads/2020/06/foto_rabarbarowe-ciasto.jpg",
+	"ingredients": [
+		"500 g rabarbaru",
+		"¾ szkl oleju",
+		"1 kubeczek jogurtu naturalnego",
+		"450 g mąki pszennej",
+		"100 g cukru",
+		"16 g cukru waniliowego",
+		"3 jajka",
+		"1,5 łyżeczki proszku do pieczenia"
+	],
+	"instructions": [
+		{
+			"text": "Do dużej miski przesiać mąkę z dodatkiem proszku do pieczenia.",
+			"kind": "step"
+		},
+		{
+			"text": "Wlać olej oraz dodać jogurt naturalny.",
+			"kind": "step"
+		},
+		{
+			"text": "Wsypać cukier i cukier waniliowy.",
+			"kind": "step"
+		},
+		{
+			"text": "Następnie wbić jajka.",
+			"kind": "step"
+		},
+		{
+			"text": "Całość dokładnie wymieszać na gładkie, jednolite ciasto.",
+			"kind": "step"
+		},
+		{
+			"text": "Następnie rabarbar dokładnie oczyścić.",
+			"kind": "step"
+		},
+		{
+			"text": "Pokroić na mniejsze kawałki.",
+			"kind": "step"
+		},
+		{
+			"text": "Wrzucić je do ciasta i całość delikatnie przemieszać.",
+			"kind": "step"
+		},
+		{
+			"text": "Gotowe przelać do prostokątnej formy.",
+			"kind": "step"
+		},
+		{
+			"text": "Wstawić do piekarnika rozgrzanego do 180 stopni i piec około 50 minut.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Ciasta"
+	]
+}

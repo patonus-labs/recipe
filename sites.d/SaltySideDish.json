@@ -1,0 +1,16 @@
+{
+  "python_class": "SaltySideDish",
+  "python_module": "rcpr",
+  "hosts": [
+    "saltysidedish.com"
+  ],
+  "fixtures": [
+    "testdata/sites/saltysidedish.com/sweet-potatoes-in-the-oven.html",
+    "testdata/sites/saltysidedish.com/amish-macaroni-salad.html"
+  ],
+  "implemented_fields": [
+    "host",
+    "instructions"
+  ],
+  "go_file": "internal/sites/salty_side_dish.go"
+}

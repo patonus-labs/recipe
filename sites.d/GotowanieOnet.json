@@ -1,0 +1,20 @@
+{
+  "python_class": "GotowanieOnet",
+  "python_module": "rcpr",
+  "hosts": [
+    "gotowanie.onet.pl"
+  ],
+  "fixtures": [
+    "testdata/sites/gotowanie.onet.pl/ciasto-cytrynowe.html",
+    "testdata/sites/gotowanie.onet.pl/sernik-na-zimno.html"
+  ],
+  "implemented_fields": [
+    "category",
+    "description",
+    "image",
+    "ingredients",
+    "instructions",
+    "title"
+  ],
+  "go_file": "internal/sites/gotowanie_onet.go"
+}

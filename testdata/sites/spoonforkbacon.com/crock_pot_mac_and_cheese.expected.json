@@ -1,0 +1,46 @@
+{
+	"name": "Crock Pot Mac and Cheese",
+	"description": "Rich, creamy, and loaded with gooey cheddar and gouda, this crockpot mac and cheese is the easiest way to make and serve your favorite comfort food.",
+	"imageUrl": "https://www.spoonforkbacon.com/wp-content/uploads/2025/10/crock-pot-mac-and-cheese-recipe.jpg",
+	"ingredients": [
+		"1 pound elbow macaroni",
+		"12 ounces shredded cheddar cheese",
+		"4 ounces shredded gouda",
+		"12 ounces evaporated milk",
+		"1 1/4 cups whole milk",
+		"1/2 cup heavy cream",
+		"4 tablespoons unsalted butter (softened)",
+		"2 teaspoons dry mustard",
+		"1 1/2 teaspoons salt",
+		"1 teaspoon garlic powder",
+		"1 teaspoon onion powder",
+		"1/2 teaspoon black pepper"
+	],
+	"instructions": [
+		{
+			"text": "Fill a pot with water and bring to a boil. Add macaroni and a small handful of salt (yes, a small handful). Bring back to a boil and cook until slightly under al dente, about 5 minutes. Drain.",
+			"kind": "step"
+		},
+		{
+			"text": "Pour macaroni into a 4 quart slow cooker and top with remaining ingredients.",
+			"kind": "step"
+		},
+		{
+			"text": "Stir to combine.",
+			"kind": "step"
+		},
+		{
+			"text": "Cover and set slow cooker to low. Cook for 1 1/2 hours, uncovering every 30 minutes to thoroughly stir.",
+			"kind": "step"
+		},
+		{
+			"text": "After 1 1/2 hours turn slow cooker off, adjust salt and pepper as needed, stir and serve.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"dinner",
+		"lunch",
+		"Side Dish"
+	]
+}

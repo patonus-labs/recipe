@@ -1,0 +1,56 @@
+{
+	"name": "Chicken Fettuccine Alfredo",
+	"description": "This easy chicken fettuccine Alfredo recipe has the most dreamy parmesan garlic cream sauce that perfectly coats the pasta. Golden pan-fried garlic chicken takes this dish to the next level!",
+	"imageUrl": "https://www.saltandlavender.com/wp-content/uploads/2020/04/chicken-fettuccine-alfredo-1.jpg",
+	"ingredients": [
+		"4 ounces cream cheese (I use 1/2 block of Philly) (softened)",
+		"1 cup freshly grated parmesan cheese",
+		"8 ounces uncooked fettuccine",
+		"2 large boneless skinless chicken breasts",
+		"1/2 teaspoon garlic powder",
+		"Salt \u0026 pepper (to taste)",
+		"Flour (for dredging)",
+		"1 tablespoon olive oil",
+		"3 tablespoons butter (divided)",
+		"1 cup heavy/whipping cream",
+		"1/4 cup chicken broth",
+		"2 large cloves garlic (minced)"
+	],
+	"instructions": [
+		{
+			"text": "Take the cream cheese out of the fridge to soften up at least 30 minutes (or longer) prior to starting the recipe, or microwave it for 20-30 seconds. Grate the parmesan cheese. I prep other ingredients while I'm going along.",
+			"kind": "step"
+		},
+		{
+			"text": "Boil a large, salted pot of water for the fettuccine. Cook it al dente according to package directions.",
+			"kind": "step"
+		},
+		{
+			"text": "Meanwhile, cut the chicken breasts in half lengthwise so you have 4 thinner cutlets. Sprinkle them with the garlic powder and salt \u0026 pepper on both sides. Coat them in flour.",
+			"kind": "step"
+		},
+		{
+			"text": "In a deep skillet over medium-high heat, add the olive oil and 1 tablespoon of the butter. When the pan is hot, cook the chicken for 5 minutes/side or until golden and cooked through. Take the pan off the heat, and remove the chicken to a plate and set it aside.",
+			"kind": "step"
+		},
+		{
+			"text": "Wipe out the skillet/give it a quick rinse if there's a lot of extra grease (no need to wash it unless you really want to). Add in the remaining 2 tablespoons of butter, the cream cheese, cream, chicken broth, and garlic. Return the pan to the burner over medium heat. Once the butter has melted and the pan has heated up, use your spoon to help the cream cheese melt into the sauce. This will take a couple of minutes.",
+			"kind": "step"
+		},
+		{
+			"text": "When the cream cheese has been incorporated into the sauce, let it gently bubble for 5 minutes until the sauce has reduced somewhat. You can give it the occasional stir. Slice the chicken into bite-size strips while it's cooking.",
+			"kind": "step"
+		},
+		{
+			"text": "Stir the parmesan into the sauce. Let it cook for about a minute. The sauce should be thick enough by now, but if you want to reduce it further, let it cook for a little longer. If at any point the sauce gets too thick, simply add a splash of the hot pasta water to it. Give it a taste and season with salt \u0026 pepper as needed.",
+			"kind": "step"
+		},
+		{
+			"text": "Drain the fettuccine and add it to the skillet and toss with the sauce. Dish it up with the chicken on top (or mix it in) and grate on more parmesan cheese as desired.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Main Course"
+	]
+}

@@ -1,0 +1,43 @@
+{
+	"name": "Maple cinnamon granola",
+	"description": "Nutritionist Delicia Bale’s maple cinnamon granola is a healthier alternative to supermarket cereals – easy to make and perfect with yogurt, milk or berries.",
+	"imageUrl": "https://static.independent.co.uk/2025/01/08/09/08090038-f074856a-74cd-4cd9-9abb-204d6376bc6d.jpg?width=1200\u0026height=800\u0026crop=1200:800",
+	"ingredients": [
+		"200g oats",
+		"60g flaked almonds",
+		"60g hazelnuts, chopped",
+		"50g pecans, chopped",
+		"50g desiccated coconut",
+		"50g pumpkin seeds",
+		"80g coconut oil, melted",
+		"100ml maple syrup",
+		"1 tsp vanilla extract",
+		"1 tsp ground cinnamon",
+		"Pinch of salt"
+	],
+	"instructions": [
+		{
+			"text": "Preheat the oven to 170C.",
+			"kind": "step"
+		},
+		{
+			"text": "Mix together the oats, flaked almonds, hazelnuts, pecans, desiccated coconut, pumpkin seeds, coconut oil, maple syrup, vanilla extract, cinnamon and salt until well combined.",
+			"kind": "step"
+		},
+		{
+			"text": "Spread the mixture evenly onto a lined baking sheet (you may need to split it between two sheets as if it is too thick, it won’t cook all the way through).",
+			"kind": "step"
+		},
+		{
+			"text": "Bake for 20-25 minutes until the granola is slightly golden.",
+			"kind": "step"
+		},
+		{
+			"text": "Leave to cool for around 30 minutes, then break into pieces.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Recipes"
+	]
+}

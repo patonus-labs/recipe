@@ -1,0 +1,57 @@
+{
+	"name": "Ogórkowy chłodnik na upalne dni Hani",
+	"description": "Na dworze coraz cieplej, więc na obiad idealnie sprawdzą się chłodniki. Tym razem przepis na ogórkowy chłodnik. Do jego wykonania potrzebujesz: ogórków gruntowych, kefiru, jogurtu, koperku.",
+	"imageUrl": "https://pychotka.pl/wp-content/uploads/2020/06/foto_ogorkowy-chlodnik-na-upalne-dni.jpg",
+	"ingredients": [
+		"8 ogórków gruntowych",
+		"1 szkl jogurtu naturalnego",
+		"1 szkl kefiru",
+		"1 ząbek czosnku",
+		"½ pęczka koperku",
+		"½ pęczka szczypiorku",
+		"1 łyżeczka soku z cytryny",
+		"sól",
+		"pieprz"
+	],
+	"instructions": [
+		{
+			"text": "Ogórki dokładnie umyć i zetrzeć na tarce o dużych oczkach.",
+			"kind": "step"
+		},
+		{
+			"text": "Do miski przelać kefir oraz jogurt naturalny, wymieszać.",
+			"kind": "step"
+		},
+		{
+			"text": "Wrzucić ogórki.",
+			"kind": "step"
+		},
+		{
+			"text": "Następnie dodać drobno posiekany koperek i szczypiorek.",
+			"kind": "step"
+		},
+		{
+			"text": "Dodać obrany czosnek przeciśnięty przez praskę.",
+			"kind": "step"
+		},
+		{
+			"text": "Całość dokładnie wymieszać.",
+			"kind": "step"
+		},
+		{
+			"text": "Doprawić do smaku solą, pieprzem oraz sokiem z cytryny.",
+			"kind": "step"
+		},
+		{
+			"text": "Wstawić do lodówki i dobrze schłodzić przed podaniem.",
+			"kind": "step"
+		},
+		{
+			"text": "Na koniec można udekorować plasterkami ogórka.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Chłodniki"
+	]
+}

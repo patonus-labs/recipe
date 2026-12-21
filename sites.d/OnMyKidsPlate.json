@@ -1,0 +1,15 @@
+{
+  "python_class": "OnMyKidsPlate",
+  "python_module": "rcpr",
+  "hosts": [
+    "onmykidsplate.com"
+  ],
+  "fixtures": [
+    "testdata/sites/onmykidsplate.com/brownie-mix-cookies.html",
+    "testdata/sites/onmykidsplate.com/cheesecake-stuffed-strawberries.html"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": "internal/sites/on_my_kids_plate.go"
+}

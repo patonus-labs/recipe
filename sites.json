@@ -152,6 +152,21 @@
       "go_file": "internal/sites/alittle_bit_yummy.go"
     },
     {
+      "python_class": "ASpicyPerspective",
+      "python_module": "rcpr",
+      "hosts": [
+        "aspicyperspective.com"
+      ],
+      "fixtures": [
+        "testdata/sites/aspicyperspective.com/best-hamburger-patty-recipe.html",
+        "testdata/sites/aspicyperspective.com/chicken-carbonara-recipe.html"
+      ],
+      "implemented_fields": [
+        "host"
+      ],
+      "go_file": "internal/sites/aspicy_perspective.go"
+    },
+    {
       "python_class": "ASweetPeaChef",
       "python_module": "recipe_scrapers.asweetpeachef",
       "hosts": [
@@ -1578,6 +1593,21 @@
       "go_file": "internal/sites/broken_oven_baking.go"
     },
     {
+      "python_class": "BrownEyedBaker",
+      "python_module": "rcpr",
+      "hosts": [
+        "browneyedbaker.com"
+      ],
+      "fixtures": [
+        "testdata/sites/browneyedbaker.com/old_fashioned_coconut_cake.html",
+        "testdata/sites/browneyedbaker.com/key_lime_pie.html"
+      ],
+      "implemented_fields": [
+        "host"
+      ],
+      "go_file": "internal/sites/brown_eyed_baker.go"
+    },
+    {
       "python_class": "BudapestCookingClass",
       "python_module": "recipe_scrapers.budapestcookingclass",
       "hosts": [
@@ -1611,6 +1641,21 @@
         "host"
       ],
       "go_file": "internal/sites/budget_bytes.go"
+    },
+    {
+      "python_class": "Bulgot",
+      "python_module": "rcpr",
+      "hosts": [
+        "bulgot.pl"
+      ],
+      "fixtures": [
+        "testdata/sites/bulgot.pl/rogaliki-waniliowe.html",
+        "testdata/sites/bulgot.pl/zupa-grzybowa-z-lazankami.html"
+      ],
+      "implemented_fields": [
+        "host"
+      ],
+      "go_file": "internal/sites/bulgot.go"
     },
     {
       "python_class": "CafeDelites",
@@ -1866,6 +1911,22 @@
       "go_file": "internal/sites/chefnini.go"
     },
     {
+      "python_class": "ChefsPencil",
+      "python_module": "rcpr",
+      "hosts": [
+        "chefspencil.com"
+      ],
+      "fixtures": [
+        "testdata/sites/chefspencil.com/black-forest-cake.html",
+        "testdata/sites/chefspencil.com/herb-butter-roast-chicken-with-lemon-garlic.html"
+      ],
+      "implemented_fields": [
+        "host",
+        "instructions"
+      ],
+      "go_file": "internal/sites/chefs_pencil.go"
+    },
+    {
       "python_class": "ChewOutLoud",
       "python_module": "recipe_scrapers.chewoutloud",
       "hosts": [
@@ -1980,6 +2041,26 @@
         "host"
       ],
       "go_file": "internal/sites/coffee_copycat.go"
+    },
+    {
+      "python_class": "Coles",
+      "python_module": "rcpr",
+      "hosts": [
+        "coles.com.au"
+      ],
+      "fixtures": [
+        "testdata/sites/coles.com.au/10-minute-salmon-salad.html",
+        "testdata/sites/coles.com.au/5-ingredient-sausage-rolls.html"
+      ],
+      "implemented_fields": [
+        "category",
+        "description",
+        "image",
+        "ingredients",
+        "instructions",
+        "title"
+      ],
+      "go_file": "internal/sites/coles.go"
     },
     {
       "python_class": "ColeyCooks",
@@ -2512,6 +2593,21 @@
       "go_file": "internal/sites/david_lebovitz.go"
     },
     {
+      "python_class": "DeliciousAU",
+      "python_module": "rcpr",
+      "hosts": [
+        "delicious.com.au"
+      ],
+      "fixtures": [
+        "testdata/sites/delicious.com.au/5-ingredient-choc-caramel-cake.html",
+        "testdata/sites/delicious.com.au/20-minute-bolognese.html"
+      ],
+      "implemented_fields": [
+        "instructions"
+      ],
+      "go_file": "internal/sites/delicious_au.go"
+    },
+    {
       "python_class": "DeliciouslyElla",
       "python_module": "recipe_scrapers.deliciouslyella",
       "hosts": [
@@ -2697,6 +2793,23 @@
       "go_file": "internal/sites/domesticate_me.go"
     },
     {
+      "python_class": "DomoweWypieki",
+      "python_module": "rcpr",
+      "hosts": [
+        "domowe-wypieki.pl"
+      ],
+      "fixtures": [
+        "testdata/sites/domowe-wypieki.pl/szybki-piernik-bez-miksera.html",
+        "testdata/sites/domowe-wypieki.pl/monoporcje-ala-snickers.html"
+      ],
+      "implemented_fields": [
+        "category",
+        "ingredients",
+        "instructions"
+      ],
+      "go_file": "internal/sites/domowe_wypieki.go"
+    },
+    {
       "python_class": "DonalSkehan",
       "python_module": "recipe_scrapers.donalskehan",
       "hosts": [
@@ -2748,6 +2861,22 @@
         "yields"
       ],
       "go_file": "internal/sites/donna_hay.go"
+    },
+    {
+      "python_class": "DoradcaSmaku",
+      "python_module": "rcpr",
+      "hosts": [
+        "doradcasmaku.pl"
+      ],
+      "fixtures": [
+        "testdata/sites/doradcasmaku.pl/szynka-pieczona.html",
+        "testdata/sites/doradcasmaku.pl/kapusta-z-grochem.html"
+      ],
+      "implemented_fields": [
+        "host",
+        "instructions"
+      ],
+      "go_file": "internal/sites/doradcasmaku.go"
     },
     {
       "python_class": "Downshiftology",
@@ -3680,6 +3809,21 @@
       "go_file": "internal/sites/food_republic.go"
     },
     {
+      "python_class": "FoodToLove",
+      "python_module": "rcpr",
+      "hosts": [
+        "foodtolove.com.au"
+      ],
+      "fixtures": [
+        "testdata/sites/foodtolove.com.au/basic-bone-broth.html",
+        "testdata/sites/foodtolove.com.au/baked-salmon-with-tahini-sauce-and-tabbouleh.html"
+      ],
+      "implemented_fields": [
+        "host"
+      ],
+      "go_file": "internal/sites/food_to_love.go"
+    },
+    {
       "python_class": "ForkToSpoon",
       "python_module": "recipe_scrapers.forktospoon",
       "hosts": [
@@ -3840,6 +3984,21 @@
       "go_file": "internal/sites/giallo_zafferano.go"
     },
     {
+      "python_class": "GiangisKitchen",
+      "python_module": "rcpr",
+      "hosts": [
+        "giangiskitchen.com"
+      ],
+      "fixtures": [
+        "testdata/sites/giangiskitchen.com/gorgonzola-risotto.html",
+        "testdata/sites/giangiskitchen.com/tortiglioni-alla-carbonara.html"
+      ],
+      "implemented_fields": [
+        "description"
+      ],
+      "go_file": "internal/sites/giangis_kitchen.go"
+    },
+    {
       "python_class": "GimmeSomeOven",
       "python_module": "recipe_scrapers.gimmesomeoven",
       "hosts": [
@@ -3911,6 +4070,21 @@
         "ingredient_groups"
       ],
       "go_file": "internal/sites/glorious_recipes.go"
+    },
+    {
+      "python_class": "GlueSticksBlog",
+      "python_module": "rcpr",
+      "hosts": [
+        "gluesticksblog.com"
+      ],
+      "fixtures": [
+        "testdata/sites/gluesticksblog.com/strawberry-shortcake.html",
+        "testdata/sites/gluesticksblog.com/quick-rise-cinnamon-rolls.html"
+      ],
+      "implemented_fields": [
+        "host"
+      ],
+      "go_file": "internal/sites/glue_sticks_blog.go"
     },
     {
       "python_class": "GlutenFreeOnAShoeString",
@@ -4029,6 +4203,59 @@
         "host"
       ],
       "go_file": "internal/sites/good_stuff_recipes.go"
+    },
+    {
+      "python_class": "GoodToKnow",
+      "python_module": "rcpr",
+      "hosts": [
+        "goodto.com",
+        "goodtoknow.co.uk"
+      ],
+      "fixtures": [
+        "testdata/sites/goodto.com/basic-cupcake-recipe.html",
+        "testdata/sites/goodto.com/mary-berrys-chocolate-cake-recipe.html"
+      ],
+      "implemented_fields": [
+        "category"
+      ],
+      "go_file": "internal/sites/good_to_know.go"
+    },
+    {
+      "python_class": "GordonRamsay",
+      "python_module": "rcpr",
+      "hosts": [
+        "gordonramsay.com"
+      ],
+      "fixtures": [
+        "testdata/sites/gordonramsay.com/roast-beef-with-caramelised-onion-gravy.html",
+        "testdata/sites/gordonramsay.com/mojo-chicken-quinoa-bowl.html"
+      ],
+      "implemented_fields": [
+        "category",
+        "ingredients",
+        "instructions"
+      ],
+      "go_file": "internal/sites/gordon_ramsay.go"
+    },
+    {
+      "python_class": "GotowanieOnet",
+      "python_module": "rcpr",
+      "hosts": [
+        "gotowanie.onet.pl"
+      ],
+      "fixtures": [
+        "testdata/sites/gotowanie.onet.pl/ciasto-cytrynowe.html",
+        "testdata/sites/gotowanie.onet.pl/sernik-na-zimno.html"
+      ],
+      "implemented_fields": [
+        "category",
+        "description",
+        "image",
+        "ingredients",
+        "instructions",
+        "title"
+      ],
+      "go_file": "internal/sites/gotowanie_onet.go"
     },
     {
       "python_class": "Gotujmy",
@@ -4205,6 +4432,21 @@
       "go_file": "internal/sites/heb.go"
     },
     {
+      "python_class": "HairyBikers",
+      "python_module": "rcpr",
+      "hosts": [
+        "hairybikers.com"
+      ],
+      "fixtures": [
+        "testdata/sites/hairybikers.com/chicken-jalfrezi.html",
+        "testdata/sites/hairybikers.com/enchiladas.html"
+      ],
+      "implemented_fields": [
+        "category"
+      ],
+      "go_file": "internal/sites/hairy_bikers.go"
+    },
+    {
       "python_class": "HalfBakedHarvest",
       "python_module": "recipe_scrapers.halfbakedharvest",
       "hosts": [
@@ -4234,6 +4476,26 @@
       "implemented_fields": [
         "host"
       ]
+    },
+    {
+      "python_class": "Haps",
+      "python_module": "rcpr",
+      "hosts": [
+        "haps.pl"
+      ],
+      "fixtures": [
+        "testdata/sites/haps.pl/fasolka-po-bretonsku.html",
+        "testdata/sites/haps.pl/kielbasa-na-ziemniakach.html"
+      ],
+      "implemented_fields": [
+        "category",
+        "description",
+        "image",
+        "ingredients",
+        "instructions",
+        "title"
+      ],
+      "go_file": "internal/sites/haps.go"
     },
     {
       "python_class": "HassanChef",
@@ -4436,6 +4698,22 @@
       "go_file": "internal/sites/home_chef.go"
     },
     {
+      "python_class": "HomesickTexan",
+      "python_module": "rcpr",
+      "hosts": [
+        "homesicktexan.com"
+      ],
+      "fixtures": [
+        "testdata/sites/homesicktexan.com/jalapeno-jelly.html",
+        "testdata/sites/homesicktexan.com/pumpkin-snickerdoodle-bars.html"
+      ],
+      "implemented_fields": [
+        "category",
+        "description"
+      ],
+      "go_file": "internal/sites/homesick_texan.go"
+    },
+    {
       "python_class": "Hostthetoast",
       "python_module": "recipe_scrapers.hostthetoast",
       "hosts": [
@@ -4476,6 +4754,21 @@
       "implemented_fields": [
         "host"
       ]
+    },
+    {
+      "python_class": "HowSweetEats",
+      "python_module": "rcpr",
+      "hosts": [
+        "howsweeteats.com"
+      ],
+      "fixtures": [
+        "testdata/sites/howsweeteats.com/chocolate_peppermint_pie.html",
+        "testdata/sites/howsweeteats.com/peanut_noodles_roasted_broccoli.html"
+      ],
+      "implemented_fields": [
+        "host"
+      ],
+      "go_file": "internal/sites/how_sweet_eats.go"
     },
     {
       "python_class": "HowToCook",
@@ -4632,6 +4925,26 @@
         "ingredient_groups"
       ],
       "go_file": "internal/sites/in_good_flavor.go"
+    },
+    {
+      "python_class": "Independent",
+      "python_module": "rcpr",
+      "hosts": [
+        "independent.co.uk"
+      ],
+      "fixtures": [
+        "testdata/sites/independent.co.uk/vegan-banana-bread.html",
+        "testdata/sites/independent.co.uk/maple-cinnamon-granola.html"
+      ],
+      "implemented_fields": [
+        "category",
+        "description",
+        "image",
+        "ingredients",
+        "instructions",
+        "title"
+      ],
+      "go_file": "internal/sites/independent.go"
     },
     {
       "python_class": "IndianHealthyRecipes",
@@ -4793,6 +5106,24 @@
       ]
     },
     {
+      "python_class": "Jadlonomia",
+      "python_module": "rcpr",
+      "hosts": [
+        "jadlonomia.com"
+      ],
+      "fixtures": [
+        "testdata/sites/jadlonomia.com/bob-tofu-po-koreansku.html",
+        "testdata/sites/jadlonomia.com/szybka-meksykanska-kukurydza.html"
+      ],
+      "implemented_fields": [
+        "category",
+        "description",
+        "ingredients",
+        "instructions"
+      ],
+      "go_file": "internal/sites/jadlonomia.go"
+    },
+    {
       "python_class": "JamieOliver",
       "python_module": "recipe_scrapers.jamieoliver",
       "hosts": [
@@ -4904,6 +5235,26 @@
       "implemented_fields": [
         "host"
       ]
+    },
+    {
+      "python_class": "JoyOfBaking",
+      "python_module": "rcpr",
+      "hosts": [
+        "joyofbaking.com"
+      ],
+      "fixtures": [
+        "testdata/sites/joyofbaking.com/chocolate-chip-cookies.html",
+        "testdata/sites/joyofbaking.com/pancakes.html"
+      ],
+      "implemented_fields": [
+        "category",
+        "description",
+        "image",
+        "ingredients",
+        "instructions",
+        "title"
+      ],
+      "go_file": "internal/sites/joy_of_baking.go"
     },
     {
       "python_class": "JoyTheBaker",
@@ -5492,6 +5843,26 @@
       "go_file": "internal/sites/kuchnia_domowa.go"
     },
     {
+      "python_class": "KuchniaWp",
+      "python_module": "rcpr",
+      "hosts": [
+        "kuchnia.wp.pl"
+      ],
+      "fixtures": [
+        "testdata/sites/kuchnia.wp.pl/kapusta-z-grochem.html",
+        "testdata/sites/kuchnia.wp.pl/ciasto-kokosowe.html"
+      ],
+      "implemented_fields": [
+        "category",
+        "description",
+        "image",
+        "ingredients",
+        "instructions",
+        "title"
+      ],
+      "go_file": "internal/sites/kuchnia_wp.go"
+    },
+    {
       "python_class": "Kuchnialidla",
       "python_module": "rcpr",
       "hosts": [
@@ -5532,6 +5903,26 @@
         "yields"
       ],
       "go_file": "internal/sites/kuchyna_lidla.go"
+    },
+    {
+      "python_class": "Kuron",
+      "python_module": "rcpr",
+      "hosts": [
+        "kuron.com.pl"
+      ],
+      "fixtures": [
+        "testdata/sites/kuron.com.pl/blok-czekoladowy-z-orzechami.html",
+        "testdata/sites/kuron.com.pl/risotto-grzybowe-z-nuta-trufli.html"
+      ],
+      "implemented_fields": [
+        "category",
+        "description",
+        "image",
+        "ingredients",
+        "instructions",
+        "title"
+      ],
+      "go_file": "internal/sites/kuron.go"
     },
     {
       "python_class": "KwestiaSmaku",
@@ -5926,6 +6317,21 @@
       "go_file": "internal/sites/love_and_lemons.go"
     },
     {
+      "python_class": "LoveAndOliveOil",
+      "python_module": "rcpr",
+      "hosts": [
+        "loveandoliveoil.com"
+      ],
+      "fixtures": [
+        "testdata/sites/loveandoliveoil.com/brown_butter_banana_bread.html",
+        "testdata/sites/loveandoliveoil.com/chewy_lemon_almond_crinkle_cookies.html"
+      ],
+      "implemented_fields": [
+        "host"
+      ],
+      "go_file": "internal/sites/love_and_olive_oil.go"
+    },
+    {
       "python_class": "LoveFood",
       "python_module": "recipe_scrapers.lovefood",
       "hosts": [
@@ -6124,6 +6530,26 @@
       "implemented_fields": [
         "host"
       ]
+    },
+    {
+      "python_class": "MaryBerry",
+      "python_module": "rcpr",
+      "hosts": [
+        "maryberry.co.uk"
+      ],
+      "fixtures": [
+        "testdata/sites/maryberry.co.uk/classic-special-scones.html",
+        "testdata/sites/maryberry.co.uk/butternut-squash-soup.html"
+      ],
+      "implemented_fields": [
+        "category",
+        "description",
+        "image",
+        "ingredients",
+        "instructions",
+        "title"
+      ],
+      "go_file": "internal/sites/mary_berry.go"
     },
     {
       "python_class": "Matprat",
@@ -6397,6 +6823,21 @@
       "go_file": "internal/sites/misya.go"
     },
     {
+      "python_class": "MniamMniam",
+      "python_module": "rcpr",
+      "hosts": [
+        "mniammniam.com"
+      ],
+      "fixtures": [
+        "testdata/sites/mniammniam.com/chrupiace-pieczarki-faszerowane-z-air-fryera.html",
+        "testdata/sites/mniammniam.com/makaron-z-kurczakiem-i-pieczarkami-z-jednej-patelni.html"
+      ],
+      "implemented_fields": [
+        "instructions"
+      ],
+      "go_file": "internal/sites/mniam_mniam.go"
+    },
+    {
       "python_class": "Mob",
       "python_module": "recipe_scrapers.mob",
       "hosts": [
@@ -6439,6 +6880,22 @@
         "host"
       ],
       "go_file": "internal/sites/modern_honey.go"
+    },
+    {
+      "python_class": "MojeGotowanie",
+      "python_module": "rcpr",
+      "hosts": [
+        "mojegotowanie.pl"
+      ],
+      "fixtures": [
+        "testdata/sites/mojegotowanie.pl/sernik-baskijski.html",
+        "testdata/sites/mojegotowanie.pl/zupa-klopsowa.html"
+      ],
+      "implemented_fields": [
+        "ingredients",
+        "instructions"
+      ],
+      "go_file": "internal/sites/moje_gotowanie.go"
     },
     {
       "python_class": "Mojewypieki",
@@ -6699,6 +7156,38 @@
       ]
     },
     {
+      "python_class": "MyPurePlants",
+      "python_module": "rcpr",
+      "hosts": [
+        "mypureplants.com"
+      ],
+      "fixtures": [
+        "testdata/sites/mypureplants.com/watermelon-gazpacho-soup.html",
+        "testdata/sites/mypureplants.com/sweet-potato-sushi-rolls.html"
+      ],
+      "implemented_fields": [
+        "host",
+        "instructions"
+      ],
+      "go_file": "internal/sites/my_pure_plants.go"
+    },
+    {
+      "python_class": "MyQuietKitchen",
+      "python_module": "rcpr",
+      "hosts": [
+        "myquietkitchen.com"
+      ],
+      "fixtures": [
+        "testdata/sites/myquietkitchen.com/penne-with-roasted-garlic-white-bean-puree.html",
+        "testdata/sites/myquietkitchen.com/coconut-goji-chocolate-chip-muffins.html"
+      ],
+      "implemented_fields": [
+        "host",
+        "instructions"
+      ],
+      "go_file": "internal/sites/my_quiet_kitchen.go"
+    },
+    {
       "python_class": "MyRecipes",
       "python_module": "recipe_scrapers.myrecipes",
       "hosts": [
@@ -6917,6 +7406,21 @@
       "go_file": "internal/sites/nibble_dish.go"
     },
     {
+      "python_class": "Nigella",
+      "python_module": "rcpr",
+      "hosts": [
+        "nigella.com"
+      ],
+      "fixtures": [
+        "testdata/sites/nigella.com/creamy-potato-gratin.html",
+        "testdata/sites/nigella.com/spiced-peaches.html"
+      ],
+      "implemented_fields": [
+        "host"
+      ],
+      "go_file": "internal/sites/nigella.go"
+    },
+    {
       "python_class": "NinjaTestKitchen",
       "python_module": "recipe_scrapers.ninjatestkitchen",
       "hosts": [
@@ -7062,6 +7566,21 @@
       ]
     },
     {
+      "python_class": "OhMyVeggies",
+      "python_module": "rcpr",
+      "hosts": [
+        "ohmyveggies.com"
+      ],
+      "fixtures": [
+        "testdata/sites/ohmyveggies.com/aloo_gobi.html",
+        "testdata/sites/ohmyveggies.com/banana_oatmeal_cookies.html"
+      ],
+      "implemented_fields": [
+        "host"
+      ],
+      "go_file": "internal/sites/oh_my_veggies.go"
+    },
+    {
       "python_class": "OhSheGlows",
       "python_module": "recipe_scrapers.ohsheglows",
       "hosts": [
@@ -7109,6 +7628,21 @@
       "go_file": "internal/sites/okoko_recepten.go"
     },
     {
+      "python_class": "OliveMagazine",
+      "python_module": "rcpr",
+      "hosts": [
+        "olivemagazine.com"
+      ],
+      "fixtures": [
+        "testdata/sites/olivemagazine.com/classic-chocolate-brownies.html",
+        "testdata/sites/olivemagazine.com/gingerbread-cinnamon-buns-with-treacle-soft-cheese-glaze.html"
+      ],
+      "implemented_fields": [
+        "category"
+      ],
+      "go_file": "internal/sites/olive_magazine.go"
+    },
+    {
       "python_class": "OmnivoresCookbook",
       "python_module": "recipe_scrapers.omnivorescookbook",
       "hosts": [
@@ -7124,6 +7658,21 @@
         "ingredients"
       ],
       "go_file": "internal/sites/omnivores_cookbook.go"
+    },
+    {
+      "python_class": "OnMyKidsPlate",
+      "python_module": "rcpr",
+      "hosts": [
+        "onmykidsplate.com"
+      ],
+      "fixtures": [
+        "testdata/sites/onmykidsplate.com/brownie-mix-cookies.html",
+        "testdata/sites/onmykidsplate.com/cheesecake-stuffed-strawberries.html"
+      ],
+      "implemented_fields": [
+        "host"
+      ],
+      "go_file": "internal/sites/on_my_kids_plate.go"
     },
     {
       "python_class": "OnceUponAChef",
@@ -7337,6 +7886,22 @@
       ]
     },
     {
+      "python_class": "Parade",
+      "python_module": "rcpr",
+      "hosts": [
+        "parade.com"
+      ],
+      "fixtures": [
+        "testdata/sites/parade.com/garlic-bread.html",
+        "testdata/sites/parade.com/easy-beef-enchiladas.html"
+      ],
+      "implemented_fields": [
+        "category",
+        "description"
+      ],
+      "go_file": "internal/sites/parade.go"
+    },
+    {
       "python_class": "PastificioSorrentino",
       "python_module": "recipe_scrapers.pastificiosorrentino",
       "hosts": [
@@ -7489,6 +8054,22 @@
       "implemented_fields": [
         "host"
       ]
+    },
+    {
+      "python_class": "Pillsbury",
+      "python_module": "rcpr",
+      "hosts": [
+        "pillsbury.com"
+      ],
+      "fixtures": [
+        "testdata/sites/pillsbury.com/basic-meatloaf.html",
+        "testdata/sites/pillsbury.com/apple-slab-pie.html"
+      ],
+      "implemented_fields": [
+        "host",
+        "instructions"
+      ],
+      "go_file": "internal/sites/pillsbury.go"
     },
     {
       "python_class": "PinchOfYum",
@@ -7661,6 +8242,26 @@
       "go_file": "internal/sites/poppy_cooks.go"
     },
     {
+      "python_class": "PortalKucharski",
+      "python_module": "rcpr",
+      "hosts": [
+        "portalkucharski.pl"
+      ],
+      "fixtures": [
+        "testdata/sites/portalkucharski.pl/tarta-szpinakowa.html",
+        "testdata/sites/portalkucharski.pl/szczegoly-1029.html"
+      ],
+      "implemented_fields": [
+        "title",
+        "description",
+        "image",
+        "ingredients",
+        "instructions",
+        "category"
+      ],
+      "go_file": "internal/sites/portal_kucharski.go"
+    },
+    {
       "python_class": "PostPunkKitchen",
       "python_module": "recipe_scrapers.postpunkkitchen",
       "hosts": [
@@ -7794,6 +8395,22 @@
       "go_file": "internal/sites/przepisy.go"
     },
     {
+      "python_class": "PrzyslijPrzepis",
+      "python_module": "rcpr",
+      "hosts": [
+        "przyslijprzepis.pl"
+      ],
+      "fixtures": [
+        "testdata/sites/przyslijprzepis.pl/szarlotka.html",
+        "testdata/sites/przyslijprzepis.pl/bigos.html"
+      ],
+      "implemented_fields": [
+        "ingredients",
+        "instructions"
+      ],
+      "go_file": "internal/sites/przyslij_przepis.go"
+    },
+    {
       "python_class": "PurelyPope",
       "python_module": "recipe_scrapers.purelypope",
       "hosts": [
@@ -7820,6 +8437,46 @@
         "site_name"
       ],
       "go_file": "internal/sites/purple_carrot.go"
+    },
+    {
+      "python_class": "Pychotka",
+      "python_module": "rcpr",
+      "hosts": [
+        "pychotka.pl"
+      ],
+      "fixtures": [
+        "testdata/sites/pychotka.pl/rabarbarowe-ciasto.html",
+        "testdata/sites/pychotka.pl/ogorkowy-chlodnik-na-upalne-dni-hani.html"
+      ],
+      "implemented_fields": [
+        "title",
+        "description",
+        "image",
+        "ingredients",
+        "instructions",
+        "category"
+      ],
+      "go_file": "internal/sites/pychotka.go"
+    },
+    {
+      "python_class": "Pysznosci",
+      "python_module": "rcpr",
+      "hosts": [
+        "pysznosci.pl"
+      ],
+      "fixtures": [
+        "testdata/sites/pysznosci.pl/domowy-smalec.html",
+        "testdata/sites/pysznosci.pl/zupa-gulaszowa.html"
+      ],
+      "implemented_fields": [
+        "title",
+        "description",
+        "image",
+        "category",
+        "ingredients",
+        "instructions"
+      ],
+      "go_file": "internal/sites/pysznosci.go"
     },
     {
       "python_class": "QuakerOats",
@@ -8287,6 +8944,26 @@
       "go_file": "internal/sites/rosanna_pansino.go"
     },
     {
+      "python_class": "Rozkoszny",
+      "python_module": "rcpr",
+      "hosts": [
+        "rozkoszny.pl"
+      ],
+      "fixtures": [
+        "testdata/sites/rozkoszny.pl/perfect-crepes-chocolate-sauce.html",
+        "testdata/sites/rozkoszny.pl/tomato-soup-tahini.html"
+      ],
+      "implemented_fields": [
+        "category",
+        "description",
+        "image",
+        "ingredients",
+        "instructions",
+        "title"
+      ],
+      "go_file": "internal/sites/rozkoszny.go"
+    },
+    {
       "python_class": "RussianFood",
       "python_module": "recipe_scrapers.russianfood",
       "hosts": [
@@ -8351,6 +9028,22 @@
       "go_file": "internal/sites/sabores_ajinomoto.go"
     },
     {
+      "python_class": "Salads4Lunch",
+      "python_module": "rcpr",
+      "hosts": [
+        "salads4lunch.com"
+      ],
+      "fixtures": [
+        "testdata/sites/salads4lunch.com/7-grain-salad-with-lemon-vinaigrette.html",
+        "testdata/sites/salads4lunch.com/grilled-peach-quinoa-salad.html"
+      ],
+      "implemented_fields": [
+        "host",
+        "instructions"
+      ],
+      "go_file": "internal/sites/salads4_lunch.go"
+    },
+    {
       "python_class": "SallysBakingAddiction",
       "python_module": "recipe_scrapers.sallysbakingaddiction",
       "hosts": [
@@ -8385,6 +9078,21 @@
       "go_file": "internal/sites/sallys_blog.go"
     },
     {
+      "python_class": "SaltAndLavender",
+      "python_module": "rcpr",
+      "hosts": [
+        "saltandlavender.com"
+      ],
+      "fixtures": [
+        "testdata/sites/saltandlavender.com/chicken-fettuccine-alfredo.html",
+        "testdata/sites/saltandlavender.com/lemon-chicken-orzo-soup.html"
+      ],
+      "implemented_fields": [
+        "host"
+      ],
+      "go_file": "internal/sites/salt_and_lavender.go"
+    },
+    {
       "python_class": "SaltPepperSkillet",
       "python_module": "recipe_scrapers.saltpepperskillet",
       "hosts": [
@@ -8400,6 +9108,22 @@
         "host"
       ],
       "go_file": "internal/sites/salt_pepper_skillet.go"
+    },
+    {
+      "python_class": "SaltySideDish",
+      "python_module": "rcpr",
+      "hosts": [
+        "saltysidedish.com"
+      ],
+      "fixtures": [
+        "testdata/sites/saltysidedish.com/sweet-potatoes-in-the-oven.html",
+        "testdata/sites/saltysidedish.com/amish-macaroni-salad.html"
+      ],
+      "implemented_fields": [
+        "host",
+        "instructions"
+      ],
+      "go_file": "internal/sites/salty_side_dish.go"
     },
     {
       "python_class": "SamsungFood",
@@ -8509,6 +9233,21 @@
       "go_file": "internal/sites/savvy_saving_couple.go"
     },
     {
+      "python_class": "Sbs",
+      "python_module": "rcpr",
+      "hosts": [
+        "sbs.com.au"
+      ],
+      "fixtures": [
+        "testdata/sites/sbs.com.au/ratatouille.html",
+        "testdata/sites/sbs.com.au/frying-pan-neapolitan-pizza.html"
+      ],
+      "implemented_fields": [
+        "instructions"
+      ],
+      "go_file": "internal/sites/sbs.go"
+    },
+    {
       "python_class": "SchoolOfWok",
       "python_module": "recipe_scrapers.schoolofwok",
       "hosts": [
@@ -8566,6 +9305,38 @@
         "host"
       ],
       "go_file": "internal/sites/scrummy_lane.go"
+    },
+    {
+      "python_class": "SePl",
+      "python_module": "rcpr",
+      "hosts": [
+        "beszamel.se.pl",
+        "se.pl"
+      ],
+      "fixtures": [
+        "testdata/sites/se.pl/sernik-dla-leniwych.html",
+        "testdata/sites/se.pl/babka-na-oleju.html"
+      ],
+      "implemented_fields": [
+        "category",
+        "ingredients"
+      ],
+      "go_file": "internal/sites/se_pl.go"
+    },
+    {
+      "python_class": "SeasonalCravings",
+      "python_module": "rcpr",
+      "hosts": [
+        "seasonalcravings.com"
+      ],
+      "fixtures": [
+        "testdata/sites/seasonalcravings.com/watermelon-agua-fresca.html",
+        "testdata/sites/seasonalcravings.com/five-ingredient-blender-muffins.html"
+      ],
+      "implemented_fields": [
+        "host"
+      ],
+      "go_file": "internal/sites/seasonal_cravings.go"
     },
     {
       "python_class": "SeriousEats",
@@ -8808,6 +9579,88 @@
       "go_file": "internal/sites/skinny_taste.go"
     },
     {
+      "python_class": "SlenderKitchen",
+      "python_module": "rcpr",
+      "hosts": [
+        "slenderkitchen.com"
+      ],
+      "fixtures": [
+        "testdata/sites/slenderkitchen.com/easy-turkey-chili.html",
+        "testdata/sites/slenderkitchen.com/healthy-cabbage-soup.html"
+      ],
+      "implemented_fields": [
+        "host",
+        "instructions"
+      ],
+      "go_file": "internal/sites/slender_kitchen.go"
+    },
+    {
+      "python_class": "SlowLivingKitchen",
+      "python_module": "rcpr",
+      "hosts": [
+        "slowlivingkitchen.com"
+      ],
+      "fixtures": [
+        "testdata/sites/slowlivingkitchen.com/sugo-di-pomodoro.html",
+        "testdata/sites/slowlivingkitchen.com/cranberry-sauce.html"
+      ],
+      "implemented_fields": [
+        "host"
+      ],
+      "go_file": "internal/sites/slow_living_kitchen.go"
+    },
+    {
+      "python_class": "Smaczny",
+      "python_module": "rcpr",
+      "hosts": [
+        "smaczny.pl"
+      ],
+      "fixtures": [
+        "testdata/sites/smaczny.pl/pulchna-szarlotka.html",
+        "testdata/sites/smaczny.pl/sernik-snickers.html"
+      ],
+      "implemented_fields": [
+        "instructions"
+      ],
+      "go_file": "internal/sites/smaczny.go"
+    },
+    {
+      "python_class": "Smaker",
+      "python_module": "rcpr",
+      "hosts": [
+        "smaker.pl"
+      ],
+      "fixtures": [
+        "testdata/sites/smaker.pl/szarlotka-na-ciescie-francuskim.html",
+        "testdata/sites/smaker.pl/babcine-golabki.html"
+      ],
+      "implemented_fields": [
+        "host",
+        "instructions"
+      ],
+      "go_file": "internal/sites/smaker.go"
+    },
+    {
+      "python_class": "Smakosze",
+      "python_module": "rcpr",
+      "hosts": [
+        "smakosze.pl"
+      ],
+      "fixtures": [
+        "testdata/sites/smakosze.pl/ciasto-na-pierogi.html",
+        "testdata/sites/smakosze.pl/schab-pieczony.html"
+      ],
+      "implemented_fields": [
+        "title",
+        "description",
+        "image",
+        "category",
+        "ingredients",
+        "instructions"
+      ],
+      "go_file": "internal/sites/smakosze.go"
+    },
+    {
       "python_class": "SmallTownWoman",
       "python_module": "recipe_scrapers.smalltownwoman",
       "hosts": [
@@ -8820,6 +9673,23 @@
       "implemented_fields": [
         "host"
       ]
+    },
+    {
+      "python_class": "SmittenKitchen",
+      "python_module": "rcpr",
+      "hosts": [
+        "smittenkitchen.com"
+      ],
+      "fixtures": [
+        "testdata/sites/smittenkitchen.com/everyday-meatballs.html",
+        "testdata/sites/smittenkitchen.com/confetti-cookies.html"
+      ],
+      "implemented_fields": [
+        "category",
+        "description",
+        "instructions"
+      ],
+      "go_file": "internal/sites/smitten_kitchen.go"
     },
     {
       "python_class": "Smulweb",
@@ -8976,6 +9846,21 @@
       "go_file": "internal/sites/spis_bedre.go"
     },
     {
+      "python_class": "SpoonForkBacon",
+      "python_module": "rcpr",
+      "hosts": [
+        "spoonforkbacon.com"
+      ],
+      "fixtures": [
+        "testdata/sites/spoonforkbacon.com/crock_pot_mac_and_cheese.html",
+        "testdata/sites/spoonforkbacon.com/crispy_oven_roasted_potatoes.html"
+      ],
+      "implemented_fields": [
+        "host"
+      ],
+      "go_file": "internal/sites/spoon_fork_bacon.go"
+    },
+    {
       "python_class": "Springlane",
       "python_module": "recipe_scrapers.springlane",
       "hosts": [
@@ -8987,6 +9872,22 @@
       "implemented_fields": [
         "host"
       ]
+    },
+    {
+      "python_class": "SprinkleBakes",
+      "python_module": "rcpr",
+      "hosts": [
+        "sprinklebakes.com"
+      ],
+      "fixtures": [
+        "testdata/sites/sprinklebakes.com/bourbon-ball-brownies.html",
+        "testdata/sites/sprinklebakes.com/pumpkin-cranberry-oatmeal-cookies.html"
+      ],
+      "implemented_fields": [
+        "host",
+        "instructions"
+      ],
+      "go_file": "internal/sites/sprinkle_bakes.go"
     },
     {
       "python_class": "StacyLing",
@@ -9085,6 +9986,21 @@
       "implemented_fields": [
         "host"
       ]
+    },
+    {
+      "python_class": "SugarFreeLondoner",
+      "python_module": "rcpr",
+      "hosts": [
+        "sugarfreelondoner.com"
+      ],
+      "fixtures": [
+        "testdata/sites/sugarfreelondoner.com/english-breakfast-frittata.html",
+        "testdata/sites/sugarfreelondoner.com/keto-croissant.html"
+      ],
+      "implemented_fields": [
+        "host"
+      ],
+      "go_file": "internal/sites/sugar_free_londoner.go"
     },
     {
       "python_class": "SugarHero",
@@ -9194,6 +10110,22 @@
         "ingredient_groups"
       ],
       "go_file": "internal/sites/sunset.go"
+    },
+    {
+      "python_class": "SweetAndSavoryMeals",
+      "python_module": "rcpr",
+      "hosts": [
+        "sweetandsavorymeals.com"
+      ],
+      "fixtures": [
+        "testdata/sites/sweetandsavorymeals.com/asparagus-frittata.html",
+        "testdata/sites/sweetandsavorymeals.com/chocolate-banana-bread.html"
+      ],
+      "implemented_fields": [
+        "host",
+        "instructions"
+      ],
+      "go_file": "internal/sites/sweet_and_savory_meals.go"
     },
     {
       "python_class": "SweetCsDesigns",
@@ -9402,6 +10334,21 @@
       "go_file": "internal/sites/tasting_history.go"
     },
     {
+      "python_class": "TastingTable",
+      "python_module": "rcpr",
+      "hosts": [
+        "tastingtable.com"
+      ],
+      "fixtures": [
+        "testdata/sites/tastingtable.com/herbes-de-provence.html",
+        "testdata/sites/tastingtable.com/schmorkohl.html"
+      ],
+      "implemented_fields": [
+        "category"
+      ],
+      "go_file": "internal/sites/tasting_table.go"
+    },
+    {
       "python_class": "Tasty",
       "python_module": "recipe_scrapers.tasty",
       "hosts": [
@@ -9478,6 +10425,42 @@
       "implemented_fields": [
         "host"
       ]
+    },
+    {
+      "python_class": "Telegraph",
+      "python_module": "rcpr",
+      "hosts": [
+        "telegraph.co.uk"
+      ],
+      "fixtures": [
+        "testdata/sites/telegraph.co.uk/almond-citrus-cake.html",
+        "testdata/sites/telegraph.co.uk/roasted-peaches.html"
+      ],
+      "implemented_fields": [
+        "category",
+        "instructions"
+      ],
+      "go_file": "internal/sites/telegraph.go"
+    },
+    {
+      "python_class": "Terazgotuje",
+      "python_module": "rcpr",
+      "hosts": [
+        "terazgotuje.pl"
+      ],
+      "fixtures": [
+        "testdata/sites/terazgotuje.pl/rogaliki.html",
+        "testdata/sites/terazgotuje.pl/sernik-pomaranczowy.html"
+      ],
+      "implemented_fields": [
+        "category",
+        "description",
+        "image",
+        "ingredients",
+        "instructions",
+        "title"
+      ],
+      "go_file": "internal/sites/terazgotuje.go"
     },
     {
       "python_class": "TheAlmondEater",
@@ -9838,6 +10821,36 @@
       ]
     },
     {
+      "python_class": "ThePerfectLoaf",
+      "python_module": "rcpr",
+      "hosts": [
+        "theperfectloaf.com"
+      ],
+      "fixtures": [
+        "testdata/sites/theperfectloaf.com/simple-weekday-sourdough-bread.html",
+        "testdata/sites/theperfectloaf.com/super-soft-sourdough-hot-cross-buns.html"
+      ],
+      "implemented_fields": [
+        "instructions"
+      ],
+      "go_file": "internal/sites/the_perfect_loaf.go"
+    },
+    {
+      "python_class": "ThePetiteCook",
+      "python_module": "rcpr",
+      "hosts": [
+        "thepetitecook.com"
+      ],
+      "fixtures": [
+        "testdata/sites/thepetitecook.com/italian-calamarata-pasta.html",
+        "testdata/sites/thepetitecook.com/eggs-in-a-cloud.html"
+      ],
+      "implemented_fields": [
+        "host"
+      ],
+      "go_file": "internal/sites/the_petite_cook.go"
+    },
+    {
       "python_class": "ThePioneerWoman",
       "python_module": "recipe_scrapers.thepioneerwoman",
       "hosts": [
@@ -9934,6 +10947,21 @@
         "ingredients"
       ],
       "go_file": "internal/sites/the_spruce_eats.go"
+    },
+    {
+      "python_class": "TheStayAtHomeChef",
+      "python_module": "rcpr",
+      "hosts": [
+        "thestayathomechef.com"
+      ],
+      "fixtures": [
+        "testdata/sites/thestayathomechef.com/dutch-oven-chili.html",
+        "testdata/sites/thestayathomechef.com/popovers.html"
+      ],
+      "implemented_fields": [
+        "host"
+      ],
+      "go_file": "internal/sites/the_stay_at_home_chef.go"
     },
     {
       "python_class": "TheSuburbanSoapBox",
@@ -10200,6 +11228,21 @@
         "instructions"
       ],
       "go_file": "internal/sites/twenty_four_kitchen.go"
+    },
+    {
+      "python_class": "TwistedFood",
+      "python_module": "rcpr",
+      "hosts": [
+        "twistedfood.co.uk"
+      ],
+      "fixtures": [
+        "testdata/sites/twistedfood.co.uk/choco-bar-cream-cups.html",
+        "testdata/sites/twistedfood.co.uk/clotted-cream-and-raspberry-buns.html"
+      ],
+      "implemented_fields": [
+        "host"
+      ],
+      "go_file": "internal/sites/twisted_food.go"
     },
     {
       "python_class": "TwoPeasAndTheirPod",
@@ -10525,6 +11568,21 @@
       "go_file": "internal/sites/waitrose.go"
     },
     {
+      "python_class": "WashingtonPost",
+      "python_module": "rcpr",
+      "hosts": [
+        "washingtonpost.com"
+      ],
+      "fixtures": [
+        "testdata/sites/washingtonpost.com/banana-bread.html",
+        "testdata/sites/washingtonpost.com/chocolate-macadamia-kisses.html"
+      ],
+      "implemented_fields": [
+        "host"
+      ],
+      "go_file": "internal/sites/washington_post.go"
+    },
+    {
       "python_class": "WatchWhatUEat",
       "python_module": "recipe_scrapers.watchwhatueat",
       "hosts": [
@@ -10622,6 +11680,26 @@
       ]
     },
     {
+      "python_class": "WhitePlate",
+      "python_module": "rcpr",
+      "hosts": [
+        "whiteplate.com"
+      ],
+      "fixtures": [
+        "testdata/sites/whiteplate.com/chalka.html",
+        "testdata/sites/whiteplate.com/pizza.html"
+      ],
+      "implemented_fields": [
+        "category",
+        "description",
+        "image",
+        "ingredients",
+        "instructions",
+        "title"
+      ],
+      "go_file": "internal/sites/white_plate.go"
+    },
+    {
       "python_class": "Whole30",
       "python_module": "recipe_scrapers.whole30",
       "hosts": [
@@ -10649,6 +11727,24 @@
       "implemented_fields": [
         "host"
       ]
+    },
+    {
+      "python_class": "WielkieZarcie",
+      "python_module": "rcpr",
+      "hosts": [
+        "wielkiezarcie.com"
+      ],
+      "fixtures": [
+        "testdata/sites/wielkiezarcie.com/kluski-leniwe.html",
+        "testdata/sites/wielkiezarcie.com/biszkopt.html"
+      ],
+      "implemented_fields": [
+        "category",
+        "description",
+        "ingredients",
+        "instructions"
+      ],
+      "go_file": "internal/sites/wielkie_zarcie.go"
     },
     {
       "python_class": "WikiCookbook",
@@ -10706,6 +11802,22 @@
         "instructions"
       ],
       "go_file": "internal/sites/womens_weekly_food.go"
+    },
+    {
+      "python_class": "Woolworths",
+      "python_module": "rcpr",
+      "hosts": [
+        "woolworths.com.au"
+      ],
+      "fixtures": [
+        "testdata/sites/woolworths.com.au/honey-jumbles.html",
+        "testdata/sites/woolworths.com.au/homemade-pizza-sauce.html"
+      ],
+      "implemented_fields": [
+        "description",
+        "title"
+      ],
+      "go_file": "internal/sites/woolworths.go"
     },
     {
       "python_class": "Woop",
@@ -10802,6 +11914,22 @@
       "implemented_fields": [
         "host"
       ]
+    },
+    {
+      "python_class": "YepRecipes",
+      "python_module": "rcpr",
+      "hosts": [
+        "yeprecipes.com"
+      ],
+      "fixtures": [
+        "testdata/sites/yeprecipes.com/cobb-salad-with-red-wine-vinaigrette.html",
+        "testdata/sites/yeprecipes.com/pizza-hut-inspired-pan-pizza.html"
+      ],
+      "implemented_fields": [
+        "host",
+        "instructions"
+      ],
+      "go_file": "internal/sites/yep_recipes.go"
     },
     {
       "python_class": "Yummly",

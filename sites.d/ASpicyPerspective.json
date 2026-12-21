@@ -1,0 +1,15 @@
+{
+  "python_class": "ASpicyPerspective",
+  "python_module": "rcpr",
+  "hosts": [
+    "aspicyperspective.com"
+  ],
+  "fixtures": [
+    "testdata/sites/aspicyperspective.com/best-hamburger-patty-recipe.html",
+    "testdata/sites/aspicyperspective.com/chicken-carbonara-recipe.html"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": "internal/sites/aspicy_perspective.go"
+}

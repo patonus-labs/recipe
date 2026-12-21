@@ -1,0 +1,29 @@
+{
+	"name": "Fasolka po bretońsku",
+	"description": "Fasolka po bretońsku",
+	"imageUrl": "https://bi.im-g.pl/im/56/8d/c8/z13143382Q,Fasolka-po-bretonsku.jpg",
+	"ingredients": [
+		"Fasola biała z puszki - 50 dag Piękny Jaś",
+		"Boczek wędzony - 25 dag",
+		"Kiełbasa - 30 dag",
+		"Koncentrat pomidorowy - 3 łyżki",
+		"Cukier - 1 łyżeczka",
+		"Liść laurowy - 1",
+		"Ziele angielskie - 2 ziarenka",
+		"Sól - do smaku",
+		"Pieprz czarny mielony - do smaku",
+		"Czosnek - 1-2 ząbki",
+		"Majeranek suszony - 1 łyżeczka",
+		"Smalec - 1 łyżka",
+		"Mąka pszenna - 1 łyżka"
+	],
+	"instructions": [
+		{
+			"text": "Fasolę zalej wodą i odstaw na całą noc. Na drugi dzień odlej wodę, w której fasola się moczyła, zalej świeżą wodą i gotuj do miękkości razem z liściem laurowym, zielem angielskim, pokrojonym boczkiem i kiełbaską. Gdy fasola będzie zupełnie miękka, przypraw ją do smaku cukrem, solą, pieprzem i majerankiem. Zasmaż mąkę na smalcu, dodaj do fasolki, przypraw roztartym czosnkiem. Uwaga: zamiast smalcu możesz użyć masła.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Dania główne"
+	]
+}

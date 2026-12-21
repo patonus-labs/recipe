@@ -1,0 +1,27 @@
+{
+	"name": "10-minute salmon salad",
+	"description": "In just 10 minutes you can whip up this tasty salmon salad. It's perfect for when you're in a rush.",
+	"imageUrl": "https://www.coles.com.au/content/dam/coles/inspire-create/august21-images/August21-10-minute-salmon-salad-976x549.jpg",
+	"ingredients": [
+		"350g Coles Kitchen Green Goddess Salad Kit",
+		"310g jar Always Fresh Roasted Pepper Strips (capsicum) , drained",
+		"200g Perino tomatoes, halved",
+		"420g can Coles Chick Peas, rinsed, drained",
+		"415g can Coles Premium Wild Caught Pink Salmon, drained, flaked"
+	],
+	"instructions": [
+		{
+			"text": "Heat a small frying pan over medium heat. Add the almonds from the salad kit and cook, stirring, for 1-2 mins or until golden. Transfer to a plate and set aside to cool.",
+			"kind": "step"
+		},
+		{
+			"text": "Arrange the salad mix from the salad kit on a serving platter with the pepper strips, tomato, chickpeas and salmon.",
+			"kind": "step"
+		},
+		{
+			"text": "Sprinkle the salad with the toasted almonds. Drizzle with dressing from the salad kit and season with pepper to serve.",
+			"kind": "step"
+		}
+	],
+	"categories": []
+}

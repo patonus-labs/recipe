@@ -1,0 +1,15 @@
+{
+  "python_class": "OliveMagazine",
+  "python_module": "rcpr",
+  "hosts": [
+    "olivemagazine.com"
+  ],
+  "fixtures": [
+    "testdata/sites/olivemagazine.com/classic-chocolate-brownies.html",
+    "testdata/sites/olivemagazine.com/gingerbread-cinnamon-buns-with-treacle-soft-cheese-glaze.html"
+  ],
+  "implemented_fields": [
+    "category"
+  ],
+  "go_file": "internal/sites/olive_magazine.go"
+}
