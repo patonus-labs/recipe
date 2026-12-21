@@ -1,0 +1,773 @@
+<!doctype html>
+<html lang="pl" class="pk-no-js">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Przepisy kulinarne, porady, artykuły i społeczność miłośników gotowania.">
+    <meta name="theme-color" content="#85c226">
+    <title>Zdrowe Przepisy Kulinarne - PortalKucharski.pl</title>
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+            <link rel="preload" as="image" href="/img/ui/figma-menu-assets.png"
+            media="(max-width: 79.999rem)">
+        <link rel="stylesheet" href="/css/portal-new.css?v=1.367">
+        <script src="/js/portal-new.js?v=26" defer></script>
+    <script src="/js/portal.js?v=1" defer></script>
+    <script src="/js/portal-cookies.js?v=4" defer></script>
+</head>
+<body class="pk-site">
+    <a class="pk-skip-link" href="#main-content">Przejdź do treści</a>
+
+    <header class="pk-header" data-site-header>
+        <div class="pk-header__bar">
+            <div class="pk-container pk-header__inner">
+                <a class="pk-logo" href="/" aria-label="PortalKucharski.pl — strona główna">
+                    <img src="/img/ui/portal-logo.svg" width="225" height="107" alt="PortalKucharski.pl">
+                </a>
+
+                <button
+                    class="pk-nav-toggle"
+                    type="button"
+                    aria-label="Menu"
+                    aria-expanded="false"
+                    aria-controls="primary-navigation"
+                    data-nav-toggle
+                >
+                    <span class="pk-nav-toggle__label">Menu</span>
+                    <span class="pk-nav-toggle__icon" aria-hidden="true"><i></i><i></i><i></i></span>
+                </button>
+
+                <div class="pk-account-actions">
+                                            <a class="pk-account-actions__login" href="/uzytkownicy/logowanie">
+                            <strong>Logowanie</strong>
+                        </a>
+                        <span>Nie masz konta? <a href="/uzytkownicy/rejestracja">Załóż je!</a></span>
+                                    </div>
+            </div>
+
+            <form class="pk-mobile-search" method="get" action="/szukaj" role="search">
+                <label class="pk-visually-hidden" for="portal-mobile-search">Szukaj w portalu</label>
+                <input
+                    id="portal-mobile-search"
+                    name="keyword"
+                    type="search"
+                    value=""
+                >
+                <input type="hidden" name="section" value="all">
+                <button type="submit" aria-label="Szukaj">
+                    <span class="pk-search-lens" aria-hidden="true"></span>
+                </button>
+            </form>
+        </div>
+
+        <details class="pk-nav-disclosure" data-nav-disclosure>
+            <summary class="pk-nav-toggle" aria-label="Menu">
+                <span class="pk-nav-toggle__label">Menu</span>
+                <span class="pk-nav-toggle__icon" aria-hidden="true"><i></i><i></i><i></i></span>
+            </summary>
+            <div class="pk-navigation">
+                <div class="pk-container pk-navigation__inner">
+                    <nav class="pk-primary-nav" aria-label="Główna nawigacja">
+            <div class="pk-primary-nav__group" data-active>
+                            <a class="pk-primary-nav__label" href="/przepisy" aria-current="page">
+                    Przepisy                </a>
+                        <details class="pk-primary-nav__disclosure">
+                <summary class="pk-primary-nav__label" aria-label="Kategorie: Przepisy">
+                                    </summary>
+                <div class="pk-primary-nav__submenu">
+                                            <a href="/przepisy/index/1/1">Zupy</a>
+                                            <a href="/przepisy/index/2/1">Mięsa</a>
+                                            <a href="/przepisy/index/4/1">Ciasta i desery</a>
+                                            <a href="/przepisy/index/7/1">Dania z mąki</a>
+                                            <a href="/przepisy/index/3/1">Ryby i owoce morza</a>
+                                            <a href="/przepisy/index/8/1">Warzywa i dodatki</a>
+                                            <a href="/przepisy/index/5/1">Sałatki przystawki</a>
+                                            <a href="/przepisy/index/6/1">Przetwory i napoje</a>
+                                    </div>
+            </details>
+        </div>
+            <div class="pk-primary-nav__group">
+                            <a class="pk-primary-nav__label" href="/artykuly">
+                    Artykuły                </a>
+                        <details class="pk-primary-nav__disclosure">
+                <summary class="pk-primary-nav__label" aria-label="Kategorie: Artykuły">
+                                    </summary>
+                <div class="pk-primary-nav__submenu">
+                                            <a href="/artykuly/index/1/1">Jak gotować?</a>
+                                            <a href="/artykuly/index/2/1">Zdrowie</a>
+                                            <a href="/artykuly/index/3/1">Porady i sztuczki</a>
+                                            <a href="/artykuly/index/6/1">Zioła i przyprawy</a>
+                                    </div>
+            </details>
+        </div>
+            <div class="pk-primary-nav__group">
+                        <details class="pk-primary-nav__disclosure">
+                <summary class="pk-primary-nav__label">
+                                            Społeczność                                    </summary>
+                <div class="pk-primary-nav__submenu">
+                                            <a href="/encyklopedia">Encyklopedia kulinarna</a>
+                                            <a href="/forum">Forum dyskusyjne</a>
+                                            <a href="/podstrony/4">Punkty i rangi</a>
+                                    </div>
+            </details>
+        </div>
+            <div class="pk-primary-nav__group">
+                        <details class="pk-primary-nav__disclosure">
+                <summary class="pk-primary-nav__label">
+                                            Dodatki                                    </summary>
+                <div class="pk-primary-nav__submenu">
+                                            <a href="/przelicznik">Przelicznik wag</a>
+                                            <a href="/pomoc/pytania">FAQ</a>
+                                    </div>
+            </details>
+        </div>
+    </nav>
+
+<div class="pk-navigation__mobile-account">
+            <a class="pk-navigation__login" href="/uzytkownicy/logowanie">
+            <strong>Logowanie</strong>
+        </a>
+        <p>Nie masz konta? <a href="/uzytkownicy/rejestracja">Załóż je!</a></p>
+        <nav class="pk-navigation__social" aria-label="Media społecznościowe">
+            <a href="https://www.tiktok.com/@portalkucharski" aria-label="TikTok"><img
+                src="/img/ui/social/tiktok.svg" width="22" height="25" alt=""></a>
+            <a href="https://www.facebook.com/Portalkucharski" aria-label="Facebook"><img
+                src="/img/ui/social/facebook.svg" width="26" height="27" alt=""></a>
+            <a href="https://www.instagram.com/portalkucharski.pl/" aria-label="Instagram"><img
+                src="/img/ui/social/instagram.svg" width="29" height="29" alt=""></a>
+            <a href="https://www.youtube.com/@portalkucharski" aria-label="YouTube"><img
+                src="/img/ui/social/youtube.svg" width="29" height="23" alt=""></a>
+        </nav>
+    </div>
+                </div>
+            </div>
+        </details>
+
+        <div class="pk-navigation" id="primary-navigation" data-site-nav data-open="false">
+            <div class="pk-container pk-navigation__inner" data-nav-panel>
+                <div class="pk-navigation__mobile-header">
+                    <img src="/img/ui/portal-logo-menu.svg?v=2" width="225" height="107" alt="">
+                    <button type="button" aria-label="Zamknij menu" data-nav-close></button>
+                </div>
+                <nav class="pk-primary-nav" aria-label="Główna nawigacja">
+            <div class="pk-primary-nav__group" data-active>
+                            <a class="pk-primary-nav__label" href="/przepisy" aria-current="page">
+                    Przepisy                </a>
+                        <details class="pk-primary-nav__disclosure">
+                <summary class="pk-primary-nav__label" aria-label="Kategorie: Przepisy">
+                                    </summary>
+                <div class="pk-primary-nav__submenu">
+                                            <a href="/przepisy/index/1/1">Zupy</a>
+                                            <a href="/przepisy/index/2/1">Mięsa</a>
+                                            <a href="/przepisy/index/4/1">Ciasta i desery</a>
+                                            <a href="/przepisy/index/7/1">Dania z mąki</a>
+                                            <a href="/przepisy/index/3/1">Ryby i owoce morza</a>
+                                            <a href="/przepisy/index/8/1">Warzywa i dodatki</a>
+                                            <a href="/przepisy/index/5/1">Sałatki przystawki</a>
+                                            <a href="/przepisy/index/6/1">Przetwory i napoje</a>
+                                    </div>
+            </details>
+        </div>
+            <div class="pk-primary-nav__group">
+                            <a class="pk-primary-nav__label" href="/artykuly">
+                    Artykuły                </a>
+                        <details class="pk-primary-nav__disclosure">
+                <summary class="pk-primary-nav__label" aria-label="Kategorie: Artykuły">
+                                    </summary>
+                <div class="pk-primary-nav__submenu">
+                                            <a href="/artykuly/index/1/1">Jak gotować?</a>
+                                            <a href="/artykuly/index/2/1">Zdrowie</a>
+                                            <a href="/artykuly/index/3/1">Porady i sztuczki</a>
+                                            <a href="/artykuly/index/6/1">Zioła i przyprawy</a>
+                                    </div>
+            </details>
+        </div>
+            <div class="pk-primary-nav__group">
+                        <details class="pk-primary-nav__disclosure">
+                <summary class="pk-primary-nav__label">
+                                            Społeczność                                    </summary>
+                <div class="pk-primary-nav__submenu">
+                                            <a href="/encyklopedia">Encyklopedia kulinarna</a>
+                                            <a href="/forum">Forum dyskusyjne</a>
+                                            <a href="/podstrony/4">Punkty i rangi</a>
+                                    </div>
+            </details>
+        </div>
+            <div class="pk-primary-nav__group">
+                        <details class="pk-primary-nav__disclosure">
+                <summary class="pk-primary-nav__label">
+                                            Dodatki                                    </summary>
+                <div class="pk-primary-nav__submenu">
+                                            <a href="/przelicznik">Przelicznik wag</a>
+                                            <a href="/pomoc/pytania">FAQ</a>
+                                    </div>
+            </details>
+        </div>
+    </nav>
+
+<div class="pk-navigation__mobile-account">
+            <a class="pk-navigation__login" href="/uzytkownicy/logowanie">
+            <strong>Logowanie</strong>
+        </a>
+        <p>Nie masz konta? <a href="/uzytkownicy/rejestracja">Załóż je!</a></p>
+        <nav class="pk-navigation__social" aria-label="Media społecznościowe">
+            <a href="https://www.tiktok.com/@portalkucharski" aria-label="TikTok"><img
+                src="/img/ui/social/tiktok.svg" width="22" height="25" alt=""></a>
+            <a href="https://www.facebook.com/Portalkucharski" aria-label="Facebook"><img
+                src="/img/ui/social/facebook.svg" width="26" height="27" alt=""></a>
+            <a href="https://www.instagram.com/portalkucharski.pl/" aria-label="Instagram"><img
+                src="/img/ui/social/instagram.svg" width="29" height="29" alt=""></a>
+            <a href="https://www.youtube.com/@portalkucharski" aria-label="YouTube"><img
+                src="/img/ui/social/youtube.svg" width="29" height="23" alt=""></a>
+        </nav>
+    </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="pk-hero" aria-labelledby="portal-hero-title" data-hero-carousel aria-roledescription="karuzela">
+                    <div class="pk-hero__visual">
+                <a
+            class="pk-hero__media"
+            href="/przepisy"
+            aria-label="Otwórz temat: Wesołych Świąt!"
+        >
+                        <picture>
+                                                    <source media="(min-width: 80rem)" srcset="/uploads/home-slides/desktop/41.jpg?v=47b879e8aa0c3b7789c97daf0242d9f5cebbf51096f154101e712c2524fe5851" data-hero-desktop>
+                        <img
+                src="/uploads/home-slides/photos/41.jpg"
+                alt=""
+                width="980"
+                height="405"
+                fetchpriority="high"
+            >
+                        </picture>
+                    </a>
+                    <div class="pk-hero__controls" data-hero-controls hidden>
+    <div class="pk-hero__choices" role="group" aria-label="Tematy polecane">
+                    <button type="button" data-hero-slide="0" aria-controls="portal-hero-title"
+                aria-label="Pokaż temat 1 z 2: Wesołych Świąt!"
+                aria-current="true"><span aria-hidden="true"></span></button>
+                    <button type="button" data-hero-slide="1" aria-controls="portal-hero-title"
+                aria-label="Pokaż temat 2 z 2: Przyprawy korzenne"
+                ><span aria-hidden="true"></span></button>
+            </div>
+    <button type="button" class="pk-hero__pause" data-hero-pause
+        aria-label="Wstrzymaj automatyczną zmianę tematów">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true">
+            <path class="pk-hero__pause-icon" d="M7 5h4v14H7zM14 5h4v14h-4z"/>
+            <path class="pk-hero__play-icon" d="M9 5l11 7-11 7z"/>
+        </svg>
+    </button>
+    <p class="pk-visually-hidden" role="status" aria-live="polite" data-hero-status></p>
+</div>
+<script type="application/json" data-hero-slides>[{"id":41,"title":"Weso\u0142ych \u015awi\u0105t!","paragraph":"Wszystkiego najpyszniejszego na \u015bwi\u0119ta! Niech w domu pachnie piernikiem, przy stole rozbrzmiewa \u015bmiech, a ka\u017cda wsp\u00f3lna chwila smakuje wyj\u0105tkowo.","image":"\/uploads\/home-slides\/photos\/41.jpg","link":"\/przepisy","desktopImage":"\/uploads\/home-slides\/desktop\/41.jpg?v=47b879e8aa0c3b7789c97daf0242d9f5cebbf51096f154101e712c2524fe5851"},{"id":59,"title":"Przyprawy korzenne","paragraph":"Cynamon, go\u017adziki, imbir i kardamon \u2013 to w\u0142a\u015bnie one nadaj\u0105 \u015bwi\u0105tecznym potrawom wyj\u0105tkowy smak i aromat.","image":"\/uploads\/home-slides\/photos\/59.jpg","link":"http:\/\/portalkucharski.pl\/artykuly\/szczegoly\/74\/Przyprawy-korzenne-sprowadzane-z-obcych-krajow-kolonialne","desktopImage":"\/uploads\/home-slides\/desktop\/59.jpg?v=2a85dcf85fd022a5bace7482e65d21ec6a9525e21f491aedbb1695f3e7505b74"}]</script>
+            </div>
+                <div class="pk-hero__copy">
+                            <h2 id="portal-hero-title">Wesołych Świąt!</h2>
+                                        <p>Wszystkiego najpyszniejszego na święta! Niech w domu pachnie piernikiem, przy stole rozbrzmiewa śmiech, a każda wspólna chwila smakuje wyjątkowo.</p>
+                        <a class="pk-button pk-button--inverse" href="/przepisy">Zobacz więcej</a>
+        </div>
+    </section>
+
+    <main id="main-content" class="pk-main" tabindex="-1">
+        <div class="pk-flash" role="status" aria-live="polite">
+                    </div>
+                    <div class="pk-container pk-figma-page-grid">
+                <aside class="pk-figma-sidebar pk-figma-sidebar--left" aria-label="Narzędzia i inspiracje">
+    <section class="pk-widget pk-widget--newsletter" aria-labelledby="figma-newsletter-title">
+        <h2 id="figma-newsletter-title">Subskrybuj darmową<br>e-Książkę Kucharską</h2>
+        <p><span class="pk-newsletter-copy-line">Zapisz się do newslettera</span>
+            <span class="pk-newsletter-copy-line">i otrzymuj raz w miesiącu unikalne</span>
+            <span class="pk-newsletter-copy-line">przepisy kulinarne</span>
+            <span class="pk-newsletter-copy-line">na swój adres e-mail.</span></p>
+        <form method="post" accept-charset="utf-8" class="pk-newsletter-form" action="/newsletter"><div hidden="hidden"><input type="hidden" name="_csrfToken" value="NCkyLDTsRp1NRcRWZN8pb17KGgbt4ytFmCVgHOvJghJTu5KJBEyeyF0JAkSHsimEHxVUK4xjbNMwY45JRM0h4HyKZ0zHXENtZvkpMd3THyStE1gs2K3jIWCIo7s8eq77aWxhdbOCHrQmJ2VN6VUI5A=="></div>            <label class="pk-visually-hidden" for="figma-newsletter-email">Twój e-mail</label>
+            <input type="email" name="email" id="figma-newsletter-email" required="required" maxlength="255" placeholder="Twój e-mail">            <button class="pk-button pk-button--standard pk-button--outline"
+                type="submit" name="action" value="subscribe">Subskrybuj</button>
+        </form>    </section>
+
+    <section class="pk-widget pk-widget--search" aria-labelledby="figma-search-title">
+        <h2 id="figma-search-title">Wyszukiwarka</h2>
+        <form method="get" action="/szukaj" role="search">
+            <label class="pk-visually-hidden" for="figma-sidebar-search">Szukaj</label>
+            <span class="pk-search-control">
+                <input id="figma-sidebar-search" name="keyword" type="search">
+                <button type="submit" aria-label="Szukaj">
+                    <span class="pk-search-lens" aria-hidden="true"></span>
+                </button>
+            </span>
+            <input type="hidden" name="section" value="all">
+        </form>
+        <a class="pk-button pk-button--standard pk-button--outline" href="/szukaj">Więcej szczegółów</a>
+    </section>
+
+    <section class="pk-figma-recipe-cta" aria-labelledby="figma-add-recipe-title">
+        <p>Masz super przepisy?</p>
+        <h2 id="figma-add-recipe-title">Podziel się nimi!</h2>
+        <a class="pk-button pk-button--inverse" href="/przepisy/dodaj">Dodaj przepis</a>
+    </section>
+
+    <section class="pk-figma-tags" aria-labelledby="figma-tags-title">
+        <h2 id="figma-tags-title">Tagi</h2>
+        <div>
+                                        <a href="/szukaj?keyword=kotlet">kotlet</a>
+                            <a href="/szukaj?keyword=ciasto">ciasto</a>
+                            <a href="/szukaj?keyword=sa%C5%82atka">sałatka</a>
+                            <a href="/szukaj?keyword=przepisy+na+zim%C4%99">przepisy na zimę</a>
+                            <a href="/szukaj?keyword=zapiekanka">zapiekanka</a>
+                            <a href="/szukaj?keyword=kolacja">kolacja</a>
+                            <a href="/szukaj?keyword=dieta">dieta</a>
+                            <a href="/szukaj?keyword=nale%C5%9Bniki">naleśniki</a>
+                            <a href="/szukaj?keyword=przek%C4%85ski">przekąski</a>
+                    </div>
+    </section>
+
+    <div class="pk-figma-ad pk-figma-ad--tall" aria-label="Miejsce na reklamę">160x600</div>
+</aside>
+                <div class="pk-figma-page-content">
+                    <article class="pk-recipe-page pk-container">
+    <nav class="pk-breadcrumbs" aria-label="Okruszki">
+    <strong>Jesteś w:</strong>
+    <a href="/">Portal Kulinarny i Książka Kucharska Online</a>
+            <span aria-hidden="true">/</span>
+                    <a href="/przepisy">Przepisy</a>
+                    <span aria-hidden="true">/</span>
+                    <a href="/przepisy/index/1/0">Zupy</a>
+            </nav>
+
+        <header class="pk-recipe-header">
+        <div class="pk-recipe-header__copy">
+            <p class="pk-eyebrow">Zupy</p>
+            <h1>Zupa jarzynowa dietetyczna </h1>
+            <p class="pk-recipe-header__lead">Po zagotowaniu z zupy dodać zieleninę</p>
+                        <p class="pk-recipe-author">
+                Przepis użytkownika
+                            <a href="/uzytkownicy/profil/27">Szpilka</a>
+                    <span>Srebrny Szef Kuchni · 1816 pkt</span>
+            </p>
+                    </div>
+        <div class="pk-recipe-actions" aria-label="Akcje przepisu">
+            <a class="pk-button pk-button--standard" href="/przepisy/druk/1029">Drukuj</a>
+            <a class="pk-button pk-button--standard" href="/przepisy/pdf/1029">Pobierz PDF</a>
+                                </div>
+    </header>
+
+    <div class="pk-recipe-overview">
+        <a
+            class="pk-recipe-photo"
+            href="/img/default_recipes/1.jpg"
+            aria-label="Powiększ zdjęcie przepisu: Zupa jarzynowa dietetyczna "
+        >
+                        <img
+                src="/img/default_recipes/1.jpg"
+                alt="Zupa jarzynowa dietetyczna "
+            >
+                    </a>
+
+        <aside class="pk-recipe-facts" aria-label="Informacje o przepisie">
+            <div class="pk-rating-summary">
+                <span aria-hidden="true">★</span>
+                <strong>0,0 / 5</strong>
+                <small>0 ocen</small>
+            </div>
+
+            
+            <div class="pk-rating-form">
+                                    <p><a class="pk-text-link" href="/uzytkownicy/logowanie">Zaloguj się, aby ocenić</a></p>
+                            </div>
+        </aside>
+    </div>
+
+    <div class="pk-recipe-content">
+        <section class="pk-recipe-section" aria-labelledby="ingredients-heading">
+            <p class="pk-eyebrow">Przygotuj</p>
+            <h2 id="ingredients-heading">Składniki</h2>
+                            <ul class="pk-ingredient-list">
+                                            <li>
+                            <span>włoszczyzna</span>
+                            <strong>
+                                15                                dag                            </strong>
+                        </li>
+                                            <li>
+                            <span>kalafior</span>
+                            <strong>
+                                30                                dag                            </strong>
+                        </li>
+                                            <li>
+                            <span>marchew</span>
+                            <strong>
+                                10                                dag                            </strong>
+                        </li>
+                                            <li>
+                            <span>fasola szparagowa</span>
+                            <strong>
+                                20                                dag                            </strong>
+                        </li>
+                                            <li>
+                            <span>ziemniak</span>
+                            <strong>
+                                30                                dag                            </strong>
+                        </li>
+                                            <li>
+                            <span>masło</span>
+                            <strong>
+                                4                                dag                            </strong>
+                        </li>
+                                            <li>
+                            <span>mąka  </span>
+                            <strong>
+                                2                                dag                            </strong>
+                        </li>
+                                            <li>
+                            <span>sól</span>
+                            <strong>
+                                1                                szczypta                            </strong>
+                        </li>
+                                            <li>
+                            <span>koper</span>
+                            <strong>
+                                1                                łyżk.                            </strong>
+                        </li>
+                                    </ul>
+                    </section>
+
+        <section class="pk-recipe-section" aria-labelledby="preparation-heading">
+            <p class="pk-eyebrow">Krok po kroku</p>
+            <h2 id="preparation-heading">Sposób przygotowania</h2>
+            <p class="pk-recipe-preparation">Włoszczyznę i kości opłukać, oczyścić, ugotować wywar. Gdy warzywa ugotują się, wywar odcedzić, warzywa pokrajać, włożyć do wazy. Kalafior opłukać, podzielić na części. Ziemniaki opłukać, obrać, pokrajać w drobną kostkę. Fasolkę szparagową opłukać, obrać z włókien, pokrajać na małe, skośne kawałki. Na odcedzonym wywarze ugotować kalafior, ziemniaki, groszek lub fasol­kę szparagową. Z surowego masła i mąki sporządzić podprawę zacieraną. Po zagotowaniu z zupą dodać zieleninę, do podprawy zastosować tylko surowe masło (bez mąki).</p>
+                    </section>
+    </div>
+
+    <section class="pk-comments" id="komentarze" aria-labelledby="comments-heading">
+        <header class="pk-section__heading pk-section__heading--figma">
+            <h2 id="comments-heading">Komentarze (0)</h2>
+    </header>
+
+                    <p class="pk-login-prompt">
+                <a class="pk-text-link" href="/uzytkownicy/logowanie">Zaloguj się</a>, aby dodać komentarz.
+            </p>
+        
+                    <div class="pk-empty-state">
+                <h3>Jeszcze bez komentarzy</h3>
+                <p>Napisz pierwszy komentarz do tego przepisu.</p>
+            </div>
+            </section>
+</article>
+                </div>
+                <aside class="pk-figma-sidebar pk-figma-sidebar--right" aria-label="Społeczność i ranking">
+    <div class="pk-figma-ad pk-figma-ad--tall" aria-label="Miejsce na reklamę">160x600</div>
+
+    <section class="pk-figma-community" aria-labelledby="figma-latest-users-title">
+        <h2 id="figma-latest-users-title">Ostatnio dołączyli do nas</h2>
+        <div class="pk-figma-users">
+                                            <a href="/uzytkownicy/profil/38332">
+                    <img src="/uploads/avatars/big/38332.jpg"
+                        width="117" height="141" alt="">
+                    <strong>Sigany</strong>
+                    <small>                        <time datetime="2026-12-21">21.12.2026</time>
+                           </small>
+                </a>
+                                            <a href="/uzytkownicy/profil/38272">
+                    <img src="/img/icons/no_avatar_big.jpg?v=1"
+                        width="117" height="141" alt="">
+                    <strong>jasmineelim</strong>
+                    <small>                        <time datetime="2025-05-05">05.05.2025</time>
+                           </small>
+                </a>
+                                            <a href="/uzytkownicy/profil/38271">
+                    <img src="/img/icons/no_avatar_big.jpg?v=1"
+                        width="117" height="141" alt="">
+                    <strong>area52guy</strong>
+                    <small>                        <time datetime="2025-03-11">11.03.2025</time>
+                           </small>
+                </a>
+                                            <a href="/uzytkownicy/profil/38258">
+                    <img src="/img/icons/no_avatar_big.jpg?v=1"
+                        width="117" height="141" alt="">
+                    <strong>janiu1402</strong>
+                    <small>                        <time datetime="2024-06-02">02.06.2024</time>
+                           </small>
+                </a>
+                                </div>
+    </section>
+
+    <section class="pk-figma-masters" aria-labelledby="figma-masters-title">
+        <h2 id="figma-masters-title">Nasi mistrzowie</h2>
+                    <ol>
+                                                            <li>
+                            <a href="/uzytkownicy/profil/31">Portalkucharski</a>
+                            <strong>6888</strong>
+                        </li>
+                                            <li>
+                            <a href="/uzytkownicy/profil/5">KutakNaOtro</a>
+                            <strong>4247</strong>
+                        </li>
+                                            <li>
+                            <a href="/uzytkownicy/profil/60">Lukky</a>
+                            <strong>3700</strong>
+                        </li>
+                                            <li>
+                            <a href="/uzytkownicy/profil/59">Seed</a>
+                            <strong>3055</strong>
+                        </li>
+                                            <li>
+                            <a href="/uzytkownicy/profil/61">Browny</a>
+                            <strong>2650</strong>
+                        </li>
+                                                </ol>
+            </section>
+</aside>
+            </div>
+            </main>
+
+    <footer class="pk-footer">
+        <div class="pk-container pk-footer__grid">
+            <div class="pk-footer__brand">
+                <img class="pk-footer__brand-source"
+                    src="/img/figma/owner-2026-10-31/footer/brand-white.png"
+                    width="270" height="171" alt="PortalKucharski — gotowanie to bułka z masłem...">
+            </div>
+                            <section class="pk-footer__column" aria-labelledby="footer-column-1">
+                    <h2 id="footer-column-1">Polecamy:</h2>
+                    <ul>
+                                                    <li><a
+                                href="/przepisy/"
+                                                            >Przepisy kulinarne</a></li>
+                                                    <li><a
+                                href="/artykuly/"
+                                                            >Artykuły i porady</a></li>
+                                                    <li><a
+                                href="/forum/"
+                                                            >Forum kulinarne</a></li>
+                                            </ul>
+                </section>
+                            <section class="pk-footer__column" aria-labelledby="footer-column-2">
+                    <h2 id="footer-column-2">Przepisy na ciasta</h2>
+                    <ul>
+                                                    <li><a
+                                href="/przepisy/indeks/4/0/Ciasta-i-desery"
+                                                            >Ciasta</a></li>
+                                                    <li><a
+                                href="/przepisy/szczegoly/942"
+                                                            >Babka piaskowa</a></li>
+                                                    <li><a
+                                href="/przepisy/szczegoly/82"
+                                                            >Ciasto orzechowe</a></li>
+                                                    <li><a
+                                href="/przepisy/szczegoly/79"
+                                                            >Murzynek</a></li>
+                                                    <li><a
+                                href="/przepisy/szczegoly/80"
+                                                            >Drożdżowe rogaliki</a></li>
+                                                    <li><a
+                                href="/przepisy/szczegoly/950"
+                                                            >Keks z bakaliami</a></li>
+                                                    <li><a
+                                href="/przepisy/szczegoly/882"
+                                                            >Babka drożdżowa</a></li>
+                                                    <li><a
+                                href="/przepisy/szczegoly/311"
+                                                            >Sernik na zimno</a></li>
+                                            </ul>
+                </section>
+                            <section class="pk-footer__column" aria-labelledby="footer-column-3">
+                    <h2 id="footer-column-3">Przepisy na mięsa</h2>
+                    <ul>
+                                                    <li><a
+                                href="/przepisy/indeks/2/0/Miesa"
+                                                            >Mięsa</a></li>
+                                                    <li><a
+                                href="/przepisy/szczegoly/1759"
+                                                            >Zapiekanka z mięsa mielonego</a></li>
+                                                    <li><a
+                                href="/przepisy/szczegoly/1739"
+                                                            >Wieprzowina z kapustą</a></li>
+                                                    <li><a
+                                href="/przepisy/szczegoly/1705"
+                                                            >Befsztyk po angielsku</a></li>
+                                                    <li><a
+                                href="/przepisy/szczegoly/1653"
+                                                            >Zrazy grzybowe</a></li>
+                                                    <li><a
+                                href="/przepisy/szczegoly/1718"
+                                                            >Wątróbka panierowana</a></li>
+                                                    <li><a
+                                href="/przepisy/szczegoly/495"
+                                                            >Pulpety w pikantnym sosie</a></li>
+                                                    <li><a
+                                href="/przepisy/szczegoly/552"
+                                                            >Gulasz wołowy</a></li>
+                                            </ul>
+                </section>
+                            <section class="pk-footer__column" aria-labelledby="footer-column-4">
+                    <h2 id="footer-column-4">Zdrowe przepisy</h2>
+                    <ul>
+                                                    <li><a
+                                href="/przepisy/indeks/17/0/Salatki_i_surowki"
+                                                            >Zdrowe gotowanie</a></li>
+                                                    <li><a
+                                href="/przepisy/szczegoly/1029"
+                                                            >Zupa jarzynowa dietetyczna</a></li>
+                                                    <li><a
+                                href="/przepisy/szczegoly/403"
+                                                            >Zapiekanka rybna</a></li>
+                                                    <li><a
+                                href="/przepisy/szczegoly/4116/tarta-szpinakowa"
+                                                            >Tarta szpinakowa</a></li>
+                                                    <li><a
+                                href="/l/przepisy/szczegoly/1072"
+                                                            >Zupa pomidorowa z dynią</a></li>
+                                                    <li><a
+                                href="/przepisy/szczegoly/642"
+                                                            >Ryba duszona w warzywach</a></li>
+                                                    <li><a
+                                href="/przepisy/szczegoly/1850"
+                                                            >Sałata głowiasta z jajami</a></li>
+                                                    <li><a
+                                href="/przepisy/szczegoly/339"
+                                                            >Masło ghee</a></li>
+                                            </ul>
+                </section>
+                                                                <details class="pk-footer__more">
+                    <summary>Pozostałe linki</summary>
+                                            <section aria-labelledby="footer-more-column-2">
+                            <h2
+                                id="footer-more-column-2"
+                            >Przepisy na ciasta</h2>
+                            <ul>
+                                                                    <li><a
+                                        href="/przepisy/indeks/4/0/Ciasta-i-desery"
+                                                                            >Ciasta</a></li>
+                                                                    <li><a
+                                        href="/przepisy/szczegoly/942"
+                                                                            >Babka piaskowa</a></li>
+                                                                    <li><a
+                                        href="/przepisy/szczegoly/82"
+                                                                            >Ciasto orzechowe</a></li>
+                                                                    <li><a
+                                        href="/przepisy/szczegoly/79"
+                                                                            >Murzynek</a></li>
+                                                                    <li><a
+                                        href="/przepisy/szczegoly/80"
+                                                                            >Drożdżowe rogaliki</a></li>
+                                                                    <li><a
+                                        href="/przepisy/szczegoly/950"
+                                                                            >Keks z bakaliami</a></li>
+                                                                    <li><a
+                                        href="/przepisy/szczegoly/882"
+                                                                            >Babka drożdżowa</a></li>
+                                                                    <li><a
+                                        href="/przepisy/szczegoly/311"
+                                                                            >Sernik na zimno</a></li>
+                                                            </ul>
+                        </section>
+                                            <section aria-labelledby="footer-more-column-3">
+                            <h2
+                                id="footer-more-column-3"
+                            >Przepisy na mięsa</h2>
+                            <ul>
+                                                                    <li><a
+                                        href="/przepisy/indeks/2/0/Miesa"
+                                                                            >Mięsa</a></li>
+                                                                    <li><a
+                                        href="/przepisy/szczegoly/1759"
+                                                                            >Zapiekanka z mięsa mielonego</a></li>
+                                                                    <li><a
+                                        href="/przepisy/szczegoly/1739"
+                                                                            >Wieprzowina z kapustą</a></li>
+                                                                    <li><a
+                                        href="/przepisy/szczegoly/1705"
+                                                                            >Befsztyk po angielsku</a></li>
+                                                                    <li><a
+                                        href="/przepisy/szczegoly/1653"
+                                                                            >Zrazy grzybowe</a></li>
+                                                                    <li><a
+                                        href="/przepisy/szczegoly/1718"
+                                                                            >Wątróbka panierowana</a></li>
+                                                                    <li><a
+                                        href="/przepisy/szczegoly/495"
+                                                                            >Pulpety w pikantnym sosie</a></li>
+                                                                    <li><a
+                                        href="/przepisy/szczegoly/552"
+                                                                            >Gulasz wołowy</a></li>
+                                                            </ul>
+                        </section>
+                                            <section aria-labelledby="footer-more-column-4">
+                            <h2
+                                id="footer-more-column-4"
+                            >Zdrowe przepisy</h2>
+                            <ul>
+                                                                    <li><a
+                                        href="/przepisy/indeks/17/0/Salatki_i_surowki"
+                                                                            >Zdrowe gotowanie</a></li>
+                                                                    <li><a
+                                        href="/przepisy/szczegoly/1029"
+                                                                            >Zupa jarzynowa dietetyczna</a></li>
+                                                                    <li><a
+                                        href="/przepisy/szczegoly/403"
+                                                                            >Zapiekanka rybna</a></li>
+                                                                    <li><a
+                                        href="/przepisy/szczegoly/4116/tarta-szpinakowa"
+                                                                            >Tarta szpinakowa</a></li>
+                                                                    <li><a
+                                        href="/l/przepisy/szczegoly/1072"
+                                                                            >Zupa pomidorowa z dynią</a></li>
+                                                                    <li><a
+                                        href="/przepisy/szczegoly/642"
+                                                                            >Ryba duszona w warzywach</a></li>
+                                                                    <li><a
+                                        href="/przepisy/szczegoly/1850"
+                                                                            >Sałata głowiasta z jajami</a></li>
+                                                                    <li><a
+                                        href="/przepisy/szczegoly/339"
+                                                                            >Masło ghee</a></li>
+                                                            </ul>
+                        </section>
+                                                        </details>
+                        <nav class="pk-footer__social" aria-label="Media społecznościowe">
+                <strong>Obserwuj nas:</strong>
+                <span>
+                    <a class="pk-footer__social-image" href="https://www.tiktok.com/@portalkucharski" aria-label="TikTok">
+                        <img class="pk-footer__source-icon"
+                            src="/img/figma/owner-2026-10-31/footer/tiktok.png"
+                            width="48" height="47" alt="">
+                    </a>
+                    <a class="pk-footer__social-image" href="https://www.instagram.com/portalkucharski.pl/"
+                        aria-label="Instagram">
+                        <img class="pk-footer__source-icon"
+                            src="/img/figma/owner-2026-10-31/footer/instagram.png"
+                            width="47" height="48" alt="">
+                    </a>
+                    <a class="pk-footer__social-image" href="https://www.facebook.com/Portalkucharski" aria-label="Facebook">
+                        <img class="pk-footer__source-icon"
+                            src="/img/figma/owner-2026-10-31/footer/facebook.png"
+                            width="48" height="47" alt="">
+                    </a>
+                    <a class="pk-footer__social-image" href="https://www.youtube.com/@portalkucharski"
+                        aria-label="YouTube">
+                        <img class="pk-footer__source-icon"
+                            src="/img/figma/owner-2026-10-31/footer/youtube.png"
+                            width="48" height="48" alt="">
+                    </a>
+                </span>
+            </nav>
+        </div>
+        <div class="pk-container pk-footer__bottom">
+            <nav aria-label="Informacje prawne">
+                                    <a
+                        href="/podstrony/9"
+                        target="_blank" rel="noopener"                    >Reklama</a>
+                                    <a
+                        href="/podstrony/1"
+                                            >Regulamin</a>
+                                    <a
+                        href="/podstrony/4"
+                                            >Punkty i rangi</a>
+                                    <a
+                        href="/kontakt"
+                        target="_blank" rel="noopener"                    >Kontakt</a>
+                            </nav>
+                        <p>Korzystanie z serwisu oznacza akceptację regulaminu</p>
+        </div>
+    </footer>
+</body>
+</html>

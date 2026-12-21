@@ -1,0 +1,16 @@
+{
+  "python_class": "SweetAndSavoryMeals",
+  "python_module": "rcpr",
+  "hosts": [
+    "sweetandsavorymeals.com"
+  ],
+  "fixtures": [
+    "testdata/sites/sweetandsavorymeals.com/asparagus-frittata.html",
+    "testdata/sites/sweetandsavorymeals.com/chocolate-banana-bread.html"
+  ],
+  "implemented_fields": [
+    "host",
+    "instructions"
+  ],
+  "go_file": "internal/sites/sweet_and_savory_meals.go"
+}

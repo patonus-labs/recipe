@@ -1,0 +1,34 @@
+{
+	"name": "Kapusta z grochem i grzybami",
+	"description": "Tradycyjny groch z kapustą, z dodatkiem grzybów, to danie, którego nie może zabraknąć na Twojej Wigilii. Pamiętaj, aby dobrze je przyprawić! Wówczas nabiera jeszcze więcej smaku i aromatu!",
+	"imageUrl": "https://pliki.doradcasmaku.pl/kapusta-z-grochem-i-grzybami20-4.png",
+	"ingredients": [
+		"olej",
+		"cebula 2 sztuki",
+		"kapusta kiszona 50 dag",
+		"groch kilograma",
+		"podgrzybki suszone 2 garście",
+		"Ziele angielskie całe Prymat 4 ziarna"
+	],
+	"instructions": [
+		{
+			"text": "Na dzień przed wigilią (wieczorem) suszone grzyby zalewam zimną wodą, groch w osobnym naczyniu również i tak pozostawiam na całą noc. Kiszoną kapustę odciskamy, siekam, przekładam do garnka, wlewam nieco wody i gotuję z dodatkiem ziela angielskiego i liścia laurowego. W osobnym naczyniu gotuję do miękkości groch.",
+			"kind": "step"
+		},
+		{
+			"text": "Kiedy kapusta jest już miękka dodaje do niej suszone grzyby wraz z wodą w której się moczyły (kapusta będzie bardziej aromatyczna), dodaje również odcedzony groch oraz pokrojone w kostkę i przesmażone na patelni cebule.",
+			"kind": "step"
+		},
+		{
+			"text": "Całość doprawiam majerankiem, pieprzem i solą. Na wolnym ogniu przesmażam całość jeszcze 10-15 minut co chwilę mieszając.",
+			"kind": "step"
+		},
+		{
+			"text": "Tak przygotowaną kapustkę podaję w czasie wieczerzy do smażonej ryby.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Wigilia"
+	]
+}

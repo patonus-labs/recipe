@@ -1,0 +1,54 @@
+{
+	"name": "Makaron z kurczakiem i pieczarkami z jednej patelni",
+	"description": "Jedno naczynie, mniej zmywania i pełnia smaku. Ten kremowy makaron z kurczakiem i pieczarkami to rozwiązanie na dni, kiedy chcesz zjeść domowy obiad w około 30 minut bez stania przy trzech palnikach. Orzo „robi robotę” — chłonie bulion, a na końcu łączy się ze śmietanką w gładki sos, który przyjemnie otula każdy kęs. 1 porcja: kcal: 558.5 | białko: 37.5 g | tłuszcze: 24.4 g | węglowodany: 47.7 g | IG: 25.0",
+	"imageUrl": "https://www.mniammniam.com/obrazki_cs/orzo-z-pieczarkami.jpg",
+	"ingredients": [
+		"350 g piersi kurczaka",
+		"350 g pieczarek",
+		"1 spora marchewka",
+		"1 duża cebula",
+		"200 g makaronu orzo",
+		"500 ml bulionu",
+		"100 ml słodkiej śmietanki 30%",
+		"3 łyżki drobno posiekanej natki pietruszki",
+		"5 łyżek oleju",
+		"sól",
+		"pieprz"
+	],
+	"instructions": [
+		{
+			"text": "Przygotuj składniki. Kurczaka pokrój w większe kawałki i dopraw: sól oszczędnie, pieprz śmiało. Cebulę posiekaj w drobną kostkę, marchew pokrój w małą kostkę. Pieczarki: małe przekrój na połówki, większe na ćwiartki.",
+			"kind": "step"
+		},
+		{
+			"text": "Rozgrzej patelnię. Na dużej, głębokiej patelni rozgrzej olej, wrzuć lekko posoloną cebulę i zeszklij 1–2 minuty. Dodaj marchew i smaż 2 minuty. Dorzuć pieczarki i smaż ok. 3 minuty.",
+			"kind": "step"
+		},
+		{
+			"text": "Podsmaż mięso. Dodaj kurczaka i smaż, często mieszając, aż kawałki zmienią kolor.",
+			"kind": "step"
+		},
+		{
+			"text": "Ugotuj makaron w sosie. Wsyp orzo, wlej bulion, wymieszaj i gotuj na średnim ogniu bez przykrycia, aż makaron będzie al dente (zwykle ok. 10 minut – sprawdź czas z opakowania). Mieszaj co chwilę, by nic nie przywarło.",
+			"kind": "step"
+		},
+		{
+			"text": "Zrób kremowe wykończenie. Wlej śmietankę, dopraw do smaku solą i pieprzem, gotuj 1–2 minuty do uzyskania gładkiego, kremowego sosu. Wsyp natkę i wymieszaj.",
+			"kind": "step"
+		},
+		{
+			"text": "Daj mu „dojść”. Zdejmij z ognia, przykryj na 2–3 minuty, żeby makaron wchłonął ostatnie krople sosu. Podawaj prosto z patelni.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"MAKARONY",
+		"PRZEPISY NA DANIA JEDNOGARNKOWE Z MIĘSEM",
+		"PRZEPISY WEDŁUG GŁÓWNYCH SKŁADNIKÓW",
+		"GRZYBY",
+		"PRZEPISY Z FILMAMI",
+		"PRZEPISY NA OBIAD Z KURCZAKA",
+		"PRZEPISY NA OBIAD",
+		"KURCZAK"
+	]
+}

@@ -1,0 +1,15 @@
+{
+  "python_class": "SaltAndLavender",
+  "python_module": "rcpr",
+  "hosts": [
+    "saltandlavender.com"
+  ],
+  "fixtures": [
+    "testdata/sites/saltandlavender.com/chicken-fettuccine-alfredo.html",
+    "testdata/sites/saltandlavender.com/lemon-chicken-orzo-soup.html"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": "internal/sites/salt_and_lavender.go"
+}

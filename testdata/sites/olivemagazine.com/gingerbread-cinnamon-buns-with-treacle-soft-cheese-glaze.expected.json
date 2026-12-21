@@ -1,0 +1,63 @@
+{
+	"name": "Gingerbread cinnamon buns with treacle soft cheese glaze",
+	"description": "This version of a cinnamon bun includes a little black treacle that gives it an almost caramel vibe",
+	"imageUrl": "https://images.production.immediate.co.uk/volatile/sites/2/2026/12/OliveDecJanEddKimberGingerbreadCinamonBunsDrizzle216preview-8f7db51.jpg?resize=1366,1821",
+	"ingredients": [
+		"500g strong white bread flour plus extra to dust",
+		"25g caster sugar",
+		"1 tsp fine sea salt",
+		"7g fast-action dried yeast",
+		"2 tsp ground ginger",
+		"1 tsp ground cinnamon plus extra to dust",
+		"½ tsp ground nutmeg",
+		"250ml whole milk",
+		"2 large eggs",
+		"100g unsalted butter diced and softened, plus extra for the tin",
+		"125g unsalted butter softened",
+		"150g light brown sugar",
+		"1 tsp ground ginger",
+		"3 balls of stem ginger in syrup plus 1 tbsp of syrup",
+		"50g unsalted butter softened",
+		"100g soft cheese room temperature",
+		"100g icing sugar",
+		"2 tbsp black treacle",
+		"1 tsp vanilla bean paste"
+	],
+	"instructions": [
+		{
+			"text": "For the dough, put the flour, sugar, salt, yeast and spices in the bowl of an electric stand mixer with the dough hook attachment, and mix briefly to combine. Add the milk and eggs, and knead on a medium-low speed for 10 mins or until the dough is smooth, elastic and pulling away from the sides of the bowl.",
+			"kind": "step"
+		},
+		{
+			"text": "With the mixer still running, add the butter, a little bit at a time. Continue kneading for 10 mins or until all of the butter has been combined and the dough is once again pulling away from the sides of the bowl. Put the dough in a lightly buttered bowl, cover and refrigerate overnight or for up to two days. If you prefer, you can let the dough rise at room temperature for 1 hr but it’s worth making this in advance as the dough is much easier to handle when thoroughly chilled.",
+			"kind": "step"
+		},
+		{
+			"text": "Lightly butter or line the base of a 33cm x 23cm baking tin with a piece of baking paper.",
+			"kind": "step"
+		},
+		{
+			"text": "For the filling, beat the butter, sugar and ground ginger in a bowl until very soft and creamy. Finely dice the stem ginger and add this and the syrup to the mixture and beat to combine.",
+			"kind": "step"
+		},
+		{
+			"text": "On a lightly floured surface, roll the dough out into a 50cm x 40cm rectangle. Spread the filling mixture evenly across the surface and roll up into a tight 50cm sausage. Use a serrated knife to carefully cut the dough into 12 equal-sized rolls. Lay the rolls, cut-side up, into the prepared tin. Cover and set aside for 1 hr or until the rolls have doubled in size.",
+			"kind": "step"
+		},
+		{
+			"text": "Heat the oven to 190C/170C fan/gas 5. Bake the buns for 25-30 mins or until lightly browned. Remove to cool completely.",
+			"kind": "step"
+		},
+		{
+			"text": "For the topping, beat the butter in a large bowl until very soft and creamy. Beat in the cheese until the mixture is smooth. Add the sugar, treacle and vanilla, and beat for 2-3 mins until the mixture is light and creamy. Season with a pinch of salt.",
+			"kind": "step"
+		},
+		{
+			"text": "Spread the filling over the top of the buns. Finish with a light dusting of cinnamon, if you like. Best served on the same day.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Breakfast and brunch"
+	]
+}

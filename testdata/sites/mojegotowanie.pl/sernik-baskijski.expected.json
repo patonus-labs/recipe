@@ -1,0 +1,55 @@
+{
+	"name": "Sernik baskijski",
+	"description": "Sernik baskijski określa się mianem najbardziej kremowego, jest niezwykle lekki, wręcz jak pianka. Środek jest tak delikatny, że prawie płynny w środku. Wyróżnia się również mocno skarmelizowanym wierzchem. Tajemnicą sukcesu tego wypieku jest masa serowa z odpowiednich składników i nie jest to twaróg ani ser z wiaderka. Polecamy sprawdzony przepis na sernik baskijski.",
+	"imageUrl": "https://www.mojegotowanie.pl/media/cache/big/uploads/media/recipe/0002/61/sernik-baskijski.jpg",
+	"ingredients": [
+		"750 g serek śmietankowy",
+		"250 g mascarpone",
+		"500 ml śmietana 36%",
+		"6 szt. jajka",
+		"250 g cukier",
+		"4 g sól morska",
+		"5 ml ekstrakt waniliowy"
+	],
+	"instructions": [
+		{
+			"name": "Step 1",
+			"text": "Przygotowanie: wszystkie składniki powinny mieć temperaturę pokojową, trzeba je wyjąć z lodówki na godzinę przed rozpoczęciem pracy. Piekarnik z blachą z wyposażenia piekarnika w środku rozgrzewamy do 220–240 stopni w trybie pieczenia góra-dół. Tortownica powinna mieć 23-26 cm, ale najlepsza będzie o średnicy 24 cm. Smarujemy ją masłem (dno i boki) i wykładamy papierem do pieczenia, również boki, papier musi wystawać ponad rant.",
+			"imageUrl": "https://www.mojegotowanie.pl/media/cache/big/uploads/media/default/0002/55/sernik-baskijski-przygotowanie-tortownica.jpg",
+			"kind": "step"
+		},
+		{
+			"name": "Step 2",
+			"text": "Masa serowa: serek typu Philadelphia przekładamy do szklanej miski, dokładamy mascarpone (można zamienić na gęsty jogurt grecki), dosypujemy drobny cukier i miksujemy aż powstanie idealnie gładka masa.",
+			"imageUrl": "https://www.mojegotowanie.pl/media/cache/big/uploads/media/default/0002/55/sernik-baskijski-polaczone-serki.jpg",
+			"kind": "step"
+		},
+		{
+			"name": "Step 3",
+			"text": "Pozostałe składniki: ostrożnie myjemy skorupki jajek i wbijamy je do szklanej miski. Stopniowo dodajemy je do masy serowej, jedno po drugim, cały czas miksujemy do uzyskania jednolitej powierzchni. Potem dosypujemy drobną sól morską, wlewamy ekstrakt waniliowy (można go zastąpić 16 g cukru waniliowego, zrobionego w domu lub kupionego; dodajemy go na początku razem z białym) i śmietanę kremówkę. Masa wyjdzie dość płynna, tak ma być.",
+			"imageUrl": "https://www.mojegotowanie.pl/media/cache/big/uploads/media/default/0002/55/sernik-baskijski-jajka.jpg",
+			"kind": "step"
+		},
+		{
+			"name": "Step 4",
+			"text": "Przelewanie: gotową masę serową wlewamy do wcześniej przygotowanej tortownicy. I wstawiamy ją do nagrzanego piekarnika.",
+			"imageUrl": "https://www.mojegotowanie.pl/media/cache/big/uploads/media/default/0002/55/sernik-baskijski-przelewanie-masy-serowej.jpg",
+			"kind": "step"
+		},
+		{
+			"name": "Step 5",
+			"text": "Pieczenie: sernik baskijski wkładamy do piekarnika na 30 minut, do czasu aż wierzch się skarmelizuje i stanie się ciemny. Zdarza się, że proces nie następuje równomiernie. Gotowy sernik będzie sprawiał wrażenie surowego, a środek będzie poruszał się jak galaretka, zetnie się jak będzie stygł. Studzimy go w temperaturze pokojowej, a potem wkładamy go na minimum 8 godzin do lodówki.",
+			"imageUrl": "https://www.mojegotowanie.pl/media/cache/big/uploads/media/default/0002/55/sernik-baskijski-gotowa-masa-serowa.jpg",
+			"kind": "step"
+		},
+		{
+			"name": "Step 6",
+			"text": "Podanie: jeśli wierzch sernika nie ściemniał wystarczająco, to możemy posypać go cukrem pudrem i skarmelizować go palnikiem kuchennym, jak w crème brulee. Wykrajamy trójkątne kawałki i układamy na talerzykach. Sernik baskijski można jeść konfiturą owocową lub ze świeżymi owocami jagodowymi. Jeśli jemy go po raz pierwszy, warto spróbować go bez żadnych dodatków. Zachwyt gwarantowany.",
+			"imageUrl": "https://www.mojegotowanie.pl/media/cache/big/uploads/media/default/0002/55/sernik-baskijski.jpg",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"serniki"
+	]
+}

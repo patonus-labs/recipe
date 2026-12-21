@@ -1,0 +1,16 @@
+{
+  "python_class": "Parade",
+  "python_module": "rcpr",
+  "hosts": [
+    "parade.com"
+  ],
+  "fixtures": [
+    "testdata/sites/parade.com/garlic-bread.html",
+    "testdata/sites/parade.com/easy-beef-enchiladas.html"
+  ],
+  "implemented_fields": [
+    "category",
+    "description"
+  ],
+  "go_file": "internal/sites/parade.go"
+}

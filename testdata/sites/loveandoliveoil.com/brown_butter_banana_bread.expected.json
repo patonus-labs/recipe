@@ -1,0 +1,62 @@
+{
+	"name": "Brown Butter Banana Bread",
+	"description": "My perfect go-to banana bread has the perfect balance of moisture and tender crumb and a nutty brown butter flavor that serves to enhance the caramel notes of the banana. A tiny bit of sour cream adds moisture and body and prevents the bread from being too dry or cakey.",
+	"imageUrl": "https://www.loveandoliveoil.com/wp-content/uploads/2026/09/brown-butter-banana-bread-FEAT.jpg",
+	"ingredients": [
+		"½ cup butter (ideally European-style salted butter (increase salt to 3/4 teaspoon if using unsalted))",
+		"1¾ cups all-purpose flour",
+		"1 teaspoon baking soda",
+		"½ teaspoon fine sea salt",
+		"½ teaspoon ground cinnamon (optional (more or less to taste))",
+		"3 large ripe bananas (mashed (about 1 ¼ cups mashed))",
+		"¾ cup packed light brown sugar",
+		"2 large eggs (at room temperature)",
+		"¼ cup sour cream (at room temperature)",
+		"1 ½ teaspoons vanilla extract"
+	],
+	"instructions": [
+		{
+			"text": "Preheat oven to 350 °F. Lightly butter a standard size (8½-by-4½ inch or 9-by-5 inch) loaf pan; press and strip of parchment paper into bottom of pan so it lines the bottom and long edges, leaving two overhangs on either side.",
+			"kind": "step"
+		},
+		{
+			"text": "In a small saucepan, melt butter over medium heat until it starts to sputter and foam. Continue to cook, stirring regularly, until milk solids start to turn golden brown (keep an eye on it as they can get too dark very quickly!) Remove from heat and transfer to a heat-proof bowl or container and let cool to lukewarm.",
+			"kind": "step"
+		},
+		{
+			"text": "In a bowl, whisk together flour, baking soda, cinnamon, and salt and set aside.",
+			"kind": "step"
+		},
+		{
+			"text": "In a bowl or measuring cup, mash bananas until smooth. You should have 1 to 1 1/4 cups of mashed banana.",
+			"kind": "step"
+		},
+		{
+			"text": "In a mixing bowl, whisk together brown sugar and eggs, followed by mashed banana, sour cream, and vanilla, whisking until smooth and evenly incorporated.",
+			"kind": "step"
+		},
+		{
+			"text": "Mix in lukewarm brown butter. Finally, whisk in dry ingredients, mixing until just incorporated and no streaks or pockets of dry ingredients remain (batter may still be a little lumpy).",
+			"kind": "step"
+		},
+		{
+			"text": "Pour batter into prepared loaf pan. If desired, butter or oil the edge of a knife or bench scraper and use that to run a line of fat down the center of the loaf (this will help form a nice defined crack as it bakes, but no worries if you skip this step).",
+			"kind": "step"
+		},
+		{
+			"text": "Bake for about 55 to 65 minutes (45 to 55 minutes if using a 9-by-5-inch pan as your loaf will be a bit shallower) or until top is deep golden brown and a toothpick inserted in the deepest part of the bread comes out with some moist crumbs attached, but not any gooey batter.",
+			"kind": "step"
+		},
+		{
+			"text": "Remove from oven and place pan on a wire rack to allow bread to cool for 30 minutes, then use the parchment overhang as handles to gently lift the loaf out of the pan and place on a wire rack to cool for at least an hour before slicing.",
+			"kind": "step"
+		},
+		{
+			"text": "Store bread in an airtight container for up to 1 week. You can also freeze the banana bread (whole or sliced), wrapped tightly in plastic wrap or foil and placed inside a ziptop bag for up to 3 months.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Breakfast"
+	]
+}

@@ -1,0 +1,20 @@
+{
+  "python_class": "KuchniaWp",
+  "python_module": "rcpr",
+  "hosts": [
+    "kuchnia.wp.pl"
+  ],
+  "fixtures": [
+    "testdata/sites/kuchnia.wp.pl/kapusta-z-grochem.html",
+    "testdata/sites/kuchnia.wp.pl/ciasto-kokosowe.html"
+  ],
+  "implemented_fields": [
+    "category",
+    "description",
+    "image",
+    "ingredients",
+    "instructions",
+    "title"
+  ],
+  "go_file": "internal/sites/kuchnia_wp.go"
+}

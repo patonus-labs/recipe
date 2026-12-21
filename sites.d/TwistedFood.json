@@ -1,0 +1,15 @@
+{
+  "python_class": "TwistedFood",
+  "python_module": "rcpr",
+  "hosts": [
+    "twistedfood.co.uk"
+  ],
+  "fixtures": [
+    "testdata/sites/twistedfood.co.uk/choco-bar-cream-cups.html",
+    "testdata/sites/twistedfood.co.uk/clotted-cream-and-raspberry-buns.html"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": "internal/sites/twisted_food.go"
+}

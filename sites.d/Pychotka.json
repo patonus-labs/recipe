@@ -1,0 +1,20 @@
+{
+  "python_class": "Pychotka",
+  "python_module": "rcpr",
+  "hosts": [
+    "pychotka.pl"
+  ],
+  "fixtures": [
+    "testdata/sites/pychotka.pl/rabarbarowe-ciasto.html",
+    "testdata/sites/pychotka.pl/ogorkowy-chlodnik-na-upalne-dni-hani.html"
+  ],
+  "implemented_fields": [
+    "title",
+    "description",
+    "image",
+    "ingredients",
+    "instructions",
+    "category"
+  ],
+  "go_file": "internal/sites/pychotka.go"
+}

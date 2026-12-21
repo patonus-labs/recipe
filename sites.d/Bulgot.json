@@ -1,0 +1,15 @@
+{
+  "python_class": "Bulgot",
+  "python_module": "rcpr",
+  "hosts": [
+    "bulgot.pl"
+  ],
+  "fixtures": [
+    "testdata/sites/bulgot.pl/rogaliki-waniliowe.html",
+    "testdata/sites/bulgot.pl/zupa-grzybowa-z-lazankami.html"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": "internal/sites/bulgot.go"
+}

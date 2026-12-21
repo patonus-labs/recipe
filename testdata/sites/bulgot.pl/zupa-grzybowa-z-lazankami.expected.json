@@ -1,0 +1,71 @@
+{
+	"name": "Zupa grzybowa z łazankami",
+	"description": "Aromatyczna zupa z suszonych grzybów ze śmietaną i łazankami. Tradycyjna zupa wigilijna, którą ugotujesz na wywarze warzywnym w około godzinę.",
+	"imageUrl": "https://bulgot.pl/wp-content/uploads/2026/12/bdk-schema/zupa-grzybowa-z-lazankami-1x1.webp",
+	"ingredients": [
+		"40 g suszonych grzybów, najlepiej borowików",
+		"2 litry wody",
+		"2 marchewki",
+		"1 pietruszka",
+		"kawałek selera (ok. 100 g)",
+		"1 cebula",
+		"2 liście laurowe",
+		"3 ziela angielskie",
+		"1 łyżka masła",
+		"200 ml śmietany 18 proc.",
+		"1 łyżka mąki",
+		"200 g makaronu łazanki",
+		"sól i pieprz",
+		"natka pietruszki"
+	],
+	"instructions": [
+		{
+			"text": "Opłucz grzyby, zalej je 500 ml ciepłej wody i odstaw na co najmniej 3 godziny lub na całą noc.",
+			"imageUrl": "https://bulgot.pl/wp-content/uploads/2026/12/zupa-grzybowa-z-lazankami.webp",
+			"kind": "step"
+		},
+		{
+			"text": "Obierz marchew, pietruszkę i seler, zalej je 1,5 litra wody, dodaj liście laurowe i ziele angielskie. Gotuj 30 minut.",
+			"imageUrl": "https://bulgot.pl/wp-content/uploads/2026/12/zupa-grzybowa-z-lazankami.webp",
+			"kind": "step"
+		},
+		{
+			"text": "Wyjmij warzywa z wywaru. Marchewkę możesz pokroić w paski i dodać później do zupy.",
+			"imageUrl": "https://bulgot.pl/wp-content/uploads/2026/12/zupa-grzybowa-z-lazankami.webp",
+			"kind": "step"
+		},
+		{
+			"text": "Pokrój namoczone grzyby w paski i włóż do wywaru. Wlej wodę z moczenia przecedzoną przez gęste sitko.",
+			"imageUrl": "https://bulgot.pl/wp-content/uploads/2026/12/zupa-grzybowa-z-lazankami.webp",
+			"kind": "step"
+		},
+		{
+			"text": "Posiekaj cebulę, zeszklij ją na maśle i przełóż do garnka. Gotuj zupę około 30 minut, aż grzyby będą miękkie.",
+			"imageUrl": "https://bulgot.pl/wp-content/uploads/2026/12/zupa-grzybowa-z-lazankami.webp",
+			"kind": "step"
+		},
+		{
+			"text": "Ugotuj łazanki osobno w osolonej wodzie według instrukcji na opakowaniu i odcedź.",
+			"imageUrl": "https://bulgot.pl/wp-content/uploads/2026/12/zupa-grzybowa-z-lazankami.webp",
+			"kind": "step"
+		},
+		{
+			"text": "Wymieszaj śmietanę z mąką i kilkoma łyżkami gorącej zupy, a potem wlej do garnka, cały czas mieszając.",
+			"imageUrl": "https://bulgot.pl/wp-content/uploads/2026/12/zupa-grzybowa-z-lazankami.webp",
+			"kind": "step"
+		},
+		{
+			"text": "Zagotuj zupę i dopraw solą oraz pieprzem.",
+			"imageUrl": "https://bulgot.pl/wp-content/uploads/2026/12/zupa-grzybowa-z-lazankami.webp",
+			"kind": "step"
+		},
+		{
+			"text": "Nałóż łazanki do talerzy, zalej je zupą i posyp natką.",
+			"imageUrl": "https://bulgot.pl/wp-content/uploads/2026/12/zupa-grzybowa-z-lazankami.webp",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Zupa"
+	]
+}

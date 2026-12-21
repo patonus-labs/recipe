@@ -1,0 +1,40 @@
+{
+	"name": "Crispy Oven Roasted Potatoes",
+	"description": "Crispy Roasted Potatoes that are actually crispy! We love these super simple to make extra crispy potatoes! They make the most perfect side dish to any roast, seared fish, burgers, or even on their own as a little snack, with a side of aioli! Everyone will be thrilled to see these potatoes on the table!",
+	"imageUrl": "https://www.spoonforkbacon.com/wp-content/uploads/2024/02/crispy_roasted_potatoes.jpg",
+	"ingredients": [
+		"1 1/2 pounds baby gold potatoes (quartered)",
+		"1/2 cup avocado oil or vegetable oil",
+		"salt and pepper to taste"
+	],
+	"instructions": [
+		{
+			"text": "Preheat oven to 425˚F. Place potatoes in a large pot and fill with water until completely covered. Bring to a boil over medium-high heat. Once boiling, lower heat to medium and simmer for 10 to 12 minutes or until potatoes begin to get tender but are still firm.",
+			"kind": "step"
+		},
+		{
+			"text": "Drain completely in a colander and allow steam to dissipate, 5 minutes. Toss potatoes in the colander with a generous amount of salt and pepper. Shake vigorously to create craters all over each potato.",
+			"kind": "step"
+		},
+		{
+			"text": "Pour oil into a baking sheet with a rim (or a baking dish). Place in the oven for about 10 minutes.",
+			"kind": "step"
+		},
+		{
+			"text": "Gently toss potatoes until coated in oil, then turn each potato piece so all are cut-side down in an even, singe layer.",
+			"kind": "step"
+		},
+		{
+			"text": "Roast potatoes for about 30 minutes or until fork tender, making sure not to touch the potatoes until after they’ve roasted.",
+			"kind": "step"
+		},
+		{
+			"text": "Remove from oven and transfer potatoes to a serving platter. Sprinkle with sea salt flakes and serve.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"dinner",
+		"Side Dish"
+	]
+}

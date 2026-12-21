@@ -1,0 +1,16 @@
+{
+  "python_class": "MyPurePlants",
+  "python_module": "rcpr",
+  "hosts": [
+    "mypureplants.com"
+  ],
+  "fixtures": [
+    "testdata/sites/mypureplants.com/watermelon-gazpacho-soup.html",
+    "testdata/sites/mypureplants.com/sweet-potato-sushi-rolls.html"
+  ],
+  "implemented_fields": [
+    "host",
+    "instructions"
+  ],
+  "go_file": "internal/sites/my_pure_plants.go"
+}

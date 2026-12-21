@@ -1,0 +1,51 @@
+{
+	"name": "Best Hamburger Patty Recipe (Grilled or Stovetop)",
+	"description": "Best Hamburger Patty Recipe - Thick or thin, made on the grill or stovetop, this is the best and easiest all-purpose recipe for perfect hamburger patties every time!",
+	"imageUrl": "https://www.aspicyperspective.com/wp-content/uploads/2020/05/Best-Hamburger-Patty-Recipe-14.jpg",
+	"ingredients": [
+		"2 pounds ground chuck",
+		"½ cup crushed saltine crackers (or Panko breadcrumbs (only 1/4 cup for regular breadcrumbs*))",
+		"1 large egg",
+		"2 tablespoons Worcestershire sauce",
+		"2 tablespoons milk",
+		"1 teaspoon salt",
+		"1 teaspoon garlic powder",
+		"1 teaspoon onion powder",
+		"½ teaspoon black pepper"
+	],
+	"instructions": [
+		{
+			"text": "Set out a large mixing bowl. Add in the ground beef, crushed crackers, egg, Worcestershire sauce, milk, salt, garlic powder, onion powder, and pepper. Mix by hand until the meat mixture is smooth, but stop once the mixture looks even. (Overmixing can create a dense heavy texture.)",
+			"kind": "step"
+		},
+		{
+			"text": "Press the meat down in the bowl, into an even disk. Use a knife to cut and divide the hamburger patty mixture into 6 - 1/3 pound grill or skillet patties, or 12 thin griddle patties.",
+			"kind": "step"
+		},
+		{
+			"text": "Set out a baking sheet, lined with wax paper or foil, to hold the patties. One at a time, gather the patty mix and press firmly into patties. Shape them just slightly larger than the buns you plan to use, to account for shrinkage during cooking. Set the patties on the baking sheet. Use a spoon to press a dent in the center of each patty so they don't puff up as they cook. If you need to stack the patties separate them with a sheet of wax paper.",
+			"kind": "step"
+		},
+		{
+			"text": "Preheat the grill or a skillet to medium heat. (Approximately 350-400 degrees F.)",
+			"kind": "step"
+		},
+		{
+			"text": "For thick patties: Grill or fry the patties for 3-4 minutes per side.",
+			"kind": "step"
+		},
+		{
+			"text": "For thin patties: Cook on the griddle for 2 minutes per side.",
+			"kind": "step"
+		},
+		{
+			"text": "Stack the hot patties on hamburgers buns, and top with your favorite hamburgers toppings. Serve warm.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"dinner",
+		"Main",
+		"Main Course"
+	]
+}

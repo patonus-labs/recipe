@@ -1,0 +1,15 @@
+{
+  "python_class": "WashingtonPost",
+  "python_module": "rcpr",
+  "hosts": [
+    "washingtonpost.com"
+  ],
+  "fixtures": [
+    "testdata/sites/washingtonpost.com/banana-bread.html",
+    "testdata/sites/washingtonpost.com/chocolate-macadamia-kisses.html"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": "internal/sites/washington_post.go"
+}

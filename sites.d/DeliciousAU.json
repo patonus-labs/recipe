@@ -1,0 +1,15 @@
+{
+  "python_class": "DeliciousAU",
+  "python_module": "rcpr",
+  "hosts": [
+    "delicious.com.au"
+  ],
+  "fixtures": [
+    "testdata/sites/delicious.com.au/5-ingredient-choc-caramel-cake.html",
+    "testdata/sites/delicious.com.au/20-minute-bolognese.html"
+  ],
+  "implemented_fields": [
+    "instructions"
+  ],
+  "go_file": "internal/sites/delicious_au.go"
+}

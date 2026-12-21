@@ -1,0 +1,62 @@
+{
+	"name": "Roasted peaches with praline cream",
+	"description": "Sweet peaches roasted with demerara sugar and amaretto, and served with a crunchy, nutty cream",
+	"imageUrl": "https://www.telegraph.co.uk/content/dam/recipes/2020/06/26/peaches-and-cream.png?imwidth=1280\u0026imdensity=2",
+	"ingredients": [
+		"6 peaches, halved and stoned",
+		"6 tbsp demerara sugar",
+		"6 tbsp amaretto",
+		"100ml apple juice",
+		"150g caster sugar",
+		"60g toasted flaked almonds",
+		"2 tbsp lemon juice",
+		"300ml whipping or double cream",
+		"1 tbsp icing sugar",
+		"1 tsp vanilla extract"
+	],
+	"instructions": [
+		{
+			"text": "Preheat the oven to 180C/170C fan/gas mark 4.",
+			"kind": "step"
+		},
+		{
+			"text": "Put the 6 halved and stoned peaches into a gratin dish in which they sit snugly in a single layer.",
+			"kind": "step"
+		},
+		{
+			"text": "Sprinkle on 6 tbsp demerara sugar and 6 tbsp amaretto then pour 100ml apple juice around the peaches.",
+			"kind": "step"
+		},
+		{
+			"text": "Bake for 30 to 45 minutes, depending on ripeness. The peaches should be tender and slightly caramelised. You can serve them warm or room temperature.",
+			"kind": "step"
+		},
+		{
+			"text": "Meanwhile, for the praline, put 150g caster sugar into a small pan and add 4 tbsp water. Heat gently, tilting the pan every so often to ensure it gets an even heat.",
+			"kind": "step"
+		},
+		{
+			"text": "Once the sugar is dissolved, boil hard until the colour goes from pale gold to caramel. Don’t burn it!",
+			"kind": "step"
+		},
+		{
+			"text": "When the mixture looks and smells caramelised, pull the pan off the heat, add 60g toasted flaked almonds and 1 tbsp of the lemon juice.",
+			"kind": "step"
+		},
+		{
+			"text": "Pour on to a greased baking sheet. Let it get cold then break it up (bash it in a plastic bag with a rolling pin, or pulse-blend it in a food processor). You want to end up with a mixture of little chunks and larger shards.",
+			"kind": "step"
+		},
+		{
+			"text": "Whip the 300ml whipping or double cream, adding 1 tbsp icing sugar, 1 tsp vanilla extract and remaining 1 tbsp lemon juice, and stir in the praline.",
+			"kind": "step"
+		},
+		{
+			"text": "Serve the peaches with their juices and the cream.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Baking and desserts"
+	]
+}

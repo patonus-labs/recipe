@@ -1,0 +1,15 @@
+{
+  "python_class": "FoodToLove",
+  "python_module": "rcpr",
+  "hosts": [
+    "foodtolove.com.au"
+  ],
+  "fixtures": [
+    "testdata/sites/foodtolove.com.au/basic-bone-broth.html",
+    "testdata/sites/foodtolove.com.au/baked-salmon-with-tahini-sauce-and-tabbouleh.html"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": "internal/sites/food_to_love.go"
+}

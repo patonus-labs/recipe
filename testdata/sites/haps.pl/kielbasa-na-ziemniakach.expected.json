@@ -1,0 +1,55 @@
+{
+	"name": "Kiełbasę układam na ziemniakach i polewam specjalnym sosem. Obiad znika do ostatniego kęsa",
+	"description": "Co zrobić z dużą ilością kiełbasy? Zamiast smażyć ją na patelni lub dodawać do jajecznicy, warto wypróbować mniej oczywisty przepis na obiad. Tym razem dobrze znany produkt zyska słodko-pikantny posmak i apetyczną, rumianą skórkę. Wszystko za sprawą dodatku, który prawdopodobnie masz w swojej kuchni.",
+	"imageUrl": "https://bi.im-g.pl/im/81/a5/1f/z33182593IER,Kielbasa--jablka-i-ziemniaki-z-jednej-blachy.jpg",
+	"ingredients": [
+		"500 g surowej białej kiełbasy",
+		"700 g ziemniaków",
+		"250 g cebuli",
+		"300 g twardych, kwaśnych jabłek",
+		"30 g oleju rzepakowego",
+		"łyżeczka suszonego majeranku",
+		"1/2 łyżeczki suszonego tymianku",
+		"1/2 łyżeczki soli",
+		"1/4 łyżeczki mielonego czarnego pieprzu.",
+		"40 g musztardy francuskiej lub sarepskiej",
+		"30 g miodu."
+	],
+	"instructions": [
+		{
+			"text": "Rozgrzej piekarnik do 200 stopni Celsjusza, ustawiając grzanie górne i dolne. Blachę wyłóż papierem do pieczenia.",
+			"kind": "step"
+		},
+		{
+			"text": "Ziemniaki dokładnie wyszoruj i osusz, a następnie przekrój na połówki lub ćwiartki, zależnie od ich wielkości. Cebulę obierz i pokrój w grube piórka.",
+			"kind": "step"
+		},
+		{
+			"text": "Przełóż warzywa do miski, dolej olej i wsyp majeranek, tymianek, sól oraz pieprz. Starannie wymieszaj, rozłóż na blasze i umieść pomiędzy nimi kiełbasę.",
+			"kind": "step"
+		},
+		{
+			"text": "Wstaw całość na środkowy poziom piekarnika na 25 minut. W tym czasie umyj jabłka, usuń gniazda nasienne i podziel owoce na grube cząstki, pozostawiając skórkę.",
+			"kind": "step"
+		},
+		{
+			"text": "Wyjmij naczynie, obróć mięso i przemieszaj ziemniaki. Dołóż pokrojone jabłka, po czym kontynuuj pieczenie przez 10 minut.",
+			"kind": "step"
+		},
+		{
+			"text": "W niewielkiej miseczce połącz musztardę z miodem. Rozprowadź sos po podpieczonych składnikach i ostrożnie je przemieszaj, żeby nie rozgnieść miękkiego miąższu.",
+			"kind": "step"
+		},
+		{
+			"text": "Ponownie wstaw blachę do piekarnika na 10 minut. Sprawdź widelcem, czy warzywa są miękkie, a termometrem kuchennym skontroluj temperaturę wewnątrz kiełbasy, która powinna osiągnąć co najmniej 71 stopni Celsjusza. W razie potrzeby wydłuż pieczenie.",
+			"kind": "step"
+		},
+		{
+			"text": "Gotowe danie odstaw na 5 minut, następnie rozdziel porcje między talerze i polej sokami zebranymi na dnie naczynia.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Jak przygotować"
+	]
+}

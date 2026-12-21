@@ -1,0 +1,27 @@
+{
+	"name": "Tortiglioni alla Carbonara - An Italian Tradition",
+	"description": "Tortiglioni alla carbonara is a very classic Italian dish. This is the staple in so many families in Italy. Variation of this classis dish are abound.",
+	"imageUrl": "https://www.giangiskitchen.com/wp-content/uploads/2017/05/Tortiglioni-alla-Carbonara.-copy.jpg",
+	"ingredients": [
+		"1 pound tortiglioni pasta",
+		"1 yellow onion (1 small sliced in small pieces )",
+		"2 tablespoons unsalted butter",
+		"7 ounces bacon ( cut into strips)",
+		"½ cup white wine",
+		"2 eggs",
+		"3 tablespoons Parmiggiano Reggiano"
+	],
+	"instructions": [
+		{
+			"text": "In a large frying pan over medium-high heat, cook the onions with the butter until the onions are translucent. Add the bacon and the wine. Lower the heat and let it cook for a couple of minutes. In a large serving bowl, beat the 2 eggs with salt (not too much) and the pepper. Add the Parmigiano and incorporate well.",
+			"kind": "step"
+		},
+		{
+			"text": "Meanwhile in a large pan, boil the water with salt. Cook the pasta al dente and drain. Immediately pour over the egg mixture and mix well. Add the bacon-onion-wine sauce and mix well. Serve hot.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Pasta"
+	]
+}

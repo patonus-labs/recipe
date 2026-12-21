@@ -1,0 +1,33 @@
+{
+	"name": "Creamy Potato Gratin",
+	"description": "My not entirely orthodox way of turning out this otherwise classic dish of cream-softened potatoes has a lot going for it.",
+	"imageUrl": "http://www.nigella.com/assets/uploads/recipes/creamy-potato-gratin-5629025c49128.jpg",
+	"ingredients": [
+		"2 kilograms floury potatoes (such as King Edward or Maris Piper)",
+		"500 millilitres full fat milk",
+		"500 millilitres double cream",
+		"1 onion (peeled)",
+		"2 cloves garlic (minced)",
+		"1 tablespoon Maldon sea salt flakes",
+		"approx. 50 grams unsalted butter"
+	],
+	"instructions": [
+		{
+			"text": "Preheat the oven to 240°C/220°C Fan/gas mark 8/450ºF.",
+			"kind": "step"
+		},
+		{
+			"text": "Peel the potatoes and cut them into slices, neither especially thin nor especially thick (approx. 1cm / ¼ inch) and put them into a large saucepan with the milk, cream, onion, minced garlic and salt. Bring to the boil and cook at a robust simmer or gentle boil (however you like to think of it) until verging on tender, but not dissolving into mush. The pan might be hell to clean afterwards, but any excuse for long, lazy soaking rather than brisk pre- or post-prandial scrubbing always appeals to me. And, for what it's worth, I find that when pans are really dauntingly stuck with cooked-on gunge, it's more effective to soak them in hot water and a fabric conditioner sheet for the tumble dryer (or some laundry detergent) rather than washing-up liquid.",
+			"kind": "step"
+		},
+		{
+			"text": "Use some of the butter to grease a large roasting tin (37 x 30cm / 15 x 12 inches) and then, after removing the onion, pour the almost sludgy milk and potato mixture into it. Dot with remaining butter and cook in the oven for 15 minutes or until the potato is bubbly and browned on top. Remove, let stand for 10-20 minutes and then serve.",
+			"kind": "step"
+		},
+		{
+			"text": "This is not the most labour-saving way of cooking potatoes, to be sure, but one of the most seductive. And it reheats well as an accompaniment to cold roast pork, or indeed anything, in the days that follow.",
+			"kind": "step"
+		}
+	],
+	"categories": []
+}

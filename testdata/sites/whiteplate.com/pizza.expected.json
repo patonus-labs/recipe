@@ -1,0 +1,50 @@
+{
+	"name": "Pizza A.D. 2018",
+	"description": "Cieniutki, chrupiący spód i bardzo krótki czas pieczenia. Warto (polecam bardzo, bardzo) zainwestować w kamień do pieczenia pizzy. Jeśli pieczecie często w domu, zapewniam, że warto.",
+	"imageUrl": "http://whiteplate.com/wp-content/uploads/2018/09/IMG_3905-1.jpg",
+	"ingredients": [
+		"120 g mąki (ok. 3/4 szklanki)",
+		"20 g świeżych drożdży",
+		"1/2 łyżeczki cukru",
+		"1/2 łyżeczki soli",
+		"1/3 szklanki wody",
+		"2 łyżeczki oliwy + 1 łyżka do posmarowania ciasta",
+		"230 g pomidorów z puszki (lubię firmę Valfrutta)",
+		"1 łyżka oliwy",
+		"1 ząbek czosnku, drobno pokrojony",
+		"1/2 łyżeczki suszonego oregano",
+		"1/2 łyżeczka suszonej bazylii",
+		"1/4 łyżeczki cukru",
+		"1/2 łyżeczki soli",
+		"odrobina pieprzu"
+	],
+	"instructions": [
+		{
+			"text": "Wszystkie składniki zagnieść – można mikserem. Uformować kulę, posmarować ją łyżką oliwy i odłożyć do miski na 1 h do wyrośnięcia. Przykryć miskę ściereczką.",
+			"kind": "step"
+		},
+		{
+			"text": "W tym czasie zrobić sos pomidorowy:",
+			"kind": "step"
+		},
+		{
+			"text": "wszystkie składniki umieścić w garnuszku. Doprowadzić do wrzenia, następnie zmniejszyć ogień i gotować 10 minut.",
+			"kind": "step"
+		},
+		{
+			"text": "Wyrośnięte ciasto rozwałkować na kształt koła o średnicy 25 cm. Położyć na papierze do pieczenia. Posmarować sosem pomidorowym i układać na wierzchu dowolne składniki (mozzarellę, oliwki, szynkę, karczochy, pomidory….. co tylko chcemy). Piekarnik nagrzać do temp. 230-250 st C. Ja piekę pizzę na kamieniu, więc przed rozgrzaniem piekarnika umieszczam w niej kamień, a na nim piekę bezpośrednio pizzę. Jeśli go nie mamy, rozgrzewamy po prostu blachę. Wstawiamy pizzę do gorącego piekarnika i pieczemy ok. 8-10 minut.",
+			"kind": "step"
+		},
+		{
+			"text": "Uwagi: piekarnik powinien być maksymalnie gorący. Dobrze jest nagrzać go nawet godzinę przed planowanym pieczeniem. Jeśli mamy czas, warto, żeby pizza po rozwałkowaniu, a przed nałożeniem nadzienia, trochę odpoczęła i podrosła ok. 15 minut. Jeśli nie mamy czasu, robimy według przepisu.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Chleb i bułki",
+		"Dla dzieci",
+		"Kuchnia włoska",
+		"Piknik",
+		"Pizza"
+	]
+}

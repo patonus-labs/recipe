@@ -1,0 +1,16 @@
+{
+  "python_class": "Pillsbury",
+  "python_module": "rcpr",
+  "hosts": [
+    "pillsbury.com"
+  ],
+  "fixtures": [
+    "testdata/sites/pillsbury.com/basic-meatloaf.html",
+    "testdata/sites/pillsbury.com/apple-slab-pie.html"
+  ],
+  "implemented_fields": [
+    "host",
+    "instructions"
+  ],
+  "go_file": "internal/sites/pillsbury.go"
+}

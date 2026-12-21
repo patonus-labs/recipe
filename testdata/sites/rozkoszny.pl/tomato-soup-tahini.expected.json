@@ -1,0 +1,42 @@
+{
+	"name": "The Ultimate Tomato Soup with Canned Tomatoes and Tahini",
+	"description": "A tomato soup is everyone’s favorite. Canned tomatoes come to our rescue during long winters when fresh tomatoes, sweet like summer kisses, are out of season. The key to the soup’s smoothness and deep flavor lies in roasting canned tomatoes with the onion, garlic, and basil and blending them with a broth, soy sauce, and tahini, turning the mixture into the perfect cream soup, enriched with sesame-flavored fireworks. Here comes the no-cook tomato soup.",
+	"imageUrl": "https://www.rozkoszny.pl/wp-content/uploads/2023/03/DSC02307-Duzy.jpg",
+	"ingredients": [
+		"2 cans (2 x 400g) whole canned tomatoes",
+		"1 large white onion, peeled and sliced into quarters",
+		"4 garlic cloves, peeled",
+		"4 basil sprigs",
+		"1 tablespoon tomato paste",
+		"1 teaspoon cane sugar",
+		"¼ cup extra virgin olive oil",
+		"4 cups vegetable broth",
+		"2 tablespoons soy sauce",
+		"6 tablespoons tahini",
+		"3 tablespoons lemon juice",
+		"fine sea salt, freshly ground pepper",
+		"grilled sourdough bread, to serve"
+	],
+	"instructions": [
+		{
+			"text": "Preheat the oven to 220°C/425°F, (top/bottom heating). Line a baking tray or dish with baking paper. Place the canned tomatoes, onion, garlic, basil, tomato paste, cane sugar, olive oil, and ¾ teaspoon of fine sea salt in the tray. Season with freshly ground pepper and mix everything with a spoon. Roast until the onion is soft and the tomatoes are slightly caramelized, about 50 minutes.",
+			"kind": "step"
+		},
+		{
+			"text": "Transfer all the ingredients from the tray into the blender pitcher, add the vegetable broth, soy sauce, and 3 tablespoons of tahini. Blend into a silky smooth cream, for about 2 minutes. Pour into the pot and bring to a boil. Season with salt and freshly ground pepper, if needed.",
+			"kind": "step"
+		},
+		{
+			"text": "In the meantime prepare a sauce. Put the remaining 3 tablespoons of tahini into the bowl. Combine them with 2 tablespoons of cold water and lemon juice. Add more water, if needed. The sauce should be liquid. Season with salt and pepper.",
+			"kind": "step"
+		},
+		{
+			"text": "Serve the soup with the tahini sauce, spreading it all over the soup’s surface, as Picasso spread paints on his paintings. To double the pleasure, grill some slices of sourdough bread with olive oil, and serve them with the soup.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"light",
+		"main course"
+	]
+}

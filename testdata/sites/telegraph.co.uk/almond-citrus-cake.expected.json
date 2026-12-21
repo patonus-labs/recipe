@@ -1,0 +1,64 @@
+{
+	"name": "Easy almond and citrus cake with citrus syrup",
+	"description": "The zest and juice of both orange and lemon combine in this syrup-soaked sponge",
+	"imageUrl": "https://www.telegraph.co.uk/content/dam/food-and-drink/2019/04/15/Almond-and-Citrus-Cake.jpg?imwidth=1280\u0026imdensity=2",
+	"ingredients": [
+		"Butter, for greasing",
+		"45g stale bread or cake crumbs",
+		"200g caster sugar",
+		"100g ground almonds (freshly ground, if possible)",
+		"1½ tsp baking powder",
+		"215ml olive oil",
+		"4 large eggs",
+		"Finely grated zest of 1 lemon and 1 orange",
+		"Icing sugar, for sifting over the top",
+		"Juice of 1 orange and 1 lemon",
+		"90g granulated sugar",
+		"1 cinnamon stick, halved"
+	],
+	"instructions": [
+		{
+			"text": "Butter a 21cm springform cake tin.",
+			"kind": "step"
+		},
+		{
+			"text": "Put 45g stale bread or cake crumbs, 200g caster sugar, 100g ground almonds and 1½ tsp baking powder into a bowl.",
+			"kind": "step"
+		},
+		{
+			"text": "Using a wooden spoon, beat in 215ml olive oil, 4 large eggs and the finely grated zest of 1 lemon and 1 orange.",
+			"kind": "step"
+		},
+		{
+			"text": "Pour into the cake tin and put into a cold oven. Turn the heat up to 190C/180C fan/gas mark 5 and bake for 40 to 50 minutes, or until a skewer inserted into the centre comes out clean.",
+			"kind": "step"
+		},
+		{
+			"text": "Cool in the tin for 10 minutes then turn out on to a plate.",
+			"kind": "step"
+		},
+		{
+			"text": "Meanwhile, make the syrup. Put the juice of 1 orange and 1 lemon, 90g granulated sugar and 1 cinnamon stick into a pan and bring to the boil, stirring to help the sugar dissolve.",
+			"kind": "step"
+		},
+		{
+			"text": "Simmer for 5 minutes, then remove the cinnamon.",
+			"kind": "step"
+		},
+		{
+			"text": "While the cake is still warm, pierce it all over with a skewer and slowly pour on half the syrup.",
+			"kind": "step"
+		},
+		{
+			"text": "As it cools, spoon on the rest.",
+			"kind": "step"
+		},
+		{
+			"text": "Just before serving, dust with icing sugar.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Baking and desserts"
+	]
+}

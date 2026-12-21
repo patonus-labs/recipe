@@ -1,0 +1,49 @@
+{
+	"name": "Popovers",
+	"description": "This is my family's all-time favorite recipe for Popovers! It's a simple recipe that yields delicious, sky-high Popovers every time!",
+	"imageUrl": "https://thestayathomechef.com/wp-content/uploads/2018/03/Popover-Recipe-1-of-1.jpg",
+	"ingredients": [
+		"6 eggs",
+		"2 cups milk (I use whole milk)",
+		"6 Tbsp unsalted butter (melted)",
+		"2 cups all-purpose flour",
+		"1 teaspoon salt"
+	],
+	"instructions": [
+		{
+			"text": "Preheat oven to 450°F (230°C) and lightly grease a 12-count popover pan or 12 count muffin tin with cooking spray. Set aside.",
+			"kind": "step"
+		},
+		{
+			"text": "Place 6 eggs in a large bowl and, using an electric mixer, beat on low speed until frothy.",
+			"kind": "step"
+		},
+		{
+			"text": "With mixer on low, add 2 cups milk and melted 6 Tbsp unsalted butter and beat until well-combined.",
+			"kind": "step"
+		},
+		{
+			"text": "Sprinkle 1 teaspoon salt over batter and stir.",
+			"kind": "step"
+		},
+		{
+			"text": "Add 2 cups all-purpose flour, stirring on low-speed until batter is completely combined.",
+			"kind": "step"
+		},
+		{
+			"text": "Evenly divide batter into prepared muffin tin and transfer to 450°F (230°C) oven*.",
+			"kind": "step"
+		},
+		{
+			"text": "Bake on 450°F (230°C) for 20 minutes, then, without opening the oven door, reduce the heat to 325°F (165°C) and bake an additional 15 minutes.",
+			"kind": "step"
+		},
+		{
+			"text": "Remove from oven and serve immediately. These taste great topped with butter!",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Bread"
+	]
+}

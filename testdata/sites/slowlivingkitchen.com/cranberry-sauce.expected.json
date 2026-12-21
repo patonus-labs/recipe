@@ -1,0 +1,31 @@
+{
+	"name": "Dried Cranberry Sauce with Pineapple",
+	"description": "Your holiday table deserves this vibrant cranberry sauce. It's a quick and easy recipe you'll turn to repeatedly and taste good with so many other dishes. So do your family's taste buds a favor - whip up a batch!",
+	"imageUrl": "https://slowlivingkitchen.com/wp-content/uploads/2022/08/dried-cranberry-sauce-with-pineapple-1.jpg",
+	"ingredients": [
+		"1 cup of dried cranberries",
+		"3/4 c. fresh mango nectar",
+		"1/4 cup dried pineapple"
+	],
+	"instructions": [
+		{
+			"text": "Combine the cranberries, mango nectar, and pineapple in a small pan over medium heat.",
+			"kind": "step"
+		},
+		{
+			"text": "Cook for 10-12 minutes, frequently stirring, until the fruit is fully hydrated and the nectar has thickened to a dark red hue.",
+			"kind": "step"
+		},
+		{
+			"text": "Remove from heat and cool before serving.",
+			"kind": "step"
+		},
+		{
+			"text": "Spoon some warm cranberry sauce onto your diner plate-or make some leftover cranberry mayo and enjoy!",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Side Dishes"
+	]
+}

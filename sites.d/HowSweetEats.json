@@ -1,0 +1,15 @@
+{
+  "python_class": "HowSweetEats",
+  "python_module": "rcpr",
+  "hosts": [
+    "howsweeteats.com"
+  ],
+  "fixtures": [
+    "testdata/sites/howsweeteats.com/chocolate_peppermint_pie.html",
+    "testdata/sites/howsweeteats.com/peanut_noodles_roasted_broccoli.html"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": "internal/sites/how_sweet_eats.go"
+}

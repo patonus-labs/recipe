@@ -1,0 +1,48 @@
+{
+	"name": "Hearty 7 Grain Salad Recipe",
+	"description": "This hearty and refreshing 7 Grain Salad is tossed with fresh veggies and a tangy lemon vinaigrette. Perfect for meal prep, potlucks, or a light lunch, this make-ahead grain salad is full of flavor, fiber, and color.",
+	"imageUrl": "https://www.salads4lunch.com/wp-content/uploads/2025/08/7-Grain-Salad-Recipe-20.jpg",
+	"ingredients": [
+		"1 cup cooked 7-grain blend (such as quinoa, barley, brown rice, bulgur, millet, farro, and wheat berries)",
+		"1 cup cherry tomatoes (halved)",
+		"1 cucumber (diced)",
+		"1/2 red bell pepper (diced)",
+		"1/4 cup red onion (finely chopped)",
+		"1/4 cup chopped fresh parsley",
+		"1/4 cup crumbled feta cheese (optional)",
+		"1/4 cup olive oil",
+		"2 tablespoons lemon juice",
+		"1 teaspoon Dijon mustard",
+		"1 clove garlic (minced)",
+		"Salt and pepper to taste"
+	],
+	"instructions": [
+		{
+			"text": "Cook the 7-grain blend according to package instructions. Let cool completely.",
+			"kind": "step"
+		},
+		{
+			"text": "In a large bowl, combine the grains, cherry tomatoes, cucumber, bell pepper, red onion, parsley, and feta.",
+			"kind": "step"
+		},
+		{
+			"text": "In a small bowl, whisk together olive oil, lemon juice, Dijon mustard, garlic, salt, and pepper.",
+			"kind": "step"
+		},
+		{
+			"text": "Pour the dressing over the salad and toss to combine.",
+			"kind": "step"
+		},
+		{
+			"text": "Chill for at least 30 minutes before serving for best flavor.",
+			"kind": "step"
+		},
+		{
+			"text": "Refrigerate leftovers in an airtight container for up to 3 days.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Side Dish"
+	]
+}

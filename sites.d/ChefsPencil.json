@@ -1,0 +1,16 @@
+{
+  "python_class": "ChefsPencil",
+  "python_module": "rcpr",
+  "hosts": [
+    "chefspencil.com"
+  ],
+  "fixtures": [
+    "testdata/sites/chefspencil.com/black-forest-cake.html",
+    "testdata/sites/chefspencil.com/herb-butter-roast-chicken-with-lemon-garlic.html"
+  ],
+  "implemented_fields": [
+    "host",
+    "instructions"
+  ],
+  "go_file": "internal/sites/chefs_pencil.go"
+}

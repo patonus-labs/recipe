@@ -1,0 +1,20 @@
+{
+  "python_class": "Kuron",
+  "python_module": "rcpr",
+  "hosts": [
+    "kuron.com.pl"
+  ],
+  "fixtures": [
+    "testdata/sites/kuron.com.pl/blok-czekoladowy-z-orzechami.html",
+    "testdata/sites/kuron.com.pl/risotto-grzybowe-z-nuta-trufli.html"
+  ],
+  "implemented_fields": [
+    "category",
+    "description",
+    "image",
+    "ingredients",
+    "instructions",
+    "title"
+  ],
+  "go_file": "internal/sites/kuron.go"
+}

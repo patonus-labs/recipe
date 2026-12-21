@@ -1,0 +1,16 @@
+{
+  "python_class": "Telegraph",
+  "python_module": "rcpr",
+  "hosts": [
+    "telegraph.co.uk"
+  ],
+  "fixtures": [
+    "testdata/sites/telegraph.co.uk/almond-citrus-cake.html",
+    "testdata/sites/telegraph.co.uk/roasted-peaches.html"
+  ],
+  "implemented_fields": [
+    "category",
+    "instructions"
+  ],
+  "go_file": "internal/sites/telegraph.go"
+}

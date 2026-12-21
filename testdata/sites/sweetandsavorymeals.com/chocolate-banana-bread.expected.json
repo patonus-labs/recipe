@@ -1,0 +1,67 @@
+{
+	"name": "Best Chocolate Banana Bread",
+	"description": "Moist chocolate banana bread made with overripe bananas, cocoa powder, and big semisweet chocolate chips. One bowl, about 10 minutes of prep, and a great snack for the whole week.",
+	"imageUrl": "https://sweetandsavorymeals.com/wp-content/uploads/2017/12/Chocolate-Banana-Bread-3-scaled.jpg",
+	"ingredients": [
+		"1 cup all-purpose flour (spooned and leveled)",
+		"1/2 cup unsweetened cocoa powder (Dutch-processed or natural)",
+		"2 teaspoons baking powder",
+		"1/2 teaspoon sea salt",
+		"1 1/2 cups mashed bananas (about 3 medium overripe bananas)",
+		"1 large egg (room temperature)",
+		"1/4 cup unsalted butter (melted and slightly cooled)",
+		"1/4 cup canola oil",
+		"1 cup light brown sugar (packed)",
+		"1 teaspoon vanilla extract",
+		"1 cup large semisweet chocolate chips",
+		"1/2 cup walnuts (chopped, optional)"
+	],
+	"instructions": [
+		{
+			"text": "Preheat the oven to 350°F. Grease a 9x5-inch loaf pan with nonstick baking spray, or line it with parchment paper.",
+			"kind": "step"
+		},
+		{
+			"name": "Whisk the dry ingredients",
+			"text": "In a medium bowl, whisk or sift the flour, cocoa powder, baking powder, and sea salt. Set aside.",
+			"kind": "step"
+		},
+		{
+			"name": "Mix the wet ingredients",
+			"text": "In a large bowl, mash the bananas with a fork until no large chunks remain. Stir in the melted butter, oil, vanilla, and egg until combined, then whisk in the brown sugar until smooth.",
+			"kind": "step"
+		},
+		{
+			"name": "Fold",
+			"text": "Add the dry ingredients to the wet ingredients and gently fold with a spatula until no flour streaks remain. Do not overmix.",
+			"kind": "step"
+		},
+		{
+			"name": "Add the chocolate",
+			"text": "Fold in 3/4 cup of the chocolate chips and the walnuts, if using.",
+			"kind": "step"
+		},
+		{
+			"name": "Fill the pan",
+			"text": "Spread the batter in the prepared pan, then sprinkle the remaining 1/4 cup of chocolate chips over the top.",
+			"kind": "step"
+		},
+		{
+			"text": "Bake for 50 to 60 minutes, until a toothpick inserted in the center comes out mostly clean, with no raw batter. Start checking at 50 minutes, then every 5 minutes. If the top browns too fast, tent loosely with foil.",
+			"kind": "step"
+		},
+		{
+			"text": "Cool in the pan on a wire rack for 15 minutes. Run a knife around the edges, remove the loaf, and cool on the rack for at least 30 minutes more.",
+			"kind": "step"
+		},
+		{
+			"name": "Slice and serve",
+			"text": "Slice with a serrated knife and serve slightly warm or at room temperature.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Breakfast",
+		"Dessert"
+	]
+}

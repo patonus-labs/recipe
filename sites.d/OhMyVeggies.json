@@ -1,0 +1,15 @@
+{
+  "python_class": "OhMyVeggies",
+  "python_module": "rcpr",
+  "hosts": [
+    "ohmyveggies.com"
+  ],
+  "fixtures": [
+    "testdata/sites/ohmyveggies.com/aloo_gobi.html",
+    "testdata/sites/ohmyveggies.com/banana_oatmeal_cookies.html"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": "internal/sites/oh_my_veggies.go"
+}

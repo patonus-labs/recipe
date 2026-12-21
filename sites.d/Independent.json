@@ -1,0 +1,20 @@
+{
+  "python_class": "Independent",
+  "python_module": "rcpr",
+  "hosts": [
+    "independent.co.uk"
+  ],
+  "fixtures": [
+    "testdata/sites/independent.co.uk/vegan-banana-bread.html",
+    "testdata/sites/independent.co.uk/maple-cinnamon-granola.html"
+  ],
+  "implemented_fields": [
+    "category",
+    "description",
+    "image",
+    "ingredients",
+    "instructions",
+    "title"
+  ],
+  "go_file": "internal/sites/independent.go"
+}

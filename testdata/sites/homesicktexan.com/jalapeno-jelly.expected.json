@@ -1,0 +1,42 @@
+{
+	"name": "Jalapeño jelly",
+	"description": "In 1968, Amarillo food columnist Bette Thompson mentioned a new dish a friend from Houston had highly recommended: hot pepper jelly. In her article…",
+	"imageUrl": "https://www.homesicktexan.com/wp-content/uploads/2026/12/Jalapeno-jelly-DSC_8811.jpg",
+	"ingredients": [
+		"3 jalapeños, seeded and chopped (about 1 cup total)",
+		"¾ cup apple cider vinegar",
+		"1 cup sugar",
+		"½ teaspoon kosher salt",
+		"¼ cup chopped roasted pecans (optional)",
+		"2 tablespoons low-sugar pectin"
+	],
+	"instructions": [
+		{
+			"text": "Prepare a 2-cup food-safe container for your finished spread, such as a pint-sized jar or two half-pint jars.",
+			"kind": "step"
+		},
+		{
+			"text": "To make the jelly, first place the jalapeños and vinegar in a blender or food processor, and pulse on low until finely chopped.",
+			"kind": "step"
+		},
+		{
+			"text": "Pour the peppers and vinegar into a saucepan. Add the sugar and salt, then heat on medium while occasionally stirring for 10 minutes until the sugar is dissolved and the liquid is lightly bubbling.",
+			"kind": "step"
+		},
+		{
+			"text": "Stir in the pecans, if using, then stir in the pectin. Turn the heat to high and bring to a boil. Cook at a boil for 1 minute, then remove the pan from the heat.",
+			"kind": "step"
+		},
+		{
+			"text": "Transfer the warm jelly into the prepared food container and allow to rest at room temperature for 30 minutes until set.",
+			"kind": "step"
+		},
+		{
+			"text": "Serve immediately, or you can cover the spread and keep it refrigerated for 1 week.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Condiments"
+	]
+}

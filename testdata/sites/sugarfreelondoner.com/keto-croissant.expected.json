@@ -1,0 +1,53 @@
+{
+	"name": "Keto Croissants",
+	"description": "Keto croissants are delightfully soft and fluffy gluten-free and low carb pastries. They contain only 3g net carbs and are ready in 30 minutes!",
+	"imageUrl": "https://sugarfreelondoner.com/wp-content/uploads/2023/04/keto-croissant-facebook.jpg",
+	"ingredients": [
+		"1.5 cup mozzarella, shredded (170g / 6oz)",
+		"2 tbsp cream cheese (full fat, 30g)",
+		"1 egg (large, whisked, room temperature)",
+		"1/2 cup almond flour (ground almonds, 50g, use 1 tbsp less for super-fine almond flour)",
+		"2 tbsp coconut flour (level, 16g)",
+		"2 tbsp powdered sweetener (I used Bocha Sweet)",
+		"1.5 tsp baking powder",
+		"1/2 tsp dried active yeast (optional, for flavour)",
+		"1 tbsp butter (melted, for brushing the tops (optional))"
+	],
+	"instructions": [
+		{
+			"text": "Preheat the oven to 180C / 350F electric or 160C / 320F fan assisted. Line a baking sheet with parchment paper.",
+			"kind": "step"
+		},
+		{
+			"text": "Melt the mozzarella and cream cheese in a microwave for around 1 minute. Or, heat in a non-stick saucepan over a low heat. The cheese should be melted, but not bubbling.",
+			"kind": "step"
+		},
+		{
+			"text": "In a separate bowl, combine the dry ingredients: almond flour, coconut flour, baking powder, powdered sweetener and dry active yeast, if using.",
+			"kind": "step"
+		},
+		{
+			"text": "Add the dry to the wet ingredients and add the egg. Start to combine using a fork, then use your hands to make a ball of smooth dough.",
+			"kind": "step"
+		},
+		{
+			"text": "Roll out the dough into a rectangle between two sheets of parchment paper, about 1/4 inch or 5 mm thick. Fold over the edges of the parchment to create a straight line. Lift the top parchment.",
+			"kind": "step"
+		},
+		{
+			"text": "Cut into 3 rectangles, then cut into 6 long triangles.",
+			"kind": "step"
+		},
+		{
+			"text": "Re-roll each triangle so it is evenly shaped and around 19 centimetres long. Again, I like to fold the edges of the parchment paper to shape the dough. Then, roll up into a crescent shape. Place on a baking sheet lined with parchment paper. Option to brush with melted butter.",
+			"kind": "step"
+		},
+		{
+			"text": "Bake in the oven for 20 minutes or until golden and puffed. Once the croissants are golden brown (after 13-14 minutes), loosely place aluminium paper over them for the remainder of the oven time. This prevents them from over-browning.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Breakfast"
+	]
+}

@@ -1,0 +1,39 @@
+{
+	"name": "Penne With Roasted Garlic White Bean Puree",
+	"description": "This healthy and satisfying penne pasta dish is easy enough for a weeknight yet special enough for the weekend. Vegan and gluten-free, with an oil-free option.",
+	"imageUrl": "https://myquietkitchen.com/wp-content/uploads/2018/11/Penne-with-Roasted-Garlic-White-Bean-Puree-4.jpg",
+	"ingredients": [
+		"1 large head of broccoli, cut into small florets",
+		"10 cloves garlic, separated from bulb with skins left on each individual clove",
+		"1 Tablespoon olive oil, optional (see Notes for oil-free roasted garlic)",
+		"2½ cups cooked cannellini beans (can sub navy)",
+		"¾ cup unsweetened and unflavored non-dairy milk",
+		"1½ teaspoons Better Than Bouillon Seasoned Vegetable Base (see Notes)",
+		"1 teaspoon dried thyme",
+		"12 ounces gluten-free penne pasta (or regular wheat pasta)",
+		"½ cup pitted kalamata olives (about 18 to 20), sliced",
+		"salt",
+		"pepper"
+	],
+	"instructions": [
+		{
+			"text": "Preheat oven to 400 degrees and line a baking sheet with parchment. Arrange the broccoli florets and garlic cloves (skin on) on the pan. Drizzle with olive oil and toss to coat. Sprinkle with sea salt. Roast for 15 to 20 minutes, turning both the broccoli and garlic once or twice during cooking. You'll know the garlic is done when it is fragrant, light golden brown, and softened. The broccoli should still be firm but easily pierced with a fork.",
+			"kind": "step"
+		},
+		{
+			"text": "While the broccoli and garlic are in the oven, bring water to a boil and cook the pasta according to package directions. Drain in a colander.",
+			"kind": "step"
+		},
+		{
+			"text": "Once the roasted garlic has cooled enough to handle, squeeze the cloves from their skins and add them to a blender with the beans, milk, bouillon, and thyme. Blend until smooth, adding milk as necessary to achieve a sauce-like consistency. Taste for seasoning and add black pepper and more salt or thyme, if desired.",
+			"kind": "step"
+		},
+		{
+			"text": "Transfer the bean puree to the now empty pasta pot and cook on low for one minute just to warm through. Add the drained pasta to the sauce and stir to combine. Add to serving bowls and top with broccoli florets and olives.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Entree"
+	]
+}

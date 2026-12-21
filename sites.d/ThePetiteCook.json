@@ -1,0 +1,15 @@
+{
+  "python_class": "ThePetiteCook",
+  "python_module": "rcpr",
+  "hosts": [
+    "thepetitecook.com"
+  ],
+  "fixtures": [
+    "testdata/sites/thepetitecook.com/italian-calamarata-pasta.html",
+    "testdata/sites/thepetitecook.com/eggs-in-a-cloud.html"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": "internal/sites/the_petite_cook.go"
+}

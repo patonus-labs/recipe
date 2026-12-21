@@ -1,0 +1,16 @@
+{
+  "python_class": "Smaker",
+  "python_module": "rcpr",
+  "hosts": [
+    "smaker.pl"
+  ],
+  "fixtures": [
+    "testdata/sites/smaker.pl/szarlotka-na-ciescie-francuskim.html",
+    "testdata/sites/smaker.pl/babcine-golabki.html"
+  ],
+  "implemented_fields": [
+    "host",
+    "instructions"
+  ],
+  "go_file": "internal/sites/smaker.go"
+}

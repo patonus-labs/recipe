@@ -1,0 +1,41 @@
+{
+	"name": "Ten schab podam na obiad i kolację w święta. W środku pyszna niespodzianka",
+	"description": "Świąteczne gotowanie to dla mnie przede wszystkim szukanie przepisów, które zachwycą bliskich, ale jednocześnie nie uwiążą mnie w kuchni na pół...",
+	"imageUrl": "https://images.iberion.media/images/origin/schab_pieczony_ad5bc47da6.jpg",
+	"ingredients": [
+		"ok. 1,5 kg schabu wieprzowego bez kości",
+		"150 g suszonych śliwek (bez pestek)",
+		"100 g suszonych moreli",
+		"4 ząbki czosnku",
+		"2 łyżki oleju lub oliwy z oliwek",
+		"2 łyżeczki suszonego majeranku",
+		"1 łyżeczka słodkiej papryki",
+		"pół łyżeczki tymianku",
+		"sól i świeżo zmielony pieprz do smaku"
+	],
+	"instructions": [
+		{
+			"text": "Zacznij od dokładnego umycia i osuszenia schabu ręcznikiem papierowym. Następnie weź długi, wąski nóż i wzdłuż środka mięsa wytnij kieszeń na wylot, starając się nie przeciąć ścianek po bokach.",
+			"kind": "step"
+		},
+		{
+			"text": "Gdy otwór będzie gotowy, wypełnij go ciasno naprzemiennie suszonymi śliwkami oraz morelami, dociskając owoce tak, żeby w każdym plastrze było widać kolorowy środek. Jeśli chcesz, by mięso było jeszcze bardziej soczyste i równo się piekło, zwiąż je w kilku miejscach sznurkiem kuchennym.",
+			"kind": "step"
+		},
+		{
+			"text": "W miseczce wymieszaj olej z przeciśniętym przez praskę czosnkiem, majerankiem, słodką papryką, tymiankiem, solą i pieprzem. Powstałą marynatą dokładnie natrzyj cały schab z zewnątrz, przykryj i odstaw do lodówki na całą noc, dzięki temu mięso pięknie przejdzie aromatem przypraw.",
+			"kind": "step"
+		},
+		{
+			"text": "Następnego dnia wyjmij schab z lodówki około godzinę przed pieczeniem, aby nabrał temperatury pokojowej. Włóż go do rękawa do pieczenia (lub do naczynia żaroodpornego z pokrywką) i wstaw do piekarnika nagrzanego do 180 stopni C z opcją grzania góra- dół na około 1 godziny i 20 minut. Na ostatnie 15 minut rozetnij rękaw lub zdejmij pokrywkę, żeby skórka ładnie się zezłociła.",
+			"kind": "step"
+		},
+		{
+			"text": "Po wyjęciu z piekarnika daj mięsu odpocząć przez kwadrans przed krojeniem, dzięki temu wszystkie soki zostaną w środku, a plastry będą cudownie kruche i soczyste.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Przepisy"
+	]
+}

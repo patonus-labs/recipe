@@ -1,0 +1,15 @@
+{
+  "python_class": "TastingTable",
+  "python_module": "rcpr",
+  "hosts": [
+    "tastingtable.com"
+  ],
+  "fixtures": [
+    "testdata/sites/tastingtable.com/herbes-de-provence.html",
+    "testdata/sites/tastingtable.com/schmorkohl.html"
+  ],
+  "implemented_fields": [
+    "category"
+  ],
+  "go_file": "internal/sites/tasting_table.go"
+}

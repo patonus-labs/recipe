@@ -1,0 +1,73 @@
+{
+	"name": "Szybki piernik bez miksera",
+	"description": "Ten szybki piernik bez miksera to propozycja dla osób, które lubią tradycyjne, aromatyczne ciasta korzenne, ale nie mają ochoty na długie przygotowania. Jest miękki, wilgotny, przyjemnie sprężysty i pełen korzennego aromatu. Dodatek miodu i powideł śliwkowych nadaje mu charakterystyczny smak i sprawia, że ciasto długo zachowuje świeżość.",
+	"imageUrl": "https://domowe-wypieki.pl/images/content/1595/szybki_piernik_bez_miksera.webp",
+	"ingredients": [
+		"350 g mąki pszennej",
+		"200 g płynnego miodu",
+		"120 g masła",
+		"80 g cukru trzcinowego",
+		"2 jajka (rozmiar M), temperatura pokojowa",
+		"100 g kwaśnej śmietany 10- 18%, temperatura pokojowa",
+		"60 g powideł śliwkowych, temperatura pokojowa",
+		"10 g kakao",
+		"1 płaska łyżeczka sody oczyszczonej",
+		"20 g przyprawy do piernika*",
+		"szczypta soli",
+		"100 g czekolady gorzkiej (50- 60%)",
+		"1 łyżeczka oleju rzepakowego lub słonecznikowego"
+	],
+	"instructions": [
+		{
+			"text": "Formę keksową o długości ok. 25 cm wyłożyć papierem do pieczenia. Odstawić na bok.",
+			"kind": "step"
+		},
+		{
+			"text": "Przygotować ciasto piernikowe: Do rondelka przełożyć masło, miód i cukier trzcinowy. Podgrzewać na małej mocy palnika, mieszając, aż masło się rozpuści. (Cukier nie musi się rozpuścić. Nie doprowadzać do zagotowania, tylko do rozpuszczenia masła).",
+			"kind": "step"
+		},
+		{
+			"text": "Zdjąć z palnika i odstawić do przestudzenia. Masa powinna być letnia, nie gorąca.",
+			"kind": "step"
+		},
+		{
+			"text": "W dużej misce wymieszać mąkę, kakao, przyprawę piernikową, sodę oczyszczoną i sól, a następnie przesiać.",
+			"kind": "step"
+		},
+		{
+			"text": "W drugiej, małej misce wymieszać trzepaczką jajka, śmietanę i powidła do połączenia.",
+			"kind": "step"
+		},
+		{
+			"text": "Masę z powidłami dodać do przestudzonej masy miodowo- maślanej i wymieszać trzepaczką do połączenia.",
+			"kind": "step"
+		},
+		{
+			"text": "Dodać mieszankę mączną w 2- 3 partiach, mieszając trzepaczką tylko do połączenia składników.",
+			"kind": "step"
+		},
+		{
+			"text": "Ciasto piernikowe przełożyć do przygotowanej formy i wyrównać powierzchnię.",
+			"kind": "step"
+		},
+		{
+			"text": "Piec w nagrzanym piekarniku ok. 60 minut, do suchego patyczka, w temperaturze 180°C (grzałka góra- dół).",
+			"kind": "step"
+		},
+		{
+			"text": "Upieczony piernik wyjąć z piekarnika i pozostawić w formie na kratce kuchennej, aż będzie lekko ciepły. Następnie wyjąć z formy na kratkę kuchenną i pozostawić do całkowitego ostygnięcia.",
+			"kind": "step"
+		},
+		{
+			"text": "Chłodny piernik szczelnie zawinąć w papier do pieczenia, a następnie włożyć do zamykanego pojemnika lub dużego worka. Najlepiej smakuje na 2 lub 3 dzień.",
+			"kind": "step"
+		},
+		{
+			"text": "Przygotować polewę czekoladową: Czekoladę połamać na kawałki i roztopić z łyżeczką oleju w kąpieli wodnej. Ciasto polać roztopioną czekoladą. (Można nią polać ostudzone po upieczeniu ciasto lub na drugi dzień, gdy piernik odpocznie).",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Ciasta i torty"
+	]
+}

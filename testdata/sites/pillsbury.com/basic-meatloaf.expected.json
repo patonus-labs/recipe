@@ -1,0 +1,32 @@
+{
+	"name": "Basic Meatloaf",
+	"description": "Every home cook needs a Basic Meatloaf recipe. With just 10 minutes of prep time, you can pull together a quick and easy meatloaf for a hearty dinner in a flash. This is the perfect recipe if you're learning how to make meatloaf for the first time. Once you get the hang of it, try some of our Expert Tips below to turn this Basic Meatloaf recipe into a dinner that reflects your family's favorite tastes.",
+	"imageUrl": "https://mojo.generalmills.com/api/public/content/7SBLU-ItckGU3cqUWRoHHw_gmi_hi_res_jpeg.jpeg?v=8579ea00\u0026t=466b54bb264e48b199fc8e83ef1136b4",
+	"ingredients": [
+		"1 lb. lean ground beef",
+		"1/4 cup chili sauce or ketchup",
+		"1 egg",
+		"1/4 cup from 1 box Progresso™ Plain Bread Crumbs",
+		"1/4 teaspoon thyme leaves",
+		"1/4 teaspoon onion salt",
+		"1/4 teaspoon pepper",
+		"3 tablespoons chili sauce or ketchup, if desired"
+	],
+	"instructions": [
+		{
+			"name": "Step 1",
+			"text": "Heat oven to 350°F. In large bowl, combine all ingredients except 3 tablespoons chili sauce; mix well. Press mixture firmly in ungreased 8x4-inch loaf pan.",
+			"imageUrl": "http://mojo.generalmills.com/api/public/content/NGGg_RIw5keA-vgBn3PwYw_gmi_hi_res_jpeg.jpeg?v=6092d3a9\u0026t=22e69acac2fe412b8c0cbb786c67369c",
+			"kind": "step"
+		},
+		{
+			"name": "Step 2",
+			"text": "Bake at 350°F. for 30 minutes. Top with 3 tablespoons chili sauce. Bake an additional 10 to 15 minutes or until thoroughly cooked in center and meat thermometer registers 160°F. Let stand 5 minutes. Remove from pan.",
+			"imageUrl": "http://mojo.generalmills.com/api/public/content/pmqXqbEiwUOzONWXRCe-FA_gmi_hi_res_jpeg.jpeg?v=c8c24936\u0026t=22e69acac2fe412b8c0cbb786c67369c",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Dinner"
+	]
+}

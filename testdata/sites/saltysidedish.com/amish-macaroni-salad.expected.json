@@ -1,0 +1,59 @@
+{
+	"name": "Amish Macaroni Salad",
+	"description": "Amish macaroni salad is a sweet macaroni salad with a bit of a tangy crunch from all the delicious veggies folded in side. Super creamy and a perfect cold side dish, this is the best Amish Macaroni Salad recipe to feed a crowd.",
+	"imageUrl": "https://www.saltysidedish.com/wp-content/uploads/2018/08/classic-amish-macaroni-salad.jpg",
+	"ingredients": [
+		"4 cups macaroni (cooked and cooled (about 2 cups dry))",
+		"3 hard boiled eggs (chopped)",
+		"1/2 cup celery (diced )",
+		"1/2 cup red bell pepper (diced )",
+		"1/2 cup white onion (diced)",
+		"2 tablespoons sweet relish",
+		"3 tablespoons prepared yellow mustard",
+		"1 cup real mayonnaise",
+		"1/3 cup white sugar",
+		"1/2 teaspoon salt",
+		"1/2 teaspoon corriander"
+	],
+	"instructions": [
+		{
+			"name": "boil",
+			"text": "Boil 4 cups of macaroni noodles. Drain and rinse with cold water. Make sure to shake off as much extra water as possible before moving on. Set macaroni noodles aside.",
+			"kind": "step"
+		},
+		{
+			"name": "combine",
+			"text": "In a bowl, add cut up hard boiled eggs, chopped celery, diced red pepper, diced onion and sweet relish to a large mixing bowl.",
+			"kind": "step"
+		},
+		{
+			"name": "mix",
+			"text": "Mix all ingredients well.",
+			"kind": "step"
+		},
+		{
+			"name": "stir",
+			"text": "Measure and stir in mustard, mayonnaise, sugar, salt and coriander and mix well. Make sure all ingredients are fully incorporated.",
+			"kind": "step"
+		},
+		{
+			"name": "combine",
+			"text": "Dump in cooled and boiled macaroni noodles. Stir all ingredients together very well.",
+			"kind": "step"
+		},
+		{
+			"name": "cool",
+			"text": "This salad does best if you can cover and refrigerate overnight so the sugar can dissolve, however, it is fine to eat immediately if necessary. As with all macaroni salads, serve chilled.",
+			"kind": "step"
+		},
+		{
+			"name": "serve",
+			"text": "If time in fridge, give it a good stir before serving to pull up any settling of mayo and mustard dressing.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Pasta Recipes",
+		"Salad Recipes"
+	]
+}

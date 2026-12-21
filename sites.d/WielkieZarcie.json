@@ -1,0 +1,18 @@
+{
+  "python_class": "WielkieZarcie",
+  "python_module": "rcpr",
+  "hosts": [
+    "wielkiezarcie.com"
+  ],
+  "fixtures": [
+    "testdata/sites/wielkiezarcie.com/kluski-leniwe.html",
+    "testdata/sites/wielkiezarcie.com/biszkopt.html"
+  ],
+  "implemented_fields": [
+    "category",
+    "description",
+    "ingredients",
+    "instructions"
+  ],
+  "go_file": "internal/sites/wielkie_zarcie.go"
+}

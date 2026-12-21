@@ -1,0 +1,53 @@
+{
+	"name": "Healthy Turkey Chili",
+	"description": "Healthy turkey chili with 99% lean ground turkey, kidney beans, and smoky chipotle peppers. About 295 calories a bowl and ready in 40 minutes.",
+	"imageUrl": "https://www.slenderkitchen.com/wp-content/uploads/2026/11/healthy-turkey-chili-scaled.jpg",
+	"ingredients": [
+		"1/2 tbsp olive oil",
+		"1 onion (chopped)",
+		"2 garlic cloves (chopped)",
+		"1 red pepper (chopped)",
+		"1/2 cup chopped celery",
+		"1 jalapeno pepper (seeded and diced)",
+		"2 tbsp canned chipotle pepper in adobo (diced)",
+		"1 lb. 99% lean ground turkey",
+		"1.5 tbsp chili powder",
+		"1 tsp. oregano",
+		"1 tsp ground cumin",
+		"1 bay leaf",
+		"14 oz. canned diced tomatoes (not drained)",
+		"1.5 cups low sodium chicken broth",
+		"Salt and pepper",
+		"14 oz. canned kidney beans (rinsed and drained)"
+	],
+	"instructions": [
+		{
+			"name": "Saute the vegetables.",
+			"text": "Heat the olive oil over medium high heat. Add the onion, garlic, red pepper, celery, and jalapeno. Cook for 5-8 minutes until onions are beginning to become translucent.",
+			"imageUrl": "https://www.slenderkitchen.com/wp-content/uploads/2026/11/healthy-turkey-chili-step-1_0-scaled.jpg",
+			"kind": "step"
+		},
+		{
+			"name": "Brown turkey and spices.",
+			"text": "Add the turkey, chipotle peppers, chili powder, oregano, cumin, and bay leaf. Cook for 6-8 minutes, breaking up the turkey, until it is browned.",
+			"imageUrl": "https://www.slenderkitchen.com/wp-content/uploads/2026/11/healthy-turkey-chili-step-2-scaled.jpg",
+			"kind": "step"
+		},
+		{
+			"name": "Simmer with tomatoes, broth, and beans.",
+			"text": "Add the tomatoes, chicken broth, and beans. Bring to a simmer and cook for 10 minutes.",
+			"imageUrl": "https://www.slenderkitchen.com/wp-content/uploads/2026/11/healthy-turkey-chili-step-3-scaled.jpg",
+			"kind": "step"
+		},
+		{
+			"name": "Serve with toppings.",
+			"text": "Serve with fresh lime juice, baked tortilla chips, sour cream/Greek yogurt, avocado, cilantro, or cheese.",
+			"imageUrl": "https://www.slenderkitchen.com/wp-content/uploads/2026/11/healthy-turkey-chili-step-4_0-scaled.jpg",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Dinner",
+		"Soup"
+	]
+}

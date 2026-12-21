@@ -1,0 +1,40 @@
+{
+	"name": "Chocolate Chip Cookies",
+	"description": "Chocolate Chip Cookies are made with butter and a combination of white and brown sugars which produces a rich and chewy cookie.",
+	"imageUrl": "https://www.joyofbaking.com/images/chocolatechipcookies.jpg",
+	"ingredients": [
+		"1 cup (225 grams) unsalted butter, at room temperature",
+		"3/4 cup (150 grams) granulated white sugar",
+		"3/4 cup (160 grams) light brown sugar (firmly packed)",
+		"2 large (100 grams) eggs, at room temperature",
+		"1 1/2 teaspoons (6 grams) pure vanilla extract",
+		"2 1/4 cups (295 grams) all-purpose flour",
+		"1 teaspoon (4 grams) baking soda",
+		"1/2 teaspoon (2 grams) salt",
+		"1 1/2 cups (270 grams) semisweet or bittersweet chocolate chips",
+		"Chocolate Chunks or Chips"
+	],
+	"instructions": [
+		{
+			"text": "Preheat your oven to 375 degrees F (190 degrees C) and place the oven rack in the center of the oven. Line two baking sheets with parchment paper.",
+			"kind": "step"
+		},
+		{
+			"text": "In the bowl of your electric stand mixer, fitted with the paddle attachment (or with a hand mixer), beat the butter until smooth. Add the white and brown sugars, and vanilla extract, and beat until smooth and fluffy (about 1 - 2 minutes). Add the eggs, one at a time, beating until incorporated. Scrape down the sides and bottom of the bowl as needed.",
+			"kind": "step"
+		},
+		{
+			"text": "In a separate bowl, whisk the flour with the baking soda and salt. Add the dry ingredients, and chocolate chips, to the egg mixture and beat just until incorporated. If you find the dough very soft, cover and refrigerate until firm (from 30 to 60 minutes). (The batter can be stored in the refrigerator for a couple of days.)",
+			"kind": "step"
+		},
+		{
+			"text": "For large cookies, drop about 2 tablespoons of batter (35 grams) (can use an ice cream scoop), onto the prepared baking sheets, spacing them several inches (about 7.5 cm) apart. With the palm of your hand, gently flatten each ball into a round. If desired, gently press four or five chocolate chunks or chips into the batter. Bake about 10 - 12 minutes, or until golden brown around the edges but the centers will still be a little soft. Cool completely on wire rack.",
+			"kind": "step"
+		},
+		{
+			"text": "Note: You can freeze this dough. Form the dough into balls, flatten slightly, and place on a parchment lined baking sheet. Freeze and then place the balls of dough in a plastic bag, seal, and freeze. When baking, simply place the frozen balls of dough on a baking sheet and bake as directed. You may have to bake the cookies a few minutes longer than stated in the recipe.",
+			"kind": "tip"
+		}
+	],
+	"categories": []
+}

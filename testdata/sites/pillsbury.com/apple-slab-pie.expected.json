@@ -1,0 +1,43 @@
+{
+	"name": "Apple Slab Pie",
+	"description": "Our well-loved, highly rated Perfect Apple Pie recipe breaks out of the pie pan to make a crowd-sized-yet-cozy sheet-pan pie that's guaranteed to win over anyone who tries it. A sweet, tender filling of delicately spiced fresh apples is baked between layers of flaky pie crust for a treat that deserves a spot at any dessert table.",
+	"imageUrl": "https://mojo.generalmills.com/api/public/content/RjsXDKOvxESdwLwu46-AOw_gmi_hi_res_jpeg.jpeg?v=64880b6e\u0026t=466b54bb264e48b199fc8e83ef1136b4",
+	"ingredients": [
+		"2 boxes (14.1 oz) refrigerated Pillsbury™ Pie Crusts (2 Count), softened as directed on box",
+		"9 cups thinly sliced peeled apples (about 9 medium)",
+		"1 1/4 cups sugar",
+		"3 tablespoons all-purpose flour",
+		"1 1/4 teaspoons ground cinnamon",
+		"1/2 teaspoon salt",
+		"1/4 teaspoon ground nutmeg",
+		"2 tablespoons lemon juice"
+	],
+	"instructions": [
+		{
+			"name": "Step 1",
+			"text": "Heat oven to 425°F. Remove 2 of the pie crusts from pouches. On lightly floured surface, unroll and stack crusts one on top of the other. Roll to 18x12-inch rectangle. Fit crust into 15x10x1-inch pan, pressing firmly into corners and sides, stretching dough slightly to fit, if necessary. Do not trim pie crust edges.",
+			"imageUrl": "http://mojo.generalmills.com/api/public/content/P-3PBSEPUU-vEA5etipNqg_gmi_hi_res_jpeg.jpeg?v=c9d73960\u0026t=22e69acac2fe412b8c0cbb786c67369c",
+			"kind": "step"
+		},
+		{
+			"name": "Step 2",
+			"text": "In large bowl, stir apples, sugar, flour, cinnamon, salt, nutmeg, and lemon juice until well mixed. Spoon apple mixture evenly into crust-lined pan.",
+			"imageUrl": "http://mojo.generalmills.com/api/public/content/zKnIihVIFUCq43R4ethQZQ_gmi_hi_res_jpeg.jpeg?v=a7c89ee9\u0026t=22e69acac2fe412b8c0cbb786c67369c",
+			"kind": "step"
+		},
+		{
+			"name": "Step 3",
+			"text": "On lightly floured surface, unroll and stack remaining 2 pie crusts one on top of the other. Roll into 18x12-inch rectangle. Place on top of apples. Pinch edges of crusts together to seal, tucking extra pie crust under, if necessary. Flute or crimp edges. Cut slits in several places on top crust.",
+			"imageUrl": "http://mojo.generalmills.com/api/public/content/_XFJCadq9ka3G2aHbYYqQQ_gmi_hi_res_jpeg.jpeg?v=9ecbc082\u0026t=22e69acac2fe412b8c0cbb786c67369c",
+			"kind": "step"
+		},
+		{
+			"name": "Step 4",
+			"text": "Bake 30 to 35 minutes or until apples are tender and crust is golden brown. If necessary, loosely cover pie with foil last 10 to 15 minutes of bake time, to prevent over browning. Cool at least 2 hours before serving. Cut into 4 rows by 4 rows.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Dessert"
+	]
+}

@@ -1,0 +1,15 @@
+{
+  "python_class": "Nigella",
+  "python_module": "rcpr",
+  "hosts": [
+    "nigella.com"
+  ],
+  "fixtures": [
+    "testdata/sites/nigella.com/creamy-potato-gratin.html",
+    "testdata/sites/nigella.com/spiced-peaches.html"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": "internal/sites/nigella.go"
+}

@@ -1,0 +1,72 @@
+{
+	"name": "Szybkie ciasto cytrynowe - wilgotne, maślane i bardzo aromatyczne",
+	"description": "Ciasto cytrynowe to prawdziwy fenomen, któremu z radością się poddajemy. Jest niezwykle aromatyczne i orzeźwiające, a przy tym również bardzo maślane i wilgotne. W połączeniu ze słodkim lukrem, tworzy fantastyczną kombinację, która z pewnością podbije wasze kubki smakowe. Co więcej, nasz przepis na ciasto cytrynowe jest tak prosty, że z jego przygotowaniem poradzą sobie nawet osoby bez jakiegokolwiek doświadczenia w pieczeniu. Jeśli zatem masz ochotę na smaczne i łatwe ciasto - właśnie je znalazłeś!",
+	"imageUrl": "https://ocdn.eu/pulscms-transforms/1/OXak9kpTURBXy8wYThiZjcxNWNlZGUyMWY5NzQ1YWI5Y2MwN2YwZGU0OC5qcGeTlQMAzQEizRVgzQwHkwmmNzZiN2Q5BpMFzQSwzQJ23gABoTAB/ciasto-cytrynowe.jpg",
+	"ingredients": [
+		"125 g masła",
+		"150 g mąki pszennej",
+		"125 g cukru",
+		"4 jajka",
+		"łyżeczka proszku do pieczenia",
+		"2 łyżki soku z cytryny",
+		"skórka starta z 2 cytryn"
+	],
+	"instructions": [
+		{
+			"text": "1. Rozbijamy jajka i oddzielamy białka od żółtek.",
+			"kind": "step"
+		},
+		{
+			"text": "2. Do białek dodajemy szczyptę soli i ubijamy je na sztywną pianę. Następnie wkładamy je do lodówki.",
+			"kind": "step"
+		},
+		{
+			"text": "3. Mieszamy mąkę z proszkiem do pieczenia i przesiewamy do osobnego naczynia.",
+			"kind": "step"
+		},
+		{
+			"text": "4. Miękkie masło umieszczamy w dużej misce, dodajemy do niego cukier i ucieramy mikserem na gładką masę.",
+			"kind": "step"
+		},
+		{
+			"text": "5. Cały czas miksując, dodajemy do masy po jednym żółtku.",
+			"kind": "step"
+		},
+		{
+			"text": "6. Cytryny należy dokładnie umyć i sparzyć we wrzątku, a następnie otrzeć z nich skórkę i wycisnąć sok.",
+			"kind": "step"
+		},
+		{
+			"text": "7. Skórkę z cytryny i sok dodajemy do masy i ponownie miksujemy całość.",
+			"kind": "step"
+		},
+		{
+			"text": "8. Do masy dodajemy mąkę z proszkiem do pieczenie w trzech partiach, za każdym razem dokładnie miksując wszystkie składniki.",
+			"kind": "step"
+		},
+		{
+			"text": "9. Kiedy masa jest gładka i jednolita, dodajemy do niej pianę z białek i bardzo delikatnie mieszamy przy pomocy szpatułki lub drewnianej łyżki.",
+			"kind": "step"
+		},
+		{
+			"text": "10. Formę keksową smarujemy masłem i oprószamy delikatnie mąką, po czym przekładamy do niej masę cytrynową.",
+			"kind": "step"
+		},
+		{
+			"text": "11. Wkładamy do piekarnika nagrzanego do 170 stopni Celsjusza i pieczemy ok. 45 minut.",
+			"kind": "step"
+		},
+		{
+			"text": "12. Po około 40 minutach warto sprawdzić, czy ciasto jest już gotowe (przy pomocy patyczka).",
+			"kind": "step"
+		},
+		{
+			"text": "13. Po wyjęciu ciasta z piekarnika, odstawiamy je na 15 minut, następnie wyjmujemy z formy i kładziemy na kratce. Gdy nasze ciasto cytrynowe całkowicie wystygnie, możemy je udekorować cukrem pudrem lub polać lukrem cytrynowym.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Ciasta",
+		"Ciasta wielkanocne"
+	]
+}

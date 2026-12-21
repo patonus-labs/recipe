@@ -1,0 +1,18 @@
+{
+  "python_class": "Jadlonomia",
+  "python_module": "rcpr",
+  "hosts": [
+    "jadlonomia.com"
+  ],
+  "fixtures": [
+    "testdata/sites/jadlonomia.com/bob-tofu-po-koreansku.html",
+    "testdata/sites/jadlonomia.com/szybka-meksykanska-kukurydza.html"
+  ],
+  "implemented_fields": [
+    "category",
+    "description",
+    "ingredients",
+    "instructions"
+  ],
+  "go_file": "internal/sites/jadlonomia.go"
+}

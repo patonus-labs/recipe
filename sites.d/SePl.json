@@ -1,0 +1,17 @@
+{
+  "python_class": "SePl",
+  "python_module": "rcpr",
+  "hosts": [
+    "beszamel.se.pl",
+    "se.pl"
+  ],
+  "fixtures": [
+    "testdata/sites/se.pl/sernik-dla-leniwych.html",
+    "testdata/sites/se.pl/babka-na-oleju.html"
+  ],
+  "implemented_fields": [
+    "category",
+    "ingredients"
+  ],
+  "go_file": "internal/sites/se_pl.go"
+}

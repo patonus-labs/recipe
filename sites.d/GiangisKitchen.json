@@ -1,0 +1,15 @@
+{
+  "python_class": "GiangisKitchen",
+  "python_module": "rcpr",
+  "hosts": [
+    "giangiskitchen.com"
+  ],
+  "fixtures": [
+    "testdata/sites/giangiskitchen.com/gorgonzola-risotto.html",
+    "testdata/sites/giangiskitchen.com/tortiglioni-alla-carbonara.html"
+  ],
+  "implemented_fields": [
+    "description"
+  ],
+  "go_file": "internal/sites/giangis_kitchen.go"
+}

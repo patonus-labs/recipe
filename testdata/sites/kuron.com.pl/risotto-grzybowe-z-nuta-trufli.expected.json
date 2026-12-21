@@ -1,0 +1,45 @@
+{
+	"name": "Risotto grzybowe z nutą trufli",
+	"description": "Risotto grzybowe z nutą trufli to pyszne danie, które robi się w bardzo prosty sposób. Musicie koniecznie powtórzyć je w domu!",
+	"imageUrl": "https://kuron.com.pl/wp-content/uploads/2022/07/IMG_6539.jpg",
+	"ingredients": [
+		"1 cebula",
+		"2 ząbki czosnku",
+		"200 g pieczarek np. portobello",
+		"3 boczniaki królewskie",
+		"350 g ryżu arborio lub innego ryżu do risotto",
+		"1,5 l bulionu grzybowego",
+		"szczypta szafranu",
+		"2 łyżki mascarpone",
+		"3 łyżki natki pietruszki",
+		"oliwa truflowa",
+		"olej do smażenia np. rzepakowy",
+		"sól, czarny pieprz"
+	],
+	"instructions": [
+		{
+			"name": "Krok 1",
+			"text": "Na oliwie zeszklij cebulę pokrojoną w drobną kostkę. Dodaj cienkie plasterki pieczarek, smaż chwilę. Następnie dodaj ryż i czosnek, smaż jeszcze chwilę aż arborio stanie się lekko transparentny.",
+			"kind": "step"
+		},
+		{
+			"name": "Krok 2",
+			"text": "Wlej 1/3 bulionu. Następnie gotuj około 15 minut mieszając od czasu do czasu. Po tym czasie dodawaj resztę bulionu po chochelce.",
+			"kind": "step"
+		},
+		{
+			"name": "Krok 3",
+			"text": "W międzyczasie na osobnej patelni na maśle podsmaż boczniaki pokrojone w podłużne plastry. Proces smażenia ma być szybki, grzyby powinny być rumiane i lekko chrupiące. Na koniec podsmażone boczniaki dopraw solą i pieprzem.",
+			"kind": "step"
+		},
+		{
+			"name": "Krok 4",
+			"text": "Kiedy na patelni pozostanie ostatnia niewchłonięta porcja bulionu dodaj mascarpone, następnie dopraw szafranem, solą i pieprzem. Risotto podawaj płynne z posiekaną natką pietruszki oraz chlustem oliwy truflowej. Do dekoracji użyj plastrów boczniaków. Ewentualnie z chipsem z rukoli.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Dania główne",
+		"Ryż"
+	]
+}

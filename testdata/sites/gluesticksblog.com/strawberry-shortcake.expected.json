@@ -1,0 +1,66 @@
+{
+	"name": "Strawberry Shortcake",
+	"description": "Our strawberry shortcake recipe is a classic dessert! A delicious, homemade, biscuit topped with strawberries and cream. Perfection!",
+	"imageUrl": "https://gluesticksblog.com/wp-content/uploads/2021/04/strawberry-shortcake-3-3.jpg",
+	"ingredients": [
+		"3 cup self rising flour",
+		"1/2 cup COLD butter",
+		"1 1/2 cups milk",
+		"1 1/2 lbs. strawberries (sliced (about 4 cups))",
+		"1/4 cup sugar",
+		"whipped cream"
+	],
+	"instructions": [
+		{
+			"text": "Preheat oven to 450 degrees.",
+			"kind": "step"
+		},
+		{
+			"text": "Use a pastry cutter to blend flour and 1/2 cup (1 stick) of COLD butter until it resembles coarse crumbs.",
+			"kind": "step"
+		},
+		{
+			"text": "Stir in milk using a danish dough whisk or spoon.",
+			"kind": "step"
+		},
+		{
+			"text": "Knead dough on a floured surface just until everything comes together and soft dough forms.",
+			"kind": "step"
+		},
+		{
+			"text": "Roll dough out 1/2\"-3/4\" thick using a rolling pin.",
+			"kind": "step"
+		},
+		{
+			"text": "Cut biscuits using a 3\" biscuit cutter. Press biscuit cutter directly down and then up. No need to twist---this makes for a clean cut biscuit with level tops.",
+			"kind": "step"
+		},
+		{
+			"text": "Press leftover dough together and continue to cut out biscuits. I usually get 12 (3\") biscuits from one recipe when rolled out 3/4\" thick.",
+			"kind": "step"
+		},
+		{
+			"text": "Place biscuits in a greased 9x13\" baking pan or on a greased cookie sheet.",
+			"kind": "step"
+		},
+		{
+			"text": "Place biscuits close together so that they are touching. This will help them rise nice and tall.",
+			"kind": "step"
+		},
+		{
+			"text": "Bake for 18 minutes. Tops should be golden.",
+			"kind": "step"
+		},
+		{
+			"text": "Combine sliced strawberries and sugar. Let stand 10 minutes.",
+			"kind": "step"
+		},
+		{
+			"text": "Slice biscuits in half. Spoon strawberries and whipped cream over biscuit, add the second layer and repeat.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Dessert"
+	]
+}

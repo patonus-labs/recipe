@@ -1,0 +1,33 @@
+{
+	"name": "Homemade Pizza Sauce",
+	"description": "Make the best homemade pizza with this delicious pizza sauce recipe, rich in tomato and herbs. You can also toss it through pasta for a bold tomato pasta sauce.",
+	"imageUrl": "https://foodhub.scene7.com/is/image/woolworthsltdprod/2103-homemade-pizza-sauce:Square-1300x1300",
+	"ingredients": [
+		"1kg tomatoes, roughly chopped",
+		"2 tbs extra virgin olive oil",
+		"1 brown onion, diced",
+		"4 clove garlic, crushed",
+		"1 bay leaf",
+		"2 tbs dried oregano",
+		"2 tbs caster sugar",
+		"2 tbs white vinegar",
+		"0.5 cup basil leaves, roughly chopped"
+	],
+	"instructions": [
+		{
+			"text": "Place tomato in a food processor or blender and process until smooth.",
+			"kind": "step"
+		},
+		{
+			"text": "Heat oil in a saucepan over medium-low heat. Add onion and cook for 5 minutes or until softened. Add garlic and cook for a further 1 minute.",
+			"kind": "step"
+		},
+		{
+			"text": "Add tomato, bay leaf, oregano, sugar and vinegar, then bring to the boil. Reduce heat to low and simmer, stirring occasionally, for 30 minutes or until thickened. Season well, then stir in basil.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Condiments"
+	]
+}

@@ -1,0 +1,43 @@
+{
+	"name": "Szarlotka na cieście francuskim",
+	"description": "Błyskawiczna szarlotka z kilku prostych składników. Wystarczy arkusz ciasta francuskiego, jabłka, cynamon, orzechy i odrobina miodu. Przepis jest tak prosty, że poradzi sobie z nim każdy, nawet początkujący kucharz. To co wynosi wypiek na wyższy poziom, to dodanie orzechów zmieszanych z miodem. Podpieczone w piekarniku nadają słodkości i chrupiącego elementu. Koniecznie wypróbujcie ten przepis.",
+	"imageUrl": "https://staticsmaker.iplsc.com/smaker_production_2023_03_17/41134194612a47b88ae6c78c676e10d4-content.jpg",
+	"ingredients": [
+		"1 arkusz ciasta francuskiego",
+		"3 jabłka",
+		"łyżeczka cynamonu",
+		"garść orzechów",
+		"1 łyżka miodu",
+		"1 łyżeczka masła"
+	],
+	"instructions": [
+		{
+			"name": "Krok 1",
+			"text": "Zaczynamy od rozgrzania piekarnika do 200 stopni.",
+			"kind": "step"
+		},
+		{
+			"name": "Krok 2",
+			"text": "Jabłka myjemy, osuszamy, kroimy na pół, wycinamy gniazda nasienne i kroimy w cieniutkie plasterki.",
+			"kind": "step"
+		},
+		{
+			"name": "Krok 3",
+			"text": "Rozwijamy arkusz ciasta francuskiego. Ciasto nakłuwamy widelcem. Zostawiamy margines około 1,5 cm. Układamy plasterki jabłek. Następnie posypujemy je cynamonem.",
+			"kind": "step"
+		},
+		{
+			"name": "Krok 4",
+			"text": "Orzechy kruszymy. W rondelku roztapiamy masło z miodem. Dorzucamy pokruszone orzechy. Składniki mieszamy, następnie zestawiamy rondelek z kuchenki. Orzechy wykładamy na wierzch jabłek.",
+			"kind": "step"
+		},
+		{
+			"name": "Krok 5",
+			"text": "Szarlotkę wstawiamy do piekarnika, pieczemy przez około 25 minut.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Ciasta"
+	]
+}

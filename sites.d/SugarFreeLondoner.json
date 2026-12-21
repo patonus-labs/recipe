@@ -1,0 +1,15 @@
+{
+  "python_class": "SugarFreeLondoner",
+  "python_module": "rcpr",
+  "hosts": [
+    "sugarfreelondoner.com"
+  ],
+  "fixtures": [
+    "testdata/sites/sugarfreelondoner.com/english-breakfast-frittata.html",
+    "testdata/sites/sugarfreelondoner.com/keto-croissant.html"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": "internal/sites/sugar_free_londoner.go"
+}

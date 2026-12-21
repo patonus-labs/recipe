@@ -1,0 +1,17 @@
+{
+  "python_class": "SmittenKitchen",
+  "python_module": "rcpr",
+  "hosts": [
+    "smittenkitchen.com"
+  ],
+  "fixtures": [
+    "testdata/sites/smittenkitchen.com/everyday-meatballs.html",
+    "testdata/sites/smittenkitchen.com/confetti-cookies.html"
+  ],
+  "implemented_fields": [
+    "category",
+    "description",
+    "instructions"
+  ],
+  "go_file": "internal/sites/smitten_kitchen.go"
+}

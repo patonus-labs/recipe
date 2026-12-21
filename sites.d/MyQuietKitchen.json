@@ -1,0 +1,16 @@
+{
+  "python_class": "MyQuietKitchen",
+  "python_module": "rcpr",
+  "hosts": [
+    "myquietkitchen.com"
+  ],
+  "fixtures": [
+    "testdata/sites/myquietkitchen.com/penne-with-roasted-garlic-white-bean-puree.html",
+    "testdata/sites/myquietkitchen.com/coconut-goji-chocolate-chip-muffins.html"
+  ],
+  "implemented_fields": [
+    "host",
+    "instructions"
+  ],
+  "go_file": "internal/sites/my_quiet_kitchen.go"
+}

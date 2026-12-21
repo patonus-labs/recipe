@@ -1,0 +1,15 @@
+{
+  "python_class": "HairyBikers",
+  "python_module": "rcpr",
+  "hosts": [
+    "hairybikers.com"
+  ],
+  "fixtures": [
+    "testdata/sites/hairybikers.com/chicken-jalfrezi.html",
+    "testdata/sites/hairybikers.com/enchiladas.html"
+  ],
+  "implemented_fields": [
+    "category"
+  ],
+  "go_file": "internal/sites/hairy_bikers.go"
+}

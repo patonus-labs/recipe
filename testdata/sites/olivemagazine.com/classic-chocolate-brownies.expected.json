@@ -1,0 +1,57 @@
+{
+	"name": "Best ever chocolate brownies",
+	"description": "A classic, gooey chocolate brownie recipe that can be ramped up with added ingredients. We’ve included three suggestions to add chocolate chunks, nuts or marshmallows",
+	"imageUrl": "https://images.immediate.co.uk/production/volatile/sites/2/2017/08/classic-chocolate-brownies.jpg?resize=1366,1889",
+	"ingredients": [
+		"100g butter chopped",
+		"200g dark chocolate chopped",
+		"4 eggs",
+		"250g golden caster sugar",
+		"100g plain flour",
+		"1 tsp baking powder",
+		"30g cocoa",
+		"100g white or milk chocolate chunks chopped",
+		"100g hazelnuts toasted, roughly chopped",
+		"100g pecans toasted, roughly chopped",
+		"baby marshmallows 2 handfuls"
+	],
+	"instructions": [
+		{
+			"text": "Heat the oven to 180C/fan 160C/gas 4.",
+			"kind": "step"
+		},
+		{
+			"text": "Line a 22cm square brownie tin with baking parchment. Melt the butter and chocolate together in a microwave or in a bowl set over a pan of simmering water. Cool to room temperature.",
+			"imageUrl": "https://images.immediate.co.uk/production/volatile/sites/2/2024/09/1-0338889.jpg",
+			"kind": "step"
+		},
+		{
+			"text": "Whisk the eggs and sugar together until the mixture is light and fluffy.",
+			"imageUrl": "https://images.immediate.co.uk/production/volatile/sites/2/2024/09/2-dac19dc.jpg",
+			"kind": "step"
+		},
+		{
+			"text": "Fold the chocolate mixture into the egg mixture and sift on the flour, baking powder and cocoa.",
+			"imageUrl": "https://images.immediate.co.uk/production/volatile/sites/2/2024/09/4-79df6f3.jpg",
+			"kind": "step"
+		},
+		{
+			"text": "Fold this in to give a fudgy batter.",
+			"kind": "step"
+		},
+		{
+			"text": "(To ramp it up, add 100g chopped white or milk chocolate chunks OR 100g toasted, roughly chopped hazelnuts or pecans OR 2 handfuls of baby marshmallows.)",
+			"imageUrl": "https://images.immediate.co.uk/production/volatile/sites/2/2024/09/5-8812c4d.jpg",
+			"kind": "step"
+		},
+		{
+			"text": "Bake for 25-30 minutes or until the top is cracked but the middle just set. Cool completely, then lift out of the tin and cut.",
+			"imageUrl": "https://images.immediate.co.uk/production/volatile/sites/2/2024/09/6-f0acbbb.jpg",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Afternoon tea",
+		"Dessert"
+	]
+}

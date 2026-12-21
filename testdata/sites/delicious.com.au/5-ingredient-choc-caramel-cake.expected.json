@@ -1,0 +1,39 @@
+{
+	"name": "5-ingredient choc-caramel cake",
+	"description": "Yes, you read that right. Only 5 ingredients.",
+	"imageUrl": "https://img.delicious.com.au/Dz5bp6H5/del/2017/11/5-ingredient-choc-caramel-cake-56498-2.jpg",
+	"ingredients": [
+		"3½ cups (1.155kg) dulce de leche or other thick store-bought caramel sauce",
+		"5 eggs, separated",
+		"1 cup (250ml) rich chocolate milk",
+		"2 cups (300g) self-raising flour",
+		"⅓ cup (35g) cocoa powder"
+	],
+	"instructions": [
+		{
+			"text": "Preheat oven to 160°C. Grease two 20cm baking pans and line with baking paper.",
+			"kind": "step"
+		},
+		{
+			"text": "Place 2 cups (660g) dulce de leche and egg in a bowl and beat until smooth.",
+			"kind": "step"
+		},
+		{
+			"text": "Add chocolate milk and whisk until combined. Sieve flour and cocoa into bowl and fold into chocolate milk mixture.",
+			"kind": "step"
+		},
+		{
+			"text": "Divide chocolate milk mixture evenly between prepared pans.",
+			"kind": "step"
+		},
+		{
+			"text": "Bake for 45 minutes or until a skewer inserted into centre comes out clean. Cool completely, then remove from pans.",
+			"kind": "step"
+		},
+		{
+			"text": "Using a serrated knife, trim tops of both cakes to level. Place one cake on a serving plate and top with ½ cup (165g) dulce de leche. Top with second cake, then ice top and side of cake with remaining 1 cup (330g) dulce del leche.",
+			"kind": "step"
+		}
+	],
+	"categories": []
+}

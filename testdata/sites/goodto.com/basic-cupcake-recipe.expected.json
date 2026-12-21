@@ -1,0 +1,44 @@
+{
+	"name": "Basic cupcakes recipe",
+	"description": "This cupcakes recipe uses five ingredients and makes 24 cupcakes. It's easy to make with kids and can be decorated with your favourite toppings.",
+	"imageUrl": "https://cdn.mos.cms.futurecdn.net/imgzkqvhtxTozZEVmTRv5k-2560-80.jpg",
+	"ingredients": [
+		"250g unsalted butter, softened",
+		"250g caster sugar",
+		"250g self-raising flour",
+		"4 medium eggs",
+		"4 tablespoons milk",
+		"Pinch of salt (optional)"
+	],
+	"instructions": [
+		{
+			"text": "Heat the oven to 190C (Fan 170C, Gas 5). Line two muffin trays with 12 cupcake cases in each or bake in batches of 12 using one muffin tray.",
+			"kind": "step"
+		},
+		{
+			"text": "Start by creaming butter and sugar together in a bowl using a wooden spoon or electric whisk. Beat until soft, fluffy, and pale in colour. Then add the flour, eggs, milk, and salt and whisk until the mixture is smooth.",
+			"kind": "step"
+		},
+		{
+			"text": "Divide the mixture between all the paper cases making sure to get an even amount of mixture in each. You can use an ice-cream scoop for this.",
+			"kind": "step"
+		},
+		{
+			"text": "Put the lined tins in the oven and bake for 15 minutes, then swap the position of the tins over so the bottom tray is now at the top of the oven, and visa versa, and bake for a further 3-7 minutes, until both trays of cupcakes are a light golden colour.",
+			"kind": "step"
+		},
+		{
+			"text": "To make sure they are fully cooked, poke a clean skewer into the cupcakes - if it comes out clean the sponge is cooked. Remove the tins from the oven.",
+			"kind": "step"
+		},
+		{
+			"text": "Leave the cupcakes to cool in the tins for a few minutes and then transfer them onto a wire rack to cool. Once completely cooled you can decorate with buttercream, icing mixture, and much more.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Snack",
+		"Packed lunch",
+		"Dessert"
+	]
+}

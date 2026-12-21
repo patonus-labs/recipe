@@ -1,0 +1,46 @@
+{
+	"name": "Bób z tofu po koreańsku",
+	"description": "Ile można jeść fulu, hummusu z bobu albo po prostu bobu z solą. Jak wiadomo bardzo dużo, ale żeby skorzystać z lata i zjeść jeszcze więcej bobu przygotowałam przepis na lekko pikantny, czosnkowy, umamiczny bób z tofu po koreańsku. Spoiler alert: wystarczy na kilka letnich kolacji, jest pyszny zarówno na ciepło, jak i na zimno.",
+	"imageUrl": "https://jadlonomia.com/wp-content/uploads/2020/07/IMG_4860-1444x443.jpg",
+	"ingredients": [
+		"500 g bobu",
+		"sól",
+		"1 kostka tofu (180 g)",
+		"2 – 3 łyżki oleju",
+		"2 cebulki młode lub 1 duża stara",
+		"2 ząbki czosnku",
+		"1 – 2 łyżki oleju",
+		"1/2 pęczka szczypioru",
+		"do podania, opcjonalnie: olej sezamowy, szczypiorek, cebulka",
+		"1/2 – 2/3 szklanki wody",
+		"2 łyżki sosu sojowego",
+		"1 łyżka papryki gochugaru",
+		"1/2 łyżeczka cukru trzcinowego lub innego słodzika",
+		"szczypta czarnego pieprzu i soli"
+	],
+	"instructions": [
+		{
+			"text": "W dużym garnku zagotować wodę z solą. Kiedy woda zacznie wrzeć wrzucić bób, a obok naszykować miskę z zimną wodą i kostkami lodu. Gotować do miękkości bobu, czyli 5 – 10 minut.",
+			"kind": "step"
+		},
+		{
+			"text": "W międzyczasie tofu odcisnąć i pokroić na mniejsze kawałki, jeśli się przy tym pokruszy to w porządku. Na dnie patelni mocno rozgrzać olej, dodać tofu i smażyć smażyć 2 – 3 minuty mieszając jak najrzadziej, następnie obrócić i smażyć kolejne 2 – 3 minuty. Usmażone przełożyć na papierowy ręcznik.",
+			"kind": "step"
+		},
+		{
+			"text": "Ugotowany bób odcedzić i włożyć do miski z wodą i kostkami lodu. Zostawić do schłodzenia, a następnie obrać z łupinek.",
+			"kind": "step"
+		},
+		{
+			"text": "Kiedy tofu i bób jest gotowe, można cebulkę pokroić w grubą kostkę, czosnek posiekać, a w szklance przygotować sos. Cebulę z czosnkiem dodać na patelnię, na której smażyło się tofu, w razie potrzeby dodać 1 łyżkę oleju – powinno być go naprawdę sporo. Podsmażać przez kilkanaście sekund i wlać sos.",
+			"kind": "step"
+		},
+		{
+			"text": "Doprowadzić sos do intensywnego bulgotania, dodać tofu, dusić tak 1 – 2 minuty, po czym dodać bób oraz szczypior. Wymieszać i dusić ostatnią 1 minutę. Polać olejem sezamowym jeśli używamy, posypać szczypiorkiem i podawać. Najlepiej smakuje z ryżem, makaronem ryżowym, dobre też z pokrojonym na grube plastry zielonym ogórkiem.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"dania główne"
+	]
+}

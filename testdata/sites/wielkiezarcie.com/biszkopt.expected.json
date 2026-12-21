@@ -1,0 +1,35 @@
+{
+	"name": "biszkopt który się udaje",
+	"description": "Ubić pianę z białek, dodać cukier (można nieco zmniejszyć jego ilość) i dobrze rozmiksować. Masa białkowo-cukrowa powinna być lśniąca i sztywna.Żółta, ocet i proszek",
+	"imageUrl": "http://wielkiezarcie.com/file/40034150f.jpeg",
+	"ingredients": [
+		"6 jaj",
+		"1 szkl mąki ziemniaczanej",
+		"1/2 szkl. mąki pszennej ( lub 1 i 1/2 szkl. mąki pszennej)",
+		"1 łyżeczka proszku do pieczenia",
+		"1 i 1/2 szkl. cukru",
+		"łyżka stołowa octu"
+	],
+	"instructions": [
+		{
+			"text": "Ubić pianę z białek, dodać cukier (można nieco zmniejszyć jego ilość) i dobrze rozmiksować. Masa białkowo-cukrowa powinna być lśniąca i sztywna.",
+			"kind": "step"
+		},
+		{
+			"text": "Żółta, ocet i proszek do pieczenia wymieszać w innej miseczce (zamiast octu może być sok z 1/2 cytryny, ważny jest kwas, który zetnie białka) i dodać do ubitej przedtem piany.",
+			"kind": "step"
+		},
+		{
+			"text": "Na koniec do masy wsypać przesianą mąkę i bardzo delikatnie wymieszać.",
+			"kind": "step"
+		},
+		{
+			"text": "Piec ok 30 - 40 min w temp. ok 170-180 stopni (przy zastosowaniu funkcji termoobiegu w nieco niższej temperaturze).",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Ciasta",
+		"Ciasta biszkoptowe"
+	]
+}

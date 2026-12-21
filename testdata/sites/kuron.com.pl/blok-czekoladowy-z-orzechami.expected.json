@@ -1,0 +1,42 @@
+{
+	"name": "Blok czekoladowy z orzechami",
+	"description": "Blok czekoladowy z orzechami najlepszy sprawdzony, prosty przepis na to danie i nie wymagający dużego nakładu pracy!",
+	"imageUrl": "https://kuron.com.pl/wp-content/uploads/2016/01/Blok-czekoladowy-z-orzechami.png",
+	"ingredients": [
+		"250 g masła",
+		"120 g wody",
+		"65 g gorzkiej czekolady",
+		"15 g kakao",
+		"200 g cukru",
+		"300 g mleka w proszku (najlepiej Łaciate)",
+		"100 g orzechów włoskich lub laskowych",
+		"100 g pokruszonych herbatników",
+		"1 łyżeczka ekstraktu waniliowego (opcjonalnie)",
+		"garść liofilizowanych owoców lub rodzynek (opcjonalnie)"
+	],
+	"instructions": [
+		{
+			"name": "Krok 1",
+			"text": "Do rondelka włóż masło, wodę, cukier, kakao i połamaną czekoladę. Całość podgrzewaj na małym ogniu, mieszając, aż wszystkie składniki się rozpuszczą. Uważaj, by nie doprowadzić do wrzenia masa powinna mieć maksymalnie 45°C.",
+			"kind": "step"
+		},
+		{
+			"name": "Krok 2",
+			"text": "Do dużej miski wsyp mleko w proszku. Następnie cienkim strumieniem wlewaj przestudzoną, ale płynną masę czekoladową, cały czas mieszając trzepaczką lub szpatułką, aż powstanie jednolita masa bez grudek.",
+			"kind": "step"
+		},
+		{
+			"name": "Krok 3",
+			"text": "Dodaj posiekane orzechy, pokruszone herbatniki i jeśli chcesz bakalie lub owoce liofilizowane. Całość dokładnie wymieszaj.",
+			"kind": "step"
+		},
+		{
+			"name": "Krok 4",
+			"text": "Foremkę (najlepiej keksówkę) wyłóż folią spożywczą lub papierem do pieczenia. Przełóż do niej masę, wyrównaj wierzch i delikatnie dociśnij. Odstaw do lodówki na minimum 3-4 godziny, aż masa całkowicie stężeje.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Ciasta i ciastka"
+	]
+}

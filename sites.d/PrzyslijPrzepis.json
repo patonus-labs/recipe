@@ -1,0 +1,16 @@
+{
+  "python_class": "PrzyslijPrzepis",
+  "python_module": "rcpr",
+  "hosts": [
+    "przyslijprzepis.pl"
+  ],
+  "fixtures": [
+    "testdata/sites/przyslijprzepis.pl/szarlotka.html",
+    "testdata/sites/przyslijprzepis.pl/bigos.html"
+  ],
+  "implemented_fields": [
+    "ingredients",
+    "instructions"
+  ],
+  "go_file": "internal/sites/przyslij_przepis.go"
+}

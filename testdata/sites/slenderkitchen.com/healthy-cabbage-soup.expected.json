@@ -1,0 +1,46 @@
+{
+	"name": "Healthy Cabbage Soup",
+	"description": "Healthy Cabbage Soup with lean ground turkey, cabbage, tomatoes and cauliflower rice for a cozy, low carb dinner ready in about 40 minutes!",
+	"imageUrl": "https://www.slenderkitchen.com/wp-content/uploads/2026/10/healthy-cabbage-soup.jpg",
+	"ingredients": [
+		"1 lb 99% lean ground turkey (or ground beef)",
+		"1 onion (diced)",
+		"1 tsp kosher salt (more to taste)",
+		"1/2 tsp black pepper",
+		"1 carrot (diced)",
+		"1 celery stalk (diced)",
+		"4 garlic cloves (diced)",
+		"4 cups green cabbage (chopped)",
+		"2 cups cauliflower rice",
+		"28 ounces canned diced tomatoes (not drained)",
+		"4 cups low sodium chicken broth (or beef broth)",
+		"2 bay leaves"
+	],
+	"instructions": [
+		{
+			"text": "Instant Pot/Pressure Cooker: Turn the Instant Pot to saute. Once it is hot, spray it with cooking spray and add the ground turkey, onion, salt, and pepper. Cook for 4-5 minutes until turkey is browned and cooked through. Stove Top: Heat a large pot or Dutch oven over medium high heat. Spray with cooking spray and add the turkey, onion, salt, and pepper. Cook for 4-5 minutes until turkey is browned and cooked through. Slow Cooker:Heat a skillet over medium high heat. Spray with cooking spray and add the ground turkey, onion, salt, and pepper. Brown for 4-5 minutes.",
+			"imageUrl": "https://www.slenderkitchen.com/wp-content/uploads/2026/10/healthy-cabbage-soup-step1.jpg",
+			"kind": "step"
+		},
+		{
+			"text": "For all cooking methods: Add the carrots and celery. Cook for 3-4 minutes until beginning to soften. Add the garlic and cook for one minute until fragrant.",
+			"imageUrl": "https://www.slenderkitchen.com/wp-content/uploads/2026/10/healthy-cabbage-soup-step2.jpg",
+			"kind": "step"
+		},
+		{
+			"text": "Instant Pot/Pressure Cooker: Add the cabbage, cauliflower rice, diced tomatoes, bay leaves, and broth. Stovetop: Add the remaining ingredients - cabbage, cauliflower rice, diced tomatoes, broth, and bay leaves. Slow Cooker: Add this mixture to the slow cooker along with the cabbage, cauliflower rice, tomatoes, broth, and bay leaves.",
+			"imageUrl": "https://www.slenderkitchen.com/wp-content/uploads/2026/10/healthy-cabbage-soup-step3.jpg",
+			"kind": "step"
+		},
+		{
+			"text": "Instant Pot/Pressure Cooker: Close the lid and set to cook on Manual for 18 minutes. Let naturally release and season with salt and pepper if needed. Stovetop: Turn the heat down to a simmer. Cook for 30-40 minutes until cabbage is tender. Season with salt and pepper. Slow Cooker: Cook on low for 4 hours or until cabbage is tender. Season with salt and pepper.",
+			"imageUrl": "https://www.slenderkitchen.com/wp-content/uploads/2026/10/healthy-cabbage-soup-step4.jpg",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Dinner",
+		"Lunch",
+		"Soup"
+	]
+}

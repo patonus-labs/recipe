@@ -1,0 +1,15 @@
+{
+  "python_class": "MniamMniam",
+  "python_module": "rcpr",
+  "hosts": [
+    "mniammniam.com"
+  ],
+  "fixtures": [
+    "testdata/sites/mniammniam.com/chrupiace-pieczarki-faszerowane-z-air-fryera.html",
+    "testdata/sites/mniammniam.com/makaron-z-kurczakiem-i-pieczarkami-z-jednej-patelni.html"
+  ],
+  "implemented_fields": [
+    "instructions"
+  ],
+  "go_file": "internal/sites/mniam_mniam.go"
+}

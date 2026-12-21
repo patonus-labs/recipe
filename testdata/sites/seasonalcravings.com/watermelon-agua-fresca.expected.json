@@ -1,0 +1,37 @@
+{
+	"name": "Watermelon Agua Fresca",
+	"description": "A refreshing fruit water perfect for a hot day.",
+	"imageUrl": "https://www.seasonalcravings.com/wp-content/uploads/2015/07/watermelon31-scaled.jpg",
+	"ingredients": [
+		"1/2 medium sized seedless watermelon (cut into chunks)",
+		"2 limes (juiced)",
+		"1-2 tbsp honey",
+		"ice for serving",
+		"mint for garnish"
+	],
+	"instructions": [
+		{
+			"text": "Mix watermelon chunks in the blender until pureed.",
+			"kind": "step"
+		},
+		{
+			"text": "Pour through a fine mesh sieve into a pitcher.",
+			"kind": "step"
+		},
+		{
+			"text": "Add lime juice and honey to taste.",
+			"kind": "step"
+		},
+		{
+			"text": "Serve cold over ice. (very cold)",
+			"kind": "step"
+		},
+		{
+			"text": "Garnish with mint.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Drink"
+	]
+}

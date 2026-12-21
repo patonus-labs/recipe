@@ -1,0 +1,65 @@
+{
+	"name": "Najlepszy przepis na zupę gulaszową. Po dokładkę ustawia się cała kolejka",
+	"description": "Rozgrzewające jednogarnkowe potrawy nie są wyłącznie domeną jesienno-zimowego menu. Również teraz, wiosną, potrzebujemy wzmocnienia i treściowego posiłku. A zupa gulaszowa jest idealną odpowiedzią na takie...",
+	"imageUrl": "https://v.wpimg.pl/ZTk1MDAwdTUKUzt3bgx4IEkLby0oVXZ2HhN3Zm5GaGRbSXV0cVg8PQdUPyExGHQzGUQ9JTYHdCQHHiw0KFgsZURVJDcxGzstRFQgJiQTdTcJUHp2cU5oeV5Qf3dsQz9tCBwsInlEd2UJVSh9dEdqZA8DeGY8",
+	"ingredients": [
+		"300 g mięsa wieprzowego gulaszowego,",
+		"200 g mięsa wołowego gulaszowego,",
+		"800 ml bulionu drobiowego lub warzywnego,",
+		"1 duża cebula,",
+		"2 duże papryki (mogą być kolorowe),",
+		"2 marchwie,",
+		"2 pietruszki,",
+		"3 ząbki czosnku,",
+		"mała garść grzybów suszonych namoczonych,",
+		"200 g ziemniaków,",
+		"1 puszka pomidorów,",
+		"100 g koncentratu pomidorowego,",
+		"łyżka mąki,",
+		"łyżka śmietany 18 proc.",
+		"2 ziela angielskie,",
+		"3 liście laurowe,",
+		"natka pietruszki,",
+		"tymianek, papryka słodka do smaku,",
+		"sól i pieprz,",
+		"olej rzepakowy do smażenia."
+	],
+	"instructions": [
+		{
+			"text": "Mięso pokrój na kawałki średniej wielkości, a następnie oprósz mąką i podsmaż na dobrze rozgrzanym tłuszczu. Mięso obsmaż z każdej strony, aż się zarumieni.",
+			"kind": "step"
+		},
+		{
+			"text": "Paprykę, marchewkę i pietruszkę obierz i pokrój w kostkę. Cebulę posiekaj, a czosnek przeciśnij przez praskę.",
+			"kind": "step"
+		},
+		{
+			"text": "Na patelni podsmaż warzywa, aż całość się zeszkli. Następnie na tej samej patelni podsmaż posiekane namoczone grzyby suszone.",
+			"kind": "step"
+		},
+		{
+			"text": "Zagotuj bulion z kilkoma łyżkami wody z grzybów. Następnie do garnka przełóż mięso, podsmażone warzywa i grzyby, a także ziele angielskie i liście laurowe. Gotuj całość ok. 30 minut.",
+			"kind": "step"
+		},
+		{
+			"text": "W międzyczasie obierz ziemniaki i pokrój je w kostkę.",
+			"kind": "step"
+		},
+		{
+			"text": "Ziemniaki dodaj do zupy i gotuj kolejne 20 minut.",
+			"kind": "step"
+		},
+		{
+			"text": "Pod koniec gotowania dodaj pomidory z puszki oraz koncentrat pomidorowy, a także przyprawy - sól i pierz, paprykę mieloną, tymianek. Gotuj całość 15 minut.",
+			"kind": "step"
+		},
+		{
+			"text": "Zupę gulaszową podawaj z kleksem śmietany.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Przepisy",
+		"Zupy"
+	]
+}

@@ -1,0 +1,20 @@
+{
+  "python_class": "WhitePlate",
+  "python_module": "rcpr",
+  "hosts": [
+    "whiteplate.com"
+  ],
+  "fixtures": [
+    "testdata/sites/whiteplate.com/chalka.html",
+    "testdata/sites/whiteplate.com/pizza.html"
+  ],
+  "implemented_fields": [
+    "category",
+    "description",
+    "image",
+    "ingredients",
+    "instructions",
+    "title"
+  ],
+  "go_file": "internal/sites/white_plate.go"
+}

@@ -1,0 +1,45 @@
+{
+	"name": "Cold Watermelon Soup in Gazpacho Style",
+	"description": "This watermelon soup recipe is not your average soup; it is a cold, refreshing, sweet-savory summer soup. It is gazpacho-style, raw, unstrained, and chilled, making it great to cool down on a hot summer day.",
+	"imageUrl": "https://mypureplants.com/wp-content/uploads/2018/08/Watermelon-Gazpacho-Soup-6.jpg",
+	"ingredients": [
+		"3 cup Watermelon (diced)",
+		"½ Bell pepper (medium)",
+		"½ Cucumber (medium)",
+		"2 Roma tomatoes (medium)",
+		"2 tsp Tomato paste (optional)",
+		"6-8 Fresh basil leaves",
+		"6-8 Fresh mint leaves",
+		"1 Tbsp Chives (chopped)",
+		"½ tsp Ginger (optional)",
+		"Salt and Pepper to taste",
+		"1 cup Watermelon (diced)",
+		"4 stripes Bell pepper (medium)",
+		"¼ cup Cucumber (diced)",
+		"1 Roma tomato (diced)",
+		"Freshly chopped basil",
+		"Freshly chopped mint",
+		"Extra-virgin olive oil",
+		"Sherry vinegar or red wine vinegar",
+		"Hot chili powder or flakes",
+		"Jalapeño pepper"
+	],
+	"instructions": [
+		{
+			"text": "Peel, remove seeds, and dice watermelon. Wash and dice cucumber, tomato, and bell pepper. Chop chives.",
+			"kind": "step"
+		},
+		{
+			"text": "Add watermelon first to a blender, then add all other diced vegetables, and finally add herbs, spices, and chives. Blend well until you get a smooth texture.",
+			"kind": "step"
+		},
+		{
+			"text": "Chill soup in the fridge for at least 3-4 hours in order to get a rich, matured taste. Adjust seasoning if necessary.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Main Course",
+		"Soup"
+	]
+}

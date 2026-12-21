@@ -1,0 +1,70 @@
+{
+	"name": "Pumpkin snickerdoodle bars",
+	"description": "My pantry system insures I have on hand the basic tools needed to prepare a simple meal. Common staples such as beans, rice, flour, peppers, eggs…",
+	"imageUrl": "https://www.homesicktexan.com/wp-content/uploads/2026/10/Pumpkin-snickerdoodle-bars-DSC_8734.jpg",
+	"ingredients": [
+		"1/4 cup pumpkin puree",
+		"½ cup (1 stick) unsalted butter, room temperature",
+		"3/4 cup granulated sugar",
+		"1 large egg",
+		"2 teaspoons vanilla extract",
+		"1 ½ cups all-purpose flour",
+		"1 teaspoon baking powder",
+		"1 teaspoon kosher salt",
+		"1 teaspoon ground cinnamon",
+		"½ teaspoon ground ginger",
+		"½ teaspoon ground nutmeg",
+		"½ teaspoon ground allspice",
+		"½ cup granulated sugar",
+		"2 tablespoons ground cinnamon",
+		"1 teaspoon ground ginger",
+		"½ teaspoon ground nutmeg",
+		"½ teaspoon ground allspice",
+		"Pinch kosher salt"
+	],
+	"instructions": [
+		{
+			"text": "Preheat the oven to 350°F and lightly grease a 9-inch cast iron skillet or a 9-inch square pan.",
+			"kind": "step"
+		},
+		{
+			"text": "To make the cookies, first place the pumpkin puree in a sauce pan and cook on the stove over medium heat. While occasionally stirring, cook the puree until it begins to steam and then reduces in half, about 5 minutes.",
+			"kind": "step"
+		},
+		{
+			"text": "Once reduced, remove the pan from the heat and allow the puree to cool.",
+			"kind": "step"
+		},
+		{
+			"text": "Meanwhile, cream the butter and sugar together in a mixing bowl. Add the egg and vanilla then continue to mix until well combined.",
+			"kind": "step"
+		},
+		{
+			"text": "Add to the mixing bowl the flour, baking powder, salt, cinnamon, ginger, nutmeg, and allspice. Stir until it’s well combined.",
+			"kind": "step"
+		},
+		{
+			"text": "Once cool, add the pumpkin puree to the cookie dough and stir until it’s well blended.",
+			"kind": "step"
+		},
+		{
+			"text": "Evenly spread the cookie dough into the prepared skillet or baking pan.",
+			"kind": "step"
+		},
+		{
+			"text": "For the topping, stir together the sugar, cinnamon, ginger, allspice, nutmeg, and salt until well combined.",
+			"kind": "step"
+		},
+		{
+			"text": "Evenly spoon the cinnamon sugar topping over the cookie dough.",
+			"kind": "step"
+		},
+		{
+			"text": "Bake uncovered for 27-30 minutes, or until the edges are firm and a knife comes out clean in the center. Allow to cool for 30 minutes before slicing.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Dessert recipes"
+	]
+}

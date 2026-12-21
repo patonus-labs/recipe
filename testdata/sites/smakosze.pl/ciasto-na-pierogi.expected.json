@@ -1,0 +1,46 @@
+{
+	"name": "Ciasto na pierogi robię tylko z 1 typu mąki i wody. Kluczowe są proporcje",
+	"description": "Każdego roku przed Wigilią w mojej kuchni pachnie suszonymi grzybami i gotowaną kapustą, a na stolnicy ląduje góra idealnie cienkich, miękkich...",
+	"imageUrl": "https://images.iberion.media/images/origin/Pierogi_na_Wigilie_3f62e23f10.jpg",
+	"ingredients": [
+		"500 g mąki pszennej typu 450 (tortowej)",
+		"250 ml gorącej wody (przegotowanej, lekko przestudzonej po zdjęciu z gazu)",
+		"½ łyżeczki drobnej soli",
+		"500 g dobrze ukiszonej kapusty",
+		"40-50 g suszonych grzybów (np. borowików lub podgrzybków)",
+		"1 duża cebula",
+		"2-3 łyżki oleju roślinnego lub masła klarowanego",
+		"1 liść laurowy",
+		"3 ziarna ziela angielskiego",
+		"sól i świeżo mielony pieprz do smaku"
+	],
+	"instructions": [
+		{
+			"text": "Zawsze zaczynam od farszu, żeby zdążył całkowicie ostygnąć, zanim zabiorę się za lepienie.",
+			"kind": "step"
+		},
+		{
+			"text": "Przygotowuję grzyby i kapustę: Suszone grzyby płuczę, zalewam zimną wodą i ostawiam na całą noc. Następnie gotuję je w tej samej wodzie do miękkości, odcedzam i drobno siekam. Kapustę odciskam z nadmiaru soku (jeśli jest bardzo kwaśna, krótko ją płuczę), zalewam niewielką ilością wody, dodaję liść laurowy oraz ziele angielskie i gotuję pod przykryciem ok. 30-40 minut, aż zmięknie. Potem dokładnie ją odciskam i siekam na desce.",
+			"kind": "step"
+		},
+		{
+			"text": "Na patelni rozgrzewam olej i smażę na nim drobno posiekaną cebulę na złoty kolor. Dorzucam kapustę i grzyby, całość przesmażam przez kilka minut, żeby odparowała resztka wilgoci, a na końcu obficie doprawiam solą i pieprzem. Odstawiam go do całkowitego wystygnięcia.",
+			"kind": "step"
+		},
+		{
+			"text": "Przygotowuję ciasto: Do dużej miski przesiewam mąkę i mieszam ją z solą. Robię na środku wgłębienie i stopniowo wlewam gorącą wodę, mieszając wszystko najpierw drewnianą łyżką. Gdy składniki się połączą i ciasto lekko przestygnie, przekładam je na stolnicę i wyrabiam rękami przez ok. 5-7 minut, aż stanie się gładkie, miękkie i sprężyste. Przykrywam je miską lub wilgotną ściereczką i daję mu odpocząć 15 minut, dzięki temu później będzie się idealnie rozciągać.",
+			"kind": "step"
+		},
+		{
+			"text": "Odcinam po kawałku ciasta (resztę cały czas trzymam pod przykryciem, żeby nie obeschła), rozwałkowuję bardzo cienko na ok. 2 mm i wykrawam kółka szklanką. Na środek każdego nakładam czubatą łyżeczkę zimnego farszu i dokładnie sklejam brzegi, wypuszczając powietrze ze środka.",
+			"kind": "step"
+		},
+		{
+			"text": "W dużym garnku zagotowuję osoloną wodę. Pierogi wrzucam partiami, delikatnie mieszam, żeby nie przywarły do dna, i gotuję na małym ogniu ok. 2 minuty od momentu, gdy wypłyną na powierzchnię. Wyjmuję je łyżką cedzakową i układam na dużym talerzu tak, żeby się nie stykały. Na Wigilię podaję je najczęściej z lekko zrumienioną cebulką na oleju albo podsmażone na złoto tuż przed podaniem.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Przepisy"
+	]
+}

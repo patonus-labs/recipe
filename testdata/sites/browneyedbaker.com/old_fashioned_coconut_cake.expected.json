@@ -1,0 +1,51 @@
+{
+	"name": "Old-Fashioned Coconut Cake",
+	"description": "This old-fashioned coconut cake is a simple one-layer sheet cake that's tender, moist, and bursting with coconut flavor.",
+	"imageUrl": "https://www.browneyedbaker.com/wp-content/uploads/2025/04/coconut-cake-14-1200.jpg",
+	"ingredients": [
+		"3 cups cake flour",
+		"1 teaspoon baking powder",
+		"1 teaspoon baking soda",
+		"½ teaspoon kosher salt",
+		"1 cup unsalted butter (room temperature)",
+		"1½ cups granulated sugar",
+		"4 eggs (separated)",
+		"1 teaspoon vanilla extract",
+		"1 teaspoon coconut extract",
+		"1¼ cups unsweetened coconut milk",
+		"1 cup unsalted butter (room temperature)",
+		"4 to 5 cups powdered sugar",
+		"4 tablespoons coconut milk",
+		"1 teaspoon coconut extract",
+		"1 cup large flake coconut (toasted)"
+	],
+	"instructions": [
+		{
+			"text": "Make the Cake: Preheat oven to 350°F. Grease a 9x13-inch baking dish.",
+			"kind": "step"
+		},
+		{
+			"text": "In a medium bowl, whisk together flour, baking soda, baking powder, and salt.",
+			"kind": "step"
+		},
+		{
+			"text": "In a stand mixer (or large bowl with hand mixer), beat butter and sugar at medium speed until fluffy, 3 to 4 minutes. Add egg yolks, one at a time, beating well after each addition. Add extracts, beating to combine. Gradually add flour mixture to butter mixture alternately with coconut milk, beginning and ending with flour mixture, beating just until combined after each addition.",
+			"kind": "step"
+		},
+		{
+			"text": "In a separate bowl, beat the egg whites at high speed until stiff peaks form. Gently fold the egg whites into the batter. Pour the batter into the prepared pan, smoothing top if necessary. Bake until a toothpick inserted in center comes out clean, about 30 minutes. Let cool completely on a wire rack before frosting.",
+			"kind": "step"
+		},
+		{
+			"text": "Make the Frosting: With a handheld mixer or stand mixer with paddle attachment, beat the butter on medium-high speed until smooth and light, about 3 minutes. Add 4½ cups of the powdered sugar, the coconut milk, and the coconut extract. Mix on low until all of the powdered sugar has been incorporated, then increase the speed to medium-high and beat for 2 minutes, scraping the sides of the bowl as needed. If the frosting is too thin for your liking, beat in more powdered sugar 1 tablespoon at a time. Conversely, if you find the frosting too thick, you can beat in an additional 1 tablespoon of coconut milk to reach your desired consistency.",
+			"kind": "step"
+		},
+		{
+			"text": "Spread the frosting over the cake, then top with the toasted coconut flakes.",
+			"kind": "step"
+		}
+	],
+	"categories": [
+		"Dessert"
+	]
+}

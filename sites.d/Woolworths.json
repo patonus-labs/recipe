@@ -1,0 +1,16 @@
+{
+  "python_class": "Woolworths",
+  "python_module": "rcpr",
+  "hosts": [
+    "woolworths.com.au"
+  ],
+  "fixtures": [
+    "testdata/sites/woolworths.com.au/honey-jumbles.html",
+    "testdata/sites/woolworths.com.au/homemade-pizza-sauce.html"
+  ],
+  "implemented_fields": [
+    "description",
+    "title"
+  ],
+  "go_file": "internal/sites/woolworths.go"
+}

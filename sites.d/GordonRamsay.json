@@ -1,0 +1,17 @@
+{
+  "python_class": "GordonRamsay",
+  "python_module": "rcpr",
+  "hosts": [
+    "gordonramsay.com"
+  ],
+  "fixtures": [
+    "testdata/sites/gordonramsay.com/roast-beef-with-caramelised-onion-gravy.html",
+    "testdata/sites/gordonramsay.com/mojo-chicken-quinoa-bowl.html"
+  ],
+  "implemented_fields": [
+    "category",
+    "ingredients",
+    "instructions"
+  ],
+  "go_file": "internal/sites/gordon_ramsay.go"
+}

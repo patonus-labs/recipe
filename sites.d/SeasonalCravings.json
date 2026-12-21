@@ -1,0 +1,15 @@
+{
+  "python_class": "SeasonalCravings",
+  "python_module": "rcpr",
+  "hosts": [
+    "seasonalcravings.com"
+  ],
+  "fixtures": [
+    "testdata/sites/seasonalcravings.com/watermelon-agua-fresca.html",
+    "testdata/sites/seasonalcravings.com/five-ingredient-blender-muffins.html"
+  ],
+  "implemented_fields": [
+    "host"
+  ],
+  "go_file": "internal/sites/seasonal_cravings.go"
+}

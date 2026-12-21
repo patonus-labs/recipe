@@ -1,0 +1,20 @@
+{
+  "python_class": "PortalKucharski",
+  "python_module": "rcpr",
+  "hosts": [
+    "portalkucharski.pl"
+  ],
+  "fixtures": [
+    "testdata/sites/portalkucharski.pl/tarta-szpinakowa.html",
+    "testdata/sites/portalkucharski.pl/szczegoly-1029.html"
+  ],
+  "implemented_fields": [
+    "title",
+    "description",
+    "image",
+    "ingredients",
+    "instructions",
+    "category"
+  ],
+  "go_file": "internal/sites/portal_kucharski.go"
+}
